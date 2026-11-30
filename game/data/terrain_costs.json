@@ -349,5 +349,31 @@
     "move_armor_wet": null,
     "hazard_dmg": 0,
     "notes": "DRAFTED 2026-10-21: what a wall or building becomes once a Sapper has brought it down -- rubble to climb over, slower for armor and riders, nothing to a flier. No hazard."
+  },
+  {
+    "terrain_id": "ter_forest",
+    "symbol": "f",
+    "name": "forest (a palm grove in the North African palette)",
+    "move_infantry": 2,
+    "move_armor": 3,
+    "move_riding": 3,
+    "move_flying": 1,
+    "move_infantry_wet": null,
+    "move_armor_wet": null,
+    "hazard_dmg": 0,
+    "notes": "DRAFTED 2026-11-30 (template maps): slows everyone on the ground, armour and riders most; fliers pass over."
+  },
+  {
+    "terrain_id": "ter_sand",
+    "symbol": "z",
+    "name": "sand",
+    "move_infantry": 2,
+    "move_armor": 2,
+    "move_riding": 3,
+    "move_flying": 1,
+    "move_infantry_wet": null,
+    "move_armor_wet": null,
+    "hazard_dmg": 0,
+    "notes": "DRAFTED 2026-11-30 (template maps): slows everyone on the ground, riders most."
   }
 ]

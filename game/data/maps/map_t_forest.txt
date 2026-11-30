@@ -1,0 +1,20 @@
+# map_t_forest -- Template: forest crossing   20 x 14   (DRAFTED 2026-11-30, a template to copy and adjust)
+# palette: balkan. A river through fir and oak woods, a two-wide stone bridge to the west and a foot-only ford to the east. Seize the woodcutters' camp.
+# . open ground  f forest  z sand  c water  a bridge  F ford (foot only)  x wall / rock  b building
+# d road / gate  s lane (foot only)  p square  k covered market (no fliers)  T rampart (no riders)  t stair
+# i tunnel / indoors (no fliers)  g fields  h hedgerow  * seize  D defend  E escape
+
+ffff..ffff....ffffff
+fff....ff..*...fffff
+ff...........ffff..f
+f...ffff.........fff
+...ffffff....ff....f
+cccccaaccccccccFcccc
+cccccaaccccccccFcccc
+..ff.......ffff.....
+.ffff..ff....ff..ff.
+..ff..ffff.......fff
+f.......ff..ff......
+ff..f........ffff..f
+....ff..........ff..
+....................

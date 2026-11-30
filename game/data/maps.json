@@ -26,7 +26,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_d02",
@@ -55,7 +57,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_d03",
@@ -84,7 +88,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_a01",
@@ -113,7 +119,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_a02",
@@ -142,7 +150,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_a03",
@@ -171,7 +181,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_x11",
@@ -200,7 +212,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_b15",
@@ -229,7 +243,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_d05",
@@ -258,7 +274,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_f00",
@@ -287,7 +305,9 @@
     "image_row": 0,
     "image_w": 3,
     "image_h": 3,
-    "image_note": "the statue of the patron, the one people can still see; it goes still only once it is rubble (the figure breaks when the statue does)"
+    "image_note": "the statue of the patron, the one people can still see; it goes still only once it is rubble (the figure breaks when the statue does)",
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_v21",
@@ -316,7 +336,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_v22",
@@ -345,7 +367,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_c21",
@@ -374,7 +398,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_m21",
@@ -403,7 +429,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_m22",
@@ -432,7 +460,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_r16",
@@ -461,7 +491,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_e31",
@@ -490,7 +522,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_e32_sanctified",
@@ -519,7 +553,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_e32_perverse",
@@ -548,7 +584,9 @@
     "image_row": 7,
     "image_w": 4,
     "image_h": 4,
-    "image_note": "the Idol: a false godhood assembled from what was taken"
+    "image_note": "the Idol: a false godhood assembled from what was taken",
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_h31",
@@ -577,7 +615,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_h33_mercy",
@@ -606,7 +646,9 @@
     "image_row": 0,
     "image_w": 4,
     "image_h": 4,
-    "image_note": "the movement gone underground: the same image kept in hiding (a visual callback to the Idol)"
+    "image_note": "the movement gone underground: the same image kept in hiding (a visual callback to the Idol)",
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_h34_war1",
@@ -635,7 +677,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_h34_war2",
@@ -664,7 +708,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_h34_war3",
@@ -693,7 +739,9 @@
     "image_row": 2,
     "image_w": 6,
     "image_h": 4,
-    "image_note": "the Hierophant's colossus, convergent with the Idol"
+    "image_note": "the Hierophant's colossus, convergent with the Idol",
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_p_poemen",
@@ -722,7 +770,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_p_pambo",
@@ -751,7 +801,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_p_shadhavar",
@@ -780,7 +832,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_p_simurgh",
@@ -809,7 +863,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_p_karkadann",
@@ -838,7 +894,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_p_anzu",
@@ -867,7 +925,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_p_huma",
@@ -896,7 +956,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_p_buried_works",
@@ -925,7 +987,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_d07",
@@ -954,7 +1018,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_d10",
@@ -983,7 +1049,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_a07",
@@ -1012,7 +1080,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_a09",
@@ -1041,7 +1111,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_a10",
@@ -1070,7 +1142,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_k21",
@@ -1099,7 +1173,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_k22",
@@ -1128,7 +1204,9 @@
     "image_row": 5,
     "image_w": 4,
     "image_h": 6,
-    "image_note": "the synod's colossus, fed from the granary district"
+    "image_note": "the synod's colossus, fed from the granary district",
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_ct19",
@@ -1157,7 +1235,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_tp19",
@@ -1186,7 +1266,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "no"
   },
   {
     "map_id": "map_rf20",
@@ -1215,7 +1297,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_f01",
@@ -1244,7 +1328,9 @@
     "image_row": null,
     "image_w": null,
     "image_h": null,
-    "image_note": null
+    "image_note": null,
+    "palette": "balkan",
+    "template": "no"
   },
   {
     "map_id": "map_f02",
@@ -1273,6 +1359,256 @@
     "image_row": 1,
     "image_w": 3,
     "image_h": 3,
-    "image_note": "the church's image on its dais, on the day it stopped being believed"
+    "image_note": "the church's image on its dais, on the day it stopped being believed",
+    "palette": "balkan",
+    "template": "no"
+  },
+  {
+    "map_id": "map_t_forest",
+    "title": "Template: forest crossing",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "seize",
+    "turn_limit": 0,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). A river through fir and oak woods, a two-wide stone bridge to the west and a foot-only ford to the east. Seize the woodcutters' camp.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "none",
+    "den_capturable": "no",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "balkan",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_town",
+    "title": "Template: hill town",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "seize",
+    "turn_limit": 0,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). A stone town on a hill: wide streets for riders, foot-only lanes between the houses, a market square, and a stream with two bridges. Seize the town hall.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "none",
+    "den_capturable": "no",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "balkan",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_castle",
+    "title": "Template: castle",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "seize",
+    "turn_limit": 0,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). A curtain wall in a moat, one drawbridge to the gate, ramparts riders cannot climb (stairs up from the yard), and a keep with its lord. Seize the keep.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "none",
+    "den_capturable": "no",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "balkan",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_gorge",
+    "title": "Template: river gorge",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "survive",
+    "turn_limit": 8,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). Cliffs either side of a river, two bridges and a ford. Hold the south bank for 8 turns while the far bank keeps coming.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "den",
+    "den_capturable": "yes",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "balkan",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_port",
+    "title": "Template: harbour",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "defend",
+    "turn_limit": 8,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). A whitewashed harbour: piers out into the sea, quays and warehouses, a covered market fliers cannot cross. Hold the customs house for 8 turns against boats landing at the pier heads.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "den",
+    "den_capturable": "yes",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_medina",
+    "title": "Template: walled medina",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "seize",
+    "turn_limit": 0,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). A walled old town: one gate, foot-only alleys, a covered souk, a fountain square, and a canal with a bridge. Seize the governor's house.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "none",
+    "den_capturable": "no",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_kasbah",
+    "title": "Template: desert kasbah",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "seize",
+    "turn_limit": 0,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). Open sand that slows everyone, a palm grove round an oasis, and a rammed-earth kasbah with one gate. Seize the keep.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "none",
+    "den_capturable": "no",
+    "min_solution_units": 1,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "maghreb",
+    "template": "yes"
+  },
+  {
+    "map_id": "map_t_cave",
+    "title": "Template: cave",
+    "width": 20,
+    "height": 14,
+    "objective_verb": "escape",
+    "turn_limit": 0,
+    "terrain": "template",
+    "chapter_id": null,
+    "design_note": "DRAFTED 2026-11-30 (template). Tunnels under the hill, too low for fliers; an underground river with one rope bridge. Get two units out through the far opening.",
+    "reuse_in_act3": null,
+    "reinforcement_source": "den",
+    "den_capturable": "yes",
+    "min_solution_units": 2,
+    "boss_gated_until_turn": null,
+    "boss_gate_reason": null,
+    "forced_deploy_ids": null,
+    "deploy_slots": null,
+    "approaches": null,
+    "cargo_needed": null,
+    "enemy_polity_id": null,
+    "breach_symbols": null,
+    "image_stage": null,
+    "image_col": null,
+    "image_row": null,
+    "image_w": null,
+    "image_h": null,
+    "image_note": null,
+    "palette": "cave",
+    "template": "yes"
   }
 ]

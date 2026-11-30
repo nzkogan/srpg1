@@ -1,0 +1,20 @@
+# map_t_kasbah -- Template: desert kasbah   20 x 14   (DRAFTED 2026-11-30, a template to copy and adjust)
+# palette: maghreb. Open sand that slows everyone, a palm grove round an oasis, and a rammed-earth kasbah with one gate. Seize the keep.
+# . open ground  f forest  z sand  c water  a bridge  F ford (foot only)  x wall / rock  b building
+# d road / gate  s lane (foot only)  p square  k covered market (no fliers)  T rampart (no riders)  t stair
+# i tunnel / indoors (no fliers)  g fields  h hedgerow  * seize  D defend  E escape
+
+zzzzzxxxxxxxxxxzzzzz
+zzzzzx.*......xzzzzz
+zzzzzx........xzzzzz
+zzzzzxTt....tTxzzzzz
+zzzzzxxxxddxxxxzzzzz
+zzzzzzzzz..zzzzzzzzz
+zzffzzzzz..zzzzzzzzz
+zffccfzzz..zzzzffzzz
+zfcccffzz..zzzfccfzz
+zzffffzz....zzffffzz
+zzzzzzz......zzzzzzz
+zzzz............zzzz
+zz................zz
+....................

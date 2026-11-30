@@ -1,0 +1,20 @@
+# map_t_medina -- Template: walled medina   20 x 14   (DRAFTED 2026-11-30, a template to copy and adjust)
+# palette: maghreb. A walled old town: one gate, foot-only alleys, a covered souk, a fountain square, and a canal with a bridge. Seize the governor's house.
+# . open ground  f forest  z sand  c water  a bridge  F ford (foot only)  x wall / rock  b building
+# d road / gate  s lane (foot only)  p square  k covered market (no fliers)  T rampart (no riders)  t stair
+# i tunnel / indoors (no fliers)  g fields  h hedgerow  * seize  D defend  E escape
+
+xxxxxxxxxxxxxxxxxxxx
+xbbbsbbbb*bbbsbbbbbx
+xbbbsbbbb.bbbsbbbbbx
+x...s....p....s....x
+xbbbskkkkpkkkksbbbbx
+xbbbskkkkpkkkksbbbbx
+x...s...ppp...s....x
+xbbbsbbb...bbbsbbbbx
+xccccccccacccccccccx
+xbbbsbbb...bbbsbbbbx
+x...s...ppp...s....x
+xxxxxxxxxddxxxxxxxxx
+zzz......dd......zzz
+zzzz..............zz

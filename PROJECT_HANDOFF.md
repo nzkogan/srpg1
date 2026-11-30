@@ -38,9 +38,12 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 2. **Build the vertical slice:** the prologue, Diadem chapters 1-3 and one paralogue. Done 2026-11-18: real rosters
    and new layouts for Diadem 1-3 tuned with the auto-player, the dialogue screen, drafted scripts for the eight slice
    scenes, and art slots with placeholders. The paralogue is the Karkadann's (Nick's choice): it now opens after
-   chapter 3 and is scaled to an Act 1 party (DRAFTED). Still to do: Nick's own scripts, portraits and backdrops,
-   painted maps.
-3. **Split `map_grid.gd`** (3,700 lines) into rules and view before the graphics work lands on it.
+   chapter 3 and is scaled to an Act 1 party (DRAFTED). Every battle map is now painted in code (balkan, maghreb or
+   cave palette), and eight template maps (forest, town, castle, gorge, port, medina, kasbah, cave) sit in the map
+   gallery (M) to build chapters from (2026-11-30, `docs/design/MAP_TEMPLATES_DESIGN.md`). Still to do: Nick's own
+   scripts, portraits and backdrops, and tuning the painter's palettes to Erin's paintings.
+3. **Split `map_grid.gd`** (3,700 lines) into rules and view before more graphics work lands on it (the ground
+   painter is already its own script).
 4. **Confirm or cut the drafted guesses:** each `docs/design/*_DESIGN.md` lists them (about 70 in all).
 5. **The playthrough harness exists** (`game/tools/autoplay.gd`). Use it to sweep the rest of the campaign; the
    escort in Diadem 3 currently leans on Dietmar (won 1 in 10 without him).

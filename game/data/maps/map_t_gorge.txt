@@ -1,0 +1,20 @@
+# map_t_gorge -- Template: river gorge   20 x 14   (DRAFTED 2026-11-30, a template to copy and adjust)
+# palette: balkan. Cliffs either side of a river, two bridges and a ford. Hold the south bank for 8 turns while the far bank keeps coming.
+# . open ground  f forest  z sand  c water  a bridge  F ford (foot only)  x wall / rock  b building
+# d road / gate  s lane (foot only)  p square  k covered market (no fliers)  T rampart (no riders)  t stair
+# i tunnel / indoors (no fliers)  g fields  h hedgerow  * seize  D defend  E escape
+
+ffffxxx......xxxffff
+fff.xxx......xxx.fff
+ff...............fff
+f.....ff....ff.....f
+xxx.....ff........xx
+xxcccccaacccFccaaccx
+xxcccccaacccFccaaccx
+xx.......ff.......xx
+f....ff......ff....f
+ff...ffff....ffff.ff
+f..................f
+..xx.....ff.....xx..
+....................
+....................

@@ -1,0 +1,20 @@
+# map_t_port -- Template: harbour   20 x 14   (DRAFTED 2026-11-30, a template to copy and adjust)
+# palette: maghreb. A whitewashed harbour: piers out into the sea, quays and warehouses, a covered market fliers cannot cross. Hold the customs house for 8 turns against boats landing at the pier heads.
+# . open ground  f forest  z sand  c water  a bridge  F ford (foot only)  x wall / rock  b building
+# d road / gate  s lane (foot only)  p square  k covered market (no fliers)  T rampart (no riders)  t stair
+# i tunnel / indoors (no fliers)  g fields  h hedgerow  * seize  D defend  E escape
+
+cccccccccccccccccccc
+ccaccccccaccccccaccc
+ccaccccccaccccccaccc
+..a......a......a...
+....................
+bbb..kkkk...kkkk..bb
+bbb..kkkk...kkkk..bb
+....................
+dddddddd....dddddddd
+bb..bbb..D...bbb..bb
+bb..bbb......bbb..bb
+....................
+..pppp........pppp..
+....................

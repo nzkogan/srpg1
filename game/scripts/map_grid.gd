@@ -122,6 +122,13 @@ const LEGEND := {
 	"R": Color("d4af37"), # reliquary (a03)
 	"E": Color("4a8f5c"), # escape tile (a03)
 	"v": Color("7a6c5c"), # a breach: a wall a Sapper has brought down
+	"f": Color("3f5e3a"), # forest or grove: slow going, cover (templates)
+	"z": Color("d9bf8a"), # sand: slow for horses (templates)
+	"F": Color("6f9aa8"), # ford: foot and wings only
+	"h": Color("4f6e3f"), # hedgerow: no horses
+	"k": Color("a9906c"), # arcade or souk: covered, no wings
+	"m": Color("6f6b62"), # miasma: hurts to stand in
+	"n": Color("c9dbe0"), # ice
 }
 
 const REACHABLE_TINT := Color(0.35, 0.65, 1.0, 0.45)
@@ -236,7 +243,7 @@ func _ready() -> void:
 	_index_weapons()
 	_index_enemy_archetypes()
 	_index_map_row()
-	var chapter = Canon.find_by("chapters", "chapter_id", map_row.get("chapter_id", ""))
+	var chapter = Canon.find_by("chapters", "chapter_id", _chapter_id())
 	chapter_route = chapter["route"] if chapter != null else ""
 	Supports.begin_map()
 	var snap := _take_suspension()
@@ -330,7 +337,7 @@ func _add_day_briefing() -> void:
 ## (a memory's too: the prologue ends with the name being written).
 func _way_out() -> String:
 	if map_won:
-		var after := Scenes.pending(str(map_row.get("chapter_id", "")), "post-battle")
+		var after := Scenes.pending(_chapter_id(), "post-battle")
 		if not after.is_empty():
 			return Scenes.stage(after, Scenes.OVERWORLD)
 	return Scenes.OVERWORLD
@@ -343,6 +350,11 @@ func _is_flashback() -> bool:
 	if _flash < 0:
 		_flash = 1 if Flashback.is_flashback(map_id) else 0
 	return _flash == 1
+
+## The chapter this map belongs to ("" for a template map, which belongs to none).
+func _chapter_id() -> String:
+	var c = map_row.get("chapter_id")
+	return "" if c == null else str(c)
 
 func _index_map_row() -> void:
 	for row in Canon.get_table("maps"):
@@ -688,7 +700,14 @@ func _process_dens() -> void:
 		den.waves_spawned += 1
 		info_label.text = "Reinforcements: %d more %s arrive." % [wave_size, archetype.get("name")]
 
+const MapPainterScript := preload("res://scripts/map_painter.gd")
+var painter: Node2D = null      # the painted ground (map_painter.gd); tile_rects stay as the plain logical layer beneath it
+
 func _draw_grid() -> void:
+	painter = MapPainterScript.new()
+	var pal = map_row.get("palette")
+	painter.setup(self, "balkan" if pal == null else str(pal))
+	add_child(painter)
 	for row in grid.size():
 		var line := grid[row]
 		for col in line.length():
@@ -698,6 +717,7 @@ func _draw_grid() -> void:
 			rect.color = color
 			rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
 			rect.position = Vector2(col * CELL_SIZE, row * CELL_SIZE)
+			rect.visible = false            # the painter shows the ground; the rect keeps the tile's plain colour for tools and tests
 			add_child(rect)
 			tile_rects[Vector2i(col, row)] = rect
 
@@ -1103,6 +1123,8 @@ func _recolor_symbol(symbol: String, color: Color) -> void:
 				var pos := Vector2i(col, row)
 				if tile_rects.has(pos):
 					tile_rects[pos].color = color
+	if painter != null:
+		painter.repaint()
 
 ## Enmet removes the wall in one cast, turn 1 -- scripted, not a player
 ## choice, so it just happens when turn 1 begins rather than needing an
@@ -1239,7 +1261,7 @@ func _settle_rewards() -> String:
 	return " ".join(parts)
 
 func _is_column_b() -> bool:
-	var chapter = Canon.find_by("chapters", "chapter_id", map_row.get("chapter_id", ""))
+	var chapter = Canon.find_by("chapters", "chapter_id", _chapter_id())
 	return chapter != null and chapter.get("column") == "B"
 
 func _show_rewards() -> void:
@@ -1774,6 +1796,8 @@ func _sapper_toward(dir: Vector2i) -> void:
 		breached[tile] = true
 		if tile_rects.has(tile):
 			tile_rects[tile].color = LEGEND["v"]
+		if painter != null:
+			painter.repaint()
 		info_label.text = "%s brings the wall down at (%d, %d): a way through." % [unit.get("name"), tile.x, tile.y]
 	else:
 		if _terrain_cost(tile, "infantry") >= IMPASSABLE or not _occupant(tile).is_empty() or mines.has(tile):
@@ -1830,6 +1854,8 @@ func _restore_sapper(snap: Dictionary) -> void:
 		breached[t] = true
 		if tile_rects.has(t):
 			tile_rects[t].color = LEGEND["v"]
+	if painter != null:
+		painter.repaint()
 	for m in mine_markers.values():
 		m.queue_free()
 	mine_markers.clear()
@@ -2495,7 +2521,7 @@ func _combatant_for_unit(pid: String) -> Dictionary:
 
 ## The chapter whose calendar governs this map's day ("" on the prologue, which keeps none).
 func _day_chapter() -> String:
-	return "" if _is_flashback() else str(map_row.get("chapter_id", ""))
+	return "" if _is_flashback() else _chapter_id()
 
 ## An enemy's combat stats: its archetype, plus the Huma's mark if it stands in the shadow.
 func _enemy_combatant(inst: Dictionary) -> Dictionary:
@@ -3177,7 +3203,7 @@ func capture_state() -> Dictionary:
 	var den_rows: Array = []
 	for den in dens:
 		den_rows.append({"spawn_id": den.spawn_row.get("spawn_id", ""), "waves": int(den.waves_spawned)})
-	var chapter = Canon.find_by("chapters", "chapter_id", map_row.get("chapter_id", ""))
+	var chapter = Canon.find_by("chapters", "chapter_id", _chapter_id())
 	return {
 		"version": BATTLE_SAVE_VERSION, "map_id": map_id, "title": str(map_row.get("title", map_id)),
 		"location_id": str(chapter.get("location_id", "")) if chapter != null and chapter.get("location_id") != null else "",
@@ -3288,6 +3314,9 @@ func _first_present_unit(want: int) -> int:
 func suspend(leave: bool) -> void:
 	if _is_flashback():
 		info_label.text = "The prologue is a memory that can't be paused."
+		return
+	if str(map_row.get("template", "no")) == "yes":
+		info_label.text = "A template map is a try-out from the gallery; it can't be suspended."
 		return
 	if map_won or map_lost or units.is_empty():
 		return

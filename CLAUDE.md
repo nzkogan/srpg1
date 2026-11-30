@@ -21,7 +21,10 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
 - `canon.xlsx` workbook; `build_sqlite.py` -> `canon.db`; `export_canon_json.py` -> `game/data/*.json`;
   `canon_validate.py` (rules c01-c16; baseline 0 blocking / 13 warning / 12 info).
 - `game/` the Godot project. Main scene `scenes/overworld.tscn`. Battle maps are `scenes/map_*.tscn` driven by
-  `scripts/map_grid.gd` (large; rules and drawing are mixed, so split it before big UI or graphics work).
+  `scripts/map_grid.gd` (large; rules and drawing are mixed, so split it before big UI or graphics work). The ground
+  is painted by `scripts/map_painter.gd` from the tiles and `maps.palette` (balkan / maghreb / cave). Template maps
+  (`map_t_*`, `maps.template = yes`) are starting points, played from the overworld's map gallery (M) as try-outs
+  that never touch the campaign; see `docs/design/MAP_TEMPLATES_DESIGN.md`.
 - Autoloads (`game/project.godot`, in order): Canon, GameState, Supports, Equipment, Progression, Forge, Defections,
   Deputy, Epilogue, Provenance, Mounts, Huma, Almanac, Flashback, Scenes, Patrons, SaveGame.
 - `game/tests/test_*.gd` headless tests; `game/tools/sweep.gd` loads every map; `game/tools/autoplay.gd` plays a map to

@@ -208,8 +208,10 @@ def main():
         if not r.get("map_id"):
             fail("c06", "warning", f"chapters.{r['chapter_id']}", "no map assigned")
     for r in tabs["maps"]:
-        if r["map_id"] not in mapped:
+        if r["map_id"] not in mapped and r.get("template") != "yes":     # a template is a starting point, not a chapter's map
             fail("c06", "warning", f"maps.{r['map_id']}", "map exists but no chapter uses it")
+        if r.get("palette") not in ("balkan", "maghreb", "cave"):
+            fail("c06", "blocking", f"maps.{r['map_id']}", f"palette '{r.get('palette')}' is not balkan, maghreb or cave")
 
     # --- c07 class matrix coverage vs declared gaps --------------------------
     have = {(r.get("art_primary"), r.get("movement"))

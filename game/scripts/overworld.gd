@@ -29,7 +29,7 @@ extends Node2D
 ## testing aid, not saved). Escape inside any map returns here (see map_grid.gd).
 ##
 ## F opens the forge where a master smith works (see forge.gd); O the requisitions (standard forges). R reads the roll of the fallen
-## (epilogue.gd).
+## (epilogue.gd). M opens the map gallery (map_gallery.gd): template maps to try out, the campaign held aside meanwhile.
 ##
 ## A battle suspended with P (or quick-saved with F5) waits here: the party stands at its
 ## place, the panel says so, and Enter resumes it exactly where it stopped. X (pressed twice)
@@ -151,6 +151,7 @@ var _regions_by_id: Dictionary = {}
 var _abandon_armed := false
 
 func _ready() -> void:
+	SaveGame.release()          # back from a map-gallery try-out: the campaign as it was
 	var maps_by_id: Dictionary = {}
 	for m in Canon.get_table("maps"):
 		maps_by_id[m["map_id"]] = m
@@ -643,7 +644,7 @@ func _show_location(location_id: String, here: bool, extra: String = "") -> void
 		lines.append("A master smith works here: %s. Press F." % ", ".join(names))
 	var verdict_text := "no sentence recommended yet" if GameState.get_flag(HIEROPHANT_FLAG) == null \
 		else "verdict: %s" % GameState.get_flag(HIEROPHANT_FLAG)
-	lines.append("Click a place to walk there. S supports, C convoy, B barracks, F forge, L to save or load, O requisitions, U free roam%s. %s(The Kaisareia Trial: %s.)" % [
+	lines.append("Click a place to walk there. S supports, C convoy, B barracks, F forge, L to save or load, O requisitions, M map gallery, U free roam%s. %s(The Kaisareia Trial: %s.)" % [
 		" (ON)" if free_roam else "", _autosave_hint(), verdict_text])
 	info_label.text = "\n".join(lines)
 
@@ -659,7 +660,12 @@ func _autosave_hint() -> String:
 
 # -------------------------------------------------------------------- input
 
+const GALLERY_SCENE := "res://scenes/map_gallery.tscn"
+
 func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and event.keycode == KEY_M:
+		get_tree().change_scene_to_file(GALLERY_SCENE)
+		return
 	if event is InputEventKey and event.pressed and event.keycode == KEY_S:
 		get_tree().change_scene_to_file(Supports.VIEWER_SCENE)
 		return

@@ -25,6 +25,23 @@ var base_dir := "user://saves"
 ## headless runs (the test suites win maps constantly).
 var autosave_enabled := DisplayServer.get_name() != "headless"
 
+## A playthrough set aside while a template map is tried from the map gallery (map_gallery.gd): hold() keeps a copy
+## of GameState, and release() puts it back when the overworld opens again, so nothing a test battle does (falls,
+## levels, gold) reaches the campaign. Transient: never written to a slot.
+var held: Dictionary = {}
+
+func hold() -> void:
+	held = GameState.to_dict()
+
+## Restores a held playthrough, if there is one. Returns true if it did.
+func release() -> bool:
+	if held.is_empty():
+		return false
+	GameState.from_dict(held)
+	held = {}
+	Supports.begin_map()
+	return true
+
 func slot_path(slot: String) -> String:
 	return "%s/slot_%s.json" % [base_dir, slot]
 
@@ -87,6 +104,8 @@ func save(slot: String) -> Dictionary:
 ## The automatic save. A no-op when autosave is off. Returns the save result
 ## ({"ok": true} when skipped, so callers needn't care).
 func autosave() -> Dictionary:
+	if not held.is_empty():
+		return {"ok": true, "error": ""}      # a gallery test battle is running: the real save is left alone
 	if not autosave_enabled:
 		return {"ok": true, "error": "", "skipped": true}
 	return save("auto")
