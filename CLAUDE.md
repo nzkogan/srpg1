@@ -32,6 +32,8 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   HP lost). Tune maps with it; `test_autoplay` holds the slice's difficulty floor.
 - `game/dialogue/<scene_id>.txt` scene scripts ("Name: line", "> narration"); `game/art/portraits|backdrops/` art slots
   (see `game/art/README.md`); placeholders stand in until files exist.
+- `docs/characters/<id>.md` one sheet per character (canon facts, Nick's Look and review notes, a portrait prompt),
+  written by `tools/make_character_sheets.py`, which keeps the Look and Review notes sections when it regenerates.
 - `docs/design/*_DESIGN.md` one doc per built system, each with "Drafted guesses to confirm" and "Not built".
 - `tools/` flipbook/timeline generators, `run_tests.sh`, and `canon_edits/` (every scripted workbook change, kept so it
   can be re-run or reversed). `blender/` scripts for the F0 block-out (the glb is in Git LFS).

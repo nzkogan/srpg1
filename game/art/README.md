@@ -10,3 +10,6 @@ stands in.
   cropped to cover. For example `ch_d01.png` for the tally house.
 
 The style anchor is Erin's painting; see `PROJECT_HANDOFF.md` (art direction).
+
+To brief a portrait, use the character's sheet in `docs/characters/` (what canon says, how they look, and a
+prompt for an image model).
