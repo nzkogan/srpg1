@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Builds flipbooks/classes.html and flipbooks/weapons.html from the exported canon (game/data/*.json).
+"""Builds flipbooks/classes.html, weapons.html and characters.html from the exported canon (game/data/*.json).
 
     python3 tools/make_flipbooks.py
-Run after python3 export_canon_json.py whenever classes or weapons change.
+Run after python3 export_canon_json.py whenever units, classes or weapons change, or a portrait is added to
+game/art/portraits/ (the character book embeds them).
 """
 import json
 import sys
@@ -11,6 +12,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from flipbook_data import build  # noqa: E402
 from flipbook_assets import CSS, JS_ENGINE, JS_FIGURES, JS_WEAPONS  # noqa: E402
+from flipbook_characters import build_characters  # noqa: E402
+from flipbook_characters_page import CHAR_CSS, CHAR_JS, CHAR_PAGE  # noqa: E402
 
 OUT = Path(__file__).resolve().parent.parent / "flipbooks"
 
@@ -133,9 +136,9 @@ Flip({items:DATA.weapons,title:"Weapon Flipbook",group:wkey,filters:[{id:"all",l
 """
 
 
-def render(name, title, sub, hint, data, extra, script):
+def render(name, title, sub, hint, data, extra, script, page=None, css=CSS):
     blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    html = PAGE.format(title=title, sub=sub, hint=hint, css=CSS, data=blob, engine=JS_ENGINE, extra=extra, script=script)
+    html = (page or PAGE).format(title=title, sub=sub, hint=hint, css=css, data=blob, engine=JS_ENGINE, extra=extra, script=script)
     (OUT / name).write_text(html)
     print(f"{name}: {len(html) // 1024} KB")
 
@@ -149,6 +152,11 @@ def main():
     render("weapons.html", "Weapon Flipbook",
            "Every weapon in canon: its numbers, what it asks of the wielder, and the first chapter you can hold it.", "Contents jumps to any weapon.",
            {"weapons": d["weapons"]}, JS_WEAPONS, WEAPONS_JS)
+    render("characters.html", "Character Flipbook",
+           "Every playable unit, guest and prologue figure: starting class, stats and growths, weapon, birth sign, "
+           "and the blessing and curse their patron carries.",
+           "Arrow keys turn the page. All pages lays every spread down the page. Comment on any block to review it.",
+           {"characters": build_characters(), "stats": d["stats"]}, JS_FIGURES, CHAR_JS, page=CHAR_PAGE, css=CSS + CHAR_CSS)
 
 
 if __name__ == "__main__":
