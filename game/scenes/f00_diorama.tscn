@@ -1,17 +1,49 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="PackedScene" path="res://assets/f00_blockout.glb" id="1"]
-[ext_resource type="Script" path="res://scripts/look_at_target.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/f00_diorama.gd" id="2"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_storm"]
+sky_top_color = Color(0.03, 0.055, 0.115, 1)
+sky_horizon_color = Color(0.085, 0.14, 0.22, 1)
+ground_bottom_color = Color(0.025, 0.04, 0.07, 1)
+ground_horizon_color = Color(0.06, 0.10, 0.16, 1)
+
+[sub_resource type="Sky" id="Sky_storm"]
+sky_material = SubResource("ProceduralSkyMaterial_storm")
+
+[sub_resource type="Environment" id="Environment_storm"]
+background_mode = 2
+sky = SubResource("Sky_storm")
+ambient_light_source = 3
+ambient_light_color = Color(0.32, 0.42, 0.58, 1)
+ambient_light_energy = 0.88
+tonemap_mode = 3
+glow_enabled = true
+glow_intensity = 0.6
+glow_bloom = 0.22
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.065, 0.115, 0.185, 1)
+fog_density = 0.015
+fog_sky_affect = 0.35
 
 [node name="F00Diorama" type="Node3D"]
+script = ExtResource("2")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_storm")
 
 [node name="Blockout" parent="." instance=ExtResource("1")]
 
 [node name="Camera3D" type="Camera3D" parent="."]
-position = Vector3(12, 15, 19)
+position = Vector3(12, 14.5, 22)
+fov = 42.0
 current = true
-script = ExtResource("2")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
-rotation_degrees = Vector3(-50, -30, 0)
+[node name="MoonLight" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-48, -32, 0)
+light_color = Color(0.68, 0.8, 1, 1)
+light_energy = 1.45
 shadow_enabled = true
+shadow_blur = 2.0

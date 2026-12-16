@@ -4,11 +4,9 @@ render_temple_vignette.py
 Run this INSIDE Blender (Scripting tab -> Open -> Run Script) to build and
 render a focused "hero shot" of the F0 temple terrace -- a raised dais, a
 ring of columns, and a tapered idol standing in for "the patron's image"
-(prologue_structures.str_statue). This is deliberately NOT a literal
-humanoid figure: PROJECT_HANDOFF.md is explicit that "the living patron"
-is never shown to the player, in the prologue or ever after -- only "the
-image," a carved object the army destroys. An abstract standing-stone form
-is more faithful to that than a statue with a face would be.
+(prologue_structures.str_statue). Note: early study used an abstract pillar;
+canon and build_f00_blockout.py now render str_statue as a monumental
+winged-bull Goetic demon statue.
 
 This is a mood/detail study, not the gameplay data-driven block-out --
 build_f00_blockout.py is still the one that drives the actual Godot scene.

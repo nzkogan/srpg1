@@ -18,7 +18,7 @@
     "defence": 0,
     "retaliates": "no",
     "requires_multiple_units": "yes",
-    "behaviour": "no defence, no retaliation, cannot be one-shot by anyone; every unit must walk up and hit it",
+    "behaviour": "winged-bull demon monument; no defence, no retaliation, cannot be one-shot by anyone; every unit must walk up and hit it",
     "what_it_argues": "EROSION: slow, communal, boring, and it needs everybody's hands on it"
   }
 ]

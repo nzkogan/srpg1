@@ -66,6 +66,7 @@ PRIMARY_KEYS = {
     "weapons": ("weapon_id", "wpn_"),
     "enemy_archetypes": ("enemy_id", "ea_"),
     "prologue_roster": ("punit_id", "pu_"),
+    "prologue_enemies": ("enemy_id", "pe_"),
     "encounter_spawns": ("spawn_id", "spn_"),
     "supports": ("chain_id", "sup_"),
     "promotion_rules": ("param_id", "prm_"),
