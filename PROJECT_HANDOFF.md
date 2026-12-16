@@ -28,9 +28,12 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
    lending sect's false god no longer leans on a Jewish model. The Hierophant keeps the Sabbatai/Nathan model.
 5. **Controls:** a context action menu (Space or right-click) lists what the selected unit can do. The hotkeys remain
    as shortcuts.
-6. **Art direction:** painted 2D, in the Chrono Cross sense (painted backdrops, characters on top), anchored on Erin's
-   paintings, with grounded character design. The earlier HD-2D Blender diorama plan is parked; the F0 block-out and
-   its Blender scripts remain as reference.
+6. **Art direction (changed 2026-12-16, Nick):** low-poly 3D in the Legend of Dragoon sense, moving on from painted 2D
+   in the Chrono Cross sense (painted backdrops, characters on top, anchored on Erin's paintings). Antigravity's F0
+   work is the starting point: the 3D diorama (`scenes/f00_diorama.tscn`, painted textures, rain-water shader) and
+   PS1-style rigged character models (`blender/build_ps1_characters.py`, `assets/chars/`). The game still boots into
+   the overworld and plays the 2D maps. Open: whether Erin's paintings still anchor portraits and backdrops, and which
+   rules a 3D map runs on (the diorama's own `f00_board.gd`, or `map_grid.gd` behind 3D drawing).
 
 ## What to do next, in order
 

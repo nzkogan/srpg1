@@ -9,6 +9,7 @@ For each question: what canon already fixes (the constraints), then a space for 
 ## 1. The missing name
 
 Constraints: in the prologue the scribe Nashar writes the patron of Ur-Nashet into the book and the name is never shown.
+The patron's image on the temple terrace is a winged-bull demon (Nick, 2026-12-16).
 In F1 (the scribes' quarter) the First Register is copied and a page is lost; "the missing name enters the world here,
 as an accident nobody notices." The overworld already says Ur-Nashet's patron was Belial (drafted by a build session;
 confirm or change).
