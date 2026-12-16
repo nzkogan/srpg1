@@ -81,7 +81,7 @@ jobs:
 
   deploy:
     needs: web
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'   # Pages publishes from main only
     runs-on: ubuntu-latest
     continue-on-error: true
     permissions:
