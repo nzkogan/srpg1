@@ -21,7 +21,9 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
 - `canon.xlsx` workbook; `build_sqlite.py` -> `canon.db`; `export_canon_json.py` -> `game/data/*.json`;
   `canon_validate.py` (rules c01-c16; baseline 0 blocking / 13 warning / 12 info).
 - `game/` the Godot project. Main scene `scenes/overworld.tscn`. Battle maps are `scenes/map_*.tscn` driven by
-  `scripts/map_grid.gd` (large; rules and drawing are mixed, so split it before big UI or graphics work). The ground
+  `scripts/map_grid.gd` (the rules, the turn and input) and drawn by `scripts/map_view.gd` (every node, colour and
+  pixel: tokens, tints, labels, forecast panel, action menu). The rules tell the view what changed and write
+  `info_text` / `status_text`; they never make nodes. Graphics and UI work goes in the view. The ground
   is painted by `scripts/map_painter.gd` from the tiles and `maps.palette` (balkan / maghreb / cave). Template maps
   (`map_t_*`, `maps.template = yes`) are starting points, played from the overworld's map gallery (M) as try-outs
   that never touch the campaign; see `docs/design/MAP_TEMPLATES_DESIGN.md`.
@@ -29,7 +31,10 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   Deputy, Epilogue, Provenance, Mounts, Huma, Almanac, Flashback, Scenes, Patrons, SaveGame.
 - `game/tests/test_*.gd` headless tests; `game/tools/sweep.gd` loads every map; `game/tools/autoplay.gd` plays a map to
   the end with a plain player AI (`autoplay_run.gd -- map_d01 --seeds=10 [--without=u_dietmar]` prints win rate, turns,
-  HP lost). Tune maps with it; `test_autoplay` holds the slice's difficulty floor.
+  HP lost). Tune maps with it; `test_autoplay` holds the slice's difficulty floor. Before a refactor of the rules,
+  `tools/trace_maps.gd -- --out=DIR` records a turn-by-turn trace of every map; run it again after and `diff -r` the
+  two (identical means no rule changed). `tools/shoot_map.gd` saves a screenshot (under `xvfb-run`).
+  Latest campaign sweep: `docs/playtest/`.
 - `game/dialogue/<scene_id>.txt` scene scripts ("Name: line", "> narration"); `game/art/portraits|backdrops/` art slots
   (see `game/art/README.md`); placeholders stand in until files exist.
 - `docs/characters/<id>.md` one sheet per character (canon facts, Nick's Look and review notes, a portrait prompt),

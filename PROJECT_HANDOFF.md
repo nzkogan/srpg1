@@ -45,11 +45,14 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
    cave palette), and eight template maps (forest, town, castle, gorge, port, medina, kasbah, cave) sit in the map
    gallery (M) to build chapters from (2026-11-30, `docs/design/MAP_TEMPLATES_DESIGN.md`). Still to do: Nick's own
    scripts, portraits and backdrops, and tuning the painter's palettes to Erin's paintings.
-3. **Split `map_grid.gd`** (3,700 lines) into rules and view before more graphics work lands on it (the ground
-   painter is already its own script).
+3. **`map_grid.gd` is split** (2026-12-17): the rules stay in `map_grid.gd`, the drawing is `map_view.gd`. A 3D
+   board can stand in for the view by answering the same calls (`show_reachable`, `move_unit_token`,
+   `add_enemy_token`, `refresh_ground`, `show_info` ...), which is one answer to "which rules a 3D map runs on".
+   `tools/trace_maps.gd` proves a refactor changed no rules.
 4. **Confirm or cut the drafted guesses:** each `docs/design/*_DESIGN.md` lists them (about 70 in all).
-5. **The playthrough harness exists** (`game/tools/autoplay.gd`). Use it to sweep the rest of the campaign; the
-   escort in Diadem 3 currently leans on Dietmar (won 1 in 10 without him).
+5. **The campaign sweep is in** (`docs/playtest/CAMPAIGN_SWEEP_2026-12-17.md`): eight seize maps fall on turn 1,
+   Diadem 3 still leans on Dietmar (won 1 in 10 without Dietmar), `map_a03` is the harshest Act 1 map, and the purchase maps
+   need a human playtest. Act 3 needs re-running with a levelled party.
 
 ## Still open in canon
 
