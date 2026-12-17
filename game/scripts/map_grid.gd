@@ -768,8 +768,9 @@ func _press(keycode: int) -> void:
 ## Selecting a unit shows their movement range from wherever they currently
 ## are (not their static deploy tile -- they may have already moved).
 func _select_unit(idx: int) -> void:
-	_refresh_token_color(selected_unit_index)
+	var previous := selected_unit_index
 	selected_unit_index = idx
+	_refresh_token_color(previous)     # (after the switch, so the last selected token loses its highlight)
 	_refresh_token_color(idx)
 
 	var pid = units[idx].get("punit_id", "")
