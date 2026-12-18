@@ -88,3 +88,69 @@ Answer in any order, as many at a time as you like. Two to five sentences each; 
 ## Answers and updates
 
 (Each answer goes here verbatim, followed by Claude's reading of it and the priors it moves.)
+
+### Q1. What the game is about (answered 2026-12-18)
+
+> This game is about how people's beliefs shape the arcs of civilizations, and how many of these beliefs are
+> arbitrary. Demons and gods are real because people believe they are, and these believes cause real damage to
+> people. The story is humanist in both the positive and negative light; humans do justice and injustice to each
+> other, and religion appears necessary, much to humanity's detriment. The player playing the game should be excited
+> about tactical decisions on the battlefield, they should feel clever about how they structure their army, they
+> should feel spiritually enriched and soothed by the setting, and they should feel awe about how their decisions
+> cascaded in to the narrative and the world we provide.
+
+**Claude's reading.** A thesis and four promises. The thesis: belief is the engine of history, much of it is
+arbitrary, and gods exist downstream of it. It is a tragic humanism: people, not gods, do the justice and the
+injustice, and religion "appears necessary" while doing harm. The promises: tactical excitement, cleverness in
+building the army, spiritual comfort from the setting, and awe at consequences. This also answers most of Q3: belief
+is the engine; contracts, credit and statecraft are its mechanisms.
+
+**Where canon already agrees.** "Belief is the core of the manifestation" (prologue_structures); the scribe "cannot
+write down a god that people can still see" (maps, F0); the old patrons "faded over centuries as belief in them
+failed" (eras); F2 is "the church that held the realm together, on the day it stopped being believed". The sects
+split over the Venerated's birth date, which is about as arbitrary as a belief gets. In the supports, Rinsa says
+"belief was never required for the job" and Anselm learns that "exact repetition needs no belief behind it, only
+fidelity".
+
+**Where canon strains against it.**
+- Comfort versus indictment: the setting should soothe the player spiritually while the thesis says religion harms.
+  Canon's quiet places (the silent coast, Pambo's lake, Rinsa's descents) are mostly religious ones.
+- The good ending makes a god: in Sanctified the Enlightened One's ascension "succeeds honestly". Under this thesis,
+  is a new, honestly believed god a happy ending or a sad one?
+- Awe needs seeing: the Enlightened One's fork turns on a hidden telemetry threshold (ascension_signals). Awe at a
+  cascade usually needs the player to see the dominoes, at least afterwards.
+- The truth file: `TRUTH.md` assumes off-screen truths exist (what the Venerated did, what the church lied about).
+  If the beliefs are arbitrary, whether the truth matters at all becomes a real question.
+
+**Priors moved.**
+- Prior 7 (themes): "belief as a force that makes and unmakes gods" goes from inferred to **stated, and the engine**.
+  "Obligation as theology" drops to a mechanism under it. "The bureaucrat as hero" is now unexplained: nothing yet
+  says how a clerk serves this thesis.
+- Prior 5 (the Venerated): more confident that never settling it on screen is the point, not a dodge.
+- Prior 6 (the antagonists): both now read as two ways belief scales up: by debt (the Enlightened One) and by
+  certainty (the Hierophant). Their meaning still depends on Q13 to Q15.
+- New prior: the game's moral voice sits with people who practice without needing to believe (Rinsa, Anselm, the
+  silent coast). Low confidence; this is canon's drafts talking, not you yet.
+
+## Round 1b (follow-ups to Q1, asked 2026-12-18)
+
+24. Name one belief in this world that is arbitrary and does real damage. Is the calendar schism (the sects fighting
+    over the Venerated's birth date) the kind of arbitrary you mean?
+25. "Religion appears necessary." Necessary to whom, and for what? Does the game ever show people living without it?
+26. Is there anything in this world the game treats as simply true, not believed (the grain, the debts, death)?
+27. If gods are real because they are believed, what happens to a god whose name nobody can read any more?
+28. Can the player change what people believe, or only choose how to live with it?
+29. Describe one scene where people do justice with no god involved, and one where they do injustice in a god's name.
+30. If religion does harm, where does the spiritual comfort come from: the land, the people, ritual without belief,
+    something else?
+31. Is the Sanctified ending, where a new god is made honestly, a good ending, a tragic one, or neither?
+32. What is the moment of awe? Should the player watch the dominoes fall as they play, or see the whole chain only at
+    the end?
+33. Does belief reach the battlefield? Is it something the player fights with, fights against, or both?
+34. Who in the cast believes the most, and who believes the least? Which of them does the story side with?
+35. Does the Avatar believe in anything in chapter 1? In the last chapter?
+36. Eddings' gods are real and walk the world; in your world gods are made by belief. Is that a deliberate answer to
+    Eddings?
+37. Toward its five sects, is the game closer to affection or to indictment?
+38. If the truths in `TRUTH.md` turned out to be mundane (the Venerated was an ordinary person who died ordinarily),
+    would that serve your thesis better or worse?
