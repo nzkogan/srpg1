@@ -312,3 +312,89 @@ reading of heaven and hell, and it carries your humanist thesis past the grave: 
 67. Is the cycle of rebirth itself believed in, or does it simply run, like physics?
 68. When a unit dies permanently, what is the player mourning: a soul gone back to the cycle, one held in a heaven,
     or something the game won't say?
+
+### Q55 to Q59 (answered 2026-12-18)
+
+> yes, the game's world; the dead in a heaven do know it's going stale, and they have to go through a spiritual trial
+> to return to the reincarnation soul cycle; as a religion fades that heaven gradually fades and the souls therein
+> are forced in to the trial; a rebaptism is something of a curse, the later attempt to rejoin the cycle will have a
+> more difficult trial; only those with an authoritative power may bind, as defined by conviction- this words
+> atheists over agnostics, for the non-believing set; remind me of our current canon on the venerated
+
+**Claude's reading.**
+- 55: the afterlife rule is the game world's, not a claim about ours.
+- 56 and 57: a heaven's dead know it is souring. The way out is a spiritual trial, and passing it returns a soul to
+  the cycle. When a religion fades among the living, its heaven fades too, and everyone in it is pushed into the
+  trial whether they are ready or not.
+- 58: rebaptism is a curse. It doesn't trap a soul forever; it makes that soul's eventual trial harder.
+- 59: binding takes authority, and authority comes from conviction. Among non-believers, the convinced atheist has
+  that and the agnostic doesn't. (Whether that means atheists can bind, or resist being bound, or both, is Q69.)
+
+**Where canon collides with it.**
+- The word "trial" is already load-bearing: Act 3's Hierophant road turns on the Kaisareia trial (ch_h32), a
+  worldly trial the Diadem stages after capturing him. Canon doesn't yet connect it to anything spiritual.
+- F2 is "the church that held the realm together, on the day it stopped being believed". Under your rule, that is
+  the day a heaven began to fade and its dead began to be pushed into the trial.
+- The silent "refuse to adjudicate" anything. If binding needs conviction, refusing conviction may be exactly how
+  they avoid doing harm.
+- The Continuing Word: canon's caution note asks for them to be written "as sincere and its practices as humane on
+  their own terms", because the rebaptism of the dead echoes a living church. Your rule makes that practice a curse.
+  The two can coexist (sincere people doing harm they can't see), but it is now a sensitive line to walk on purpose.
+- The Avatar: in the drafted Rinsa support, the Avatar needs the Venerated question to be "decidable" because the
+  administration depends on deciding it. A clerk who needs certainty is a clerk building conviction.
+
+**Priors moved.**
+- The afterlife rule gains its mechanics (Nick's, high): souring heavens, a trial out, fading religions push their
+  dead into it, rebaptism makes the trial harder.
+- New (Nick's, high): **binding needs conviction-based authority.** This is the third law, after the invocation
+  fraction and the afterlife rule, and it may be the one that ties Sargath, the scribe and the hero together.
+- The silent coast: from "least interested in sharing" to possibly the setting's model of power withheld. A
+  hypothesis; see Q73.
+- The Continuing Word: now the sect whose sincerity does the most harm. Sensitive (see above); Nick's call.
+
+## The Venerated: what canon says now (gathered 2026-12-18 for Nick)
+
+- **When:** about 90 to 40 years before the game (eras). The absence began about 40 years ago, the same time the War
+  of the Two Claims began.
+- **What:** "a person, and then an absence." What they did, whether they died and where the tomb is are all
+  disputed. No depiction survives that all parties accept.
+- **The five answers** (sects and calendar tabs):
+  - The Diadem and its court sect, the King's Chapel: born in spring, under the Ram, "at the lambing, hence the
+    title". Doctrine: "made not begotten: emulate, do not worship" (the Arian echo: a created being to imitate, not a
+    god).
+  - The Continuing Word: born in winter, under the Vessel, and the seer can move the date. The Venerated is "one of
+    many in a succession that continues".
+  - The Company of the Road: born in autumn, under the Scales, "the reckoning season, when accounts are settled;
+    convenient, and they know it".
+  - The Unstained: no feast is valid; "the veneration must be re-made clean" because complicit hands kept it.
+  - The silent: refuse to say. "The only ones who might know." The sect "closest to the truth and least interested
+    in sharing it".
+- **In play:** each sect's calendar starts at its Venerated-birth sign and decides which days favour which units.
+- **Act 3:** the endgame asks whether the Venerated is dead. Rinsa is "the only unit who has BEEN down there";
+  everyone else argues from documents. Kest's dead twin's decan token becomes evidence in the calendar dispute
+  without Kest knowing; Alexia is "the one who might know" the date. The beat itself (what the token proves, who
+  contests it) is unwritten.
+- **Loose ends nobody has explained:** `units.venerated_candidate` is "yes" for Jost and Maren, and nothing anywhere
+  says what a candidate is. The epithets tab says deed telemetry "feeds ... Venerated evidence", and nothing
+  implements or defines it. Canon's README lists "who the Venerated candidates are" as a decision for Nick.
+- **Missing entirely:** a name, where they came from, what they taught, what "the title" is, and the five answers
+  in `TRUTH.md` #2.
+
+## Round 1e (asked 2026-12-18)
+
+69. When conviction "works atheists over agnostics": does an atheist's conviction let them bind, protect them from
+    being bound (by a rebaptism, say), or both?
+70. What is the spiritual trial like? Is it the same for every soul, or shaped by what the soul believed?
+71. Act 3 already has a worldly trial, the Hierophant's at Kaisareia. Should it echo the soul's trial?
+72. F2 is the day the Long Reign's church stopped being believed. Is that the day its heaven began to fade?
+73. The silent refuse to adjudicate anything. Does refusing conviction mean they can't bind, and is that their virtue?
+74. Do the people of the Continuing Word know rebaptism is a curse? If not, who does?
+75. Who in the present has the most authoritative conviction, and what have they bound?
+76. Sargath bound gods. Did that take conviction, and conviction in what?
+77. The Venerated's absence and the War of the Two Claims both began about 40 years ago. Coincidence, or cause?
+78. People alive at the start of the game knew the Venerated. Does anyone in the cast remember them?
+79. Jost and Maren are marked "Venerated candidates" and nothing says what that means. What should it mean, if
+    anything?
+80. Five sects believe five things about one person. Under your rules, how many heavens claim the Venerated?
+81. In one sentence, what did the Venerated actually teach before anyone argued about it?
+82. Does the player ever hear the Venerated's name?
