@@ -257,3 +257,58 @@ fidelity".
 53. The Simurgh, the Karkadann, the Anzu: animals, or beings made by belief? Or does the game not need to say?
 54. The Anzu answers whoever can read the register. Is literacy power over gods in this world, and is that why the
     hero is a clerk?
+
+### Q39. The afterlife (answered 2026-12-18)
+
+> noting the strain, an afterlife may exist, but it becomes torturous; every version of heaven if left uncheck for
+> ever would run out of novelty and eventually all would cease to be; in our world lack of faith will let your soul
+> rejoin the cycle of reincarnation. We'll keep it tidier than oblivion.
+
+**Claude's reading** (assuming "our world" means the game's world; see Q55). Belief can make an afterlife, the way it
+makes a god. But a believed-in heaven is a trap on a long enough clock: it runs out of novelty, turns to torment, and
+its people finally cease. The faithless are spared: they go back into the cycle and are reborn. That inverts
+damnation. Here faith is what holds you after death, and unbelief is what frees you. It is a twist on the received
+reading of heaven and hell, and it carries your humanist thesis past the grave: religion's harm outlasts death.
+
+**Where canon collides with it** (hard, and mostly in ways that make it stronger):
+- The Continuing Word "rebaptis[es] the dead by name off the parish lists" (map_m22, "The Same Archive"; the Latter
+  Day Saint echo in christian_allegory). Under your rule, that could reach back and claim souls bound for rebirth.
+- Names are written down everywhere: Sargath wrote the gods into a register; Alexia and Maren enrol the plague dead
+  by name; the epilogue closes the player's fallen roll with "the dead are entered by name". Canon treats naming the
+  dead as an act of care. Your rule may make it something else.
+- The Continuing Word's heaven is a "post" where "the dead are busy" and scripture never stops arriving. That reads
+  like a heaven fighting off its own staleness.
+- Rinsa's drafted lines say the other side is "the same as here, only quieter" and "the dark isn't a jury". They fit
+  no scorekeeper. They don't yet say whether she has seen heavens, the cycle, or neither.
+- `TRUTH.md` #2 asks whether the Venerated is dead. Under this rule the most believed-in dead person in the world has
+  the strongest afterlife of all, for better or worse.
+
+**Priors moved.**
+- New, high confidence (Nick's): **the afterlife rule.** Faith builds heavens that hold souls until they go stale and
+  end; the faithless are reborn. This sits beside the invocation fraction as the second law of the setting.
+- Prior 7 (themes): "religion appears necessary, to humanity's detriment" now has a cosmic cost, not only a social
+  one.
+- Prior 3 (the deep layer): the act of writing a name may matter much more than canon has noticed: the register,
+  the parish lists, the enrolled dead and the missing name all involve it. This is a question, not a conclusion.
+- The Continuing Word: no longer just a sect with odd cosmology. Its two signature practices (rebaptising the dead,
+  never-finished scripture) now look central to the afterlife question.
+
+## Round 1d (follow-ups to Q39, asked 2026-12-18)
+
+55. By "our world", did you mean the game's world? (A yes or no will do.)
+56. Do the dead in a heaven know it is going stale? Can they get out, say by losing their faith after death?
+57. When a religion dies out among the living, what happens to its heaven and the souls still in it?
+58. The Continuing Word rebaptises the dead by name off the parish lists. Under your rule, what does that do to a soul
+    that was on its way back to the cycle?
+59. Is writing a name down an act of binding in this world? Think of Sargath's register, the enrolled plague dead,
+    and the game's own fallen roll.
+60. What does your rule mean for the Venerated, the most believed-in dead person in the world? (`TRUTH.md` #2)
+61. Does a reborn soul carry anything over: a birth sign, a debt, a memory, a guilt?
+62. Who in the world knows that unbelief leads back to the cycle? Does any sect teach it, or hide it?
+63. If the faithful's reward is a heaven that sours, what does that make the most devout person in the cast?
+64. Does Rinsa's oracle reach the heavens, the cycle, or somewhere else?
+65. The Sanctified ending makes one god for everyone. Does that make one heaven for everyone, too?
+66. Is the Continuing Word's never-finished scripture an attempt to keep their heaven from going stale?
+67. Is the cycle of rebirth itself believed in, or does it simply run, like physics?
+68. When a unit dies permanently, what is the player mourning: a soul gone back to the cycle, one held in a heaven,
+    or something the game won't say?
