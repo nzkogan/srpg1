@@ -154,3 +154,106 @@ fidelity".
 37. Toward its five sects, is the game closer to affection or to indictment?
 38. If the truths in `TRUTH.md` turned out to be mundane (the Venerated was an ordinary person who died ordinarily),
     would that serve your thesis better or worse?
+
+### Q24 to Q28 (answered 2026-12-18)
+
+> 24. The birth date schism is an excellent example, and very analogous to our world; we celebrate Xmas, a largely
+> pagan winter solstice festival, in the name of a messiah, and many scholars peg Jesus's birthday in April, as a
+> bunch of Jews at the time were obsessed with the Zodiac and were calling him 'the lamb of god.' Jesus as a
+> capricorn is very different than Jesus as an Aries :) .
+>
+> 25. Religion is necessary for humans because they cannot face Sarte's existential truths about the necessity of
+> death and how we have to try and find some 'deeper meaning', a final realized truth. The real truth is to love one
+> another and do your best to prioritize those you love most. We don't get a box score handed to us at pearly gates,
+> we most likely cease to be.
+>
+> 26. Simply true aside from physics? It's a fantasy setting, so we have cool unique animals that we don't need
+> Darwinian levels of explanation to reach how they're here. 'Magic' is real, in that people can manipulate the
+> elements with words and gestures, and that this manipulation can be enhanced through physical objects imbued with
+> power from the actions of gods, demons, and humans. The 'Magic' itself can also be enhanced via gods and demons, as
+> their manifestation from belief gives them superhuman capabilities. Death, taxes, guilt, and shame are all real as
+> well.
+>
+> 27. A god becomes something of a shell; a god is never truly killed as belief can be rekindled, but they do lie
+> dormant, and if you invoked them, any power you receive would be smaller. It's sort of like a fraction, if a
+> million people believe in a god and a thousand are invoking it's power, you're getting a thousand expected god
+> units. People are incentivized to grow belief in a god, but hoard the power of invocation. This is likely a
+> compelling difference between monotheism and polytheism.
+>
+> 28. The player can't really change how any one person believes directly through some sort of mechanic; characters
+> may change beliefs as a secondary effects of player choices, but this is not a large emphasis.
+
+**Claude's reading.**
+- 24: the schism is the model arbitrary belief, and it is meant to echo the real argument over when Jesus was born
+  (solstice feast versus the spring lamb).
+- 25: religion exists because people can't face death. The game's moral truth is Sartrean and particular: love the
+  people in front of you, put the ones you love most first; there is no scorekeeper and probably no afterlife.
+- 26: magic is real and mostly human (words, gestures, the elements). Objects soak up power from deeds, whether a
+  god's, a demon's or a person's. Gods and demons amplify magic. Death, taxes, guilt and shame are the world's hard
+  facts.
+- 27: the biggest new idea. A god's power is shared out: roughly belief divided among the people invoking it. So
+  everyone with a stake wants more believers and fewer invokers. Gods don't die; they go dormant and can be rekindled.
+- 28: belief isn't a player lever. It changes as a side effect, quietly.
+
+**Where canon already agrees.**
+- 24 is already in canon almost exactly: the Diadem keeps the Venerated's feast at the Ram, "born at the lambing,
+  hence the title", and the calendar tab calls the schism the Easter-computus fight. One mismatch: canon gives the
+  winter claim (the Continuing Word) to the Vessel, late winter, not the Goat at midwinter, where your Christmas
+  analogy sits.
+- 25: the oracle of the dead is written as a business that "recruits the grieving, which is a far larger market"
+  than doctrine does. That is your answer to 25 turned into an institution. The Crab's virtue (loyalty "to people,
+  not to the cause") and Gunnar quietly feeding the same three households are your ethic in small.
+- 26: the Named (the Simurgh, Huma, Anzu, Karkadann, Shadhavar) make pacts through objects: a feather, a shadow, the
+  register, a nest, a song. Weapons earn marks from deeds. The Anzu "contracts with whoever can READ the register",
+  which ties power over gods to literacy. Classes split magic into "reason" (warlocks, barons) and "faith" (bishops,
+  healers).
+- 27 fits "faded over centuries as belief in them failed, leaving their weight in ancient structures and empty
+  niches". The fraction itself (believers shared among invokers) is new; canon doesn't have it.
+
+**Where canon strains.**
+- 25 against the Continuing Word: that sect believes "the dead are busy" and go to a post. If belief makes gods real,
+  can it make an afterlife real? Your "we most likely cease to be" and your own rule for gods pull against each
+  other here.
+- 27 against the Sanctified ending: every patron gets absorbed into one god, the biggest numerator imaginable. Who
+  invokes it decides whether that is grace or a hoard.
+- 28 against a few drafts: Anselm is labelled a "theology barometer", the Assembly's chapter 2 has a preacher
+  converting a unit a turn, and the Enlightened One's fork reads how the player dealt with debt. All of these can
+  stay as side effects, but they are where belief comes closest to a lever.
+
+**Priors moved.**
+- The calendar schism: from a drafted detail to **Nick's model arbitrary belief**, and canon already mirrors his
+  Aries point.
+- Prior 3 (the deep layer): adds the **invocation economy** (believers shared among invokers; dormant, rekindlable
+  gods). New to canon, high confidence it is Nick's.
+- The moral voice: my guess "people who practise without needing to believe" is **replaced** by **love of particular
+  people, without a scorekeeper**. Rinsa and Anselm still fit, but as people doing their best, not as the point.
+- Prior 6 (the antagonists): new hypothesis, unconfirmed: the Enlightened One's generosity "at scale" is the
+  antithesis of the game's ethic of loving particular people.
+- Prior 2 (the hero): new hypothesis, unconfirmed: literacy is power over gods here (the register, the Anzu, Ricberta
+  hiding that she can read), which would explain why the hero is a clerk.
+- The player's agency over belief: confirmed as indirect. Awe comes from cascades, not from converting anyone.
+
+## Round 1c (follow-ups to Q24 to Q28, asked 2026-12-18)
+
+39. If belief makes gods real, can belief make an afterlife real? Do the dead in this world cease to be, even though
+    a sect believes they go on to a post?
+40. What is actually at the bottom of Rinsa's oracle? (This is `TRUTH.md` #2's territory: yours to answer.)
+41. Who holds the power to invoke a god: priests, nobles with pacts, anyone who knows the words?
+42. Was Sargath's register, among other things, a way to hoard invocation?
+43. In the Sanctified ending every patron is absorbed into one god. Under your fraction, who gets to invoke that god?
+44. What makes a believed-in being a demon rather than a god: who believes in it, how, or what it does? (Canon pairs
+    each of the 72 patrons with both a demon name and an angel name.)
+45. Should the fraction ever be visible to the player (in a briefing, in dialogue), or is it background for the
+    writers?
+46. Your Christmas analogy puts the winter claim at midwinter (the Goat); canon gives it to the Vessel, late winter.
+    Does the winter sect's date need to sit on the solstice, and which older festival did it swallow?
+47. Who in the cast is most shaped by guilt, and who by shame?
+48. Is the "reason" art (warlocks, barons) your words-and-gestures magic? Where does a healer's power come from?
+49. Which character lives "love the ones in front of you" best, and whose love for their own does the most harm?
+50. Is the Enlightened One's generosity to strangers the opposite of your ethic, or the same ethic grown too big?
+51. Under your fraction, who is hoarding the most divine power right now, before Act 1 opens?
+52. Is the oracle of the dead (a paid descent for the grieving) the most honest religious institution in the game, or
+    the most cynical?
+53. The Simurgh, the Karkadann, the Anzu: animals, or beings made by belief? Or does the game not need to say?
+54. The Anzu answers whoever can read the register. Is literacy power over gods in this world, and is that why the
+    hero is a clerk?
