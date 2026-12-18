@@ -1,20 +1,18 @@
 extends Node2D
-## Renders a map_*.txt terrain grid as flat colored tiles, places a roster of
-## units at deploy tiles, and lets them move and fight -- turn by turn -- any
-## enemies wired up for this map via encounter_spawns. One script now serves
-## three maps (map_f00, map_a02, map_a03), configured per-scene through the
-## @export vars below rather than hardcoded to the prologue.
+## A battle: the rules and the turn. Loads a map_*.txt terrain grid, places a roster at deploy tiles, and plays it
+## turn by turn -- movement range, combat through Combat.gd, the enemy phase, den reinforcements, hazards, the
+## class actions (shove, talk, bribe, supply, skald, sapper, capture), objectives, rewards and mid-map saves. One
+## script serves every battle map, configured per scene through the @export vars below.
 ##
-## map_f00 keeps its own bespoke mechanics (wall/statue destruction, the
-## Sargath-only seize) gated behind `_is_flashback()` checks -- they were
-## never general systems, so genericizing didn't try to force them into one.
-## What IS shared across all three maps: terrain rendering, Dijkstra movement
-## range, unit/enemy tokens and turn order, weapon-range combat through
-## Combat.gd, den-based reinforcement waves, and hazard-tile damage (map_a03's
-## cold drain). Objective handling branches on maps.objective_verb: seize
-## (f00, unchanged), defend (a02 -- survive to turn_limit, or defeat the
-## boss early), escape (a03 -- get min_solution_units units off the map via
-## the escape tile).
+## The drawing is map_view.gd, a child made in _ready (`view`). The rules tell the view what changed (a unit moved,
+## an enemy fell, the ground changed) and write the message and status lines as text (`info_text`, `status_text`);
+## they never make nodes or read pixels. A battle that never enters the tree has no view and still plays, which is
+## how the headless tools and many tests drive it. Input stays here (it maps keys and clicked tiles onto rules
+## calls); the view only says which tile is under the mouse and where the action menu goes.
+##
+## map_f00 keeps its own bespoke mechanics (wall/statue destruction, the Sargath-only seize) gated behind
+## `_is_flashback()` / map_id checks -- they were never general systems. Objective handling branches on
+## maps.objective_verb (seize, defend, survive, escape, escort, rout ...).
 ##
 ## Known simplification carried over unchanged: units don't block each
 ## other's (or enemies') movement -- no collision in the pathfinding.
@@ -60,11 +58,6 @@ extends Node2D
 ## reasoning as the original WET const.
 @export var wet: bool = false
 
-const ForecastView := preload("res://scripts/forecast_view.gd")
-const FORECAST_X_GAP := 36
-const MAX_ENEMY_LOG_SHOWN := 3
-
-const CELL_SIZE := 32
 const IMPASSABLE := 90 # terrain_costs uses 99 as its impassable sentinel
 
 ## Only 4 tiles are orthogonally adjacent to any single tile, the statue's
@@ -95,52 +88,13 @@ const MAX_STATUE_ATTACKERS_PER_TURN := 4
 ## in this test that called for a different number.
 const MOVEMENT_TYPE_DEFAULT_MOVE := {"infantry": 5, "armor": 4, "riding": 9, "flying": 7}
 
-## Combined legend across all three maps' symbol vocabularies -- each map
-## only ever uses its own subset. map_f00's colors are unchanged; a02/a03's
-## are new, chosen to read distinctly (cool grey-blue for a03's cold, warm
-## reddish/gold/green accents for the D/R/E objective tiles).
-const LEGEND := {
-	".": Color("cac6bc"), # court (f00)
-	"a": Color("b8b4a8"), # the span, one tile (f00)
-	"T": Color("8b8377"), # high terrace (f00)
-	"x": Color("3d3a35"), # wall face / temple, impassable (f00)
-	"W": Color("a0623c"), # the wall, Enmet turn 1 (f00)
-	"g": Color("5e8c5a"), # planted terrace (f00)
-	"t": Color("aca89c"), # stair (f00)
-	"S": Color("2a2723"), # the image / statue (f00)
-	"*": Color("d1a851"), # seize, Sargath only (f00)
-	"c": Color("4a7fa3"), # channel (f00)
-	"r": Color("6b5d4f"), # rooftop, flying only (a02)
-	"b": Color("4a4740"), # building, impassable (a02)
-	"d": Color("9c9484"), # wide street (a02)
-	"s": Color("7d7568"), # narrow street, foot only (a02)
-	"p": Color("b5a892"), # crowd plaza / deploy zone (a02)
-	"D": Color("c4443a"), # defend point (a02)
-	"i": Color("5c5850"), # cloister, indoor (a03)
-	"o": Color("8fa3a8"), # open ward, cold (a03)
-	"u": Color("6e655a"), # rubble, cold (a03)
-	"R": Color("d4af37"), # reliquary (a03)
-	"E": Color("4a8f5c"), # escape tile (a03)
-	"v": Color("7a6c5c"), # a breach: a wall a Sapper has brought down
-	"f": Color("3f5e3a"), # forest or grove: slow going, cover (templates)
-	"z": Color("d9bf8a"), # sand: slow for horses (templates)
-	"F": Color("6f9aa8"), # ford: foot and wings only
-	"h": Color("4f6e3f"), # hedgerow: no horses
-	"k": Color("a9906c"), # arcade or souk: covered, no wings
-	"m": Color("6f6b62"), # miasma: hurts to stand in
-	"n": Color("c9dbe0"), # ice
-}
-
-const REACHABLE_TINT := Color(0.35, 0.65, 1.0, 0.45)
-const ORIGIN_TINT := Color(1.0, 0.9, 0.3, 0.7)
-const TOKEN_COLOR := Color(0.15, 0.15, 0.18, 0.9)
-const TOKEN_SELECTED_COLOR := Color(1.0, 0.85, 0.2, 0.95)
-const TOKEN_MOVED_COLOR := Color(0.35, 0.35, 0.4, 0.9)
-const FORM_ANGEL_COLOR := Color(0.78, 0.62, 0.15, 0.95)     # a bearer in the angel's form
-const FORM_DEMON_COLOR := Color(0.55, 0.1, 0.14, 0.95)      # ... and in the demon's
-const SHADOW_TINT := Color(0.25, 0.1, 0.4, 0.35)       # the Huma's shadow
-const ENEMY_TOKEN_COLOR := Color(0.55, 0.12, 0.12, 0.95)
-const NEUTRAL_TOKEN_COLOR := Color(0.62, 0.55, 0.18, 0.95) # a bribed enemy: stood down for the map
+const MAX_ENEMY_LOG_SHOWN := 3
+const MapViewScript := preload("res://scripts/map_view.gd")
+## The drawing's constants, kept reachable here for tests and tools.
+const CELL_SIZE := MapViewScript.CELL_SIZE
+const LEGEND := MapViewScript.LEGEND
+const NEUTRAL_TOKEN_COLOR := MapViewScript.NEUTRAL_TOKEN_COLOR
+const FORM_ANGEL_COLOR := MapViewScript.FORM_ANGEL_COLOR
 const ARROW_DIRS := {KEY_UP: Vector2i(0, -1), KEY_DOWN: Vector2i(0, 1), KEY_LEFT: Vector2i(-1, 0), KEY_RIGHT: Vector2i(1, 0)}
 
 var grid: Array[String] = []
@@ -150,8 +104,6 @@ var unit_hp: Dictionary = {} # punit_id -> current hp (separate from each row's 
 var selected_unit_index := 0
 var origin: Vector2i = Vector2i(-1, -1)
 var current_reachable: Dictionary = {} # Vector2i -> cost, for the currently selected unit
-var tile_rects: Dictionary = {} # Vector2i -> ColorRect, so structures can recolor their tiles live
-var unit_tokens: Dictionary = {} # punit_id -> {container: Node2D, bg: ColorRect}
 var unit_positions: Dictionary = {} # punit_id -> Vector2i, current position (starts at deploy tile)
 var seize_pos: Vector2i = Vector2i(-1, -1)
 var defend_pos: Vector2i = Vector2i(-1, -1)
@@ -163,7 +115,6 @@ var enemy_archetypes_by_id: Dictionary = {} # enemy_id -> enemy_archetypes row
 ## Test seam: when set, _attack_enemy rolls with this RNG instead of a freshly
 ## randomized one, so tests can pin the outcome. Always null in play.
 var rng_override: RandomNumberGenerator = null
-var forecast_label: RichTextLabel
 var _targets: Array = []       # living enemies in the selected unit's weapon range, nearest first
 ## Deed telemetry for this map (see "Deeds" below): which units were hit, which
 ## struck, and each unit's run of enemy phases holding one tile alone.
@@ -192,7 +143,6 @@ var _sapper_mode := ""         # "breach" / "mine" after [D] / [M]: the next arr
 var sapper_used := 0           # Sapper charges spent on this map (Breach and Mine share them)
 var breached: Dictionary = {}  # Vector2i -> true: walls brought down (terrain 'v')
 var mines: Dictionary = {}     # Vector2i -> {"by": unit id}: charges waiting for an enemy
-var mine_markers: Dictionary = {}  # Vector2i -> the marker node
 ## Test seam: false makes P write the suspend save without leaving for the overworld.
 var suspend_leaves := true
 var _talk_mode := false        # [T] pressed: the next arrow key / click picks who to talk to
@@ -230,10 +180,56 @@ var map_won := false:
 			_on_map_won()
 var chapter_route := ""  # this map's chapter route ("diadem"/"assembly"/"both"); gates cross-route supports
 
-var highlight_layer: Node2D
-var shadow_layer: Node2D
-var info_label: Label
-var status_label: Label
+## The drawing (map_view.gd): made in _ready, so null for a battle that never entered the tree. The rules tell it what
+## changed and never read it back.
+var view: Node2D = null
+## The message line (what just happened) and the status line (turn, objective, controls). The rules write them; the
+## view shows them.
+var info_text := "":
+	set(value):
+		info_text = value
+		if view != null:
+			view.show_info(value)
+var status_text := "":
+	set(value):
+		status_text = value
+		if view != null:
+			view.show_status(value)
+
+# Read-only handles on the view's nodes, for tests and tools (the rules never use them).
+var info_label: Label:
+	get:
+		return view.info_label if view != null else null
+var status_label: Label:
+	get:
+		return view.status_label if view != null else null
+var forecast_label: RichTextLabel:
+	get:
+		return view.forecast_label if view != null else null
+var action_menu: PanelContainer:
+	get:
+		return view.action_menu if view != null else null
+var image_figure: Node2D:
+	get:
+		return view.image_figure if view != null else null
+var painter: Node2D:
+	get:
+		return view.painter if view != null else null
+var highlight_layer: Node2D:
+	get:
+		return view.highlight_layer if view != null else null
+var shadow_layer: Node2D:
+	get:
+		return view.shadow_layer if view != null else null
+var tile_rects: Dictionary:
+	get:
+		return view.tile_rects if view != null else {}
+var unit_tokens: Dictionary:
+	get:
+		return view.unit_tokens if view != null else {}
+var mine_markers: Dictionary:
+	get:
+		return view.mine_markers if view != null else {}
 
 func _ready() -> void:
 	grid = _load_grid("res://data/maps/%s.txt" % map_id)
@@ -256,14 +252,10 @@ func _ready() -> void:
 	_find_defend_tile()
 	_find_escape_tile()
 
-	_draw_grid()
-	_draw_axis_labels()
-	_draw_image()
-
-	shadow_layer = Node2D.new()
-	add_child(shadow_layer)
-	highlight_layer = Node2D.new()
-	add_child(highlight_layer)
+	view = MapViewScript.new()
+	view.setup(self)
+	add_child(view)
+	view.build_ground()
 
 	for unit in units:
 		var pos := Vector2i(int(unit.get("deploy_col", -1)), int(unit.get("deploy_row", -1)))
@@ -272,7 +264,7 @@ func _ready() -> void:
 			unit_hp[unit.get("punit_id")] = int(unit.get("hp", 0))
 	if not snap.is_empty():
 		_restore_units(snap)
-	_draw_unit_tokens()
+	view.draw_unit_tokens()
 	_place_surveyor()
 	if snap.is_empty():
 		_spawn_encounter()
@@ -281,33 +273,7 @@ func _ready() -> void:
 	if snap.is_empty():
 		_add_day_briefing()
 
-	# The status and info text stack in one column under the map, so a long controls line pushes the info down
-	# instead of drawing over it.
-	var hud := VBoxContainer.new()
-	hud.position = Vector2(0, grid.size() * CELL_SIZE + 16)
-	hud.custom_minimum_size = Vector2(maxf(grid[0].length() * CELL_SIZE, 640.0), 0)
-	hud.add_theme_constant_override("separation", 6)
-	add_child(hud)
-	status_label = Label.new()
-	status_label.autowrap_mode = TextServer.AUTOWRAP_WORD
-	status_label.custom_minimum_size = Vector2(hud.custom_minimum_size.x, 0)
-	hud.add_child(status_label)
-	info_label = Label.new()
-	info_label.autowrap_mode = TextServer.AUTOWRAP_WORD
-	info_label.custom_minimum_size = Vector2(hud.custom_minimum_size.x, 0)
-	hud.add_child(info_label)
-
-	forecast_label = RichTextLabel.new()
-	forecast_label.bbcode_enabled = true
-	forecast_label.scroll_active = false
-	forecast_label.position = Vector2(grid[0].length() * CELL_SIZE + FORECAST_X_GAP, 0)
-	forecast_label.size = Vector2(maxf(300.0, 1152.0 - forecast_label.position.x - 8.0), 440)
-	forecast_label.visible = false
-	add_child(forecast_label)
-
-	action_menu = ActionMenuScript.new()
-	action_menu.chosen.connect(func(key: int): _press(key))
-	add_child(action_menu)
+	view.build_hud()
 
 	if not snap.is_empty():
 		_restore_progress(snap)
@@ -318,9 +284,9 @@ func _ready() -> void:
 	else:
 		_update_info_label()
 	if not snap.is_empty():
-		info_label.text = "Resumed at turn %d.\n%s" % [turn, info_label.text]
+		info_text = "Resumed at turn %d.\n%s" % [turn, info_text]
 	elif not _intro_lines.is_empty():
-		info_label.text = "%s\n%s" % ["\n".join(_intro_lines), info_label.text]
+		info_text = "%s\n%s" % ["\n".join(_intro_lines), info_text]
 
 ## The calendar's line for the pre-battle briefing: whose day it is, and any Named the day favours.
 func _add_day_briefing() -> void:
@@ -492,80 +458,10 @@ func _find_symbol(symbol: String) -> Vector2i:
 			return Vector2i(col, row)
 	return Vector2i(-1, -1)
 
-## One token per unit at their current position, drawn after highlight_layer
-## so movement-range tints never hide who's who. Each token is a small
-## container Node2D so moving a unit only means updating one .position.
-func _draw_unit_tokens() -> void:
-	for unit in units:
-		var pid = unit.get("punit_id")
-		if not unit_positions.has(pid):
-			continue
-		var pos: Vector2i = unit_positions[pid]
-
-		var container := Node2D.new()
-		container.position = Vector2(pos.x * CELL_SIZE, pos.y * CELL_SIZE)
-		add_child(container)
-
-		var bg := ColorRect.new()
-		bg.size = Vector2(CELL_SIZE - 6, CELL_SIZE - 6)
-		bg.position = Vector2(3, 3)
-		bg.color = TOKEN_COLOR
-		container.add_child(bg)
-
-		var label := Label.new()
-		label.text = String(unit.get("name", "?")).substr(0, 2)
-		label.size = bg.size
-		label.position = bg.position
-		label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-		label.add_theme_font_size_override("font_size", 11)
-		label.add_theme_color_override("font_color", Color.WHITE)
-		container.add_child(label)
-
-		if not _is_flashback() and Progression.is_known_unit(pid):
-			var birth := Patrons.birth_of_unit(pid)
-			var sg := Patrons.make_sigil(Patrons.patron_for(str(birth["sign"]), int(birth["day"])), Patrons.side_of(Patrons.lean_of_unit(pid)), 5.0)
-			if sg != null:
-				sg.position = Vector2(CELL_SIZE - 9, 9)         # the pact mark: their patron's seal, in the hand of the side they lean to
-				container.add_child(sg)
-
-		unit_tokens[pid] = {"container": container, "bg": bg}
-
-## Mirrors _draw_unit_tokens but for one enemy instance, in
-## ENEMY_TOKEN_COLOR so enemies read distinctly from player tokens.
-func _draw_enemy_token(inst: Dictionary) -> void:
-	var container := Node2D.new()
-	container.position = Vector2(inst.pos.x * CELL_SIZE, inst.pos.y * CELL_SIZE)
-	add_child(container)
-
-	var bg := ColorRect.new()
-	bg.size = Vector2(CELL_SIZE - 6, CELL_SIZE - 6)
-	bg.position = Vector2(3, 3)
-	bg.color = ENEMY_TOKEN_COLOR
-	container.add_child(bg)
-
-	var label := Label.new()
-	label.text = String(inst.archetype.get("name", "?")).substr(0, 2)
-	label.size = bg.size
-	label.position = bg.position
-	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	label.add_theme_font_size_override("font_size", 11)
-	label.add_theme_color_override("font_color", Color.WHITE)
-	container.add_child(label)
-
-	if not _is_flashback() and (inst.kind == "boss" or inst.archetype.get("named_id") != null):
-		var b := Patrons.birth_of_enemy(inst.archetype, _enemy_key(inst))       # the pact-holders carry their patron's seal
-		var sg := Patrons.make_sigil(Patrons.patron_for(str(b["sign"]), int(b["day"])), Patrons.side_of(Patrons.lean_of_enemy(b)), 5.0)
-		if sg != null:
-			sg.position = Vector2(CELL_SIZE - 9, 9)
-			container.add_child(sg)
-
-	inst.token = {"container": container, "bg": bg}
-
+## The enemy leaves the map: its token goes (the view's handle on the instance is cleared either way).
 func _remove_enemy_token(inst: Dictionary) -> void:
-	if inst.token.has("container"):
-		inst.token.container.queue_free()
+	if view != null:
+		view.remove_enemy_token(inst)
 	inst.token = {}
 
 func _load_grid(path: String) -> Array[String]:
@@ -674,8 +570,8 @@ func _spawn_enemy_instance(archetype: Dictionary, pos: Vector2i, kind: String, n
 		"token": {},
 	}
 	enemies.append(inst)
-	if is_inside_tree() and highlight_layer != null:
-		_draw_enemy_token(inst)
+	if is_inside_tree() and view != null:
+		view.add_enemy_token(inst)
 	return next_id + 1
 
 ## Called once per _next_turn, after `turn` increments. Every den whose
@@ -698,58 +594,7 @@ func _process_dens() -> void:
 		for i in wave_size:
 			next_id = _spawn_enemy_instance(archetype, Vector2i(int(row["col"]), int(row["row"])), "mook", next_id)
 		den.waves_spawned += 1
-		info_label.text = "Reinforcements: %d more %s arrive." % [wave_size, archetype.get("name")]
-
-const MapPainterScript := preload("res://scripts/map_painter.gd")
-var painter: Node2D = null      # the painted ground (map_painter.gd); tile_rects stay as the plain logical layer beneath it
-
-func _draw_grid() -> void:
-	painter = MapPainterScript.new()
-	var pal = map_row.get("palette")
-	painter.setup(self, "balkan" if pal == null else str(pal))
-	add_child(painter)
-	for row in grid.size():
-		var line := grid[row]
-		for col in line.length():
-			var terrain := line[col]
-			var color: Color = LEGEND.get(terrain, Color.MAGENTA) # magenta = unmapped symbol, should never show
-			var rect := ColorRect.new()
-			rect.color = color
-			rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
-			rect.position = Vector2(col * CELL_SIZE, row * CELL_SIZE)
-			rect.visible = false            # the painter shows the ground; the rect keeps the tile's plain colour for tools and tests
-			add_child(rect)
-			tile_rects[Vector2i(col, row)] = rect
-
-const ImageFigureScript := preload("res://scripts/image_figure.gd")
-const ActionMenuScript := preload("res://scripts/action_menu.gd")
-var action_menu: PanelContainer = null      # Space / right-click: the selected unit's actions as a list (see action_menu.gd)
-var image_figure: Node2D = null       # THE IMAGE on the maps where canon shows it (maps.image_*), drawn above the tiles and below the tokens
-
-func _draw_image() -> void:
-	var stage = map_row.get("image_stage")
-	if stage == null:
-		return
-	var fig: Node2D = ImageFigureScript.new()
-	fig.stage = int(stage)
-	fig.size = Vector2(int(map_row["image_w"]) * CELL_SIZE, int(map_row["image_h"]) * CELL_SIZE)
-	fig.position = Vector2(int(map_row["image_col"]) * CELL_SIZE, int(map_row["image_row"]) * CELL_SIZE)
-	add_child(fig)
-	image_figure = fig
-
-func _draw_axis_labels() -> void:
-	var width := grid[0].length() if not grid.is_empty() else 0
-	for col in width:
-		_add_label(str(col), Vector2(col * CELL_SIZE + 6, -20))
-	for row in grid.size():
-		_add_label(str(row), Vector2(-24, row * CELL_SIZE + 4))
-
-func _add_label(text: String, pos: Vector2) -> void:
-	var label := Label.new()
-	label.text = text
-	label.position = pos
-	label.add_theme_font_size_override("font_size", 12)
-	add_child(label)
+		info_text = "Reinforcements: %d more %s arrive." % [wave_size, archetype.get("name")]
 
 func _unhandled_input(event: InputEvent) -> void:
 	if map_won or map_lost:
@@ -761,35 +606,33 @@ func _unhandled_input(event: InputEvent) -> void:
 			elif key == KEY_S and map_won and not _support_entries.is_empty():
 				open_support_viewer()
 		return
-	if action_menu != null and action_menu.is_open():
+	if view != null and view.menu_is_open():
 		if event is InputEventKey and event.pressed:
-			action_menu.handle_key((event as InputEventKey).keycode)
+			view.menu_key((event as InputEventKey).keycode)
 		elif event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT:
-			action_menu.close()
+			view.close_menu()
 		return              # a click on an entry is the button's own; anything else waits for the menu to close
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT \
 			and not (_talk_mode or _bribe_mode or _shove_mode or _supply_mode or _sapper_mode != "" or _skald_mode != ""):
-		open_action_menu(get_local_mouse_position())
+		open_action_menu(true)
 		return
-	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		var local := get_local_mouse_position()
-		var col := int(floor(local.x / CELL_SIZE))
-		var row := int(floor(local.y / CELL_SIZE))
+	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and view != null:
+		var tile: Vector2i = view.tile_under_mouse()
 		if _talk_mode:
-			_talk_click(Vector2i(col, row))
+			_talk_click(tile)
 		elif _bribe_mode:
-			_bribe_click(Vector2i(col, row))
+			_bribe_click(tile)
 		elif _shove_mode:
-			_shove_click(Vector2i(col, row))
+			_shove_click(tile)
 		elif _sapper_mode != "":
-			_sapper_click(Vector2i(col, row))
+			_sapper_click(tile)
 		elif _skald_mode != "":
-			_skald_click(Vector2i(col, row))
+			_skald_click(tile)
 		elif _supply_mode:
-			_supply_click(Vector2i(col, row))
-		elif row >= 0 and row < grid.size() and col >= 0 and col < grid[0].length():
-			if not _try_target_click(Vector2i(col, row)):
-				_try_move_to(Vector2i(col, row))
+			_supply_click(tile)
+		elif tile.y >= 0 and tile.y < grid.size() and tile.x >= 0 and tile.x < grid[0].length():
+			if not _try_target_click(tile):
+				_try_move_to(tile)
 	elif event is InputEventKey and event.pressed:
 		var key_event := event as InputEventKey
 		if _talk_mode:
@@ -907,15 +750,13 @@ func action_entries() -> Array:
 		out.append({"label": "Suspend", "key": KEY_P})
 	return out
 
-## Opens the menu beside the selected unit (or at `at`, map-local pixels).
-func open_action_menu(at: Vector2 = Vector2(-1, -1)) -> void:
-	if action_menu == null or units.is_empty() or map_won or map_lost:
+## Opens the menu beside the selected unit (or at the mouse: a right-click).
+func open_action_menu(at_mouse := false) -> void:
+	if view == null or units.is_empty() or map_won or map_lost:
 		return
 	var unit: Dictionary = units[clampi(selected_unit_index, 0, units.size() - 1)]
-	if at.x < 0:
-		var tile: Vector2i = unit_positions.get(unit.get("punit_id", ""), Vector2i(0, 0))
-		at = Vector2((tile.x + 1) * CELL_SIZE + 4, tile.y * CELL_SIZE)
-	action_menu.open(action_entries(), at, str(unit.get("name", "")))
+	var tile: Vector2i = unit_positions.get(unit.get("punit_id", ""), Vector2i(0, 0))
+	view.open_menu(action_entries(), tile, str(unit.get("name", "")), at_mouse)
 
 ## Runs a hotkey's action as if it had been pressed.
 func _press(keycode: int) -> void:
@@ -927,8 +768,9 @@ func _press(keycode: int) -> void:
 ## Selecting a unit shows their movement range from wherever they currently
 ## are (not their static deploy tile -- they may have already moved).
 func _select_unit(idx: int) -> void:
-	_refresh_token_color(selected_unit_index)
+	var previous := selected_unit_index
 	selected_unit_index = idx
+	_refresh_token_color(previous)     # (after the switch, so the last selected token loses its highlight)
 	_refresh_token_color(idx)
 
 	var pid = units[idx].get("punit_id", "")
@@ -937,20 +779,8 @@ func _select_unit(idx: int) -> void:
 	_recompute_and_draw()
 
 func _refresh_token_color(idx: int) -> void:
-	if idx < 0 or idx >= units.size():
-		return
-	var pid = units[idx].get("punit_id", "")
-	var token = unit_tokens.get(pid)
-	if token == null:
-		return
-	if idx == selected_unit_index:
-		token.bg.color = TOKEN_SELECTED_COLOR
-	elif morphs.has(pid):
-		token.bg.color = FORM_ANGEL_COLOR if morphs[pid]["side"] == "angel" else FORM_DEMON_COLOR
-	elif moved_this_turn.has(pid):
-		token.bg.color = TOKEN_MOVED_COLOR
-	else:
-		token.bg.color = TOKEN_COLOR
+	if view != null:
+		view.refresh_unit_token(idx)
 
 ## Clicking a tile now commits a real move (once per turn) instead of just
 ## previewing a hypothetical origin -- previewing IS the reachable-tile
@@ -962,25 +792,24 @@ func _try_move_to(pos: Vector2i) -> void:
 	var pid: String = unit.get("punit_id", "")
 
 	if moved_this_turn.has(pid):
-		info_label.text = "%s has already moved this turn." % unit.get("name")
+		info_text = "%s has already moved this turn." % unit.get("name")
 		return
 	if int(charge_stuck.get(pid, -1)) == turn:
-		info_label.text = "%s is stuck after the charge and cannot move this turn." % unit.get("name")
+		info_text = "%s is stuck after the charge and cannot move this turn." % unit.get("name")
 		return
 	if not current_reachable.has(pos):
-		info_label.text = "Out of range for %s." % unit.get("name")
+		info_text = "Out of range for %s." % unit.get("name")
 		return
 	for inst in enemies:
 		if not inst.defeated and inst.pos == pos:
-			info_label.text = "That tile is occupied by the %s." % inst.archetype.get("name")
+			info_text = "That tile is occupied by the %s." % inst.archetype.get("name")
 			return
 
 	unit_positions[pid] = pos
 	moved_this_turn[pid] = true
 	move_cost[pid] = int(current_reachable[pos])
-	var token = unit_tokens.get(pid)
-	if token:
-		token.container.position = Vector2(pos.x * CELL_SIZE, pos.y * CELL_SIZE)
+	if view != null:
+		view.move_unit_token(pid)
 
 	origin = pos
 	_recompute_and_draw()
@@ -992,8 +821,8 @@ func _try_move_to(pos: Vector2i) -> void:
 	if map_row.get("objective_verb") == "seize" and seize_allowed and pos == seize_pos and not map_won:
 		_credit_objective(pid)
 		map_won = true
-		status_label.text = "SEIZED. %s reaches the objective." % unit.get("name")
-		info_label.text = "Victory. (The endgame branches from here aren't modeled in this tool.)"
+		status_text = "SEIZED. %s reaches the objective." % unit.get("name")
+		info_text = "Victory. (The endgame branches from here aren't modeled in this tool.)"
 		return
 
 	# 'escort' reuses the same reach-the-edge-and-leave shape as 'escape' --
@@ -1008,25 +837,24 @@ func _try_move_to(pos: Vector2i) -> void:
 	elif (verb == "escape" or verb == "escort") and pos == escape_pos:
 		_credit_objective(pid)
 		unit_positions.erase(pid)
-		if token:
-			token.container.queue_free()
-		unit_tokens.erase(pid)
+		if view != null:
+			view.remove_unit_token(pid)
 		escaped_count += 1
-		info_label.text = "%s escapes." % unit.get("name")
+		info_text = "%s escapes." % unit.get("name")
 		var needed := int(map_row.get("min_solution_units", 1))
 		if escaped_count >= needed and not map_won:
 			map_won = true
-			status_label.text = "ESCAPED. %d units reached the edge and got out." % escaped_count
-			info_label.text = "Victory."
+			status_text = "ESCAPED. %d units reached the edge and got out." % escaped_count
+			info_text = "Victory."
 			return
 
 	_update_status_label()
 
 func _recompute_and_draw() -> void:
-	for child in highlight_layer.get_children():
-		child.queue_free()
 	current_reachable.clear()
 	if origin == Vector2i(-1, -1) or units.is_empty():
+		if view != null:
+			view.show_reachable()
 		_update_info_label()
 		_update_forecast()
 		return
@@ -1042,13 +870,8 @@ func _recompute_and_draw() -> void:
 		var move_budget := int(unit.get("move", 0))
 		current_reachable = _compute_reachable(origin, move_budget, movement_type)
 
-	for pos in current_reachable:
-		var tint := ORIGIN_TINT if pos == origin else REACHABLE_TINT
-		var rect := ColorRect.new()
-		rect.color = tint
-		rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
-		rect.position = Vector2(pos.x * CELL_SIZE, pos.y * CELL_SIZE)
-		highlight_layer.add_child(rect)
+	if view != null:
+		view.show_reachable()
 
 	_update_info_label(current_reachable.size())
 	_update_forecast()
@@ -1115,16 +938,10 @@ func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String
 				frontier.append(neighbor)
 	return cost_so_far
 
-func _recolor_symbol(symbol: String, color: Color) -> void:
-	for row in grid.size():
-		var line := grid[row]
-		for col in line.length():
-			if line[col] == symbol:
-				var pos := Vector2i(col, row)
-				if tile_rects.has(pos):
-					tile_rects[pos].color = color
-	if painter != null:
-		painter.repaint()
+## The terrain changed (a wall fell, a breach, the statue broke): the view redraws the ground from _effective_symbol.
+func _refresh_ground() -> void:
+	if view != null:
+		view.refresh_ground()
 
 ## Enmet removes the wall in one cast, turn 1 -- scripted, not a player
 ## choice, so it just happens when turn 1 begins rather than needing an
@@ -1151,7 +968,7 @@ func _next_turn() -> void:
 		_refresh_token_color(i)
 	if map_id == "map_f00" and turn == 1 and not wall_destroyed:
 		wall_destroyed = true
-		_recolor_symbol("W", LEGEND["."])
+		_refresh_ground()
 	_process_dens()
 	_apply_hazard_damage()
 	_check_defend_win()
@@ -1160,9 +977,9 @@ func _next_turn() -> void:
 		_update_status_label()
 		_update_info_label()
 		if not mount_lines.is_empty():
-			info_label.text += "\n" + " ".join(mount_lines)
+			info_text += "\n" + " ".join(mount_lines)
 		if not _clerk_lines.is_empty():
-			info_label.text += "\n" + " ".join(_clerk_lines) + " (The clerk's tally: %s.)" % Flashback.clerk_tally(_clerk_counts)
+			info_text += "\n" + " ".join(_clerk_lines) + " (The clerk's tally: %s.)" % Flashback.clerk_tally(_clerk_counts)
 			_clerk_lines.clear()
 
 var _support_lines: Array[String] = []
@@ -1215,7 +1032,7 @@ func _on_map_won() -> void:
 	for entry in _support_entries:
 		_support_lines.append(Supports.describe_raise(entry))
 	if not _support_lines.is_empty():
-		# The win sites set info_label.text right after assigning map_won,
+		# The win sites set info_text right after assigning map_won,
 		# which would overwrite anything written here -- append after they run.
 		call_deferred("_show_support_lines")
 
@@ -1265,12 +1082,10 @@ func _is_column_b() -> bool:
 	return chapter != null and chapter.get("column") == "B"
 
 func _show_rewards() -> void:
-	if status_label != null and _reward_text != "":
-		status_label.text += "\n" + _reward_text
+	if _reward_text != "":
+		status_text += "\n" + _reward_text
 
 func _show_support_lines() -> void:
-	if info_label == null:
-		return
 	var shown := _support_lines.slice(0, MAX_SUPPORT_LINES_SHOWN)
 	var extra := _support_lines.size() - shown.size()
 	var out: Array[String] = ["Press S to read the new support %s, Escape to leave." % \
@@ -1278,7 +1093,7 @@ func _show_support_lines() -> void:
 	out.append_array(shown)
 	if extra > 0:
 		out.append("...and %d more." % extra)
-	info_label.text += "\n" + "\n".join(out)
+	info_text += "\n" + "\n".join(out)
 
 ## Opens the support viewer on the first rank this win raised; N there steps
 ## through the rest.
@@ -1301,9 +1116,9 @@ func _apply_hazard_damage() -> void:
 		unit_hp[pid] = max(0, unit_hp.get(pid, 0) - dmg)
 		if unit_hp[pid] == 0 and not _miracle_saves(pid):
 			_kill_unit(pid, {"type": "hazard", "id": "cold"})
-			info_label.text = "%s succumbs to the cold." % unit.get("name")
+			info_text = "%s succumbs to the cold." % unit.get("name")
 		elif not _miracle_notes.is_empty():
-			info_label.text = " ".join(_take_miracle_notes())
+			info_text = " ".join(_take_miracle_notes())
 	for inst in enemies:
 		if inst.defeated:
 			continue
@@ -1342,11 +1157,11 @@ func _check_defend_win() -> void:
 		map_won = true
 		if _is_flashback() and Flashback.has_rule(map_id, "falls"):
 			Flashback.on_fallen(true)
-			status_label.text = "DAWN. The court has held the night."
-			info_label.text = "It falls regardless. The memory ends."
+			status_text = "DAWN. The court has held the night."
+			info_text = "It falls regardless. The memory ends."
 			return
-		status_label.text = "SURVIVED. Turn %d reached." % turn
-		info_label.text = "Victory."
+		status_text = "SURVIVED. Turn %d reached." % turn
+		info_text = "Victory."
 
 ## Attacking is deliberately not gated on real adjacency to the statue --
 ## there's no pathing-to-adjacency check yet, only the movement_type check
@@ -1359,40 +1174,39 @@ func _attack_statue() -> void:
 	var pid: String = unit.get("punit_id", "")
 
 	if statue_destroyed:
-		info_label.text = "The statue is already rubble."
+		info_text = "The statue is already rubble."
 		return
 
 	var dmg := int(unit.get("dmg_vs_statue", 0))
 	if dmg <= 0:
-		info_label.text = "%s cannot attack (%s)." % [unit.get("name"), unit.get("what_they_do")]
+		info_text = "%s cannot attack (%s)." % [unit.get("name"), unit.get("what_they_do")]
 		return
 
 	var movement_type: String = unit.get("movement_type", "infantry")
 	var terrace: Dictionary = terrain_by_symbol.get("T", {})
 	if int(terrace.get("move_%s" % movement_type, IMPASSABLE)) >= IMPASSABLE:
-		info_label.text = "%s can never reach the temple terrace (%s is blocked there)." % [unit.get("name"), movement_type]
+		info_text = "%s can never reach the temple terrace (%s is blocked there)." % [unit.get("name"), movement_type]
 		return
 
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 
 	if attacked_this_turn.size() >= MAX_STATUE_ATTACKERS_PER_TURN:
-		info_label.text = "Only %d units can reach the statue's 4 orthogonal tiles at once -- press N for next turn." % MAX_STATUE_ATTACKERS_PER_TURN
+		info_text = "Only %d units can reach the statue's 4 orthogonal tiles at once -- press N for next turn." % MAX_STATUE_ATTACKERS_PER_TURN
 		return
 
 	statue_hp = max(0, statue_hp - dmg)
 	attacked_this_turn[pid] = true
-	info_label.text = "%s hits the statue for %d. %d/%d HP remaining." % [unit.get("name"), dmg, statue_hp, statue_max_hp]
+	info_text = "%s hits the statue for %d. %d/%d HP remaining." % [unit.get("name"), dmg, statue_hp, statue_max_hp]
 
 	if statue_hp == 0:
 		statue_destroyed = true
-		if image_figure != null:
-			image_figure.broken = true             # the image is rubble: the same silhouette, fallen
-			image_figure.queue_redraw()
-		_recolor_symbol("S", LEGEND["."])
+		if view != null:
+			view.break_image()                     # the image is rubble: the same silhouette, fallen
+		_refresh_ground()
 		_recompute_and_draw()
-		info_label.text = "The statue is rubble. It goes still."
+		info_text = "The statue is rubble. It goes still."
 
 	_update_status_label()
 
@@ -1409,11 +1223,11 @@ func _attack_enemy() -> void:
 	var weapon_art = unit.get("weapon_art")
 
 	if weapon_art == null or weapon_art == "":
-		info_label.text = "%s cannot fight (%s)." % [unit.get("name"), unit.get("what_they_do")]
+		info_text = "%s cannot fight (%s)." % [unit.get("name"), unit.get("what_they_do")]
 		return
 
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
@@ -1422,12 +1236,12 @@ func _attack_enemy() -> void:
 
 	var weapon := _weapon_for_unit(unit)
 	if weapon.is_empty():
-		info_label.text = "%s has no weapon they are proficient with." % unit.get("name")
+		info_text = "%s has no weapon they are proficient with." % unit.get("name")
 		return
 
 	var target := _current_target(pos, weapon)
 	if target.is_empty():
-		info_label.text = "No enemy in range for %s." % unit.get("name")
+		info_text = "No enemy in range for %s." % unit.get("name")
 		return
 
 	var info := _forecast_info(unit, target)
@@ -1444,38 +1258,38 @@ func _attack_enemy() -> void:
 	target.hp = int(result["def_hp"])
 	unit_hp[pid] = int(result["atk_hp"])
 	var deed_lines := _note_exchange(pid, target, result, hp_before)
-	info_label.text = lines + _support_note(info["support"]) + _spend_uses(unit, int(result["atk_strikes"]))
+	info_text = lines + _support_note(info["support"]) + _spend_uses(unit, int(result["atk_strikes"]))
 	var effect_lines := _apply_weapon_effect(unit, weapon, target, "atk", result)
 	if not effect_lines.is_empty():
-		info_label.text += " " + " ".join(effect_lines)
+		info_text += " " + " ".join(effect_lines)
 	if Mounts.effect_of(pid) == "charge" and _charged(pid):
 		charge_stuck[pid] = turn + 1
-		info_label.text += " The charge lands: %s will be stuck next turn." % unit.get("name")
+		info_text += " The charge lands: %s will be stuck next turn." % unit.get("name")
 
 	if target.hp == 0:
-		info_label.text += " The %s falls." % ename
+		info_text += " The %s falls." % ename
 		_credit_kill(pid, target)
 		_last_actor = pid
 		var drop := _defeat_enemy(target)
 		if drop != "":
-			info_label.text += " It drops a %s (added to the convoy)." % drop
+			info_text += " It drops a %s (added to the convoy)." % drop
 		var got := _take_material_notes()
 		if not got.is_empty():
-			info_label.text += " " + " ".join(got)
+			info_text += " " + " ".join(got)
 		if map_won:
 			return
 	if int(unit_hp[pid]) == 0 and not _miracle_saves(pid):
 		_kill_unit(pid, _killer_of(target, true, pid))
-		info_label.text += " %s falls." % unit.get("name")
+		info_text += " %s falls." % unit.get("name")
 		_check_defeat()
 	else:
 		if not _miracle_notes.is_empty():
-			info_label.text += " " + " ".join(_take_miracle_notes())
+			info_text += " " + " ".join(_take_miracle_notes())
 		var gained := _award_exp(unit, target, target.hp == 0, rng)
 		if not gained.is_empty():
-			info_label.text += "\n" + " ".join(gained)
+			info_text += "\n" + " ".join(gained)
 	if not deed_lines.is_empty():
-		info_label.text += "\n" + " ".join(deed_lines)
+		info_text += "\n" + " ".join(deed_lines)
 
 	_update_status_label()
 	_update_forecast()
@@ -1493,26 +1307,26 @@ func _capture_enemy() -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or not Progression.can_capture(pid):
-		info_label.text = "%s has no Capture action." % unit.get("name")
+		info_text = "%s has no Capture action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	if pos == Vector2i(-1, -1):
 		return
 	var weapon := _weapon_for_unit(unit)
 	if weapon.is_empty():
-		info_label.text = "%s has no weapon to hold a captive with." % unit.get("name")
+		info_text = "%s has no weapon to hold a captive with." % unit.get("name")
 		return
 	var target := _current_target(pos, weapon)
 	if target.is_empty():
-		info_label.text = "No enemy in range for %s." % unit.get("name")
+		info_text = "No enemy in range for %s." % unit.get("name")
 		return
 	var ename: String = target.archetype.get("name")
 	var check := _capture_gate(target)
 	if not check["ok"]:
-		info_label.text = "The %s cannot be captured: %s." % [ename, check["reason"]]
+		info_text = "The %s cannot be captured: %s." % [ename, check["reason"]]
 		return
 	var rng := rng_override
 	if rng == null:
@@ -1523,27 +1337,27 @@ func _capture_enemy() -> void:
 	target.defeated = true
 	target["captured"] = true
 	_remove_enemy_token(target)
-	info_label.text = "%s takes the %s alive. It leaves the map and drops nothing." % [unit.get("name"), ename]
+	info_text = "%s takes the %s alive. It leaves the map and drops nothing." % [unit.get("name"), ename]
 	var named = target.archetype.get("named_id")
 	if named != null and Mounts.is_intact_capture(int(target.hp), int(target.max_hp)):
 		var bond := Mounts.bond_named(str(named))       # taken INTACT: the creature itself, as a mount
 		if bond != "":
-			info_label.text += " " + bond
+			info_text += " " + bond
 		else:
 			var harvest0 := _named_material(target, "captured")
 			if harvest0 != "":
-				info_label.text += " " + harvest0
+				info_text += " " + harvest0
 	else:
 		var harvest := _named_material(target, "captured")
 		if harvest != "":
-			info_label.text += " " + harvest
+			info_text += " " + harvest
 	if named == null and str(target.archetype.get("movement_type", "")) == "riding" and horses_captured < int(Progression.param("mount_capture_per_map")):
 		horses_captured += 1
 		Mounts.add_to_stable("mnt_warhorse")
-		info_label.text += " Its horse is taken too: a Warhorse joins the stable."
+		info_text += " Its horse is taken too: a Warhorse joins the stable."
 	var more := _award_exp(unit, target, true, rng)
 	more.append_array(_capture_deed(pid, unit.get("name")))
-	info_label.text += "\n" + " ".join(more)
+	info_text += "\n" + " ".join(more)
 	_update_status_label()
 	_update_forecast()
 
@@ -1555,13 +1369,13 @@ func _begin_shove() -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or Progression.shove_distance(pid) <= 0:
-		info_label.text = "%s has no Shove action." % unit.get("name")
+		info_text = "%s has no Shove action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	_shove_mode = true
-	info_label.text = "%s: push which way? Arrow key or click an adjacent unit (any other key cancels). %s pushes %d tile%s." % [
+	info_text = "%s: push which way? Arrow key or click an adjacent unit (any other key cancels). %s pushes %d tile%s." % [
 		Progression.push_name(pid), unit.get("name"), Progression.shove_distance(pid), "" if Progression.shove_distance(pid) == 1 else "s"]
 
 func _shove_key(keycode: int) -> void:
@@ -1569,7 +1383,7 @@ func _shove_key(keycode: int) -> void:
 		_shove_toward(ARROW_DIRS[keycode])
 	else:
 		_shove_mode = false
-		info_label.text = "Shove cancelled."
+		info_text = "Shove cancelled."
 
 func _shove_click(tile: Vector2i) -> void:
 	if units.is_empty():
@@ -1580,7 +1394,7 @@ func _shove_click(tile: Vector2i) -> void:
 		_shove_toward(tile - pos)
 	else:
 		_shove_mode = false
-		info_label.text = "Shove cancelled."
+		info_text = "Shove cancelled."
 
 ## Who stands on `tile`: {"enemy": inst} for a living enemy, {"ally": pid} for a
 ## player unit, {} for nobody.
@@ -1657,10 +1471,10 @@ func _shove_toward(dir: Vector2i) -> void:
 	var pid: String = unit.get("punit_id", "")
 	var dist := Progression.shove_distance(pid) if _is_roster_unit(unit) else 0
 	if dist <= 0:
-		info_label.text = "%s has no Shove action." % unit.get("name")
+		info_text = "%s has no Shove action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	if pos == Vector2i(-1, -1):
@@ -1668,7 +1482,7 @@ func _shove_toward(dir: Vector2i) -> void:
 	var tile := pos + dir
 	var who := _occupant(tile)
 	if who.is_empty():
-		info_label.text = "There is nobody to push there."
+		info_text = "There is nobody to push there."
 		return
 	var label := _occupant_label(who)
 	var movement := "infantry"
@@ -1676,7 +1490,7 @@ func _shove_toward(dir: Vector2i) -> void:
 		var inst: Dictionary = who["enemy"]
 		movement = str(inst.archetype.get("movement_type", "infantry"))
 		if inst.kind == "boss":
-			info_label.text = "%s holds its ground and will not be pushed." % _cap(label)
+			info_text = "%s holds its ground and will not be pushed." % _cap(label)
 			return
 	else:
 		for u in units:
@@ -1685,7 +1499,7 @@ func _shove_toward(dir: Vector2i) -> void:
 	var reach := Progression.push_distance_for(dist, movement)
 	var verb := "smites" if Progression.push_name(pid) == "Smite" else "shoves"
 	if reach <= 0:
-		info_label.text = "%s is too heavy to be moved by a %s." % [_cap(label), Progression.push_name(pid)]
+		info_text = "%s is too heavy to be moved by a %s." % [_cap(label), Progression.push_name(pid)]
 		return
 	var path := _push_path(tile, dir, reach, movement)
 	var dest: Vector2i = path["dest"]
@@ -1696,9 +1510,8 @@ func _shove_toward(dir: Vector2i) -> void:
 		else:
 			var ally: String = who["ally"]
 			unit_positions[ally] = dest
-			var token = unit_tokens.get(ally)
-			if token:
-				token.container.position = Vector2(dest.x * CELL_SIZE, dest.y * CELL_SIZE)
+			if view != null:
+				view.move_unit_token(ally)
 	attacked_this_turn[pid] = true
 	var text := "%s %s %s back %d tile%s" % [unit.get("name"), verb, label, moved, "" if moved == 1 else "s"] if moved > 0 \
 		else "%s %s %s, but it cannot move" % [unit.get("name"), verb, label]
@@ -1717,7 +1530,7 @@ func _shove_toward(dir: Vector2i) -> void:
 				parts.append("%s takes %d damage" % [h[0], h[1]])
 		if not parts.is_empty():
 			text += " " + ", ".join(parts) + "."
-	info_label.text = text
+	info_text = text
 	_update_status_label()
 	_update_forecast()
 
@@ -1745,23 +1558,23 @@ func _begin_sapper(kind: String) -> void:
 	var pid: String = unit.get("punit_id", "")
 	var ok := _is_roster_unit(unit) and (Progression.can_breach(pid) if kind == "breach" else Progression.can_mine(pid))
 	if not ok:
-		info_label.text = "%s has no %s action." % [unit.get("name"), kind.capitalize()]
+		info_text = "%s has no %s action." % [unit.get("name"), kind.capitalize()]
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	if _sapper_charges_left() <= 0:
-		info_label.text = "%s has no charges left on this map." % unit.get("name")
+		info_text = "%s has no charges left on this map." % unit.get("name")
 		return
 	_sapper_mode = kind
-	info_label.text = "%s: which tile? Arrow key or click an adjacent tile (any other key cancels). %d charge%s left." % [
+	info_text = "%s: which tile? Arrow key or click an adjacent tile (any other key cancels). %d charge%s left." % [
 		kind.capitalize(), _sapper_charges_left(), "" if _sapper_charges_left() == 1 else "s"]
 
 func _sapper_key(keycode: int) -> void:
 	if ARROW_DIRS.has(keycode):
 		_sapper_toward(ARROW_DIRS[keycode])
 	else:
-		info_label.text = "%s cancelled." % _sapper_mode.capitalize()
+		info_text = "%s cancelled." % _sapper_mode.capitalize()
 		_sapper_mode = ""
 
 func _sapper_click(tile: Vector2i) -> void:
@@ -1769,7 +1582,7 @@ func _sapper_click(tile: Vector2i) -> void:
 	if _distance(pos, tile) == 1:
 		_sapper_toward(tile - pos)
 	else:
-		info_label.text = "%s cancelled." % _sapper_mode.capitalize()
+		info_text = "%s cancelled." % _sapper_mode.capitalize()
 		_sapper_mode = ""
 
 func _in_bounds(tile: Vector2i) -> bool:
@@ -1787,40 +1600,31 @@ func _sapper_toward(dir: Vector2i) -> void:
 		return
 	var tile := pos + dir
 	if not _in_bounds(tile):
-		info_label.text = "There is nothing there."
+		info_text = "There is nothing there."
 		return
 	if kind == "breach":
 		if breached.has(tile) or not (grid[tile.y][tile.x] in _breach_symbols().split("", false)):
-			info_label.text = "Nothing there can be brought down."
+			info_text = "Nothing there can be brought down."
 			return
 		breached[tile] = true
-		if tile_rects.has(tile):
-			tile_rects[tile].color = LEGEND["v"]
-		if painter != null:
-			painter.repaint()
-		info_label.text = "%s brings the wall down at (%d, %d): a way through." % [unit.get("name"), tile.x, tile.y]
+		_refresh_ground()
+		info_text = "%s brings the wall down at (%d, %d): a way through." % [unit.get("name"), tile.x, tile.y]
 	else:
 		if _terrain_cost(tile, "infantry") >= IMPASSABLE or not _occupant(tile).is_empty() or mines.has(tile):
-			info_label.text = "A charge can't be laid there."
+			info_text = "A charge can't be laid there."
 			return
 		mines[tile] = {"by": pid}
 		_draw_mine(tile)
-		info_label.text = "%s lays a charge at (%d, %d)." % [unit.get("name"), tile.x, tile.y]
+		info_text = "%s lays a charge at (%d, %d)." % [unit.get("name"), tile.x, tile.y]
 	sapper_used += 1
 	attacked_this_turn[pid] = true
-	info_label.text += " %d charge%s left." % [_sapper_charges_left(), "" if _sapper_charges_left() == 1 else "s"]
+	info_text += " %d charge%s left." % [_sapper_charges_left(), "" if _sapper_charges_left() == 1 else "s"]
 	_update_status_label()
 	_update_forecast()
 
 func _draw_mine(tile: Vector2i) -> void:
-	if not is_inside_tree():
-		return
-	var marker := ColorRect.new()
-	marker.color = Color("c4443a")
-	marker.size = Vector2(12, 12)
-	marker.position = Vector2(tile.x * CELL_SIZE + (CELL_SIZE - 12) / 2.0, tile.y * CELL_SIZE + (CELL_SIZE - 12) / 2.0)
-	add_child(marker)
-	mine_markers[tile] = marker
+	if is_inside_tree() and view != null:
+		view.add_mine(tile)
 
 ## An enemy has ended a move on `inst.pos`: a charge there goes off. Returns nothing; the line goes into
 ## the enemy log. The damage is credited to the Sapper (a boss touched by a mine is no longer
@@ -1830,9 +1634,8 @@ func _trip_mine(inst: Dictionary) -> void:
 		return
 	var by: String = str(mines[inst.pos].get("by", ""))
 	mines.erase(inst.pos)
-	if mine_markers.has(inst.pos):
-		mine_markers[inst.pos].queue_free()
-		mine_markers.erase(inst.pos)
+	if view != null:
+		view.remove_mine(inst.pos)
 	var hp_before: int = inst.hp
 	inst.hp = maxi(0, int(inst.hp) - Progression.mine_damage())
 	_note_damage(inst, by, hp_before)
@@ -1852,13 +1655,9 @@ func _restore_sapper(snap: Dictionary) -> void:
 	for p in snap.get("breached", []):
 		var t := _a2v(p)
 		breached[t] = true
-		if tile_rects.has(t):
-			tile_rects[t].color = LEGEND["v"]
-	if painter != null:
-		painter.repaint()
-	for m in mine_markers.values():
-		m.queue_free()
-	mine_markers.clear()
+	_refresh_ground()
+	if view != null:
+		view.clear_mines()
 	mines.clear()
 	for m in snap.get("mines", []):
 		var t := _a2v(m["at"])
@@ -1942,14 +1741,14 @@ func _provoke() -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or not Progression.can_provoke(pid):
-		info_label.text = "%s has no Provoke action." % unit.get("name")
+		info_text = "%s has no Provoke action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	provoked_by = pid
 	attacked_this_turn[pid] = true
-	info_label.text = "%s stands and calls the enemy out: every foe that can reach %s will go for them this phase." % [unit.get("name"), unit.get("name")]
+	info_text = "%s stands and calls the enemy out: every foe that can reach %s will go for them this phase." % [unit.get("name"), unit.get("name")]
 	_update_status_label()
 	_update_forecast()
 
@@ -1983,13 +1782,13 @@ func _begin_supply() -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _can_supply(pid):
-		info_label.text = "%s has no Supply action." % unit.get("name")
+		info_text = "%s has no Supply action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	_supply_mode = true
-	info_label.text = "Supply: which ally? Arrow key or click an adjacent unit (any other key cancels)."
+	info_text = "Supply: which ally? Arrow key or click an adjacent unit (any other key cancels)."
 
 func _can_supply(pid: String) -> bool:
 	return "supply" in (Progression.map_actions(pid) if Progression.is_known_unit(pid) else Defections.guest_actions(pid))
@@ -1999,7 +1798,7 @@ func _supply_key(keycode: int) -> void:
 		_supply_toward(ARROW_DIRS[keycode])
 	else:
 		_supply_mode = false
-		info_label.text = "Supply cancelled."
+		info_text = "Supply cancelled."
 
 func _supply_click(tile: Vector2i) -> void:
 	var pos: Vector2i = unit_positions.get(units[selected_unit_index].get("punit_id", ""), Vector2i(-1, -1)) if not units.is_empty() else Vector2i(-1, -1)
@@ -2007,7 +1806,7 @@ func _supply_click(tile: Vector2i) -> void:
 		_supply_toward(tile - pos)
 	else:
 		_supply_mode = false
-		info_label.text = "Supply cancelled."
+		info_text = "Supply cancelled."
 
 func _supply_toward(dir: Vector2i) -> void:
 	_supply_mode = false
@@ -2020,7 +1819,7 @@ func _supply_toward(dir: Vector2i) -> void:
 		return
 	var who := _occupant(pos + dir)
 	if not who.has("ally") or _is_cargo(who["ally"]) or Canon.find_by("units", "unit_id", who["ally"]) == null:
-		info_label.text = "There is no one beside %s to supply." % unit.get("name")
+		info_text = "There is no one beside %s to supply." % unit.get("name")
 		return
 	var ally: String = who["ally"]
 	var label := _occupant_label(who)
@@ -2035,20 +1834,20 @@ func _supply_toward(dir: Vector2i) -> void:
 			best = i
 			best_might = int(row.get("might", 0))
 	if best < 0:
-		info_label.text = "Nothing in the convoy beats what %s carries." % label
+		info_text = "Nothing in the convoy beats what %s carries." % label
 		return
 	var inv := Equipment.inventory(ally)
 	var old_name := Provenance.name_of(held) if not held.is_empty() else ""
 	if not held.is_empty():
 		Equipment.store(ally, Equipment.equipped_index(ally))       # the old weapon goes back (to the end: the chosen index stays valid)
 	elif inv.size() >= Equipment.INVENTORY_SIZE:
-		info_label.text = "%s has no room to carry another weapon." % _cap(label)
+		info_text = "%s has no room to carry another weapon." % _cap(label)
 		return
 	var new_name := Provenance.name_of(convoy[best])
 	Equipment.take(ally, best)
 	Equipment.equip(ally, Equipment.inventory(ally).size() - 1)
 	attacked_this_turn[pid] = true
-	info_label.text = "%s hands %s the %s%s." % [unit.get("name"), label, new_name, " and takes back the %s" % old_name if old_name != "" else ""]
+	info_text = "%s hands %s the %s%s." % [unit.get("name"), label, new_name, " and takes back the %s" % old_name if old_name != "" else ""]
 	_update_status_label()
 	_update_forecast()
 
@@ -2067,19 +1866,19 @@ func _begin_skald(kind: String) -> void:
 	var pid: String = unit.get("punit_id", "")
 	var ok := _is_roster_unit(unit) and (Progression.can_refresh(pid) if kind == "refresh" else Progression.can_steal(pid))
 	if not ok:
-		info_label.text = "%s has no %s action." % [unit.get("name"), kind.capitalize()]
+		info_text = "%s has no %s action." % [unit.get("name"), kind.capitalize()]
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	_skald_mode = kind
-	info_label.text = "%s: which neighbour? Arrow key or click an adjacent %s (any other key cancels)." % [kind.capitalize(), "ally" if kind == "refresh" else "enemy"]
+	info_text = "%s: which neighbour? Arrow key or click an adjacent %s (any other key cancels)." % [kind.capitalize(), "ally" if kind == "refresh" else "enemy"]
 
 func _skald_key(keycode: int) -> void:
 	if ARROW_DIRS.has(keycode):
 		_skald_toward(ARROW_DIRS[keycode])
 	else:
-		info_label.text = "%s cancelled." % _skald_mode.capitalize()
+		info_text = "%s cancelled." % _skald_mode.capitalize()
 		_skald_mode = ""
 
 func _skald_click(tile: Vector2i) -> void:
@@ -2087,7 +1886,7 @@ func _skald_click(tile: Vector2i) -> void:
 	if _distance(pos, tile) == 1:
 		_skald_toward(tile - pos)
 	else:
-		info_label.text = "%s cancelled." % _skald_mode.capitalize()
+		info_text = "%s cancelled." % _skald_mode.capitalize()
 		_skald_mode = ""
 
 func _skald_toward(dir: Vector2i) -> void:
@@ -2103,29 +1902,29 @@ func _skald_toward(dir: Vector2i) -> void:
 	var who := _occupant(pos + dir)
 	if kind == "refresh":
 		if not who.has("ally") or _is_cargo(who["ally"]):
-			info_label.text = "There is no one beside %s to refresh." % unit.get("name")
+			info_text = "There is no one beside %s to refresh." % unit.get("name")
 			return
 		var ally: String = who["ally"]
 		if not (moved_this_turn.has(ally) or attacked_this_turn.has(ally)):
-			info_label.text = "%s has not acted yet: there is nothing to refresh." % _occupant_label(who)
+			info_text = "%s has not acted yet: there is nothing to refresh." % _occupant_label(who)
 			return
 		moved_this_turn.erase(ally)
 		attacked_this_turn.erase(ally)
 		for i in units.size():
 			_refresh_token_color(i)
-		info_label.text = "%s sings %s's deeds back to life: %s may move and act again." % [unit.get("name"), _occupant_label(who), _occupant_label(who)]
+		info_text = "%s sings %s's deeds back to life: %s may move and act again." % [unit.get("name"), _occupant_label(who), _occupant_label(who)]
 	else:
 		if not who.has("enemy"):
-			info_label.text = "There is no enemy there to rob."
+			info_text = "There is no enemy there to rob."
 			return
 		var inst: Dictionary = who["enemy"]
 		var name := str(inst.archetype.get("name", "enemy"))
 		if inst.kind == "boss":
-			info_label.text = "The %s holds its weapon fast." % name
+			info_text = "The %s holds its weapon fast." % name
 			return
 		var weapon := _enemy_weapon(inst)
 		if weapon.is_empty() or inst.get("wary", false):
-			info_label.text = "The %s has %s." % [name, "nothing left to steal" if weapon.is_empty() else "its eye on %s now: it will not be robbed twice" % unit.get("name")]
+			info_text = "The %s has %s." % [name, "nothing left to steal" if weapon.is_empty() else "its eye on %s now: it will not be robbed twice" % unit.get("name")]
 			return
 		var rng := rng_override
 		if rng == null:
@@ -2135,10 +1934,10 @@ func _skald_toward(dir: Vector2i) -> void:
 		if rng.randi_range(1, 100) <= chance:
 			inst["unarmed"] = true
 			Equipment.convoy_add(str(weapon.get("weapon_id", "")))
-			info_label.text = "%s lifts the %s from the %s (%d%%): it is unarmed, and the %s is in the convoy." % [unit.get("name"), weapon.get("name"), name, chance, weapon.get("name")]
+			info_text = "%s lifts the %s from the %s (%d%%): it is unarmed, and the %s is in the convoy." % [unit.get("name"), weapon.get("name"), name, chance, weapon.get("name")]
 		else:
 			inst["wary"] = true
-			info_label.text = "%s reaches for the %s's %s (%d%%) and is seen. It will not be robbed twice." % [unit.get("name"), name, weapon.get("name"), chance]
+			info_text = "%s reaches for the %s's %s (%d%%) and is seen. It will not be robbed twice." % [unit.get("name"), name, weapon.get("name"), chance]
 	attacked_this_turn[pid] = true
 	_update_status_label()
 	_update_forecast()
@@ -2154,13 +1953,13 @@ func _begin_bribe() -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or not Progression.can_bribe(pid):
-		info_label.text = "%s has no Bribe action." % unit.get("name")
+		info_text = "%s has no Bribe action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	if bribed_count >= Progression.bribe_limit():
-		info_label.text = "%s has already bought off all he can on this map." % unit.get("name")
+		info_text = "%s has already bought off all he can on this map." % unit.get("name")
 		return
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	var offers: Array[String] = []
@@ -2171,17 +1970,17 @@ func _begin_bribe() -> void:
 			var lvl := int(inst.archetype.get("level", 1))
 			offers.append("%s: %s" % [_cap(_occupant_label(who)), "cannot be bought" if inst.kind == "boss" else "Lv %d, %d gold" % [lvl, Progression.bribe_cost(lvl)]])
 	if offers.is_empty():
-		info_label.text = "There is no enemy beside %s to bribe." % unit.get("name")
+		info_text = "There is no enemy beside %s to bribe." % unit.get("name")
 		return
 	_bribe_mode = true
-	info_label.text = "Bribe: which way? Arrow key or click an adjacent enemy (any other key cancels). %s. You have %d gold." % ["; ".join(offers), GameState.gold]
+	info_text = "Bribe: which way? Arrow key or click an adjacent enemy (any other key cancels). %s. You have %d gold." % ["; ".join(offers), GameState.gold]
 
 func _bribe_key(keycode: int) -> void:
 	if ARROW_DIRS.has(keycode):
 		_bribe_toward(ARROW_DIRS[keycode])
 	else:
 		_bribe_mode = false
-		info_label.text = "Bribe cancelled."
+		info_text = "Bribe cancelled."
 
 func _bribe_click(tile: Vector2i) -> void:
 	if units.is_empty():
@@ -2192,7 +1991,7 @@ func _bribe_click(tile: Vector2i) -> void:
 		_bribe_toward(tile - pos)
 	else:
 		_bribe_mode = false
-		info_label.text = "Bribe cancelled."
+		info_text = "Bribe cancelled."
 
 ## The bribe itself: the adjacent enemy in `dir` is paid off. It costs gold
 ## (bribe_cost_base + bribe_cost_per_level x its level) and the unit's action;
@@ -2207,40 +2006,40 @@ func _bribe_toward(dir: Vector2i) -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or not Progression.can_bribe(pid):
-		info_label.text = "%s has no Bribe action." % unit.get("name")
+		info_text = "%s has no Bribe action." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	if bribed_count >= Progression.bribe_limit():
-		info_label.text = "%s has already bought off all he can on this map." % unit.get("name")
+		info_text = "%s has already bought off all he can on this map." % unit.get("name")
 		return
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	if pos == Vector2i(-1, -1):
 		return
 	var who := _occupant(pos + dir)
 	if not who.has("enemy"):
-		info_label.text = "There is nobody there to bribe."
+		info_text = "There is nobody there to bribe."
 		return
 	var inst: Dictionary = who["enemy"]
 	var label := _occupant_label(who)
 	if inst.get("neutral", false):
-		info_label.text = "%s has already been paid off." % _cap(label)
+		info_text = "%s has already been paid off." % _cap(label)
 		return
 	if inst.kind == "boss":
-		info_label.text = "%s cannot be bought." % _cap(label)
+		info_text = "%s cannot be bought." % _cap(label)
 		return
 	var cost := Progression.bribe_cost(int(inst.archetype.get("level", 1)))
 	if GameState.gold < cost:
-		info_label.text = "%s wants %d gold and you have %d." % [_cap(label), cost, GameState.gold]
+		info_text = "%s wants %d gold and you have %d." % [_cap(label), cost, GameState.gold]
 		return
 	GameState.gold -= cost
 	bribed_count += 1
 	inst["neutral"] = true
-	if inst.token.has("bg"):
-		inst.token.bg.color = NEUTRAL_TOKEN_COLOR
+	if view != null:
+		view.mark_enemy_neutral(inst)
 	attacked_this_turn[pid] = true
-	info_label.text = "%s presses a purse into the hand of %s (%d gold). It stands down for the rest of the map. %d gold left." % [unit.get("name"), label, cost, GameState.gold]
+	info_text = "%s presses a purse into the hand of %s (%d gold). It stands down for the rest of the map. %d gold left." % [unit.get("name"), label, cost, GameState.gold]
 	_update_status_label()
 	_update_forecast()
 
@@ -2253,10 +2052,10 @@ func _begin_talk() -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or _is_flashback():
-		info_label.text = "%s has no one to talk to here." % unit.get("name")
+		info_text = "%s has no one to talk to here." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	var offers: Array[String] = []
@@ -2271,10 +2070,10 @@ func _begin_talk() -> void:
 			else:
 				offers.append("%s: %d%%" % [_cap(_occupant_label(who)), _talk_chance_for(unit, inst)])
 	if offers.is_empty():
-		info_label.text = "There is no enemy beside %s to talk to." % unit.get("name")
+		info_text = "There is no enemy beside %s to talk to." % unit.get("name")
 		return
 	_talk_mode = true
-	info_label.text = "Talk: which way? Arrow key or click an adjacent enemy (any other key cancels). %s." % "; ".join(offers)
+	info_text = "Talk: which way? Arrow key or click an adjacent enemy (any other key cancels). %s." % "; ".join(offers)
 
 func _talk_chance_for(unit: Dictionary, inst: Dictionary) -> int:
 	return Progression.talk_chance(int(unit.get("lck", 0)), int(unit.get("level", 1)), inst.archetype)
@@ -2284,7 +2083,7 @@ func _talk_key(keycode: int) -> void:
 		_talk_toward(ARROW_DIRS[keycode])
 	else:
 		_talk_mode = false
-		info_label.text = "Talk cancelled."
+		info_text = "Talk cancelled."
 
 func _talk_click(tile: Vector2i) -> void:
 	if units.is_empty():
@@ -2295,7 +2094,7 @@ func _talk_click(tile: Vector2i) -> void:
 		_talk_toward(tile - pos)
 	else:
 		_talk_mode = false
-		info_label.text = "Talk cancelled."
+		info_text = "Talk cancelled."
 
 ## The attempt: a roll against talk_chance. A yielded enemy leaves the map unharmed (its
 ## talk_line says why) -- no kill, no drop, EXP as for a kill, a little income at the end --
@@ -2309,25 +2108,25 @@ func _talk_toward(dir: Vector2i) -> void:
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
 	if not _is_roster_unit(unit) or _is_flashback():
-		info_label.text = "%s has no one to talk to here." % unit.get("name")
+		info_text = "%s has no one to talk to here." % unit.get("name")
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already acted this turn." % unit.get("name")
+		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	if pos == Vector2i(-1, -1):
 		return
 	var who := _occupant(pos + dir)
 	if not who.has("enemy") or who["enemy"].get("neutral", false):
-		info_label.text = "There is nobody there to talk to."
+		info_text = "There is nobody there to talk to."
 		return
 	var inst: Dictionary = who["enemy"]
 	var label := _occupant_label(who)
 	if not Progression.can_talk_to(inst.archetype):
-		info_label.text = "%s has nothing to say to %s." % [_cap(label), unit.get("name")]
+		info_text = "%s has nothing to say to %s." % [_cap(label), unit.get("name")]
 		return
 	if inst.get("talk_failed", false):
-		info_label.text = "%s has stopped listening." % _cap(label)
+		info_text = "%s has stopped listening." % _cap(label)
 		return
 	var rng := rng_override
 	if rng == null:
@@ -2339,7 +2138,7 @@ func _talk_toward(dir: Vector2i) -> void:
 	fought_units[pid] = true
 	if roll > chance:
 		inst["talk_failed"] = true
-		info_label.text = "%s tries to talk the %s down, but it will not hear it (%d%%)." % [unit.get("name"), inst.archetype.get("name"), chance]
+		info_text = "%s tries to talk the %s down, but it will not hear it (%d%%)." % [unit.get("name"), inst.archetype.get("name"), chance]
 		_update_status_label()
 		_update_forecast()
 		return
@@ -2352,7 +2151,7 @@ func _talk_toward(dir: Vector2i) -> void:
 	text += "\n" + " ".join(more)
 	_last_actor = pid
 	_boss_resolved(inst, "yields")
-	info_label.text = ("Victory. " if map_won else "") + text
+	info_text = ("Victory. " if map_won else "") + text
 	_update_status_label()
 	_update_forecast()
 
@@ -2552,14 +2351,14 @@ func _morph() -> void:
 	if not _is_roster_unit(unit) or not unit_positions.has(pid):
 		return
 	if morphs.has(pid):
-		info_label.text = "%s already holds the form." % uname
+		info_text = "%s already holds the form." % uname
 		return
 	if morph_tried.has(pid):
-		info_label.text = "%s has gambled once this battle; the patron will not be asked again." % uname
+		info_text = "%s has gambled once this battle; the patron will not be asked again." % uname
 		return
 	var ok := Patrons.can_morph(pid)
 	if not ok["ok"]:
-		info_label.text = "%s cannot ask: %s." % [uname, ok["reason"]]
+		info_text = "%s cannot ask: %s." % [uname, ok["reason"]]
 		return
 	var rng := rng_override
 	if rng == null:
@@ -2570,10 +2369,10 @@ func _morph() -> void:
 	if rng.randi_range(1, 100) > chance:
 		var hurt := mini(int(Progression.param("morph_fail_damage")), maxi(0, int(unit_hp.get(pid, 0)) - 1))
 		unit_hp[pid] = int(unit_hp.get(pid, 0)) - hurt
-		info_label.text = "%s asks, at %d%%, and the patron does not answer. %d HP is the price; there is no second asking this battle." % [uname, chance, hurt]
+		info_text = "%s asks, at %d%%, and the patron does not answer. %d HP is the price; there is no second asking this battle." % [uname, chance, hurt]
 	else:
 		morphs[pid] = {"side": ok["side"], "left": int(Progression.param("morph_turns"))}
-		info_label.text = "%s asks, at %d%%, and is answered: %s. It holds %d turns, and only the end of the battle lets go of it. Be still in it when the battle ends, or the patron collects." % [
+		info_text = "%s asks, at %d%%, and is answered: %s. It holds %d turns, and only the end of the battle lets go of it. Be still in it when the battle ends, or the patron collects." % [
 			uname, chance, Patrons.form_word(ok["side"]), int(Progression.param("morph_turns"))]
 		_refresh_token_color(selected_unit_index)
 	_update_status_label()
@@ -2624,16 +2423,8 @@ func _marked_pids() -> Array:
 
 ## Draws (or clears) the shadow over the map; called at the start and again every turn.
 func _draw_shadow() -> void:
-	if shadow_layer == null:
-		return
-	for child in shadow_layer.get_children():
-		child.queue_free()
-	for tile in Huma.tiles(map_id, turn, grid[0].length(), grid.size()):
-		var rect := ColorRect.new()
-		rect.color = SHADOW_TINT
-		rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
-		rect.position = Vector2(tile.x * CELL_SIZE, tile.y * CELL_SIZE)
-		shadow_layer.add_child(rect)
+	if view != null:
+		view.show_shadow(Huma.tiles(map_id, turn, grid[0].length(), grid.size()))
 
 ## The hit/avoid the Epithet Aura gives `pid` right now: the strongest of the Skalds on the map
 ## who are alive and within aura_radius of it (auras do not stack), by the deeds `pid` has earned.
@@ -2728,9 +2519,9 @@ func _current_target(pos: Vector2i, weapon: Dictionary) -> Dictionary:
 	return in_range[0]
 
 func _update_forecast() -> void:
-	if forecast_label == null:
+	if view == null:
 		return
-	forecast_label.visible = false
+	view.show_forecast({})
 	if map_won or map_lost or units.is_empty():
 		return
 	var unit: Dictionary = units[selected_unit_index]
@@ -2745,8 +2536,7 @@ func _update_forecast() -> void:
 	if _targets.is_empty():
 		return
 	_target_idx = maxi(0, _targets.find(previous))
-	forecast_label.text = ForecastView.bbcode(_forecast_info(unit, _targets[_target_idx]))
-	forecast_label.visible = true
+	view.show_forecast(_forecast_info(unit, _targets[_target_idx]))
 
 ## [E]: a free action -- swap to the next weapon the selected unit can wield.
 ## Not once they have attacked this turn.
@@ -2758,13 +2548,13 @@ func _cycle_weapon() -> void:
 	if not _is_roster_unit(unit):
 		return
 	if attacked_this_turn.has(pid):
-		info_label.text = "%s has already attacked this turn." % unit.get("name")
+		info_text = "%s has already attacked this turn." % unit.get("name")
 		return
 	var now := Equipment.cycle(pid)
 	if now.is_empty():
-		info_label.text = "%s has no other weapon they can use." % unit.get("name")
+		info_text = "%s has no other weapon they can use." % unit.get("name")
 		return
-	info_label.text = "%s equips the %s." % [unit.get("name"), Equipment.describe(now)]
+	info_text = "%s equips the %s." % [unit.get("name"), Equipment.describe(now)]
 	_update_forecast()
 
 func _cycle_target() -> void:
@@ -2816,8 +2606,8 @@ func _boss_resolved(inst: Dictionary, how: String) -> void:
 		if _last_actor != "":
 			_credit_objective(_last_actor)
 		map_won = true
-		status_label.text = "The %s %s. Threat neutralized." % [inst.archetype.get("name"), how]
-		info_label.text = "Victory."
+		status_text = "The %s %s. Threat neutralized." % [inst.archetype.get("name"), how]
+		info_text = "Victory."
 
 # ------------------------------------------------------------------ enemy phase
 #
@@ -3045,8 +2835,8 @@ func _enemy_move(inst: Dictionary, dest: Vector2i) -> void:
 	if dest == inst.pos:
 		return
 	inst.pos = dest
-	if inst.token.has("container"):
-		inst.token.container.position = Vector2(dest.x * CELL_SIZE, dest.y * CELL_SIZE)
+	if view != null:
+		view.move_enemy_token(inst)
 	_trip_mine(inst)
 
 ## One fight's EXP for a main unit that fought `inst`: the lines to show (EXP
@@ -3259,10 +3049,8 @@ func _restore_enemies(snap: Dictionary) -> void:
 		inst["max_hp"] = int(d["max_hp"])
 		inst["token"] = {}
 		enemies.append(inst)
-		if not inst.defeated:
-			_draw_enemy_token(inst)
-			if inst.get("neutral", false) and inst.token.has("bg"):
-				inst.token.bg.color = NEUTRAL_TOKEN_COLOR
+		if not inst.defeated and view != null:
+			view.add_enemy_token(inst)
 	for den in snap["dens"]:
 		for row in Canon.get_table("encounter_spawns"):
 			if row["spawn_id"] == den["spawn_id"]:
@@ -3313,10 +3101,10 @@ func _first_present_unit(want: int) -> int:
 ## prologue and once the map is over.
 func suspend(leave: bool) -> void:
 	if _is_flashback():
-		info_label.text = "The prologue is a memory that can't be paused."
+		info_text = "The prologue is a memory that can't be paused."
 		return
 	if str(map_row.get("template", "no")) == "yes":
-		info_label.text = "A template map is a try-out from the gallery; it can't be suspended."
+		info_text = "A template map is a try-out from the gallery; it can't be suspended."
 		return
 	if map_won or map_lost or units.is_empty():
 		return
@@ -3325,12 +3113,12 @@ func suspend(leave: bool) -> void:
 		GameState.world_location = GameState.battle["location_id"]
 	var saved := SaveGame.autosave()
 	if not saved["ok"]:
-		info_label.text = "The battle is saved in memory but the file couldn't be written: %s." % saved["error"]
+		info_text = "The battle is saved in memory but the file couldn't be written: %s." % saved["error"]
 		return
 	if leave and suspend_leaves:
 		get_tree().change_scene_to_file("res://scenes/overworld.tscn")
 	else:
-		info_label.text = "Battle saved at turn %d. P suspends and leaves; Escape leaves without saving more -- the overworld resumes from this save." % turn
+		info_text = "Battle saved at turn %d. P suspends and leaves; Escape leaves without saving more -- the overworld resumes from this save." % turn
 
 # ----------------------------------------------------------- legendary weapons
 #
@@ -3437,11 +3225,8 @@ func _place_surveyor() -> void:
 	surveyor_pos = Vector2i(total / counted, int(units[0].get("deploy_row", deploy_row)))
 	if Deputy.map_kind(map_id) != "writ":
 		return
-	var mark := ColorRect.new()
-	mark.size = Vector2(10, 10)
-	mark.position = Vector2(surveyor_pos.x * CELL_SIZE + CELL_SIZE - 14, surveyor_pos.y * CELL_SIZE + 4)
-	mark.color = Color(0.91, 0.76, 0.29, 0.95)
-	add_child(mark)
+	if view != null:
+		view.add_surveyor(surveyor_pos)
 
 ## Whether the unit is within the surveyor's radius of the camp right now.
 func _witnessed(pid: String) -> bool:
@@ -3519,7 +3304,7 @@ func _select_next_cargo() -> void:
 		if _is_cargo(pid) and unit_positions.has(pid):
 			_select_unit(idx)
 			return
-	info_label.text = "There is no cargo left on the map."
+	info_text = "There is no cargo left on the map."
 
 ## A cargo unit reaches the goal: it leaves the map and counts as delivered. Every main unit
 ## that is alive and within delivery_radius of the goal at that moment has ESCORTED it and
@@ -3529,10 +3314,8 @@ func _deliver(pid: String) -> void:
 	for u in units:
 		if u.get("punit_id", "") == pid:
 			cargo_name = str(u.get("name"))
-	var token = unit_tokens.get(pid)
-	if token:
-		token.container.queue_free()
-	unit_tokens.erase(pid)
+	if view != null:
+		view.remove_unit_token(pid)
 	unit_positions.erase(pid)
 	delivered.append(pid)
 	var lines: Array[String] = ["%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_needed()]]
@@ -3545,10 +3328,10 @@ func _deliver(pid: String) -> void:
 		lines.append_array(_earn_deed(other, "ep_delivery", str(row["name"]) if row != null else other))
 	if delivered.size() >= _cargo_needed() and not map_won:
 		map_won = true
-		status_label.text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
-		info_label.text = "Victory. " + " ".join(lines)
+		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
+		info_text = "Victory. " + " ".join(lines)
 		return
-	info_label.text = " ".join(lines)
+	info_text = " ".join(lines)
 	_update_status_label()
 
 ## Cargo lost: if the cargo still on the map plus what was delivered can no longer reach
@@ -3558,8 +3341,8 @@ func _check_cargo_lost() -> void:
 		return
 	if delivered.size() + _cargo_remaining() < _cargo_needed():
 		map_lost = true
-		status_label.text = "DEFEAT. Too much of the cargo is lost."
-		info_label.text = "Defeat. Press Escape to leave."
+		status_text = "DEFEAT. Too much of the cargo is lost."
+		info_text = "Defeat. Press Escape to leave."
 		_update_forecast()
 
 ## A player unit leaves play (dead): token, position and all. `killer` is who did it, for the
@@ -3567,10 +3350,8 @@ func _check_cargo_lost() -> void:
 func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	morphs.erase(pid)
 	Epilogue.note_fall(pid, map_id, killer)
-	var token = unit_tokens.get(pid)
-	if token:
-		token.container.queue_free()
-	unit_tokens.erase(pid)
+	if view != null:
+		view.remove_unit_token(pid)
 	unit_positions.erase(pid)
 	_check_cargo_lost()
 
@@ -3613,12 +3394,12 @@ func _check_defeat() -> void:
 		Flashback.on_fallen(false)           # losing is the ending of this memory: it counts as played
 		GameState.won_maps[map_id] = true
 		SaveGame.autosave()
-		status_label.text = "THE COURT FALLS."
-		info_label.text = "No one is left. The memory ends. Press Escape to leave."
+		status_text = "THE COURT FALLS."
+		info_text = "No one is left. The memory ends. Press Escape to leave."
 		_update_forecast()
 		return
-	status_label.text = "DEFEAT. No units are left on the map."
-	info_label.text = "Defeat. Press Escape to leave."
+	status_text = "DEFEAT. No units are left on the map."
+	info_text = "Defeat. Press Escape to leave."
 	_update_forecast()
 
 ## " (Support with Maren, rank B: +5 hit/avoid, +1 crit/dodge)" when a partner's
@@ -3699,13 +3480,13 @@ func _update_status_label() -> void:
 	if map_id == "map_f00":
 		controls = "[A] attack statue -- " + controls
 	lines.append(controls)
-	status_label.text = "\n".join(lines)
+	status_text = "\n".join(lines)
 
 func _update_info_label(reachable_count := -1) -> void:
 	if map_won or map_lost:
 		return
 	if units.is_empty():
-		info_label.text = "No units loaded."
+		info_text = "No units loaded."
 		return
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
@@ -3726,5 +3507,5 @@ func _update_info_label(reachable_count := -1) -> void:
 	var shadow_line := Huma.describe(map_id, turn, grid[0].length(), grid.size())
 	if shadow_line != "":
 		lines.append(shadow_line + (" You are in it." if _marked(origin) else ""))
-	info_label.text = "\n".join(lines)
+	info_text = "\n".join(lines)
 

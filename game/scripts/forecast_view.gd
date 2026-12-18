@@ -80,7 +80,10 @@ static func bbcode(info: Dictionary) -> String:
 	lines.append(_cell("Triangle") + _cell(tint(triangle_word(a["triangle"]), a["triangle"])) +
 		_cell(tint(triangle_word(d["triangle"]), d["triangle"]) if counters else
 			tint(triangle_word(-int(a["triangle"])), -int(a["triangle"]))))
-	if int(atk.get("level", -1)) >= 0 and int(def.get("level", -1)) >= 0:
+	# a level may be stored as null (cargo, guests without one): show the row only when both sides have one
+	var atk_level = atk.get("level")
+	var def_level = def.get("level")
+	if atk_level != null and def_level != null and int(atk_level) >= 0 and int(def_level) >= 0:
 		lines.append(_cell("Level") + _cell(str(atk["level"])) + _cell(str(def["level"])))
 	lines.append(_cell("HP") + _cell("%d / %d" % [atk["hp"], atk["max_hp"]]) + _cell("%d / %d" % [def["hp"], def["max_hp"]]))
 	var ac := _side_cells(a)

@@ -8,9 +8,19 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   workbook with a small script in `tools/canon_edits/` (openpyxl), then regenerate:
   `rm -f canon.db && python3 build_sqlite.py && python3 export_canon_json.py && python3 canon_validate.py canon.xlsx`.
   CI fails if `game/data` is stale or the validator reports a blocking finding.
-- **Nick writes the lore.** Don't author canon story, names or dialogue unasked. When a build needs a story fact canon
-  doesn't have, draft it, mark the cell or doc line `DRAFTED`, and say so in your reply. Open story questions live in
-  `TRUTH.md`; never answer them yourself.
+- **Nick writes the lore, and Claude's job is to get him writing it** (Nick, 2026-12-18: historically more editor than
+  writer). Don't draft canon story, names, dialogue or prose, even to fill a gap a build needs. Ask instead: one open
+  question at a time (not a menu of options to pick from), with what canon already fixes and what the answer unlocks.
+  If a build can't wait, leave an ugly placeholder (`TK: <the question>`) that can't pass for canon. Record Nick's
+  answers in his words. Give editor's notes on what he writes, against what he values (lived-in places;
+  historically marginalized civilizations made flesh; twists on the received reading of myths and legends; big,
+  dramatic symbolism; adventure in the vein of Feist and Eddings), but don't rewrite his sentences. When he says
+  "you decide" or "draft it", push back once. Existing `DRAFTED` material is provisional until he rewrites or
+  confirms it. `TRUTH.md` is his to answer; keep pressing for it, never answer it.
+- **Plan here, build graphics in Antigravity.** Antigravity is Nick's collaborator for graphics and hands-on Godot
+  work, and is better at it. Conceptualize and specify here; write execution briefs in `docs/briefs/` (see its
+  README). When its work lands, read it as a teammate's: bring canon and docs into line with it and list questions
+  for Nick. Its files are not off limits and its work is not something to correct.
 - **Systems are frozen** (2026-11-17 review). Don't add new mechanics. Current priority is a playable, polished vertical
   slice: the prologue, Diadem chapters 1-3, one paralogue. See `PROJECT_HANDOFF.md`.
 - **Ask before anything that touches outside systems** (Google Drive, GitHub settings, pushing to `main`).
@@ -21,7 +31,9 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
 - `canon.xlsx` workbook; `build_sqlite.py` -> `canon.db`; `export_canon_json.py` -> `game/data/*.json`;
   `canon_validate.py` (rules c01-c16; baseline 0 blocking / 13 warning / 12 info).
 - `game/` the Godot project. Main scene `scenes/overworld.tscn`. Battle maps are `scenes/map_*.tscn` driven by
-  `scripts/map_grid.gd` (large; rules and drawing are mixed, so split it before big UI or graphics work). The ground
+  `scripts/map_grid.gd` (the rules, the turn and input) and drawn by `scripts/map_view.gd` (every node, colour and
+  pixel: tokens, tints, labels, forecast panel, action menu). The rules tell the view what changed and write
+  `info_text` / `status_text`; they never make nodes. Graphics and UI work goes in the view. The ground
   is painted by `scripts/map_painter.gd` from the tiles and `maps.palette` (balkan / maghreb / cave). Template maps
   (`map_t_*`, `maps.template = yes`) are starting points, played from the overworld's map gallery (M) as try-outs
   that never touch the campaign; see `docs/design/MAP_TEMPLATES_DESIGN.md`.
@@ -29,7 +41,10 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   Deputy, Epilogue, Provenance, Mounts, Huma, Almanac, Flashback, Scenes, Patrons, SaveGame.
 - `game/tests/test_*.gd` headless tests; `game/tools/sweep.gd` loads every map; `game/tools/autoplay.gd` plays a map to
   the end with a plain player AI (`autoplay_run.gd -- map_d01 --seeds=10 [--without=u_dietmar]` prints win rate, turns,
-  HP lost). Tune maps with it; `test_autoplay` holds the slice's difficulty floor.
+  HP lost). Tune maps with it; `test_autoplay` holds the slice's difficulty floor. Before a refactor of the rules,
+  `tools/trace_maps.gd -- --out=DIR` records a turn-by-turn trace of every map; run it again after and `diff -r` the
+  two (identical means no rule changed). `tools/shoot_map.gd` saves a screenshot (under `xvfb-run`).
+  Latest campaign sweep: `docs/playtest/`.
 - `game/dialogue/<scene_id>.txt` scene scripts ("Name: line", "> narration"); `game/art/portraits|backdrops/` art slots
   (see `game/art/README.md`); placeholders stand in until files exist.
 - `docs/characters/<id>.md` one sheet per character (canon facts, Nick's Look and review notes, a portrait prompt),
