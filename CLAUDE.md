@@ -8,9 +8,19 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   workbook with a small script in `tools/canon_edits/` (openpyxl), then regenerate:
   `rm -f canon.db && python3 build_sqlite.py && python3 export_canon_json.py && python3 canon_validate.py canon.xlsx`.
   CI fails if `game/data` is stale or the validator reports a blocking finding.
-- **Nick writes the lore.** Don't author canon story, names or dialogue unasked. When a build needs a story fact canon
-  doesn't have, draft it, mark the cell or doc line `DRAFTED`, and say so in your reply. Open story questions live in
-  `TRUTH.md`; never answer them yourself.
+- **Nick writes the lore, and Claude's job is to get him writing it** (Nick, 2026-12-18: historically more editor than
+  writer). Don't draft canon story, names, dialogue or prose, even to fill a gap a build needs. Ask instead: one open
+  question at a time (not a menu of options to pick from), with what canon already fixes and what the answer unlocks.
+  If a build can't wait, leave an ugly placeholder (`TK: <the question>`) that can't pass for canon. Record Nick's
+  answers in his words. Give editor's notes on what he writes, against what he values (lived-in places;
+  historically marginalized civilizations made flesh; twists on the received reading of myths and legends; big,
+  dramatic symbolism; adventure in the vein of Feist and Eddings), but don't rewrite his sentences. When he says
+  "you decide" or "draft it", push back once. Existing `DRAFTED` material is provisional until he rewrites or
+  confirms it. `TRUTH.md` is his to answer; keep pressing for it, never answer it.
+- **Plan here, build graphics in Antigravity.** Antigravity is Nick's collaborator for graphics and hands-on Godot
+  work, and is better at it. Conceptualize and specify here; write execution briefs in `docs/briefs/` (see its
+  README). When its work lands, read it as a teammate's: bring canon and docs into line with it and list questions
+  for Nick. Its files are not off limits and its work is not something to correct.
 - **Systems are frozen** (2026-11-17 review). Don't add new mechanics. Current priority is a playable, polished vertical
   slice: the prologue, Diadem chapters 1-3, one paralogue. See `PROJECT_HANDOFF.md`.
 - **Ask before anything that touches outside systems** (Google Drive, GitHub settings, pushing to `main`).
