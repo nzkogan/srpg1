@@ -1277,3 +1277,54 @@ world. This is offered as a source, not a suggestion.
      those lineages of craft or of blood?
 170. What ordinary thing does the Avatar learn: a name, a trade, a village, a grave?
 171. Who tells the Avatar, or where is it written down?
+
+### Q168 and Q169: the Avatar descends from Sargath (answered 2026-12-19)
+
+> I guess I do like them being descendants of someone great and it not mattering. He doesn't have special powers;
+> honestly in gameplay it should make him have higher susceptibility to divine magic attacks (low resistance). So
+> yeah, descendant of Sargath, but no powers, just his family targeted.
+
+**Claude's reading.**
+- **Decided: the Avatar descends from Sargath**, the king who wrote the gods down. The blood gives no power. What it
+  brings is danger: the family was targeted for it. That's why the zealous bandits came (Q155).
+- **It costs the Avatar instead of helping.** In play, the Avatar should be *more* vulnerable to divine magic. The
+  binder's blood is the blood the gods can hurt most. That's a curse, not a destiny, and the opposite of what
+  Garion's or Pug's lineage gives them.
+- **The summit holds.** The Avatar learns they are Sargath's heir, and it matters little next to the people around
+  them.
+- **The earlier answer is revised, not lost.** Q161 said "ordinary". Nick changed his mind at Q168, and the ledger
+  keeps both.
+
+**Where this meets canon.**
+- **The player has already played the ancestor.** In the prologue (ch_f00) the player commands Sargath at
+  Ur-Nashet and "performs the founding crime before knowing it is one". Later the player learns the crime belongs to
+  the Avatar's own family. To the Avatar it matters little; the player has had his sword in hand. Canon's prologue
+  roster already calls Sargath the ancestor of "the Strategist line", the Avatar's class. That now reads as blood as
+  well as craft.
+- **Blood of the king, trade of the scribe.** Nashar, the prologue's scribe, is the ancestor of "the whole clerk
+  thread". The Avatar has Sargath's blood and Nashar's trade.
+- **"Provenance: no paperwork exists."** The Strategist class note now has a reason: a hunted line keeps no papers.
+- **Low resistance, in the rules as built.** The Avatar's resistance is currently middling to good: 5 at level 1
+  (most of the cast have 4 or 5), growing at 35%. Resistance guards against *all* magic, reason and faith alike
+  (combat.gd: "reason/faith use mag/res"). Lowering it is a data change in the workbook. A weakness to *divine* (faith)
+  magic only would be a new combat rule, which the systems freeze rules out. Q172 asks which. Nothing is changed yet,
+  and either change needs an autoplay check against the slice's difficulty floor.
+- **Binding is unaffected.** Binding comes from conviction, not blood (Q57). The Avatar has no inherited power, but
+  a *convinced* secular Avatar could still bind (Q148, open).
+
+**Priors moved.**
+- The hero (high): Sargath's heir, with no powers, a hunted family, and a body the gods can hurt more easily. It
+  matters little in the end.
+- The prologue (drafted → load-bearing): playing Sargath is playing the Avatar's ancestor. The founding crime is a
+  family crime.
+- Open: who hunts Sargath's line and why. It's the gods' grudge or the zealots' (Q173).
+
+## Round 1t (asked 2026-12-19)
+
+172. Should the Avatar have low resistance to all magic (a workbook change), or to divine magic alone (a new rule,
+     which the freeze rules out)?
+173. The zealous bandits targeted the family for Sargath's blood. What did they believe about Sargath that made his
+     descendants worth killing?
+174. Who knew the family was Sargath's line, and who kept that secret: the monks?
+175. Does any god or demon know the Avatar is Sargath's heir? Which one cares most?
+176. When the Avatar learns it, who is with them?
