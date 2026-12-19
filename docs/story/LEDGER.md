@@ -1798,3 +1798,48 @@ one fixed point in a world without others. Those make very different worlds (Q21
 211. The soul trial gives a verdict on every soul. If "right" is meaningless, what is the trial: one more
      perspective, or the one fixed point in the world?
 212. Is the silent coast, the sect that refuses to adjudicate, the closest to the game's own voice?
+
+### Q211 (answered 2026-12-19)
+
+> I should say 'right' mostly means the willingness to improve oneself and be better; all living entities endeavor
+> at many things impacting people in ways we can never know, all we can hope to do is embrace improving knowledge of
+> the self and others and leverage that in to greater kindness, a pro-social pact.
+
+**Claude's reading.** "Right" is a direction, not a position: the willingness to improve and be better. Nobody can
+know the full effect of what they do, so outcomes can't be the measure. What anyone *can* do is learn more about
+themselves and about others, and turn that knowledge into kindness. You call it a **pro-social pact**: an agreement
+among the living to grow toward one another.
+
+That answers Q211. The soul trial isn't a fixed standard of right and wrong; it weighs a soul's willingness to grow.
+It's Aristotle's habituation (we become good by doing good) with a direction added: better, and kinder.
+
+**How it ties the threads together.**
+- **The pact, against a world of pacts.** Canon's world runs on pacts nobody alive agreed to. "Every pact in the
+  present is a clause in a treaty nobody alive negotiated" (eras: the Binding of Sargath). Nobles borrow power through
+  pacts with deposed gods, and credit is "the water everyone swims in". Your ethic is a pact too, but one the living
+  make with each other, renewed by how they treat each other. Sargath's descendant, the Avatar, is the natural person
+  to make it (Q213). It's big symbolism, and it's already in the walls.
+- **The Avatar's goal, redeemed.** The Avatar set out "to know about themself" (Q154). The answer, Sargath's blood,
+  mattered little. The self-knowledge that matters is the kind gained with others along the way and turned into
+  kindness. The summit was the wrong kind of knowing, and the journey was the right kind.
+- **"Know thyself" was carved at an oracle.** The Delphic maxim stood at the temple of Apollo. Canon has its own
+  oracle, Rinsa's oracle of the dead, where the grieving pay to ask one question.
+- **The Hierophant is the anti-pact.** He told the crowd belief *is* character, a fixed status that asks nothing more
+  of them. Your ethic says character is growth. He offers a finished self; the pact asks for an unfinished one.
+- **"Ways we can never know" is the player's awe (Q1).** The characters can't see how their deeds cascade, and the
+  player can. The game's dramatic irony is your epistemology.
+
+**Priors moved.**
+- The thesis (very high, and now stated whole): beliefs are arbitrary and do real damage. Outcomes can't be known.
+  What's right is the willingness to improve, to know oneself and others better, and to turn that into kindness: a
+  pro-social pact.
+- The soul trial (Nick's): it weighs growth toward virtue and kindness, not a fixed verdict.
+- Symbols: the pact among the living set against the pacts with gods.
+
+## Round 2e (asked 2026-12-19)
+
+213. The world runs on pacts nobody alive negotiated. Is the pro-social pact the one the living make with each other
+     instead, and does the Avatar, Sargath's heir, make it?
+214. Who in the cast is least willing to improve, and what would it take to change them?
+215. Can a soul fail its trial only by refusing to grow?
+216. Is there a moment where the pact is spoken aloud, or does the game only ever show it?
