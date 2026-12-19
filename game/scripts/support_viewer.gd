@@ -13,10 +13,14 @@ extends Control
 ## tagged NEW, and N steps through them. The win screen's S key opens the
 ## viewer straight onto the first one (GameState.support_focus).
 ##
+## T spends one of the post-chapter talks (Supports.talk) on the selected pair:
+## it banks points and can open the next rank's scene, which is tagged NEW.
+## (A plain first version; docs/briefs/ has the brief for the polished one.)
+##
 ## Controls: Up/Down move in the active column, Left/Right switch between the
-## unit and partner columns, N next new scene, PageUp/PageDown scroll the scene
-## text, R toggles reveal-all, Escape returns to the overworld. The lists also
-## take the mouse.
+## unit and partner columns, T talk, N next new scene, PageUp/PageDown scroll
+## the scene text, R toggles reveal-all, Escape returns to the overworld. The
+## lists also take the mouse.
 
 const OVERWORLD_SCENE := "res://scenes/overworld.tscn"
 const COLUMN_UNITS := 0
@@ -31,6 +35,7 @@ var _unit_names: Dictionary = {}
 var _partner_chains: Array[String] = []   # chain ids for the selected unit, in list order
 
 var reveal_all := false
+var notice := ""   # the last talk's result, shown above the controls
 var _column := COLUMN_UNITS
 var _unit_index := 0
 var _partner_index := 0
@@ -216,8 +221,9 @@ func _refresh() -> void:
 	_detail.text = view_text(selected_chain())
 	_detail.scroll_to_line(0)
 	var new_hint := "   N next new scene (%d)" % GameState.support_recent.size() if not GameState.support_recent.is_empty() else ""
-	_footer.text = "Up/Down choose   Left/Right switch column%s   PgUp/PgDn scroll   R reveal all: %s   Esc back" % \
-		[new_hint, "ON" if reveal_all else "off"]
+	var controls := "Up/Down choose   Left/Right switch column   T talk (%d left)%s   PgUp/PgDn scroll   R reveal all: %s   Esc back" % \
+		[Supports.talks_left(), new_hint, "ON" if reveal_all else "off"]
+	_footer.text = controls if notice == "" else notice + "\n" + controls
 
 ## BBCode for one chain: names, signs, progress, then each rank's scene --
 ## the text if reached (or reveal_all), otherwise a locked line with the
@@ -290,6 +296,25 @@ func _esc(text: String) -> String:
 
 # ------------------------------------------------------------------ input
 
+## T: spend a talk on the selected pair.
+func talk() -> void:
+	var chain_id := selected_chain()
+	if chain_id == "":
+		return
+	var row: Dictionary = Supports.get_chain_by_id(chain_id)
+	var who := "%s and %s" % [_name_of(row.get("unit_a_id", "")), _name_of(row.get("unit_b_id", ""))]
+	var r: Dictionary = Supports.talk(chain_id)
+	if not r["ok"]:
+		notice = r["reason"]
+	elif r["rank"] != "":
+		notice = "%s talk. Rank %s reached: a new scene to read." % [who, r["rank"]]
+	else:
+		notice = "%s talk. +%d points." % [who, Supports.TALK_POINTS]
+	_rebuild_partners()
+	_partner_index = maxi(0, _partner_chains.find(chain_id))
+	_partners_list.select(_partner_index)
+	_refresh()
+
 func toggle_reveal() -> void:
 	reveal_all = not reveal_all
 	_refresh()
@@ -318,6 +343,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		KEY_PAGEUP: _scroll(-1)
 		KEY_PAGEDOWN: _scroll(1)
 		KEY_N: next_recent()
+		KEY_T: talk()
 		KEY_R: toggle_reveal()
 		KEY_ESCAPE: leave()
 		_: return

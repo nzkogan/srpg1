@@ -31,6 +31,10 @@ var support_settled_maps: Dictionary = {}
 ## between them. Replaced each time a new map is won.
 var support_recent: Dictionary = {}
 
+## Post-chapter support talks left to spend (see Supports.talk). Set to Supports.TALKS_PER_CHAPTER when a
+## campaign map is won; unspent talks don't carry over.
+var support_talks := 0
+
 ## One-shot: a chain id for the support viewer to open on, then clear. Set by
 ## the win screen's S key.
 var support_focus: String = ""
@@ -130,7 +134,7 @@ var world_location: String = ""
 ## Adding gameplay state here is all it takes to persist it.
 const PERSISTED := {
 	"flags": TYPE_DICTIONARY, "support_ranks": TYPE_DICTIONARY, "support_points": TYPE_DICTIONARY,
-	"support_settled_maps": TYPE_DICTIONARY, "support_recent": TYPE_DICTIONARY,
+	"support_settled_maps": TYPE_DICTIONARY, "support_recent": TYPE_DICTIONARY, "support_talks": TYPE_INT,
 	"inventories": TYPE_DICTIONARY, "convoy": TYPE_ARRAY, "equipment_ready": TYPE_BOOL,
 	"drops_claimed": TYPE_DICTIONARY, "progression": TYPE_DICTIONARY, "gold": TYPE_INT,
 	"unlocked_classes": TYPE_DICTIONARY, "income_claimed": TYPE_DICTIONARY,

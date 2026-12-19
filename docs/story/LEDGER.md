@@ -2338,3 +2338,28 @@ scene its rhythm, with one character holding a line and the other teasing at it.
 **The system.** A post-chapter menu option. The player spends a finite number of interactions on pairs to raise
 their supports, instead of relying only on who stood near whom in battle. That's a new mechanic, at Nick's word,
 like the head start. Design questions went to Nick before building.
+
+### Post-chapter talks: Nick's design calls (2026-12-19)
+
+Asked as four design questions. Nick took each recommendation:
+- Keep the battle rule alongside the talks.
+- 2 talks per chapter. Unspent talks don't carry over.
+- 2 points per talk. C takes 3 points, so with no head start it takes two talks. B takes 8 and S takes 25.
+- I build a plain version; Antigravity polishes it.
+
+**Built** (game/scripts/supports.gd, game_state.gd, support_viewer.gd, map_grid.gd's win hook):
+- **Refills.** Each campaign map won sets the talks to 2. Replays, flashback maps and gallery try-outs don't
+  grant them.
+- **Spending.** In the support viewer (S on the overworld), T spends a talk on the selected pair. It banks 2 points
+  and can open one rank, tagged NEW. The footer shows the talks left and the result.
+- **Who can talk (a guess to confirm).** Only a pair that has already fought side by side: they have a rank or
+  banked points. Both must be alive. This keeps the route rules (opposed-route units only meet once the routes
+  converge) and late joiners right without a roster check. The catch: a pair that has never stood within two tiles
+  on a won map can't talk yet.
+- **Saving.** Talks left are saved with the game.
+- **Checks.** 14 new checks in test_support_earning and 7 in test_support_viewer. The full suite passes.
+- **For Antigravity:** docs/briefs/2026-12-19-support-talks.md covers the polished screen and asks Nick two TKs.
+  Is a talk its own short scene, with Nick's words? Does the screen open by itself after a win?
+
+**Q238 is still open:** on an Assembly run Ricberta crosses over, and Sigrun stays with the Diadem. What becomes of
+the seed between them?

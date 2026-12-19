@@ -1017,7 +1017,7 @@ func _on_map_won() -> void:
 		_reward_text = (_reward_text + " " + " ".join(forged)).strip_edges()
 	if _reward_text != "":
 		call_deferred("_show_rewards")
-	_support_entries = Supports.settle_map(map_id)
+	_support_entries = Supports.settle_map(map_id, not _is_flashback())
 	if not _is_flashback():
 		var left := Mounts.check_departures(map_id, newly)
 		if not left.is_empty():
