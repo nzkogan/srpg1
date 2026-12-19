@@ -2062,3 +2062,34 @@ that ending proves right.
 228. Ricberta joins only on the Diadem route. What does the War mean on an Assembly run, where she's never met?
 
 Still open: Q223, the pact ending's name.
+
+### Q225 and Q228 (answered 2026-12-19)
+
+> The Venerated will appear on screen as an NPC, though only a chapter or two before sanctification. We'll just make
+> Ricberta join earlier
+
+**Claude's reading.**
+- **The Venerated appears on screen, late.** The Venerated is an NPC, not a unit, and shows up a chapter or two before
+  Sanctification. On the Enlightened One branch that's around ch_k22 (What Feeds the Colossus) or ch_e31 (The Ledger
+  Comes Due). Both come *before* the hidden telemetry decides between Sanctification and the Idol, so a player bound
+  for the Idol and the pact would meet the Venerated too, unless the appearance only fires on runs heading for
+  Sanctification (Q229).
+- **That touches TRUTH.md #2** ("Is the Venerated dead?"). A Venerated who appears on screen is alive, or present in
+  some form the living can meet. What they are is yours to write in TRUTH.md (Q230). Whether "the small odd traveler"
+  (the hidden god in the Emmaus register, never confirmed) is the same figure is also open.
+- **Ricberta joins earlier**, to fix the route problem. Today she joins in ch_d02, on the Diadem route only. Joining
+  earlier on the Diadem route alone wouldn't put her on Assembly runs, so the fix probably means she also joins on the
+  Assembly route, or joins somewhere both routes pass. Nothing is changed yet. It's a workbook edit (units.route and
+  join_chapter_id), and ch_d02 is in the vertical slice, so the slice's difficulty floor needs an autoplay check after.
+
+**Priors moved.**
+- The Venerated (history → on screen): an NPC met late on the Enlightened One branch, whose view Sanctification proves
+  right.
+- Ricberta (Diadem only → to join both routes, pending the details).
+
+## Round 2k (asked 2026-12-19)
+
+229. Does the Venerated appear on every Enlightened One run, or only on runs heading for Sanctification?
+230. When the Venerated appears, what are they: alive and old, a soul, or something else? (TRUTH.md #2)
+231. Where should Ricberta join: an Assembly chapter as well as the Diadem one, or one chapter both routes pass
+     through?
