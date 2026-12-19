@@ -2220,3 +2220,32 @@ her ending.
 
 235. On a Diadem run Ricberta has the same comrades, the same family and the same dead father, and she stays a
      Diadem sergeant. What keeps her there?
+
+### Q235 (answered 2026-12-19)
+
+> She stays there because we auto-boost her support with her romantic love supports; love trumps awful politics
+
+**Love keeps her in a cause she has stopped believing in.** That is the Crab's failing made literal: "the loyalty
+is to people, not to the cause, and it shows." On the Assembly route, the cause and her wounds win. On the Diadem
+route, a person wins. The route split now has a reason.
+
+**Canon already has the person, it seems.** Ricberta has exactly one romance-eligible chain: **Sigrun**, the courier
+rider (sup_ricberta_sigrun, DRAFTED, provisional). Sigrun is **Diadem-only** and joins at d01, one chapter before
+Ricberta. So the route logic works as canon stands. On a Diadem run Sigrun is there and Ricberta stays. On an
+Assembly run Sigrun isn't, and nothing holds her. Nick wrote "supports", plural; canon has one. Unconfirmed.
+
+**Where it rubs:**
+- **The drafted chain tells a falling-in-love story.** It starts at C with the two of them meeting over dispatch
+  schedules and reaches romance at S. "Auto-boost" suggests the love already exists before the player arrives,
+  which would make a meet-cute chain the wrong shape.
+- **On an Assembly run she leaves Sigrun behind,** on the side she's now fighting. It's not asked yet; it may be a
+  scene.
+
+**Not built: "auto-boost" is a new rule.** Supports start at nothing and rise only by earning points on maps. No
+chain starts at a higher rank or earns faster for any reason. Giving one chain a head start is a small change, but
+it's a mechanic, and systems are frozen (2026-11-17). Waiting on Nick: a yes to the exception, and what the boost is
+(a starting rank, or faster earning).
+
+## Round 2o (asked 2026-12-19)
+
+236. When the game begins, are Ricberta and the one she loves already together, or does the player watch it happen?
