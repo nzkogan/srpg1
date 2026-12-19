@@ -2249,3 +2249,24 @@ it's a mechanic, and systems are frozen (2026-11-17). Waiting on Nick: a yes to 
 ## Round 2o (asked 2026-12-19)
 
 236. When the game begins, are Ricberta and the one she loves already together, or does the player watch it happen?
+
+### Q236 (answered 2026-12-19)
+
+> We watch it happen with Sigrun, but a seed was already there offscreen
+
+**Sigrun is confirmed as the one,** and the love happens on screen through her support conversations. Before the
+game there was already something between them, unspoken or unacted on. The player doesn't see that part.
+
+**What it means for the build.** "Auto-boost" becomes a head start, not a starting rank. The chain still begins at
+nothing and climbs C, B, A, S in play. Its banked points simply start above zero on a new game, so the first
+conversation comes sooner. Nothing else about supports would change. It still waits on Nick's yes to an exception
+to the systems freeze, plus a size for the head start.
+
+**Where it rubs against the draft.** The drafted C rank (sup_ricberta_sigrun, DRAFTED, provisional) reads as a
+first meeting: "They meet over dispatch schedules." A seed offscreen means they already know each other. The draft
+has the same logistics gripe on the surface, but the scene needs to carry the history under it. That's Nick's to
+rewrite.
+
+## Round 2p (asked 2026-12-19)
+
+237. What was the seed between Ricberta and Sigrun before the game begins?
