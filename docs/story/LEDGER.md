@@ -757,3 +757,68 @@ trial. Who speaks, and to whom, decides what that twist means (Q115).
 119. When the Hierophant thinks about the acolyte, what does the Hierophant see?
 120. The sermon you're echoing contains "forgive us our debts, as we forgive our debtors", the Company of the Road's
      own doctrine. Does the trial speak to the Enlightened One's story too, or only to the Hierophant's?
+
+### Q114 (answered 2026-12-19)
+
+> We show separate narrative scenes showing key events that occur with the hierophant. When do we have the trial?
+> Whats the context?
+
+**Claude's reading.** The breadcrumbs are **cutaway scenes**: the player watches key moments in the Hierophant's
+story that the party isn't present for, the way Feist and Eddings cut to the other side. Canon's scenes tab already
+has a `narrative` scene type that isn't tied to a battle, so this needs no new system. Canon has no such scenes yet.
+Before Act 3 the Hierophant never appears on screen; only Methodios does.
+
+## The Kaisareia trial: when, and in what context (gathered 2026-12-19 for Nick)
+
+Everything below is in the workbook. Most of it was drafted in build sessions (the endings tab, the_hierophant tab,
+the chapter notes, TRIAL_DESIGN.md), so it's provisional until you confirm or rewrite it. The one decision recorded
+as made at your request is that the Hierophant's movement grows out of the Continuing Word (the_hierophant tab,
+2026-09-23).
+
+**Who the Hierophant is, in canon.** A claimant whose movement consolidates out of the Continuing Word. The model is
+"Sabbatai Zevi split in two": the Hierophant has the claimant's real cycles of exaltation and collapse, and Methodios
+is the Nathan of Gaza figure. He didn't originate the claim, but his preaching across Act 2 is what pulls the sect
+together. He is never recruitable. The Hierophant has no name, history or face in canon: "Does NOT resolve: the
+Hierophant's own name/identity beyond Methodios's herald role."
+
+**What the movement does.** "Forces one answer onto a five-way argument the game has kept deliberately plural." The
+endgame on this branch is "a literal conquest: march, forced conversion, crusade logic, not economic absorption".
+
+**When it happens.**
+1. **Act 2**: Methodios preaches in the Continuing Word's chapters (m21 The Drowned March, m22 The Same Archive). The
+   Hierophant doesn't appear.
+2. **Act 3 opens in Kaisareia** (k21, a defend map in the granary district; k22, a seize map that reaches "the
+   synod's colossus", a body made from what the granary diverted). Then the game branches. Canon doesn't say what
+   decides the branch (Q109).
+3. **On the Hierophant branch: ch_h31, The Capture,** at the March Shrine, the Continuing Word's home. It's a defense
+   map against the movement's conquest, and it ends with the Hierophant taken alive rather than killed. Methodios
+   "watches his claimant taken alive, and says nothing yet."
+4. **ch_h32, The Kaisareia Trial.** The Diadem, the crowned and bureaucratic state, convenes a formal trial in the
+   capital. There's no battle. As built, the crown reads out the **party's own docket**: every mercy (capture, talk,
+   dispersal) and every kill the auditor wrote down. Then the Avatar, or the crown's deputy if the commission was
+   given to one, recommends a sentence. The sentence is final.
+5. **The fork.**
+   - Mercy leads to **Subterfuge** (h33). Methodios recasts the surrender as "a hidden necessary descent before the
+     true ascension", the movement goes underground, and a second battle comes later.
+   - Execution leads to **The War** (h34, three chapters). The trial "performed impartiality the outcome then
+     violated", so former allies take up arms. The anchor is Jan Hus, burned in 1415 despite a promise of safe
+     conduct, which set off the Hussite Wars.
+
+**What this means for what you've told me.**
+- **The court as built already judges by deeds, but it judges the party.** When the Hierophant is sentenced, the
+  crown reads the *company's* record of mercies and kills, not the Hierophant's. That's your thesis already in a
+  mechanic, though aimed at the party. Q121 asks whether that's what you want.
+- **Your sermon has nowhere to go yet.** As built, the trial is a docket and a recommendation. Nobody speaks; even
+  the trial scene (sc_h32_trial) has a summary and no words. The sermon would be the first speech in it.
+- **The trial and the ascension don't share a playthrough.** k22 leads to one branch or the other.
+- **There's still no mount.** The capture is at a shrine, the trial is in a granary district, and the capital's
+  patron is Bael.
+
+## Round 1k (asked 2026-12-19)
+
+121. As built, the crown judges the Hierophant by reading out the *party's* mercies and kills. Should the party be on
+     trial too, or is the docket only ever the Hierophant's?
+122. Name three key events the cutaway scenes show in the Hierophant's story.
+
+Still open from earlier and now more urgent: Q115 (who preaches at the trial, and to whom), Q109 (what sends a
+playthrough to this branch) and Q116 (where the mount is).
