@@ -30,7 +30,12 @@ has been down to the oracle of the dead.
 - Is the Venerated dead? What does the oracle know?
 - Which of the five sects is closest, and where is each one wrong?
 
-Answer:
+Answer (Nick's words, 2026-12-19; see docs/story/LEDGER.md):
+
+- "The Venerated preaches that everyone has a divine purpose and that free will in any form is the execution of that purpose." (Q81)
+- "The Venerated is alive." "The Venerated will appear on screen as an NPC, though only a chapter or two before sanctification." (Q225, Q230)
+- Still open: what actually happened 90-40 years before, what the oracle knows, and which sect is closest.
+
 
 ## 3. What the church of the Long Reign was lying about
 

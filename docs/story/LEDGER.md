@@ -2093,3 +2093,31 @@ Still open: Q223, the pact ending's name.
 230. When the Venerated appears, what are they: alive and old, a soul, or something else? (TRUTH.md #2)
 231. Where should Ricberta join: an Assembly chapter as well as the Diadem one, or one chapter both routes pass
      through?
+
+### Q231 and Q230 (answered 2026-12-19)
+
+> She should join similarly early on Assembly runs. The Venerated is alive.
+
+**The Venerated is alive.** That's Nick's answer to the first half of TRUTH.md #2, and it's recorded there in his
+words. What the Venerated did, what the oracle knows and which sect is closest remain open.
+
+**Ricberta: done, in part** (tools/canon_edits/ricberta_both_routes.py):
+- She is now a both-routes unit. She joins on the Assembly route at ch_a02 (The still night), the same chapter number
+  as her Diadem join at ch_d02, and map_a02 deploys her.
+- Validator at baseline, all tests pass.
+- Autoplay on a02, 20 seeds: 18/20 with her, the same as without. The Avatar still falls twice to the preacher's
+  faith magic.
+
+**Not done: the later Assembly maps are full.** a03 deploys 9 of its 9 slots and its deploy row can't fit a tenth
+unit. a07, a09 and a10 deploy 6 of 6. Adding her means either one more slot on each of those maps, or Ricberta taking
+someone's place (Q232).
+
+**A story question it raises.** Ricberta is a Diadem levy sergeant. On an Assembly run she'd be serving the
+other claimant's company. Canon has one precedent the other way round: Waldrada, the "resentful Assembly flier" who
+serves on the Diadem route with a loyalty subplot. Why is a Diadem sergeant with the Assembly (Q233)?
+
+## Round 2l (asked 2026-12-19)
+
+232. a03, a07, a09 and a10 are already full. Give those maps one more deploy slot for Ricberta, or have her take
+     someone's place?
+233. Why is a Diadem levy sergeant with the Assembly's company on an Assembly run?
