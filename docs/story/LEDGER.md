@@ -1044,3 +1044,35 @@ later, which fits a world that runs on ledgers. Whether anyone in the story says
 144. In your world belief makes gods real. Why isn't believing a deed?
 145. Judged by what he did, wasn't absolving the starving the loving act?
 146. "You can deify him": did you mean that I should argue his side, or that the player can make him a god?
+
+### Q146 (answered 2026-12-19)
+
+> These conflicts are fine, the player will have choices of how prosecution goes and whether the hierophant is
+> deified. We should answer other questions.
+
+**Claude's reading.** The Hierophant's argument with the thesis is meant to stay unresolved in the text; the
+*player* settles it. The player chooses how the prosecution goes and whether the Hierophant becomes a god. Q142 to
+Q145 are set aside; the player answers them by playing.
+
+**Where this meets canon (to settle before anything is built, not now).**
+- In canon, the only ascension is the Enlightened One's (ch_e32), on the other Act 3 branch. On the Hierophant
+  branch, the nearest thing is the mercy ending: Methodios recasts the surrender as "a hidden necessary descent
+  before the true ascension", and a second battle follows. Nothing says the ascension happens.
+- The built trial has two verdicts, mercy and execution. Deifying him as a separate player choice would be a third
+  outcome or a new step after mercy. That touches a built system, which is frozen. It's a decision for later, once
+  the story around it is clear.
+
+**Priors moved.**
+- The Hierophant (high): the player can make him a god. His conflict with the thesis is a choice the game hands the
+  player, not a question the story answers.
+
+## Up next (chosen 2026-12-19)
+
+The Hierophant thread is resting. These open questions move the most canon, in order:
+
+1. **Q6.** What does the Avatar want in chapter 1? What do they want in the last chapter? (The hero is still the
+   weakest prior.)
+2. **Q5.** Feist gave us a kitchen boy and Eddings a farm boy. Why a clerk?
+3. **Q81.** In one sentence, what did the Venerated actually teach before anyone argued about it?
+4. **Q2.** Picture the ending you like best. What is the last image on screen before the credits?
+5. **Q98.** What are "part 1" and "part 2": canon's acts, two halves of this game, or this game and its sequel?
