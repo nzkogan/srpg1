@@ -1974,3 +1974,40 @@ living. The god fails, and people agree with each other instead.
 222. Canon's telemetry makes the god genuine when the player has been kind and honest, which is now the bad ending.
      So the kindest player gets the bad ending. Is that the twist you want, or should the signals be re-read?
 223. What is the good ending called?
+
+### Q222 (answered 2026-12-19)
+
+> I put the scare quotes on 'bad' for a reason, we're walking that Three Houses line of multiple valid endings, not a
+> strict Chrono Cross 'true' ending. If someone feels the perspective is most validated by benevolent monotheism
+> where they don't have to confront deeper truths god bless'em (pun not intended)
+
+**Claude's reading.** I over-read "bad". The endings are **multiple valid endings**, in the manner of *Three Houses*
+(each route validates a worldview), not a single "true" ending as in *Chrono Cross*. Sanctification is a real ending
+for a player whose perspective is best served by a benevolent single god, one who spares them from confronting
+deeper truths. The pact is the ending closest to the thesis, but it isn't the one right answer. That fits Q210: no
+final right, only context.
+
+So the telemetry stands as canon has it. Kind, honest play makes the god genuine, and that's a valid ending, not a
+punishment. Q220 is answered by canon: the pact is reached when the ascension doesn't meet the threshold and the Idol
+has to be fought.
+
+**One observation, not a push.** The road to the pact runs through a *corrupted* ascension, and the signals that
+corrupt it are the player's less generous choices. If you ever want the thesis ending reached through kindness
+instead, the signals are the lever. As it stands, it says something bitter and interesting: the pact among the
+living is what people make once the god has failed them.
+
+**Canon changes waiting** (nothing is edited yet):
+- the endings tab's "GOOD branch" / "BAD branch" labels, which contradict multiple valid endings,
+- a new ending row for the pact, whose name and words are yours,
+- ch_e32_perverse changing from a terminal chapter to the road to the pact.
+
+**Priors moved.**
+- The endings (Nick's): several valid endings, each validating a perspective. The game declines to name a true one.
+- Q221 (who likes the new god) is answered: a player who finds benevolent monotheism most validating and would rather
+  not confront deeper truths.
+
+## Round 2i (asked 2026-12-19)
+
+223. What is the pact ending called?
+224. In *Three Houses* each route validates its lord's view. Whose perspective does each of your four endings
+     validate: Sanctification, the pact, Subterfuge (mercy) and the War (execution)?
