@@ -865,3 +865,77 @@ now is what the crowd does with what it hears (Q126).
 125. Who is in the crowd, and what have they just lived through?
 126. Does the crowd do anything, during the sermon or after it?
 127. Does the acolyte come up in the sermon, so that this is where the breadcrumbs pay off?
+
+### Q123 to Q124: the sermon (answered 2026-12-19)
+
+> The hierophant details how belief in him is there ticket to blessings in the current world and the afterlife, with
+> belief in him signaling their strength of character (as opposed to their actual deeds). Mercy on the hierophant is
+> mercy to everyone. He then pours salt on the earth and summons a beam of light from the heavens to the point. He
+> lights a torch from the beam with a stick, declares that the fire burning forever is the truth in his words.
+
+(Pronouns: Nick uses he/him for the Hierophant.)
+
+**Claude's reading.**
+- **The doctrine is the thesis reversed.** Belief in him is the ticket to blessing in this life and the next, and
+  belief itself is the proof of good character, regardless of deeds. The docket has just read out the party's deeds,
+  and he answers by saying deeds don't count. The player then sentences him, having heard both.
+- **"Mercy on the hierophant is mercy to everyone."** He ties his fate to the crowd's. Sparing him becomes a public
+  act of grace, and killing him becomes a refusal of grace to everyone listening. That's why execution reads as
+  betrayal in canon's War branch: he said so in public, beforehand.
+- **The rite** has three acts: salt poured on the earth, a beam of light called down from heaven to that spot, and a
+  torch lit from the beam with a stick. He makes a wager: the fire will burn forever, and that will prove his words
+  true. It's a sign anyone can check, and it can fail.
+
+**Where this meets canon.**
+- **It's the first speech at the trial,** and it fills the slot from Q115: docket, sermon, sentence.
+- **Kaisareia's patron is Bael** (pat_01, "the first of them all"). The prophet who calls fire from heaven at a
+  contest of gods is Elijah on Mount Carmel against the prophets of Baal (1 Kings 18): "the fire of the LORD fell, and
+  consumed the burnt sacrifice". Elijah has Baal's prophets killed afterwards. Your Hierophant does Elijah's miracle on
+  Baal's ground. That may be the mount from Q116.
+- **The Diadem already owns a fire.** Kaisareia is a twin city at the rift narrows, and the Diadem is the sea power
+  with "a fire weapon nobody else has and nobody else understands" (polities.pol_diadem, Greek fire in all but name).
+  The Hierophant lights a fire from heaven in the capital of the state that holds the world's secret fire. Q132 asks
+  whether the two are connected.
+- **Salt in a granary district.** He salts the ground where the capital's food is stored, two chapters after k21 and
+  k22 were fought over that food.
+
+**Editor's notes.**
+- **You've staged Matthew 5:13 to 15 in order, whether or not you meant to.** "Ye are the salt of the earth ... Ye are
+  the light of the world ... Neither do men light a candle, and put it under a bushel." Salt, then light, then a
+  flame lit: those are the Sermon's own images in the Sermon's own sequence, acted out by a man preaching the
+  opposite of its seventh chapter ("Not every one that saith unto me, Lord, Lord"). That's big dramatic symbolism of
+  exactly the kind you said you value.
+- **Salt carries two received readings.** In Matthew, salt is the faithful. In Judges 9:45, Abimelech "beat down the
+  city, and sowed it with salt", which is a curse of barrenness. The famous salting of Carthage is a later invention;
+  no ancient source records it (R. T. Ridley, "To Be Taken with a Pinch of Salt", 1986). A blessing that looks like a
+  curse, or a curse believed to be a blessing, is your kind of twist on a received reading. What the salt means is
+  yours to say (Q130).
+- **The wager is a gift to the later chapters.** "The fire burning forever" can be checked. In the mercy branch
+  someone carries it underground; in the war branch it could be a banner. And canon already anchors the Perverse
+  ending to the Great Disappointment: what happens when the sign fails.
+- **One push. Keep him from becoming a straw man.** Canon wants the Hierophant to have "real cycles of exaltation and
+  collapse, not villain theatrics". "Belief over deeds" can sound like an obvious lie, unless the crowd *needs* it.
+  This is a game about ledgers: the crown audits everyone, the epithet ledger records every deed, Samigina keeps the
+  account of the dead. In a world like that, "you are not your record" may be the most liberating thing anyone has
+  said to these people. Q135 asks who in the crowd needs it to be true.
+
+**Priors moved.**
+- The Hierophant (no identity → a doctrine and a rite): salvation by belief, belief as proof of character, mercy
+  made collective, and an eternal fire as the proof.
+- The thesis (very high): it now has an opponent who argues the other side out loud, at the moment the player has
+  to choose.
+- New hypothesis, unconfirmed: the Hierophant is the anti-accountant, the one who promises release from the ledger.
+  That makes him the hero's opposite as well as the acolyte's heir.
+
+## Round 1m (asked 2026-12-19)
+
+128. Where does the beam of light come from? Under your rules belief makes power real, so is it his believers'
+     belief made visible, a god answering, or something else?
+129. What happens to the torch's fire after the sentence, on mercy and on execution?
+130. What does the salt mean to him, and what does it mean to the people whose grain is stored on that ground?
+131. Is this rite the ceremony at the end of part 1 where the runes appear?
+132. The Diadem has a fire weapon "nobody else has and nobody else understands". Does his fire from heaven have
+     anything to do with it?
+133. He says mercy on him is mercy to everyone. What does he say happens to them if he's executed?
+134. Who in the party believes him, even for a moment?
+135. Who in the crowd needs his sermon to be true, and why?
