@@ -754,6 +754,6 @@ trial. Who speaks, and to whom, decides what that twist means (Q115).
 116. Canon sets the trial in Kaisareia's granary district. Where is the mount, or is "the Mount" a figure of speech?
 117. When did the acolyte live, and did they manage to wake the old demon?
 118. How does the Hierophant know about the acolyte?
-119. Does the Hierophant see the acolyte as a warning, a forerunner, or themself?
+119. When the Hierophant thinks about the acolyte, what does the Hierophant see?
 120. The sermon you're echoing contains "forgive us our debts, as we forgive our debtors", the Company of the Road's
      own doctrine. Does the trial speak to the Enlightened One's story too, or only to the Hierophant's?
