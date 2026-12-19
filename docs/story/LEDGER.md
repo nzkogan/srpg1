@@ -2162,3 +2162,31 @@ tile, col 14 on the deploy row. Before this change it was col 13, also impassabl
 next touches deploy placement.
 
 **Still open from this thread:** Q233. Why is a Diadem levy sergeant with the Assembly's company?
+
+### Q233 (answered 2026-12-19)
+
+> Solemn belief in the worthiness of the cause, and the mounting negative outcomes to her closest companions
+
+**Two reasons, a head and a heart.** She believes the Assembly's cause is worthy. And something keeps happening to
+the people closest to her. On an Assembly run, both have pulled her across.
+
+**Where it rubs against canon, usefully:**
+- **Her sign says the opposite of half of it.** Ricberta is born under the Crab: "loyal past reason", and its
+  failing is "the loyalty is to people, not to the cause, and it shows". Nick's answer puts the cause first. Either
+  the sign is wrong for her, or this is her arc: she says it's the cause, and what shows is that it's the people.
+  That's Nick's to call.
+- **"Mounting" means a history before we meet her.** She joins at the second chapter on either route (d02, a02), so
+  the damage has piled up off-screen, before the game starts. The player arrives late in her story.
+- **Her companions already have a face in canon.** At the weighbridge (sc_d02_pre) she says the levies "were farmers
+  last week. They'll run if you let them." Earlier canon notes her as someone "who would let a man go hungry rather
+  than lose his post". Those notes are DRAFTED and provisional, but they put her among levies and posts.
+- **The War ending is hers (Q231).** A sergeant who changes sides because of what war is doing to her people, and
+  whose ending is the War, carries a strong irony. Whether that's the point is Nick's.
+
+**Not asked yet, for later:** on a Diadem run she stays with the Diadem. Then the same woman, with the same
+companions, chooses differently by route. Either something differs between the routes, or the Diadem route's
+Ricberta has the same doubts and keeps her post anyway.
+
+## Round 2m (asked 2026-12-19)
+
+234. What has been happening to the people closest to Ricberta, and at whose hands?
