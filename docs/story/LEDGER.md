@@ -1128,3 +1128,53 @@ The Hierophant thread is resting. These open questions move the most canon, in o
 151. Pug ends as a master magician and Garion as a king. What is the clerk at the end?
 152. The Avatar is born under the Scorpion and carries a grudge. Against whom, and for what?
 153. Who taught the Avatar to read, and who gave them the post at the tally house?
+
+### Q147 (answered 2026-12-19)
+
+> I think if we want a twist on the Campbellian, he achieves a long held personal goal and finds reaching the
+> metaphorical summit mattered little; the journey and the people involved are what he cared about; his goals
+> organized his life but were somewhat meaningless.
+
+(Pronouns: Nick uses he/him for the Avatar here. Canon's character sheet leaves "Presents as" blank; Q159 checks.)
+
+**Claude's reading.** This twists Campbell's monomyth. Campbell's hero comes home carrying the boon, the elixir that
+heals the world. This hero gets the boon, and it's nearly worthless. What he brings home is the people. His goal was
+a scaffold: it gave his life a shape, and once he reached it the shape was what mattered. The nearest received
+reading is Cavafy's "Ithaka": the island gave you the journey, and that's all it had to give.
+
+**How it fits what you've said.**
+- **It's the thesis, applied to the hero.** Q1 says people's beliefs organize civilizations and many are arbitrary.
+  The Avatar's goal is to him what a god is to the believers: it organizes his life and is somewhat arbitrary, and
+  what was real was the people around it. The secular hero has a faith after all, and loses it the way the setting
+  says faiths should be lost.
+- **It's your ethic from Q25** ("love one another and do your best to prioritize those you love most"), learned
+  rather than stated.
+- **It matches the soul trial (Q139).** What defines a life isn't the goal reached. It's how the life was lived and
+  with whom.
+- **It inverts the antagonists.** The Enlightened One and the Hierophant reach for the highest summit there is,
+  godhood, and it matters enormously. The hero reaches his and finds it small.
+
+**Where this meets canon.**
+- **The systems already measure the people.** The support grid has 153 chains, permadeath is on, and the epilogue
+  generator writes each fallen unit's line from support status. An unpaired unit gets "a colder line about no one at
+  the fire being close enough to grieve properly ... its own quiet indictment of a run that never built that
+  relationship." Your ending can land through what the player built, with no new mechanic.
+- **The goal itself doesn't exist in canon.** Nothing says what the Avatar has wanted for years. The Scorpion's
+  grudge is the only personal thing canon gives him, and it's unexplained.
+
+**Priors moved.**
+- The hero (medium → high on the arc): he reaches a long-held goal and finds the people mattered more. The goal is
+  still missing.
+- The ending (none → medium): the last beat is a hollow summit and a full company. The epilogue carries it.
+
+## Round 1q (asked 2026-12-19)
+
+154. What is the Avatar's long-held personal goal?
+155. When did he set it, and what was happening in his life at the time?
+156. Who is beside him when he reaches it?
+157. Does the Scorpion's grudge have anything to do with the goal?
+158. The epilogue already writes a colder line for anyone no one was close to. Should the ending's meaning ride on
+     the supports the player built?
+159. You wrote "he" for the Avatar. Is the Avatar always a man, or does the player choose?
+160. Both antagonists reach for godhood, the highest summit there is. Is the hero's small summit meant as the answer
+     to theirs?
