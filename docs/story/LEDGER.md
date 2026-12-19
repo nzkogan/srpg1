@@ -1713,3 +1713,54 @@ the trial might judge both: what a soul could do, and what it was. Q202 asks whi
      it?
 205. The Hierophant told the crowd belief proves character. At his own trial, what does his ethos show?
 206. Who in the cast has great virtù and poor ethos, and who has the reverse?
+
+### Q202 (answered 2026-12-19)
+
+> Aristotle
+
+**Claude's reading.** The trial judges virtue in Aristotle's sense, *aretē*: excellence of character. With ethos
+alongside it, that means character built by habit and shown across a whole life. For Aristotle the two words are
+nearly one: "moral virtue comes about as a result of habit, whence also its name (*ēthikē*) is one that is formed by a
+slight variation from the word *ethos* (habit)" (*Nicomachean Ethics* II.1).
+
+**How much of your setting this already fits.**
+- **No single act defines a life (Q139).** "For one swallow does not make a summer, nor does one day; and so too one
+  day, or a short time, does not make a man blessed and happy" (NE I.7). The grain stays off the scales.
+- **The Venerated's purpose is a telos.** Aristotle's ethics is about a given end. Each thing has a purpose, and
+  virtue is excellence in fulfilling it. The Venerated's "divine purpose" (Q81) and an Aristotelian trial are one
+  system: the end is given, and the trial weighs how excellently it was lived toward.
+- **Canon's signs are already Aristotelian.** For Aristotle, virtue is a mean "between two vices, the one involving
+  excess, the other deficiency" (NE II.6). Read the signs' failings: almost every one is its virtue *overdone*.
+  - The Bull "holds ground nobody else could" and "mistakes stubbornness for principle".
+  - The Twins "sees the case against their own position" and "will not commit while a better argument exists".
+  - The Scales are "the fairest arbiter in the room", until it's "delay disguised as deliberation".
+  - The Scorpion carries the grudge "long after it stopped being useful".
+  - The Fishes "understand the enemy too well to hate them" and "too well to fight them".
+
+  Each person is born with a virtue and the excess it tends toward. A trial of *aretē* could ask whether the soul
+  found its sign's mean. That's a reading of the workbook as it stands (Q207).
+- **Habit is already in the systems.** Aristotle: "we become just by doing just acts". The epithet ledger names
+  *repeated* deeds: the Merciful, the Peacemaker, the Taker, with progress counted toward each. The crown's docket
+  counts acts, while the epithets name habits. The epithets are the closest thing in the game to an ethos.
+- **Aristotle backs the Avatar's ending.** "For without friends no one would choose to live, though he had all other
+  goods" (NE VIII.1). Two of the ten books of the *Ethics* are about friendship. The hollow summit and the found
+  family are Aristotle's flourishing.
+
+**The fault line, now in plain view.** Aristotle's world has a given purpose; Sartre's has none. Your setting's
+saint and its trials are Aristotelian. Your own ethic (Q25) and your secular hero lean toward Sartre. Either the
+world corrects the hero, or the hero is right about a world that's wrong about itself (Q210).
+
+**Priors moved.**
+- The soul trial (Nick's, high): Aristotelian. It weighs virtue as the habitual mean of a character across a life.
+- The signs (load-bearing): each is a virtue with its own excess, which is exactly the material an Aristotelian
+  trial weighs.
+- The epithets (drafted system → thematic): habits named, the game's visible ethos.
+
+## Round 2c (asked 2026-12-19)
+
+207. Canon's signs read as a virtue and its excess. Does a soul's trial ask whether it found the mean of its own
+     sign?
+208. Virtue is habit. What habit of the Avatar's would the Avatar's own trial weigh?
+209. "Without friends no one would choose to live, though he had all other goods." Is that what the Avatar
+     understands in the last chapter?
+210. Your saint and your trials are Aristotle's; your hero is closer to Sartre's. In this world, who is right?
