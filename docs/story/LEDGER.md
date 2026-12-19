@@ -1391,3 +1391,35 @@ meant.
      where the player makes the Hierophant a god?
 180. a03 (the chapterhouse, Torvald force-deployed) now loses 16 runs in 20, mostly because the Avatar falls. Should
      it be eased, or is the Assembly route meant to be the harder one?
+
+### Q179 (answered 2026-12-19)
+
+> New god is Enlightened One's Sanctification; the Hierophant's bid for godhood fails regardless, mostly for
+> narrative structure reasons
+
+**Claude's reading.**
+- **Q179.** The exception to the Avatar rule belongs to Sanctification (ch_e32_sanctified). On that map the
+  Enlightened One is the one who can't fall. The code's `TK:` now names that map.
+- **A revision to Q146.** There, the player chose "whether the hierophant is deified". Now his bid for godhood
+  **always fails**. As I read the two together, the player can back the bid, but the story never lets it succeed.
+  The reason is structural: the game has room for one new god, and that god is the Enlightened One's. Q181 asks what
+  the failure looks like.
+
+**Where this meets canon.**
+- It agrees with what's drafted. On the mercy branch, Methodios recasts the surrender as "a hidden necessary descent
+  before the true ascension", and the true ascension never comes. That is the Great Disappointment shape canon
+  already uses for the Perverse ending.
+- The Hierophant's eternal fire (Q123) is the sign that his words are true. If his bid always fails, the fire is
+  the most likely thing to fail on screen. That's yours to decide.
+- On Sanctification the Enlightened One isn't a unit, and the map has no enemy roster. To build the exception, the
+  god needs to stand on the field (Q182).
+
+**Priors moved.**
+- The endgame (high): one new god at most, and only the Enlightened One can become it. The Hierophant reaches for
+  godhood and falls short every time.
+
+## Round 1w (asked 2026-12-19)
+
+181. When the player has backed the Hierophant's bid, what does its failure look like on screen?
+182. On Sanctification, does the Enlightened One stand on the field for the company to protect, and what can he do
+     there?
