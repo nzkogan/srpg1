@@ -398,3 +398,88 @@ reading of heaven and hell, and it carries your humanist thesis past the grave: 
 80. Five sects believe five things about one person. Under your rules, how many heavens claim the Venerated?
 81. In one sentence, what did the Venerated actually teach before anyone argued about it?
 82. Does the player ever hear the Venerated's name?
+
+### Q69 to Q71 (answered 2026-12-19)
+
+> I think the atheist can bind and resists binding, nice counterbalance to the lack of divine magic and prejudice.
+> Spiritual trials are shaped by their own behavior, the trials are visible via temporary portals to the various
+> underworlds. The Hierophant's trial should mirror the soul trial of a key acolyte of a demon, we should research
+> the one best suited based on the lesser keys of Solomon.
+
+**Claude's reading.**
+- 69: the convinced atheist can bind and can't be bound. That is their compensation: they get no divine magic and
+  they live with prejudice. Unbelief with conviction is a power, not an absence.
+- 70: a soul's trial is shaped by how it lived, not by what it believed. The trials can be seen from the world of the
+  living, through temporary portals into the underworlds (plural: one per heaven, presumably).
+- 71: the Hierophant's trial at Kaisareia should mirror the soul trial of a key acolyte of one of the Goetic
+  spirits. Nick asked for research into which spirit fits best; that research is below, and the choice is Nick's.
+
+**Where canon touches it.**
+- Unbelief exists in canon only in F2 ("the unbelieving provinces' levies"). There are no atheist characters and no
+  prejudice against them yet.
+- Nothing in canon is a portal. The nearest things are Rinsa's oracle of the dead (a staircase down, one question per
+  visit) and a region where "the veil is thin and the dead are near" (rgn_the_shoulder).
+- The Hierophant's movement is the Continuing Word, the sect of rebaptism and never-finished scripture; its calendar
+  starts at the Vessel. The trial at Kaisareia is staged by the Diadem, whose calendar starts at the Ram.
+- A visible portal into an underworld is the kind of set piece a brief for Antigravity would build, once the story
+  says what is seen through it.
+
+**Priors moved.**
+- The binding law gains its counterweight (Nick's, high): convinced atheists bind and resist binding, at the cost
+  of divine magic and social standing. Agnostics have neither power nor protection.
+- The afterlife rule gains a moral axis (Nick's, high): trials judge behaviour. That fits the Q25 ethic (what you
+  did for people, not what you believed) and means a heaven can't protect a cruel soul from a hard trial.
+- New (Nick's): **the trials are visible**, which makes the afterlife something the living can witness, not only
+  argue about. That puts pressure on "no answer settled on screen": a visible trial is evidence.
+- The Hierophant: now carries a spiritual mirror. Which spirit's acolyte is pending Nick's choice.
+
+## Research: which Goetic spirit for the Hierophant's mirror (2026-12-19)
+
+Source: the Ars Goetia as edited by Joseph H. Peterson at esotericarchives.com (from British Library Sloane MS 3825,
+compared with Weyer and Scot). Quotes keep the manuscript's spelling. "Canon" gives each spirit's row in the
+patrons tab (its sign and decan). This is evidence for Nick's choice, not a recommendation.
+
+**Spirits whose offices touch the dead**
+- **Gamigin** (4, marquis, 30 legions; canon pat_04 "Samigina", the Ram, decan 2): "giveth an account of ye dead
+  soules of them that dye in sin". A keeper of the accounts of sinners' souls. The Ram is the Diadem's sign, and the
+  Diadem stages the Kaisareia trial.
+- **Murmur** (54, duke and earl, 30 legions; canon pat_54, the Archer): teaches philosophy and can "constraine
+  soules discesed to come before ye Exorcist to answare". A soldier on a griffin, preceded by two ministers "wth
+  great Trumpets sounding".
+- **Bune** (26, duke, 30 legions; canon pat_26, the Lion): "changeth ye places of ye dead" and gathers its spirits
+  "upon their sepulcheres". Moving the dead is what a rebaptism does under Nick's rules.
+
+**Spirits whose offices touch prophecy and binding**
+- **Paimon** (9, king, 200 legions; canon pat_09, the Bull): "bindeth or maketh a man subject to ye Magician";
+  "giveth dignity and confirmeth ye same"; comes crowned on a dromedary with "Trumpets and well sounding Cymballs".
+  Must be given an offering if called alone. The only spirit here that binds people.
+- **Purson** (20, king, 22 legions; canon pat_20, the Crab): "answareth Truly of all Earthly Things, both secreet &
+  devine, & of ye Creation of ye world"; trumpets sound before him.
+- **Orobas** (55, prince, 20 legions; canon pat_55, the Goat): true answers "of divinity & of ye Creation of ye
+  world"; gives "dignities & places"; "faithfull to ye Exorcist & will not suffer him to be Tempted by any spirit".
+- **Belial** (68, king, 80 legions; canon pat_68, the Fishes): "a Beautiful angel sitting in a Charriot of fire";
+  gives "preferments of senatorships"; will not answer truly without offerings and "Tarryeth not one hour in ye
+  truth except he be constrained by devine power".
+
+**Two findings that reach past the trial**
+- **Zagan** (61, king and president, 33 legions) appears "in ye forme of a Bull wth griffins wings": the Goetia's
+  own winged bull. Canon makes Zagan pat_61, the first decan of the Vessel, which is the Continuing Word's sign (the
+  Hierophant's sect). Zagan "can turne wine into water & Blood into wine" and "can make foolls wise". Canon's prologue
+  shows a winged-bull demon on Ur-Nashet's terrace (Nick, 2026-12-16), while a build session drafted Belial as Ur-Nashet's
+  patron, and the Goetia's Belial is an angel in a chariot of fire, not a bull.
+- **Three spirits hope to come back.** Marchosias (35) "hadd hopes to returne to ye 7th Throne" after 1,200 years;
+  Phoenix (37) after "1200 yeares more"; Focalor (41) after 1,000 years. The Goetia itself contains fallen beings
+  waiting out a long trial to return.
+
+## Round 1f (asked 2026-12-19)
+
+83. Which spirit's acolyte does the Hierophant's trial mirror, and why that one?
+84. Who was the acolyte: someone from history (the Hundred Cities, the Long Reign) or someone the player meets?
+85. What did the acolyte do in life that shapes their trial?
+86. Does the Hierophant know about the acolyte, or is the mirror only for the player?
+87. Zagan is the Goetia's winged bull, and canon puts Zagan at the head of the Hierophant's sect's sign. Does that
+    change anything about the winged bull on Ur-Nashet's terrace, or about the drafted Belial?
+88. Three of the Goetia's spirits hope to return to the seventh throne after a thousand years or more. Can a god or
+    demon face a trial too, under your rules?
+89. During the Kaisareia trial, does the player see the acolyte's trial through a portal?
+90. Who in the cast, or among the people they meet, is a convinced atheist? Who is an agnostic?
