@@ -1526,3 +1526,34 @@ meant.
 193. The shield and the burning square are two new rules. Is the systems freeze lifting for post-slice content, or
      do these wait until after the slice ships?
 194. Does the burning square hurt the company's own units if they stand in it?
+
+### Q191 (answered 2026-12-19)
+
+> They're released to the cycle once defeated
+
+**Claude's reading.** Defeating the thieves releases them. The company's victory *is* their passage through the
+trial: once they're beaten, the souls held by his promise go back to the cycle of rebirth. The fight that looked
+like the cruelest in the game is a mercy. It also answers Q190 by implication: they are the souls of dead believers,
+held in his heaven.
+
+**Big symbolism, and the inverse of his sermon.** He told the crowd "mercy on the hierophant is mercy to everyone".
+In his trial, mercy to everyone comes from defeating his army, not from sparing him. The company does the loving
+deed with weapons, and the souls it frees owe him nothing.
+
+**Where this meets canon.**
+- It matches your laws exactly. A faith's heaven holds its dead. Its souls must pass a trial to rejoin the cycle
+  (Q57). The faithless are simply reborn.
+- The deed ledger counts every kill against the company's record, and the trial's docket reads them out. Q196 asks
+  how these defeats should count.
+
+**Priors moved.**
+- The Hierophant's soul trial (Nick's, complete in outline): enter through the fire, defeat the thieves (which
+  releases them), then the weakened Hierophant falls. Reward: the eternal flame tome.
+
+## Round 1z (asked 2026-12-19)
+
+195. What does release look like on screen when a thief falls?
+196. On the company's record, does releasing a thief count as a mercy or a kill?
+
+The Hierophant's story now has a shape from sermon to soul trial. Back to the up-next list: Q81 (what the Venerated
+taught), Q2 (the last image before the credits), Q98 (part 1 and part 2) and Q193 (the systems freeze).
