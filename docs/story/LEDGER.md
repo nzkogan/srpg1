@@ -1764,3 +1764,37 @@ world corrects the hero, or the hero is right about a world that's wrong about i
 209. "Without friends no one would choose to live, though he had all other goods." Is that what the Avatar
      understands in the last chapter?
 210. Your saint and your trials are Aristotle's; your hero is closer to Sartre's. In this world, who is right?
+
+### Q210 (answered 2026-12-19)
+
+> 'Right' is meaningless in a world of infinite combinatorial context
+
+**Claude's reading.** The game won't name a winner between Aristotle and Sartre, or between saint and hero. Every
+situation is a different combination of people, history and chance, so no single verdict holds across them all.
+That's a stance, not a dodge: perspectivism, in the tradition of Montaigne's "Que sais-je?" ("What do I know?").
+
+**Where this meets canon.**
+- **It's already the game's written discipline.** "Every scar supports at least two incompatible explanations and the
+  game confirms none" (regions). TRUTH.md is built the same way: the game refuses to settle its central questions on
+  screen.
+- **It's the silent coast's doctrine.** "Renunciation; refuse to adjudicate". Its hermit saint Pambo is "a saint who
+  refuses to adjudicate: neither good nor evil". The sect canon keeps unreachable by writ and dark in some runs speaks
+  most nearly in the author's voice (Q212).
+- **The systems are combinatorial too.** There are 153 support chains, permadeath, a procedural epilogue, two Act 1
+  routes, an Act 3 fork and endings driven by telemetry. No two runs give the same context. The game's form is your
+  answer.
+
+**One push.** Your world does contain a judge. The soul trial gives a verdict on every soul, by Aristotle's standard
+(Q197, Q202). If "right" is meaningless, the trial is either one more perspective, bound by its own context, or the
+one fixed point in a world without others. Those make very different worlds (Q211).
+
+**Priors moved.**
+- The authorial stance (inferred → Nick's): no final right. Context decides, and the game declines to adjudicate.
+- The silent coast (paralogue-only → thematically central): the sect that refuses to judge is the nearest to the
+  game's own position.
+
+## Round 2d (asked 2026-12-19)
+
+211. The soul trial gives a verdict on every soul. If "right" is meaningless, what is the trial: one more
+     perspective, or the one fixed point in the world?
+212. Is the silent coast, the sect that refuses to adjudicate, the closest to the game's own voice?
