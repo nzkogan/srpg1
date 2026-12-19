@@ -939,3 +939,51 @@ now is what the crowd does with what it hears (Q126).
 133. He says mercy on him is mercy to everyone. What does he say happens to them if he's executed?
 134. Who in the party believes him, even for a moment?
 135. Who in the crowd needs his sermon to be true, and why?
+
+### Q135 (answered 2026-12-19)
+
+> The starving poor who stole grain during the siege
+
+**Claude's reading.** The sermon is aimed at people whose deeds would condemn them on any ledger. They broke the law
+to stay alive, or to keep their families alive. Of course they want to hear that their record doesn't matter and
+their belief does. This keeps him from being a straw man. He isn't lying to fools. He's offering absolution to people
+the crown's accounting would hang.
+
+It also sets the hardest test the thesis has faced. If "the real answer is in how lives were lived" (Q92) meant the
+crown's ledger, these people lose and the Hierophant is right to tell them so. Your own ethic (Q25: "love one another
+and do your best to prioritize those you love most") would read a mother stealing grain for her children very
+differently from how a tally reads it. The game's answer to the Hierophant can't be the crown's docket.
+
+**Where this meets canon.**
+- **Two thefts of the same grain.** In k22, "the synod's colossus is fed from here": the colossus is "a body
+  assembled from what the granary quietly diverted". The powerful took grain to build an idol, and the poor took grain
+  to eat. Nothing in canon puts the two side by side yet.
+- **The hero's first post.** The Avatar starts as a clerk at the Kaisareia tally house, on ground whose patron is
+  pat_72, Andromalius, "the finder of what was stolen". In the Goetia, Andromalius brings back "both a thief and the
+  goods which be stolen" and punishes thieves. The hero began by counting the grain these people stole, under the
+  spirit that catches thieves.
+- **Canon has no siege of Kaisareia.** The Diadem is "small, dry, damaged; feeding it is the entire Act 1 problem".
+  k21 defends the granary district against attackers the chapter never names. Map h31 has a "siege road". The siege
+  you mean is new, or it's the k21 attack given a history (Q136).
+- **People in the cast close to this:** Maren, the winter-dole healer (a venerated candidate), and Gunnar, "her scout
+  for hunger". Kest, the guild-raised thief from a ruined city. Ricberta, who would let a man go hungry rather than
+  lose his post. This is a list of who canon already puts near the question, not a suggestion.
+
+**Priors moved.**
+- The Hierophant (doctrine → a constituency): his believers are the starving thieves of the siege, and his offer is
+  absolution from the ledger.
+- The thesis (very high, and now under pressure): "how lives were lived" has to mean something other than the crown's
+  tally, or the Hierophant wins the argument.
+- The hero (high): the clerk at the tally house is literally the keeper of the record that condemns the crowd.
+
+## Round 1n (asked 2026-12-19)
+
+136. Canon has no siege of Kaisareia. Who besieged the city, and when?
+137. The synod diverted grain to build the colossus while the poor stole grain to eat. Does anyone in the story set
+     those two thefts side by side?
+138. The hero started as a clerk at the tally house, under "the finder of what was stolen". Did the hero record these
+     thefts?
+139. Under your law that behavior shapes the soul's trial, how does a soul trial weigh stealing grain to feed your
+     children?
+140. What does the Diadem do to grain thieves?
+141. If the Hierophant is executed, what happens to the thieves who believed him?
