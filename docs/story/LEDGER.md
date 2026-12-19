@@ -2270,3 +2270,22 @@ rewrite.
 ## Round 2p (asked 2026-12-19)
 
 237. What was the seed between Ricberta and Sigrun before the game begins?
+
+### Q237 (answered 2026-12-19)
+
+> The dispatch schedule will be their C support, their relationship is human chemistry, not an overwrought Jane
+> Austen deal; sometimes people vibe
+
+**No backstory is needed.** The seed isn't a history; they just click. The C conversation's premise is confirmed:
+the dispatch schedule. Only the premise is confirmed. The chain's drafted prose is still provisional (status stays
+`drafted` in canon) until Nick rewrites or confirms it.
+
+**Editor's note.** Chemistry is the hardest thing to put on a page, because the reader has to feel it rather than
+be told it. The drafted C has the gripe but not the click: "impossible timing" is the whole conversation, "on the
+surface a logistics gripe". In a support scene, the vibe lives in rhythm. Who finishes whose sentence, who's
+quicker, who laughs first. That's worth Nick's own hand when he rewrites the chain.
+
+**What it means for the build.** "A seed was already there" is exactly what a head start models. The numbers,
+from supports.gd: C needs 3 points, a map pays at most 3 per chain, and the two first share a map at d02. A head
+start of 3 would open their C conversation after d02, their first fight together, instead of a map or more later.
+Nothing is built yet. It's an exception to the systems freeze and needs Nick's yes.
