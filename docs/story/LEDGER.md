@@ -2307,3 +2307,8 @@ Nothing is built yet. It's an exception to the systems freeze and needs Nick's y
 
 **The exception, on the record.** This is the first rule added since the 2026-11-17 freeze, at Nick's word. The
 supports system already existed; this adds one data column and one small rule to it.
+
+## Round 2q (asked 2026-12-19)
+
+238. On an Assembly run Ricberta crosses over, and Sigrun, who is Diadem-only, stays behind on the other side. What
+     becomes of the seed between them?
