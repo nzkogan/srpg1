@@ -1611,3 +1611,58 @@ twist, or it could be a problem. Either way, it's worth choosing on purpose.
 
 **The one question that decides it** (Q61 again, now the key): when a soul comes back from the cycle and is born,
 what does it bring with it?
+
+### Q81 (answered 2026-12-19)
+
+> I think that the Venerated preaches that everyone has a divine purpose and that free will in any form is the
+> execution of that purpose.
+
+**Claude's reading.** The Venerated didn't answer whether people are born stained, pure or blank. The Venerated
+changed the question. Everyone is born *for* something, and every free choice, "in any form", is that purpose being
+carried out. Freedom and destiny are the same act: you aren't free in spite of your purpose, you fulfill it by being
+free. Philosophers call this compatibilism; here a saint preaches it.
+
+**Where this meets the LDS spin and the sources.**
+- **Agency is the LDS center of gravity.** "Men are free according to the flesh ... free to choose liberty and eternal
+  life ... or to choose captivity and death" (2 Nephi 2:27). In LDS cosmology the war in heaven was fought over it:
+  Satan "sought to destroy the agency of man" (Moses 4:3). Souls come to earth with a premortal purpose. Your teaching
+  keeps that and drops the second half of 2 Nephi 2:27, the warning that a choice can lead to captivity.
+- **The nearest older form is *svadharma*.** "Better is one's own dharma, though imperfectly performed, than the
+  dharma of another well performed" (Bhagavad Gita 3.35). Each person has their own purpose. The Venerated goes
+  further: *any* free act is it.
+- **Sartre is the opposite.** Existence precedes essence: no given purpose, you make yourself. Your own ethic (Q25)
+  and the Avatar's secularism sit on Sartre's side. So the setting's saint and the setting's hero disagree about the
+  deepest thing, and that may be the point.
+
+**Where this meets canon.**
+- **The five-way schism now has a cause.** "In any form" is a sentence five sects could never agree on. Does it mean
+  only clean hands (the Unstained)? Purpose still being revealed (the Continuing Word)? Purpose bought back on credit
+  (the Company of the Road)? Purpose as obedience to the throne (the Court)? Purpose too holy to name (the silent
+  coast)? That's TRUTH.md #2's "where each one is wrong" (Q199).
+- **Birth signs may be the purpose made visible.** Canon gives everyone a sign with a virtue and a failing. If
+  purpose is given at birth, the sign is a reading of it. That's why the Venerated's birth date is worth a schism: the
+  date tells you the purpose.
+- **The Hierophant can quote it.** If any free act carries out divine purpose, then choosing to believe in him is
+  purpose, and so is the thieves' stealing. "In any form" also covers the zealous bandits who killed the Avatar's
+  family (Q198).
+- **The Avatar's arc is a reply.** The Avatar's goal organized a life and turned out not to matter (Q147). The
+  Venerated says every purpose is divine. Either the Avatar's arc refutes the Venerated, or the Venerated was right
+  in a way the Avatar only sees at the end (Q201).
+
+**The hard part, to be honest.** If free will "in any form" fulfills divine purpose, then nothing a free person does
+is a failure of purpose. So what does the soul trial judge (Q55, Q139)? Your laws need an answer to that, or the
+teaching and the trials contradict each other. It may be the most important question left in the ledger (Q197).
+
+**Priors moved.**
+- The Venerated (unknown → known in outline): everyone has a divine purpose, and any free act fulfills it.
+- The schism (high): five sects, five readings of "in any form".
+- The thesis (very high, and newly complicated): the setting's saint gives every life a purpose, and the hero learns
+  that purpose mattered less than the people around it.
+
+## Round 2a (asked 2026-12-19)
+
+197. If every free act fulfills a divine purpose, what is the soul trial judging?
+198. "In any form": does that include the zealous bandits who killed the Avatar's family?
+199. Which sect misreads the teaching most dangerously, and what does it get wrong?
+200. Can anyone know their own purpose while alive, or is it only visible afterwards?
+201. Is the Avatar's arc a refutation of the Venerated, or proof the Venerated was right?
