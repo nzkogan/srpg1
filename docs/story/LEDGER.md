@@ -1479,3 +1479,50 @@ meant.
 188. "Defeat his allies before he can be hurt" is a new combat rule, and systems are frozen. Lift the freeze for this
      one fight, or have it play out within the existing rules?
 189. Where is the mountain, and is it the "Mount" of his sermon?
+
+### Q186 and the eternal flame tome (answered 2026-12-19)
+
+> The fight is against the thieves, but their belief makes them more powerful than they envisioned; eternal flame
+> causes continuous burn damage to those on the square it was cast, with a maximum of three casts per map
+
+**Claude's reading.**
+- **His allies are the starving thieves of the siege.** The company fights the people the Hierophant promised
+  absolution, the people his sermon was for (Q135). Their belief in him has made them stronger than they ever
+  imagined. Belief is power under your laws. It flows to the god-claimant, and here it shows in the believers too.
+- **This is the hardest fight in the game to justify, and that's its strength.** You said stealing grain isn't what
+  defines a life at a trial (Q139). So the company isn't fighting the thieves for their theft. It's fighting what
+  their belief has made of them. What happens to them when they fall decides whether the fight is a punishment or a
+  release (Q191).
+- **The eternal flame tome.** It sets the target square burning. Whoever stands there takes damage over time. It can
+  be cast at most three times per map.
+
+**Where this meets canon and the build.**
+- **Your afterlife laws place the thieves.** A faith's dead go to its heaven. As belief fades, that heaven fades and
+  its souls are forced into the trial (Q57). Rebaptism is a curse that makes the later trial harder (Q58), and the
+  faithless are reborn. Thieves who died believing in him would be in *his* heaven, and his trial would be theirs
+  too. Q190 asks whether that's what they are.
+- **The tome is mostly built already.** Weapons already carry special effects (eight of them, such as heal_allies,
+  unmake, pull, renew, drain). Squares that damage whoever stands on them at turn end already exist (map_a03's cold
+  drain). What's new:
+  - a weapon that *creates* such a square where it's cast, and
+  - a limit of three casts per map. Weapons today have lifetime uses, not a per-map limit.
+  
+  That's a small new rule, but it is one.
+- **Two new rules for one sidequest.** With the shield (Q188), this paralogue now wants two mechanics the freeze rules
+  out. Q193 asks whether the freeze lifts for post-slice content or these wait.
+
+**Priors moved.**
+- The Hierophant's soul trial (Nick's, high): the company fights the starving thieves, made strong by belief, before
+  it can reach the man. Once they're gone, he's weak.
+- The thieves (new weight): the sermon's audience, the trial's army, and the clearest test of the thesis in the
+  game.
+- Systems: post-slice design is producing new rules. That's fine, but it needs a decision about the freeze.
+
+## Round 1y (asked 2026-12-19)
+
+190. Are the thieves in his trial the souls of the dead who believed him, or something his trial makes of them?
+191. When the company defeats them, what happens to them: released to the cycle, or something else?
+192. Do the thieves know their belief has made them strong, and does it frighten them or thrill them?
+193. The shield and the burning square are two new rules. Is the systems freeze lifting for post-slice content, or
+     do these wait until after the slice ships?
+194. Does the burning square hurt the company's own units if they stand in it?
