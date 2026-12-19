@@ -1557,3 +1557,57 @@ deed with weapons, and the souls it frees owe him nothing.
 
 The Hierophant's story now has a shape from sermon to soul trial. Back to the up-next list: Q81 (what the Venerated
 taught), Q2 (the last image before the credits), Q98 (part 1 and part 2) and Q193 (the systems freeze).
+
+### Q81, in progress (2026-12-19)
+
+> For 81, the only real choices appear to be Christian original sin, Muslim innate purity, or some kind of John Locke
+> hybrid of tabula rasa or its invert, I'm having a hard time deciding. Would like a mildly earthly, Mormon spin if
+> possible
+
+**Claude's reading.** The Venerated's teaching is about human nature: what a person is at birth. You're weighing
+four answers: born stained (original sin), born pure (the Muslim *fitra*), born blank (Locke), or born full (the
+inverse). You want it earthly and with a Latter-day Saint flavor. The choice is yours. Below are what your own laws
+and canon already rule in or out, and what the LDS position actually says.
+
+**What the LDS position says** (the spin you asked for):
+- **No inherited guilt.** Second Article of Faith: "We believe that men will be punished for their own sins, and not
+  for Adam's transgression." Little children are innocent (Moroni 8), and nobody is accountable before age eight.
+- **The Fall was necessary and good.** "Adam fell that men might be; and men are, that they might have joy" (2 Nephi
+  2:25).
+- **The soul existed before birth.** "Intelligence, or the light of truth, was not created or made, neither indeed
+  can be" (D&C 93:29). LDS teaching holds that a veil of forgetting falls at birth.
+- **Earthly, and gladly so.** The body is a gain, not a prison: "spirit and element, inseparably connected, receive
+  a fulness of joy" (D&C 93:33). The earth itself "will be renewed and receive its paradisiacal glory" (Tenth Article
+  of Faith).
+
+**What your own laws already decide.**
+- **Original sin collides with your trial law.** Trials are shaped by a soul's *own* behavior (Q55), and a single
+  act isn't defining (Q139). Inherited guilt contradicts both, and contradicts the Second Article too.
+- **A blank slate collides with your cycle.** Your souls come *from* somewhere: the faithless are reborn (Q39). A
+  soul returning from the cycle isn't blank unless the cycle wipes it. That's your open Q61: "Does a reborn soul carry
+  anything over?"
+- **Canon's birth signs already give everyone a nature.** Every person is born under a sign with a virtue and a
+  failing: the Ram is "decisive under pressure" and "cannot sit still long enough to be told the plan". The Avatar's
+  Scorpion "carries the grudge that keeps everyone honest" and carries it too long. So in this world nobody is born
+  blank, purely stained or purely clean. They're born *particular*. That is also why the calendar schism matters: the
+  date fixes the sign, and the sign is the nature.
+- **The fitra hadith is on your thesis's side.** "Every child is born upon the fitra; then his parents make him a Jew,
+  a Christian or a Magian" (Sahih al-Bukhari). Innate purity, with religion as something inherited from parents,
+  which is your "many of these beliefs are arbitrary" (Q1).
+- **The inverse slate has a classical model.** It's Plato's Myth of Er (*Republic* X): souls choose their next
+  lives, drink from the river of forgetting, and are reborn, so learning is remembering. That's the LDS veil and your
+  reincarnation cycle in one picture.
+
+**A collision to know about.** The Continuing Word is already canon's Latter-day Saint sect (Montanist with LDS
+cosmology; it's the Hierophant's sect). If the Venerated's real teaching has an LDS shape, then the sect that produced
+the false prophet is the one *closest* to the truth. TRUTH.md #2 asks which sect is closest. That could be a superb
+twist, or it could be a problem. Either way, it's worth choosing on purpose.
+
+**Priors moved.**
+- The Venerated (unknown → narrowing): the teaching is about what a person is at birth. It should be earthly and
+  LDS-flavored.
+- Canon's sign system (drafted mechanics → load-bearing theology): birth signs already say people are born with a
+  particular nature.
+
+**The one question that decides it** (Q61 again, now the key): when a soul comes back from the cycle and is born,
+what does it bring with it?
