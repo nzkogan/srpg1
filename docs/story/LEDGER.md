@@ -2363,3 +2363,35 @@ Asked as four design questions. Nick took each recommendation:
 
 **Q238 is still open:** on an Assembly run Ricberta crosses over, and Sigrun stays with the Diadem. What becomes of
 the seed between them?
+
+### Q238 (answered 2026-12-19)
+
+> The placeholders there will be re-written. If they are apart their destinies are separated, but both feel a
+> hollow place where the relationship should be while they focus on their duties. Ricberta becomes a Templar/holy
+> knight without Sigrun
+
+**Apart, they become what they'd have been without each other.** Both feel the hollow and put it into duty.
+Ricberta's duty becomes holy: on an Assembly run she becomes a Templar or holy knight. The drafted support scenes
+will be rewritten (Nick).
+
+**Why it lands:**
+- **It answers the Crab twice over.** With Sigrun, her loyalty goes to a person. Without her, the loyalty needs
+  somewhere to go, and it goes to a vow.
+- **"Pure of heart" (the Round 2q answer) now has a destination.** A rigid, pure-hearted woman with a hollow in her
+  is the shape a holy order is built to fill. It could be a refuge, or it could be a cage. Nick's to say.
+
+**What canon has, and doesn't:**
+- **No class fits yet.** Ricberta is Trained (lance) and certifies into Halberdier, General, Paladin or Falcon
+  knight. Canon's Paladin is a mounted knight with no faith in it. The only faith classes come from Trained (faith).
+  No lance-and-faith class exists. A Templar would be a new class, and a route-conditional one. Not built.
+- **Canon's faiths on the Assembly side.** sect_march (the Drowned March, the Assembly route's own sect) is
+  restorationist, has new scripture still arriving, and is where the Hierophant's movement consolidates. Its canon
+  note says "Prophecy NPCs convert green levies", which is close to a levy sergeant taking vows. sect_court, "obedience
+  belongs to the throne", runs the King's Chapel at Vetch, which is map a10, the Assembly's Act 1 finale. This is
+  what canon already holds, not a suggestion.
+- **Sigrun's hollow is invisible as things stand.** Sigrun is Diadem-only and never appears on an Assembly run. For
+  the player to see her side of it, she needs a scene, an epilogue line or a cameo. Not asked yet.
+
+## Round 2r (asked 2026-12-19)
+
+239. Which faith does Ricberta take her vows in, and what does that order ask of a knight?
