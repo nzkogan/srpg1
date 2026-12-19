@@ -1178,3 +1178,61 @@ reading is Cavafy's "Ithaka": the island gave you the journey, and that's all it
 159. You wrote "he" for the Avatar. Is the Avatar always a man, or does the player choose?
 160. Both antagonists reach for godhood, the highest summit there is. Is the hero's small summit meant as the answer
      to theirs?
+
+### Q154, Q155, Q153, Q159: who the Avatar is (answered 2026-12-19)
+
+> The avatar's family was killed by zealous bandits. She/He (player choice) was taken in by monks, taught to read,
+> and sent to the city at 16 when monastery life didn't suit them. He values their patience and wisdom, though he
+> could never align with their beliefs. The avatar wanted to know about themself and subconsciously find a family.
+> The journey of course provides the found family. A little hacky and sentimental, but BIG TRUTHS frequently are.
+
+(Pronouns: the player chooses she or he. The ledger uses they/them for the Avatar from here, and game text already
+avoids pronouns for units.)
+
+**Claude's reading.**
+- **The goal (Q154).** To know who they are. Underneath that, without admitting it, to find a family. They reach the
+  first and it matters little. The second happens along the way.
+- **The history (Q155, Q153).** Zealous bandits killed the Avatar's family. Monks took the child in and taught them
+  to read. At 16 monastic life didn't suit them, and the monks sent them to the city. The Avatar respects the monks'
+  patience and wisdom and has never shared their faith.
+- **So religion made this hero in both lights (Q1).** Zealots took the first family and monks raised the child. The
+  hero's secularism is grateful to faith without belonging to it.
+
+**Where this meets canon.**
+- **"Provenance: no paperwork exists"** (the Strategist class note). The clerk who keeps everyone's records has none
+  of their own. Wanting to know who you are is, for this hero, wanting to find your own entry in the register. That's
+  big symbolism that's already in canon, waiting for your answer.
+- **It answers Q7 by inverting your models.** Pug and Garion are both foundlings whose origins turn out to be the
+  point: Pug's power, Garion's crown. Your foundling looks for origins and finds them, and then they hardly matter.
+  That's the original part, and it's your defense against "hacky". Whether the answer is grand or ordinary changes
+  what kind of twist it is (Q161).
+- **The Avatar has a birthday and no papers.** Canon gives the Avatar a sign (the Scorpion, day 4). This world fights
+  a schism over the Venerated's birth date, and here is a hero who may not know their own. Q165 asks.
+- **The archive.** In m22, "The Same Archive", the Continuing Word rebaptises the dead by name off the parish lists,
+  "which puts the prophets and the crown's clerks in the same archive for opposite reasons". A clerk looking for their
+  dead family would look in parish lists. Under your law, rebaptism is a curse on the soul (Q58). Q166 asks where the
+  Avatar looks.
+- **Monks in canon.** Anselm, "adrift monk; theology barometer". The silent coast (sect_coast), "renunciation; refuse
+  to adjudicate", reachable only through paralogues. The hermit saints Poemen and Pambo. One of your Q97 seal-wearer
+  candidates was "some lowkey monk-ish figure". This is a list of who exists, not a suggestion (Q162).
+- **The Scorpion's grudge** finally has a candidate target (Q164).
+
+**Editor's note on "hacky".** Found family is the genre's oldest engine, and that's fine. What keeps it from being
+hacky is detail. Which monks, what the bandits believed, the name of the town, what the child saw. The twist is
+already yours, so keep going with the specifics.
+
+**Priors moved.**
+- The hero (medium → high): an orphan of religious violence, raised by monks, secular, literate, sent to the city at
+  16, looking for their own story and finding a family instead. The player chooses she or he.
+- The ending (medium → high): the summit is self-knowledge. The real arrival is the company.
+- Open: what the Avatar learns about their origins, and whether it touches the register, the missing name or a sect.
+
+## Round 1r (asked 2026-12-19)
+
+161. What does the Avatar find out about their origins, and is it grand or ordinary?
+162. Which monks raised the Avatar, and where is their house?
+163. Who were the zealous bandits, and what did they believe?
+164. Is the Scorpion's grudge against those bandits?
+165. Does the Avatar know their own birthday?
+166. Where does a clerk look for their own family's record, and who keeps it?
+167. Who in the company is the first to feel like family, and when does the Avatar notice?
