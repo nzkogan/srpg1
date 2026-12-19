@@ -585,3 +585,106 @@ then violated".
 105. Belial's seal sits beside Ur-Nashet on the world map as an old guess. Since the herring belongs to the trial,
      should that seal stay, change, or come off?
 106. When the characters learn it is Gamigin, what do they understand about the trial that they didn't before?
+
+### Q94 to Q97, and a question back (answered 2026-12-19)
+
+> Do we not have an ascendancy to godhood moment or something akin? I mean imagined runes being involved. It appears
+> my understanding was of the timeline is bad. Well tread lightly. Yes Gamigin mirrors the hero. Well switch Gamigin
+> to Samigina. It is perfect to me that the decoy is a liar. For 97, the candidates are the main character, the mage
+> closest to the main character, a potential double crossing enemy, or some lowkey monk-ish figure.
+
+**Claude's reading.**
+- **Q94.** Yes: the spirit that keeps the account of the dead mirrors the hero, a clerk who keeps accounts of the
+  living. The demon behind the trial is the hero's dark double.
+- **Q95.** The game says **Samigina**, which is already canon's spelling (patrons.pat_04). No workbook change is
+  needed. From here on the ledger says Samigina; Nick's earlier answers keep his wording.
+- **Q96.** The decoy being the liar is deliberate and pleasing: the characters suspect the spirit that "will not
+  tell the truth unless constrained" because they're hunting for truth, and the liar is the wrong place to look.
+- **Q97.** Not decided yet. Four candidates for who wears Samigina's seal: the hero, the mage closest to the hero, a
+  possible double-crossing enemy, or a low-key monk-like figure.
+- **The question back.** You remembered a moment of becoming a god and pictured the runes appearing in it. Canon has
+  one (below). "Tread lightly" is noted: no changes to the timeline until you've decided what you want.
+
+**Yes, canon has an ascension.** It belongs to the Enlightened One, whom the Company of the Road "grows". It's the
+last chapter of one of the two Act 3 branches:
+- ch_e31, "The Ledger Comes Due", is the buildup. Hidden telemetry (ascension_signals: dispersal vs. kills, whether
+  the Unstained were respected, Kest's restitution, forge use, how Maren's defection was handled) decides the outcome.
+- ch_e32 is **Sanctification** if the debts behind his power were freely given. He really becomes a single good god,
+  and the party fights the deposed patrons of the Hundred Cities, the whole Lesser Key, as they resist being absorbed.
+  It is meant to be ambivalent: a good god still ends the plurality the game has protected.
+- ch_e32 is **The Idol** if the debts were extracted. The party fights him directly, and his false godhood looks like
+  the Hierophant's colossus on purpose.
+- Canon has **no runes** in the ascension, and no ceremony is described in either version.
+
+**The collision.** In canon, the ascension and the Kaisareia trial sit on **separate Act 3 branches**. Both open after
+ch_k22 ("What Feeds the Colossus"), and a playthrough sees one or the other. Canon never says what decides the
+branch. If the runes appear at the ascension and the Belial herring lives in the trial, then as canon stands no
+single playthrough contains both. Your "part 1 / part 2" (Q98) is what resolves it. One reading: part 1 is this game,
+ending at the ascension, and part 2 is the sequel canon's README already anticipates. If so, the trial would need to
+come before the ascension, or the reveal would have to land in a playthrough that never saw the trial.
+
+**Q97 against canon.** Each candidate has people in canon already. Listing them so you can see who's on the table;
+this is not a recommendation.
+- The hero: the **Avatar**, a level-1 administrator, "voiced and argumentative".
+- The mage closest to the hero: canon names no one as closest. The units who use magic are Emmerich (requisitions
+  clerk, reason), Maren (winter-dole healer, faith; she is a venerated candidate and can conditionally defect) and
+  Edda (village reciter, skald).
+- A possible double-crosser: Maren (conditional defection is canon), Kheldar (smuggler-spy who escapes on turn 6 of
+  chapter 1), Waldrada (resentful flier, loyalty subplot) and Methodios (the Hierophant's herald and prophet).
+- A low-key monk-like figure: Anselm (adrift monk, "theology barometer"), the hermit saints Poemen and Pambo, and the
+  small odd traveler (a hidden god, "never confirmed").
+
+**Editor's note.** For Q97 you gave four candidates where the question wanted one. That's the editor's habit you
+asked me to correct: laying out options to judge later instead of writing the choice. Pick one, even if you change
+your mind next week, and say in two sentences why that person carries the seal.
+
+**Priors moved.**
+- The hero (medium → high): the clerk hero has a dark double in the demon of accounts. This is big symbolism and it
+  costs nothing new: the ledger, the register and the epithet clerk are already the game's spine.
+- Ascension (unchanged, now relevant): the Enlightened One's ascension is the only canon moment of becoming a god.
+- Structure (low): the ascension and the trial are on separate branches, so where the runes appear depends on Q98.
+
+## The game's shape as canon has it now (gathered 2026-12-19 for Nick)
+
+A plain map, so we're reading the same timeline. Nothing here is new.
+
+**History (before the game).**
+1. **The Hundred Cities**, about 800 years before. Every valley has a city-state with its own patron, temple and
+   king. The patrons are "named parties with terms".
+2. **The prologue** (ch_f00) is Ur-Nashet's last night. The player performs "the founding crime before knowing it is
+   one".
+3. **The Binding of Sargath**, about 780 years before. He doesn't kill the patrons. He *writes them down* in the First
+   Register, which turns gods into signatories.
+4. **The Long Reign**, 780 to 90 years before. One realm, one church, and the church was not telling the truth.
+5. **The Venerated**, about 90 to 40 years before. "A person, and then an absence." What they did, whether they
+   died, and the tomb are all disputed.
+6. **The War of the Two Claims**, 40 to 1 years before. Crowned against elective succession. It ends in exhaustion.
+
+**The game.**
+- **Act 1** opens the year after the war, on one of two routes: the Diadem (d01 to d10) or the Assembly (a01 to
+  a10). Each ends at a shut door: Vashti Gate, or the King's Chapel at Vetch.
+- **Flashback F1**, the scribes' quarter. The First Register is copied, a page is lost, and the missing name enters
+  the world.
+- **Act 2**: the Second Writ (x11), the market chapter (b15), then the sects' seats: the Unstained (v21, v22), the
+  Court (c21), the Continuing Word (m21, m22) and the Company of the Road (r16). It goes on through the Cinder Track
+  and the Throat Pass and ends at the Reunion (rf20).
+- **Flashback F2**: the last court of the Long Reign, on the day the church stopped being believed.
+- **Act 3**: Kaisareia (k21, k22, the colossus), then one of two branches.
+  - **The Enlightened One** (Company of the Road): the Ledger Comes Due, then Sanctification or The Idol.
+  - **The Hierophant** (Continuing Word): the Capture, then the Kaisareia Trial, then Subterfuge (mercy: a second,
+    later battle) or the War (execution: three attritional chapters).
+- **Paralogues** sit alongside, mostly in Acts 2 and 3: the Named creatures, the hermit saints and the Buried Works.
+
+## Round 1i (asked 2026-12-19)
+
+107. Is the ceremony at the end of part 1 the Enlightened One's ascension? If so, what do the runes do there:
+     appear, get written, get burned?
+108. Should a single playthrough see both the Kaisareia trial and the ascension, or is it right that each player
+     gets only one?
+109. What sends a playthrough down the Enlightened One's road instead of the Hierophant's? Canon never says.
+110. Does the tome that translates the runes belong to this game or to the sequel?
+111. Q97: pick one. Who wears Samigina's seal, and why that person?
+112. Samigina keeps the account of the dead, and the hero keeps the accounts of the living. What does the hero
+     recognize in Samigina that frightens them?
+113. Belial lies "unless constrained". Does anyone in the story constrain Belial, or does the lie simply go
+     unchallenged until the tome?
