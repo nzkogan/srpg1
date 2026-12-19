@@ -3354,6 +3354,20 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 		view.remove_unit_token(pid)
 	unit_positions.erase(pid)
 	_check_cargo_lost()
+	_check_avatar_fallen(pid)
+
+## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the exception on the endgame
+## route where the company supports the new god (there, the new god's death is game over instead) waits on
+## that god existing as a unit on the map; nothing is exempted yet.
+const AVATAR_ID := "u_avatar"
+
+func _check_avatar_fallen(pid: String) -> void:
+	if pid != AVATAR_ID or map_won or map_lost:
+		return
+	map_lost = true
+	status_text = "DEFEAT. The Avatar has fallen."
+	info_text = "Defeat. Press Escape to leave."
+	_update_forecast()
 
 ## Who struck a unit down, for the epilogue: Epilogue.classify plus whether the unit died on its
 ## own action (a counter to its attack) and which enemy it was (for the weapon's fate).

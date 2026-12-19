@@ -1357,3 +1357,37 @@ that's intended.
      Fire Emblem, or is the company meant to go on without them?
 178. Almost no enemy in the campaign uses magic, so the Avatar's weakness barely shows. Who in the story hunts
      Sargath's line with divine magic?
+
+### Q177 (answered 2026-12-19)
+
+> Avatar's death is game over, aside from the end game route where you support the new god; in that case it's game
+> over if the new god dies
+
+**Claude's reading.** The Avatar is the one unit the company can't lose: their death ends the map. The exception is
+the endgame route where the company stands behind the new god. There, the god is the one who can't fall, and the
+Avatar's death is no longer the line.
+
+**Built** (map_grid.gd, `_check_avatar_fallen`, tested by test_avatar_fall, which fails without the rule):
+- When the Avatar falls the map is lost at once, even with others standing. The status line reads "DEFEAT. The
+  Avatar has fallen."
+- Every test passes, including the slice's difficulty floor.
+
+**Not built: the new-god exception.** In canon, the route where the company supports a new god is the Enlightened
+One's Sanctification (ch_e32_sanctified). Its map is a defend skeleton with no enemy roster, and the Enlightened One
+isn't a unit on it, so there's no god to protect yet. The code carries a `TK:` note. Q179 checks which route you
+meant.
+
+**Autoplay, 20 seeds, without the rule → with it:**
+- The slice (d01, d02, d03, the Karkadann) is unchanged. The Avatar never fell there.
+- a01: 20/20 → 20/20.
+- a02: 20/20 → 18/20. The Avatar fell to the preacher's faith magic twice.
+- **a03: 9/20 → 4/20.** The Avatar fell in 16 of 20 runs whether or not the rule was on. a03 was already the
+  harshest Act 1 map in the sweep (79 to 81% of HP lost). The Assembly route's third chapter now loses most runs.
+  It's outside the slice and not retuned; Q180 asks.
+
+## Round 1v (asked 2026-12-19)
+
+179. "The end game route where you support the new god": is that the Enlightened One's Sanctification, or a route
+     where the player makes the Hierophant a god?
+180. a03 (the chapterhouse, Torvald force-deployed) now loses 16 runs in 20, mostly because the Avatar falls. Should
+     it be eased, or is the Assembly route meant to be the harder one?
