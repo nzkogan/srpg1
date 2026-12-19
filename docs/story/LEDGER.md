@@ -2121,3 +2121,44 @@ serves on the Diadem route with a loyalty subplot. Why is a Diadem sergeant with
 232. a03, a07, a09 and a10 are already full. Give those maps one more deploy slot for Ricberta, or have her take
      someone's place?
 233. Why is a Diadem levy sergeant with the Assembly's company on an Assembly run?
+
+### Q232 (answered 2026-12-19)
+
+> Add a slot for her on those maps
+
+**Done** (tools/canon_edits/ricberta_slots.py, and the four scenes). Ricberta now deploys on every Assembly map
+from a02 on.
+
+| Map | Slots | Formation change |
+|---|---|---|
+| a03 | 9 to 10 | Row start 1 to 3, spacing 2 to 1, so ten units fit. This also stops the quartermaster guest landing on the last unit's tile. |
+| a07 | 6 to 7 | Row start 1 to 0. The seventh tile at the old start was cliff. |
+| a09 | 6 to 7 | None. |
+| a10 | 6 to 7 | Row start 1 to 0. The seventh tile at the old start was chapel wall. |
+
+**What autoplay showed, and a fix to autoplay itself.** The first run had a10 falling from 20/20 to 8/20 with her.
+The cause wasn't the map. Autoplay was sending the Avatar into the hardened veteran, and the counterattack killed
+the Avatar. Since Q177 that ends the map, and anyone reading the forecast would have held back. Autoplay now has
+the same caution: the Avatar won't start a fight whose counterattack could kill it. No other unit is affected, and
+the game's rules are unchanged.
+
+Autoplay, 20 seeds, with the new autoplay:
+
+| Map | Without her | With her |
+|---|---|---|
+| a03 | 4/20 | 3/20 |
+| a07 | 15/20 (old autoplay) | 20/20 |
+| a09 | 20/20 | 20/20 |
+| a10 | 20/20 | 20/20 |
+
+- **a03 is hard either way.** The Avatar falls in 16 or 17 of 20 runs, with or without her. That's Q180, still
+  open.
+- **On a07 she's the one who falls** (16 of 20 runs). An armoured sergeant walks into the cliff-path fight first.
+- The full test suite passes, including test_autoplay's difficulty floor for the slice. The validator is at
+  baseline.
+
+**Found, not fixed (it predates this change):** on a07 and a10 the quartermaster guest is placed on an impassable
+tile, col 14 on the deploy row. Before this change it was col 13, also impassable. Worth a look whenever someone
+next touches deploy placement.
+
+**Still open from this thread:** Q233. Why is a Diadem levy sergeant with the Assembly's company?

@@ -9,6 +9,7 @@ extends RefCounted
 ## (hp_lost_pct: the share of the party's starting HP gone at the end, the fallen counted as all of theirs.)
 
 const IMPASSABLE := 99
+const CombatRules := preload("res://scripts/combat.gd")
 
 var m: Node
 
@@ -156,12 +157,26 @@ func _best_attack_tile(unit: Dictionary, weapon: Dictionary, reach: Dictionary, 
 		if occupied.has(tile) and tile != here:
 			continue
 		for inst in m._enemies_in_range(tile, weapon):
+			if _counter_could_kill(unit, weapon, inst, tile):
+				continue
 			var hp := int(inst.hp)
 			var score := 100.0 - hp - 2.0 * _threat_at(tile)
 			if score > best_score:
 				best_score = score
 				best = {"tile": tile, "target": inst}
 	return best
+
+## The Avatar's death ends the map (map_grid._check_avatar_fallen), so the Avatar, like a player reading the
+## forecast, will not start a fight whose counterattack (normal hits, no crit) could finish it.
+func _counter_could_kill(unit: Dictionary, weapon: Dictionary, inst: Dictionary, tile: Vector2i) -> bool:
+	var pid := str(unit.get("punit_id", ""))
+	if pid != m.AVATAR_ID:
+		return false
+	var fc: Dictionary = CombatRules.forecast(m._combatant_for_unit(pid), m._enemy_combatant(inst), weapon,
+		m._enemy_weapon(inst), m._distance(tile, inst.pos))
+	if fc["def"].is_empty():
+		return false
+	return int(fc["def"]["damage"]) * int(fc["def"]["hits"]) >= int(m.unit_hp.get(pid, 0))
 
 ## How many living enemies could reach a tile on their next phase (move plus their weapon's reach).
 func _threat_at(tile: Vector2i) -> int:
