@@ -1328,3 +1328,32 @@ world. This is offered as a source, not a suggestion.
 174. Who knew the family was Sargath's line, and who kept that secret: the monks?
 175. Does any god or demon know the Avatar is Sargath's heir? Which one cares most?
 176. When the Avatar learns it, who is with them?
+
+### Q172 (answered 2026-12-19)
+
+> Lower resistance to all magic, then run autoplay
+
+**Done** (tools/canon_edits/avatar_low_res.py):
+- The Avatar's resistance growth drops from 35% to 15%, the lowest of any regular profile.
+- Starting resistance drops from 5 to 2, the lowest in the cast (everyone else starts at 4 or more).
+- The validator is at baseline (0 blocking, 13 warning, 12 info) and every test passes, including the slice's
+  difficulty floor.
+
+**Autoplay, 20 seeds a map, before → after.**
+- The slice (d01, d02, d03, the Karkadann) is unchanged: no enemy there uses magic.
+- Only three maps field a magic user: a02 (the preacher Boyan, faith), the Shadhavar (reason) and the Simurgh
+  (faith).
+  - a02: still won 20/20, but the Avatar now dies in 2 runs out of 20 (0 before).
+  - The Shadhavar and the Simurgh are unchanged (20/20, won on turn 1).
+- So the weakness is real, but almost nothing in the campaign tests it yet.
+
+**Found along the way, not changed.** Losing the Avatar doesn't end a map. Defeat comes only when every unit is
+gone (map_grid.gd, `_check_defeat`), so the Avatar can die permanently and the campaign goes on. Q177 asks whether
+that's intended.
+
+## Round 1u (asked 2026-12-19)
+
+177. Today the Avatar can die permanently and the campaign continues. Should the Avatar's death end the game, as in
+     Fire Emblem, or is the company meant to go on without them?
+178. Almost no enemy in the campaign uses magic, so the Avatar's weakness barely shows. Who in the story hunts
+     Sargath's line with divine magic?
