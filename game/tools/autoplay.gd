@@ -88,7 +88,11 @@ func _act(unit: Dictionary, pid: String) -> void:
 		_retreat(unit, reach, occupied)
 		return
 
-	# 5. fight: the best tile from which an enemy is in reach
+	# 5. heal: a faith unit tends the most hurt ally under half HP that it can stand beside
+	if m.can_heal(unit) and _heal_someone(pid, reach, occupied):
+		return
+
+	# 6. fight: the best tile from which an enemy is in reach
 	var weapon: Dictionary = m._weapon_for_unit(unit)
 	if not weapon.is_empty():
 		var best := _best_attack_tile(unit, weapon, reach, occupied)
@@ -98,7 +102,7 @@ func _act(unit: Dictionary, pid: String) -> void:
 			_attack(best["target"], weapon)
 			return
 
-	# 6. otherwise advance: on the objective if there is one, else on the nearest enemy
+	# 7. otherwise advance: on the objective if there is one, else on the nearest enemy
 	var dest := goal
 	if m._cargo_needed() > 0:
 		dest = _nearest_enemy_pos(here)    # escorts clear the road rather than walk to the exit
@@ -165,6 +169,45 @@ func _best_attack_tile(unit: Dictionary, weapon: Dictionary, reach: Dictionary, 
 				best_score = score
 				best = {"tile": tile, "target": inst}
 	return best
+
+## Moves beside the most hurt ally under HEAL_BELOW_PCT of max HP (the shortest walk there) and heals them.
+## Returns whether it healed.
+const HEAL_BELOW_PCT := 50
+
+func _heal_someone(pid: String, reach: Dictionary, occupied: Dictionary) -> bool:
+	var here: Vector2i = m.unit_positions[pid]
+	var best_pct := float(HEAL_BELOW_PCT)
+	var best_tile := Vector2i(-1, -1)
+	var best_dir := Vector2i.ZERO
+	for ally in m.unit_positions:
+		if ally == pid or m._is_cargo(ally):
+			continue
+		var max_hp := int(m.defender_row_for(ally).get("hp", 0))
+		var now := int(m.unit_hp.get(ally, 0))
+		if max_hp <= 0 or now <= 0:
+			continue
+		var pct := 100.0 * now / max_hp
+		if pct >= best_pct:
+			continue
+		var ally_pos: Vector2i = m.unit_positions[ally]
+		var tile := Vector2i(-1, -1)
+		var cost := 1 << 30
+		for t in reach:
+			if (occupied.has(t) and t != here) or m._distance(t, ally_pos) != 1:
+				continue
+			if int(reach[t]) < cost:
+				cost = int(reach[t])
+				tile = t
+		if tile == Vector2i(-1, -1):
+			continue
+		best_pct = pct
+		best_tile = tile
+		best_dir = ally_pos - tile
+	if best_tile == Vector2i(-1, -1):
+		return false
+	if best_tile != here:
+		m._try_move_to(best_tile)
+	return m.heal_toward(best_dir)
 
 ## The Avatar's death ends the map (map_grid._check_avatar_fallen), so the Avatar, like a player reading the
 ## forecast, will not start a fight whose counterattack (normal hits, no crit) could finish it.

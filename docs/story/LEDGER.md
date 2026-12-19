@@ -2423,3 +2423,38 @@ she promises never to look for what Sigrun would have been. That's big symbolism
 Ricberta who spends a long arc as the Venerated's sworn knight is pulled toward the Sanctification ending, not the
 War. That could be the arc itself: a knight whose vows and whose ending disagree. It could also be a contradiction.
 Nick's call.
+
+### The heal action (2026-12-19)
+
+> Yes, design a heal action for faith classes
+
+Asked as four design questions. Nick took three recommendations and chose the bolder option on the fourth:
+- Anyone whose class has faith heals.
+- A heal restores 10 + MAG.
+- It takes the healer's action and earns EXP.
+- **Enemies heal too.**
+
+**Built** (map_grid.gd, tools/canon_edits/heal_action.py, docs/design/HEAL_DESIGN.md):
+- **Player side.** H, or Heal in the action menu, then an adjacent wounded ally. It restores 10 + MAG, never past
+  max HP, and earns 10 EXP with multipliers.
+- **Enemy side.** An enemy faith unit first heals the most hurt ally it can stand beside, if that ally is below 60%
+  of max HP (a drafted threshold). Otherwise it attacks as before.
+- **Autoplay** heals allies under half HP before fighting, so its measurements include healing.
+- **Checks.** test_heal (25 checks, mutation-checked on the enemy side). Validator at baseline. The full suite
+  passes.
+
+**What it changed, autoplay at 20 seeds** (before → after): the slice (d01, d02, d03, Karkadann), the prologue, a02
+and the Simurgh are unchanged. a03 3/20 → 3/20, winning faster (5.7 → 4.3 turns). a07 20/20 → 20/20. e31 15/20 →
+15/20. f02 20/20 → 20/20 with less HP lost (40% → 35%). k21 17/20 → 18/20. h33_mercy 0/20 → 0/20. h34_war1 1/20 →
+0/20. h34_war3 0/20 → 0/20.
+
+**Why so little changes:**
+- **Few healers, and fragile ones.** At the start only Maren and Anselm can heal, both on the Assembly side. Maren
+  falls in every a03 run.
+- **The Diadem route has no healer** until someone certifies into a faith class at level 15. That covers the
+  whole vertical slice.
+- **The enemy healers are bosses who hold their tile** (Boyan, the Simurgh), so each heals only an ally standing
+  right beside it.
+
+**Seen in passing, not new:** with autoplay's base-stat party, the late maps (h33, h34) are 0/20 with or without
+healing. That's a difficulty question for later. It doesn't come from healing.

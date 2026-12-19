@@ -564,6 +564,24 @@
     "notes": "Mounts: HP the Simurgh restores at the start of each of your turns to its rider and every ally beside them (canon: 5 flat)."
   },
   {
+    "param_id": "prm_heal_base",
+    "value": 10,
+    "text": null,
+    "notes": "Heal (any unit whose class has the faith art, [H] on the battle map): HP restored to an adjacent wounded ally is heal_base + the healer's MAG, never past max HP. Nick, 2026-12-19 (story ledger)."
+  },
+  {
+    "param_id": "prm_heal_exp",
+    "value": 10,
+    "text": null,
+    "notes": "Heal: EXP the healer earns per heal, before multipliers (a fight with an equal-level enemy pays exp_base = 10)."
+  },
+  {
+    "param_id": "prm_enemy_heal_below_pct",
+    "value": 60,
+    "text": null,
+    "notes": "Heal: an enemy faith unit spends its turn healing an ally it can reach that is below this percent of max HP (the most hurt first) instead of attacking. DRAFTED threshold."
+  },
+  {
     "param_id": "prm_charge_distance",
     "value": 3,
     "text": null,

@@ -133,6 +133,7 @@ var morphs: Dictionary = {}              # pid -> {"side": "angel"/"demon", "lef
 var morph_tried: Dictionary = {}         # pid -> true once they have gambled this battle
 var charge_stuck: Dictionary = {}    # pid -> the turn on which a charging Karkadann rider cannot move
 var horses_captured := 0             # Warhorses this map's captures have brought in (mount_capture_per_map)
+var _heal_mode := false        # [H] pressed: the next arrow key / click picks the ally to heal
 var _supply_mode := false      # [Q] pressed: the next arrow key / click picks the ally the quartermaster supplies
 var provoked_by := ""          # a Martyr who used Provoke this turn: the coming enemy phase must go for them
 var _active_provoker := ""     # (the same, while that enemy phase runs)
@@ -613,7 +614,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			view.close_menu()
 		return              # a click on an entry is the button's own; anything else waits for the menu to close
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT \
-			and not (_talk_mode or _bribe_mode or _shove_mode or _supply_mode or _sapper_mode != "" or _skald_mode != ""):
+			and not (_talk_mode or _bribe_mode or _shove_mode or _supply_mode or _heal_mode or _sapper_mode != "" or _skald_mode != ""):
 		open_action_menu(true)
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and view != null:
@@ -630,6 +631,8 @@ func _unhandled_input(event: InputEvent) -> void:
 			_skald_click(tile)
 		elif _supply_mode:
 			_supply_click(tile)
+		elif _heal_mode:
+			_heal_click(tile)
 		elif tile.y >= 0 and tile.y < grid.size() and tile.x >= 0 and tile.x < grid[0].length():
 			if not _try_target_click(tile):
 				_try_move_to(tile)
@@ -653,6 +656,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		if _supply_mode:
 			_supply_key(key_event.keycode)
 			return
+		if _heal_mode:
+			_heal_key(key_event.keycode)
+			return
 		if key_event.keycode == KEY_SPACE:
 			open_action_menu()
 		elif key_event.keycode == KEY_P:
@@ -671,6 +677,8 @@ func _unhandled_input(event: InputEvent) -> void:
 			_provoke()
 		elif key_event.keycode == KEY_Q:
 			_begin_supply()
+		elif key_event.keycode == KEY_H:
+			_begin_heal()
 		elif key_event.keycode == KEY_G:
 			_morph()
 		elif key_event.keycode == KEY_R:
@@ -717,6 +725,8 @@ func action_entries() -> Array:
 		out.append({"label": "Strike the statue", "key": KEY_A})
 	if not acted and unit.get("weapon_art") != null:
 		out.append({"label": "Attack", "key": KEY_F})
+	if not acted and can_heal(unit):
+		out.append({"label": "Heal", "key": KEY_H})
 	if roster and not acted:
 		if Progression.can_capture(pid):
 			out.append({"label": "Capture", "key": KEY_C})
@@ -1851,6 +1861,143 @@ func _supply_toward(dir: Vector2i) -> void:
 	_update_status_label()
 	_update_forecast()
 
+# ------------------------------------------------------------------------ Heal
+#
+# [H] (Nick, 2026-12-19, story ledger: "design a heal action for faith classes"). Any unit whose class has the faith
+# art restores heal_base + its MAG to an adjacent wounded ally, never past max HP. It takes the healer's action and
+# earns heal_exp. Enemy faith units heal too, on their phase (_enemy_try_heal). The numbers are canon's
+# promotion_rules rows (heal_base, heal_exp, enemy_heal_below_pct).
+
+## Whether a player unit can heal: its class has the faith art (roster units, by their current class), or, for a unit
+## canon's units table doesn't hold (the prologue's roster, guests), its weapon art is faith. Cargo never heals.
+func can_heal(unit: Dictionary) -> bool:
+	var pid := str(unit.get("punit_id", ""))
+	if pid == "" or _is_cargo(pid):
+		return false
+	if Canon.find_by("units", "unit_id", pid) != null:
+		return Equipment.unit_arts(pid).has("faith")
+	return str(unit.get("weapon_art", "")) == "faith"
+
+## HP one heal restores, before the max-HP cap.
+func heal_amount(mag: int) -> int:
+	return int(Progression.param("heal_base")) + mag
+
+func _begin_heal() -> void:
+	if units.is_empty() or map_won or map_lost:
+		return
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	if not can_heal(unit):
+		info_text = "%s has no faith to heal with." % unit.get("name")
+		return
+	if attacked_this_turn.has(pid):
+		info_text = "%s has already acted this turn." % unit.get("name")
+		return
+	_heal_mode = true
+	info_text = "Heal: which ally? Arrow key or click an adjacent unit (any other key cancels)."
+
+func _heal_key(keycode: int) -> void:
+	if ARROW_DIRS.has(keycode):
+		heal_toward(ARROW_DIRS[keycode])
+	else:
+		_heal_mode = false
+		info_text = "Heal cancelled."
+
+func _heal_click(tile: Vector2i) -> void:
+	var pos: Vector2i = unit_positions.get(units[selected_unit_index].get("punit_id", ""), Vector2i(-1, -1)) if not units.is_empty() else Vector2i(-1, -1)
+	if _distance(pos, tile) == 1:
+		heal_toward(tile - pos)
+	else:
+		_heal_mode = false
+		info_text = "Heal cancelled."
+
+## The selected unit heals the ally one step in `dir`. Public so the auto-player and tests can call it.
+func heal_toward(dir: Vector2i) -> bool:
+	_heal_mode = false
+	if units.is_empty() or map_won or map_lost:
+		return false
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
+	if pos == Vector2i(-1, -1) or attacked_this_turn.has(pid) or not can_heal(unit):
+		return false
+	var who := _occupant(pos + dir)
+	if not who.has("ally"):
+		info_text = "There is no one beside %s to heal." % unit.get("name")
+		return false
+	var ally: String = who["ally"]
+	var label := _occupant_label(who)
+	var max_hp := int(defender_row_for(ally).get("hp", 0))
+	var now := int(unit_hp.get(ally, 0))
+	if now <= 0 or now >= max_hp:
+		info_text = "%s is not hurt." % _cap(label)
+		return false
+	var gained := mini(max_hp, now + heal_amount(int(unit.get("mag", 0)))) - now
+	unit_hp[ally] = now + gained
+	attacked_this_turn[pid] = true
+	var lines: Array[String] = ["%s heals %s for %d HP." % [unit.get("name"), label, gained]]
+	lines.append_array(_award_heal_exp(unit, pid))
+	info_text = " ".join(lines)
+	_update_status_label()
+	_update_forecast()
+	return true
+
+## A heal's EXP (heal_exp, with the unit's multipliers), and any level-ups. Roster units only, as with fights.
+func _award_heal_exp(unit: Dictionary, pid: String) -> Array[String]:
+	var lines: Array[String] = []
+	if not _is_roster_unit(unit) or not Progression.is_known_unit(pid):
+		return lines
+	var rng := rng_override
+	if rng == null:
+		rng = RandomNumberGenerator.new()
+		rng.randomize()
+	var amount := int(round(Progression.param("heal_exp") * Progression.exp_multiplier(pid)))
+	var ups: Array = Progression.grant_exp(pid, amount, rng)
+	lines.append("%s gains %d EXP." % [unit.get("name"), amount])
+	for up in ups:
+		lines.append(Progression.describe_levelup(unit.get("name"), up))
+	if not ups.is_empty():
+		var hp_gain := _apply_progression(unit, pid)
+		unit_hp[pid] = int(unit_hp.get(pid, 0)) + maxi(0, hp_gain)
+	return lines
+
+## An enemy faith unit's turn spent healing: the most hurt ally it can stand beside, if one is below
+## enemy_heal_below_pct of its max HP. Returns whether it healed (then it doesn't attack).
+func _enemy_try_heal(inst: Dictionary, reach: Dictionary, occupied: Dictionary) -> bool:
+	if str(inst.archetype.get("weapon_art", "")) != "faith":
+		return false
+	var below := float(Progression.param("enemy_heal_below_pct"))
+	var target = null
+	var target_pct := INF
+	var target_dest: Vector2i = inst.pos
+	for other in enemies:
+		if other == inst or other.defeated or other.get("neutral", false) or int(other.hp) <= 0:
+			continue
+		var pct := 100.0 * int(other.hp) / maxi(1, int(other.max_hp))
+		if pct >= below or pct >= target_pct:
+			continue
+		var dest := Vector2i(-1, -1)
+		var cost := INF
+		for t in reach:
+			if (t != inst.pos and occupied.has(t)) or _distance(t, other.pos) != 1:
+				continue
+			if float(reach[t]) < cost:
+				cost = float(reach[t])
+				dest = t
+		if dest == Vector2i(-1, -1):
+			continue
+		target = other
+		target_pct = pct
+		target_dest = dest
+	if target == null:
+		return false
+	if target_dest != inst.pos:
+		_enemy_move(inst, target_dest)
+	var gained := mini(int(target.max_hp), int(target.hp) + heal_amount(int(_enemy_combatant(inst).get("mag", 0)))) - int(target.hp)
+	target.hp = int(target.hp) + gained
+	enemy_log.append("The %s heals the %s for %d HP." % [inst.archetype.get("name", "enemy"), target.archetype.get("name", "enemy"), gained])
+	return true
+
 # --------------------------------------------------------------------- the Skald
 #
 # Edda's class. [R] Refresh: an adjacent ally who has already moved or acted may move and act again.
@@ -2709,6 +2856,8 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 	var best := {}
 	if _active_provoker != "" and unit_positions.has(_active_provoker):
 		best = _best_attack(attacker, weapon, reach, occupied, inst, [_active_provoker])   # a Provoke: the Martyr, if it can reach them
+	if best.is_empty() and _enemy_try_heal(inst, reach, occupied):
+		return                                                                              # a healer tends its own first
 	if best.is_empty():
 		var marked := _marked_pids()
 		if not marked.is_empty():
@@ -3473,6 +3622,8 @@ func _update_status_label() -> void:
 		if _is_roster_unit(u) and Progression.can_capture(u.get("punit_id", "")):
 			controls = controls.replace("[Tab] retarget", "[C] capture -- [Tab] retarget")
 			break
+	if units.any(func(u): return can_heal(u)):
+		controls = controls.replace("[Tab] retarget", "[H] heal -- [Tab] retarget")
 	var push_names: Array[String] = []
 	for u in units:
 		var push := Progression.push_name(u.get("punit_id", "")) if _is_roster_unit(u) else ""
