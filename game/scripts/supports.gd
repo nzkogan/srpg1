@@ -304,9 +304,18 @@ func record_turn_end(positions: Dictionary, chapter_route: String) -> int:
 func map_points(chain_id: String) -> int:
 	return _map_points.get(chain_id, 0)
 
-## Banked points for a chain this playthrough.
+## Points a chain counts toward its ranks this playthrough: what has been banked, plus canon's head start
+## (supports.head_start_points, for a pair with a seed offscreen; Nick, story ledger Q235-Q237).
 func points(chain_id: String) -> int:
-	return GameState.support_points.get(chain_id, 0)
+	return int(GameState.support_points.get(chain_id, 0)) + head_start(chain_id)
+
+## Canon's head start for a chain: points it counts as already banked, 0 for most. It never ranks a chain up
+## by itself: settle_map() only ranks chains that have earned points on a map, so a pair still has to fight
+## side by side before their first conversation opens.
+func head_start(chain_id: String) -> int:
+	var row: Dictionary = _by_id.get(chain_id, {})
+	var v = row.get("head_start_points")
+	return 0 if v == null or str(v) == "" else int(str(v))
 
 ## Points still needed for the next rank, or -1 if there is none.
 func points_to_next(chain_id: String) -> int:
@@ -327,7 +336,7 @@ func settle_map(map_id: String) -> Array:
 		return results
 	GameState.support_settled_maps[map_id] = true
 	for chain_id in _map_points:
-		GameState.support_points[chain_id] = points(chain_id) + _map_points[chain_id]
+		GameState.support_points[chain_id] = int(GameState.support_points.get(chain_id, 0)) + _map_points[chain_id]
 	_map_points.clear()
 	var chain_ids: Array = GameState.support_points.keys()
 	chain_ids.sort()

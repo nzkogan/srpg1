@@ -11,7 +11,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Jost=Ram from Jost/Emmerich). Scorpion's failure mode ('carries it long after it stopped being useful') set directly against Ram's virtue (decisive, doesn't look back) -- two opposite relationships to a decision once it's made. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_ricberta",
@@ -25,7 +26,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Ricberta=Crab from Ricberta/Sigrun). Direct tie: Ricberta's own note ('secretly literate... literacy is a deputy tiebreak') is exactly the kind of hidden-competence-as-liability the avatar's own institutional position lets them actually shield, unlike the peers who could only ever gossip about it. Platonic chain, capped at A.",
     "reveals": "literacy",
     "reveals_at_rank": "B",
-    "reveals_about": "u_ricberta"
+    "reveals_about": "u_ricberta",
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_emmerich",
@@ -39,7 +41,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Emmerich=Lion from Jost/Emmerich). Scorpion's habit of relentless scrutiny turned from adversarial to collaborative, directly defusing Lion's failure mode ('cannot take a demotion gracefully') by changing what being watched means. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_sigrun",
@@ -53,7 +56,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Sigrun=Archer from Ricberta/Sigrun). Avatar is route 'both'; Sigrun is diadem. Scorpion's habit of reopening a decision costs real time once a courier is carrying it. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_waldrada",
@@ -67,7 +71,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Waldrada=Scales from Waldrada/Edda). Scorpion's failure mode ('carries it long after it stopped being useful') recognized as the same shape as Scales' failure mode ('delay disguised as deliberation') from the opposite direction -- reopening vs never closing. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_tancred",
@@ -81,7 +86,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Tancred=Goat from Tancred/Anselm). Avatar is route 'both'; Tancred is diadem. Goat's habit of measuring by what was built gives Scorpion's carried grudge a place to be put down. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_maren",
@@ -95,7 +101,8 @@
     "notes": "Avatar=Scorpion is new, off the avatar's own note ('level 1 administrator... voiced and argumentative'), read as someone who keeps re-raising a decision everyone else has let rank settle, which is the Scorpion's virtue ('carries the grudge that keeps everyone honest') read institutionally rather than personally. Maren=Crab is new, off her own note ('winter-dole healer' -- loyalty to the people in her line over the crown's actual allotment, the Crab's own failure mode read as triage under scarcity) -- a deliberate second Crab, distinct from Ricberta's (military/secrecy) by being medical/scarcity-driven instead. Assembly-route avatar option per the original skeleton note; the avatar's sign is treated as fixed across both avatar chains in this pass, the same convention already used for an established unit's sign (Kest, Rinsa), not reassigned per pairing.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_brandt",
@@ -109,7 +116,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Brandt=Bull from Brandt/Solveig). Scorpion's failure mode ('carries it long after it stopped being useful') meets Bull's virtue ('holds ground nobody else could') as a direct model of a decision that doesn't need reopening. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_solveig",
@@ -123,7 +131,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Solveig=Vessel from Brandt/Solveig). Avatar is route 'both'; Solveig is assembly. Scorpion's habit of reopening every input meets the one input that is protected on principle. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_gunnar",
@@ -137,7 +146,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Gunnar=Goat from Gunnar/Edda). Avatar is route 'both'; Gunnar is assembly. Scorpion's habit of re-litigating meets Goat's exacting craft: some questions close when observed. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_edda",
@@ -151,7 +161,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Edda=Maiden from Waldrada/Edda). Scorpion's compulsion to keep re-raising a settled question meets Maiden's own discipline (accuracy over flattery) directly -- one of the only chains where the avatar loses an argument cleanly and accepts it. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_anselm",
@@ -165,7 +176,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Anselm=Fishes from Tancred/Anselm). Cross-route (avatar is route 'both'; Anselm is assembly). Scorpion's habit of re-raising a question meets Fishes' refusal to close one -- the same creed from opposite failure modes. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_kheldar",
@@ -179,7 +191,8 @@
     "notes": "Both units already carry the Scorpion sign (Avatar from Avatar/Maren, Kheldar from Kheldar/Kest) -- a fifth sign-mirror pairing, argued as one grudge-keeper who keeps them for accountability and one who keeps them for leverage. Both route 'both'. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_dietmar",
@@ -193,7 +206,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Dietmar=Lion from Dietmar/Torvald). Scorpion's virtue ('carries the grudge that keeps everyone honest') applied to an institutional question rather than a personal one, directly confronting Lion's failure mode ('cannot take a demotion gracefully'). Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_torvald",
@@ -207,7 +221,8 @@
     "notes": "Both signs reused verbatim (Avatar=Scorpion from Avatar/Maren, Torvald=Crab from Dietmar/Torvald). Scorpion's compulsion to resolve everything meets the one situation where resolving it would be the actual harm -- Crab's loyalty read as something that shouldn't be optimized away. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_rinsa",
@@ -221,7 +236,8 @@
     "notes": "Avatar=Scorpion reused from Avatar/Maren. Rinsa's own already-stated sign, the Vessel, reused verbatim. Direct tie to the endgame: Rinsa's own note calls her 'the only unit who has BEEN down there' regarding whether the Venerated is dead, and the avatar's own note ('voiced and argumentative') makes them exactly the kind of person who'd try to litigate that fact instead of just receiving it. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_avatar_kest",
@@ -235,7 +251,8 @@
     "notes": "Kest's sign (the Twins) is her own already-stated sign, reused verbatim, not reassigned -- same treatment as in the Rinsa/Kest chain. Avatar=Scorpion reused from the Avatar/Maren chain above (see that chain's note for the grounding). Diadem-route avatar option per the original skeleton note.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_ricberta",
@@ -249,7 +266,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Jost=Ram from Jost/Emmerich, Ricberta=Crab from Ricberta/Sigrun). Both diadem-route, ch_d02/ch_d03 -- a freshly-recruited ex-bandit and the levy sergeant who has every institutional reason to distrust him. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_emmerich",
@@ -263,7 +281,8 @@
     "notes": "Jost=Ram is new, off his own note ('ford bandit; lucky sleeper' -- decisive the instant an ambush needs him, constitutionally unable to sit still for anything that isn't one -- the Ram's virtue/failure pair exactly). Emmerich=Lion is new, off his own note ('requisitions clerk; Baron showcase' -- a subordinate whose composure depends on being visibly valued by a superior; the Lion's failure mode, 'cannot take a demotion gracefully,' would hit him hardest of anyone on the roster). Both diadem-route (ch_d02/ch_d03), consistent with the original skeleton note.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_sigrun",
@@ -277,7 +296,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Sigrun=Archer from Ricberta/Sigrun). Both diadem-route (ch_d03/ch_d01). Ram's decisive-under-pressure virtue read as a filter for stakes rather than speed; Archer's failure mode ('says the true thing at the worst moment') is the mechanism that names the bet. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_waldrada",
@@ -291,7 +311,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Waldrada=Scales from Waldrada/Edda). Ram's virtue (decisive, doesn't look back) and Scales' failure mode ('delay disguised as deliberation') both traced back to the same root: a single bad outcome that taught each of them the wrong lesson about deciding at all. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_tancred",
@@ -305,7 +326,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Tancred=Goat from Tancred/Anselm). Both diadem-route village-adjacent recruits (ch_d03), opposite relationships to their own pasts -- Jost's own note ('lucky sleeper') read as someone who stopped trying at anything he couldn't walk away from clean, set against Tancred's own note ('Pardoner line') as someone who took up trying, deliberately, as its own discipline. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_maren",
@@ -319,7 +341,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Maren=Crab from Avatar/Maren). Cross-route (diadem/assembly), post-convergence. Ram's virtue (decisive under pressure) meets Crab's practical loyalty: an on-call role that turns the 'lucky sleeper' note into a working asset. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_brandt",
@@ -333,7 +356,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Brandt=Bull from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_solveig",
@@ -347,7 +371,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Solveig=Vessel from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence. Ram's virtue read as decisiveness-without-premeditation, set directly against Vessel's failure mode ('belongs to everyone and therefore to nobody') -- inherited certainty vs earned spontaneity. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_gunnar",
@@ -361,7 +386,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Gunnar=Goat from Gunnar/Edda). Cross-route (diadem/assembly), post-convergence. Ram's 'lucky sleeper' note recast as an untrained talent for stillness. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_edda",
@@ -375,7 +401,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Edda=Maiden from Waldrada/Edda). Cross-route (diadem/assembly), post-convergence. Ram's stakes-sensitive waking (see Jost/Sigrun) turned into a method for the Maiden's record. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_anselm",
@@ -389,7 +416,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Anselm=Fishes from Tancred/Anselm). Ram's virtue (decisive, doesn't look back) offered as an unintentional answer to Fishes' failure mode ('understands the enemy too well to fight them') -- not resolving the doubt, just modeling a different relationship to acting inside it. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_kheldar",
@@ -403,7 +431,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Kheldar=Scorpion from Kheldar/Kest). Ram's own decisiveness read as an absence of anything to lose, directly undermining Scorpion's whole professional method (leverage via grudges and debts) -- two versions of having nothing held over you, one costly, one useful. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_dietmar",
@@ -417,7 +446,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Dietmar=Lion from Dietmar/Torvald). Ram's virtue (decisive, doesn't look back, doesn't perform) as an implicit rebuke of Lion's failure mode ('cannot take a demotion gracefully') -- indifference to an audience as an alternative to needing one. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_torvald",
@@ -431,7 +461,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Torvald=Crab from Dietmar/Torvald). Cross-route (diadem/assembly), post-convergence. Torvald's inherited habit of keeping watch finally has a use; Jost's 'lucky sleeper' note is recast as an unmet need. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_rinsa",
@@ -445,7 +476,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Rinsa's own already-stated sign, the Vessel). Jost is diadem; Rinsa is route 'both'. Ram's 'lucky sleeper' note meets Rinsa's own job. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_jost_kest",
@@ -459,7 +491,8 @@
     "notes": "Both signs reused verbatim (Jost=Ram from Jost/Emmerich, Kest's own already-stated sign, the Twins). Both diadem-route. Ram's decisiveness offered as a small, revocable loan to Twins' failure mode; deliberately does not touch Kest's withheld reveal, per her own note. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_emmerich",
@@ -473,7 +506,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Emmerich=Lion from Jost/Emmerich). Both diadem-route (ch_d02). Crab's loyalty to her men and Lion's showcase padding meet in a shared, quiet second ledger. Platonic chain, capped at A.",
     "reveals": "literacy",
     "reveals_at_rank": "A",
-    "reveals_about": "u_ricberta"
+    "reveals_about": "u_ricberta",
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_sigrun",
@@ -487,7 +521,8 @@
     "notes": "Signs assigned per the signs tab's own methodology (argued from behaviour, not a keyword): Ricberta=Crab off her own note ('secretly literate... literacy is a deputy tiebreak' -- guards a secret to protect her position and the people under her, the Crab's own failure mode -- loyalty to people over the cause -- is the exact shape of hiding competence to keep her sergeant's post rather than risk promotion scrutiny). Sigrun=Archer off hers ('courier rider' -- ranges out, returns with news, the Archer's failure mode 'says the true thing at the worst moment' is the literal action that breaks the support open in the B->A transition).",
     "reveals": "literacy",
     "reveals_at_rank": "B",
-    "reveals_about": "u_ricberta"
+    "reveals_about": "u_ricberta",
+    "head_start_points": "3"
   },
   {
     "chain_id": "sup_ricberta_waldrada",
@@ -501,7 +536,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Waldrada=Scales from Waldrada/Edda). Both diadem-route (ch_d02). Crab's loyalty-to-people failure mode and Scales' deliberation-as-delay resolve into the same answer from two directions. Platonic chain, capped at A.",
     "reveals": "literacy",
     "reveals_at_rank": "A",
-    "reveals_about": "u_ricberta"
+    "reveals_about": "u_ricberta",
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_tancred",
@@ -515,7 +551,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Tancred=Goat from Tancred/Anselm). Crab's failure mode (a secret carried entirely alone) met by Goat's virtue (unglamorous, witnessed work) reframed as simple witnessing rather than confession -- Tancred's class instinct corrected by Ricberta's actual need. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_maren",
@@ -529,7 +566,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Maren=Crab from Avatar/Maren). A second Crab-Crab pairing (after Ricberta/Torvald) -- distinct angle: a sergeant's discipline-loyalty (what gets hidden to protect a position) meeting a healer's triage-loyalty (who gets fed), both practicing loyalty as discretion rather than disclosure. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_brandt",
@@ -543,7 +581,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Ricberta=Crab from Ricberta/Sigrun, Brandt=Bull from Brandt/Solveig). Cross-route mirror-professionals (both sergeants, both lance/armor), post-convergence. Platonic chain, capped at A -- explicitly not folded into either unit's existing romance chain (Ricberta/Sigrun, Brandt/Solveig).",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_solveig",
@@ -557,7 +596,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Solveig=Vessel from Brandt/Solveig). Crab's failure mode (competence deliberately hidden) set against Vessel's failure mode ('belongs to everyone and therefore to nobody') -- two different relationships to being watched, neither one chosen. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_gunnar",
@@ -571,7 +611,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Gunnar=Goat from Gunnar/Edda). Cross-route (diadem/assembly), post-convergence. Gunnar's own note ('crossbow-certified') turned into a paper he cannot read; Ricberta's secret literacy finally has one safe audience. Platonic chain, capped at A.",
     "reveals": "literacy",
     "reveals_at_rank": "B",
-    "reveals_about": "u_ricberta"
+    "reveals_about": "u_ricberta",
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_edda",
@@ -585,7 +626,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Edda=Maiden from Waldrada/Edda). Cross-route (diadem/assembly), post-convergence. Ricberta's secret literacy becomes a gift to a keeper of the record who can't write. Platonic chain, capped at A.",
     "reveals": "literacy",
     "reveals_at_rank": "B",
-    "reveals_about": "u_ricberta"
+    "reveals_about": "u_ricberta",
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_anselm",
@@ -599,7 +641,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Anselm=Fishes from Tancred/Anselm). Cross-route (diadem/assembly), post-convergence. Ricberta's secret literacy finds a second safe audience; Anselm's dissolved doctrine is useful as a text-critic. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_kheldar",
@@ -613,7 +656,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Kheldar=Scorpion from Kheldar/Kest). Crab's failure mode (competence hidden to protect a position) recognized by Scorpion's own trade (a man built around not being pinned down) as the same posture from two different professions. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_dietmar",
@@ -627,7 +671,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Dietmar=Lion from Dietmar/Torvald). Crab's failure mode (competence hidden to protect a position) recognized by a man on the opposite end of the same axis -- Lion's failure mode being visibility he can't control losing instead of visibility she won't risk gaining. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_torvald",
@@ -641,7 +686,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Torvald=Crab from Dietmar/Torvald). Deliberately paired as a second Crab mirror (after Solveig/Rinsa's Vessel mirror) -- argued as distinct temporal positions on the same failure mode: Ricberta's loyalty protects a future inside a system that still exists, Torvald's preserves a past system that's already gone. Cross-route (diadem/assembly), post-convergence. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_rinsa",
@@ -655,7 +701,8 @@
     "notes": "Both signs reused verbatim (Ricberta=Crab from Ricberta/Sigrun, Rinsa's own already-stated sign, the Vessel). Ricberta is diadem; Rinsa is route 'both'. Ties to Rinsa's own diadem note ('you cannot cross the wall at the Throat without a guide'). Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_ricberta_kest",
@@ -669,7 +716,8 @@
     "notes": "Ricberta=Crab reused from Ricberta/Sigrun. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Crab's own failure mode (hiding a decision to keep it entirely one's own) recognized directly in Kest's compulsive small thefts -- read as the same need for an undecided-by-anyone-else act, given a legitimate outlet instead of a moral lecture. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_sigrun",
@@ -683,7 +731,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Sigrun=Archer from Ricberta/Sigrun). Both diadem-route. Lion's need to be seen redirected into seeing someone else; Archer's failure mode supplies the blunt line that stops the gesture being about the Baron. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_waldrada",
@@ -697,7 +746,8 @@
     "notes": "Both signs reused verbatim from their own established chains above (Emmerich=Lion from Jost/Emmerich, Waldrada=Scales from Waldrada/Edda) -- same unit, same sign, not reassigned per pairing, the same convention as Kest/Rinsa's fixed unit signs. Both diadem-route (ch_d02), consistent with the original skeleton note -- a different-sex option distinct from Waldrada's cross-route pairing with Edda above.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_tancred",
@@ -711,7 +761,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Tancred=Goat from Tancred/Anselm). Both diadem-route. Goat's unglamorous, repeated work is exactly what a Lion clerk's ledger never used to reward. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_maren",
@@ -725,7 +776,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Maren=Crab from Avatar/Maren). Cross-route (diadem/assembly), post-convergence. Crab's loyalty to people over allotment logic gives Lion's need for visible competence something concrete to be competent about. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_brandt",
@@ -739,7 +791,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Brandt=Bull from Brandt/Solveig). Lion's failure mode ('cannot take a demotion gracefully') tested directly against Bull's own security in being exactly what he is, no more -- one honest report as a small, controlled experiment. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_solveig",
@@ -753,7 +806,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Solveig=Vessel from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence. Lion's need to be seen doing careful work meets Vessel's habit of signing over what she was handed. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_gunnar",
@@ -767,7 +821,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Gunnar=Goat from Gunnar/Edda). Cross-route (diadem/assembly), post-convergence. Goat's exacting craft meets Lion's ledger anxiety. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_edda",
@@ -781,7 +836,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Edda=Maiden from Waldrada/Edda). Cross-route (diadem/assembly), post-convergence. Maiden's failure mode ('corrects people who did not ask') inverted by an invitation. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_anselm",
@@ -795,7 +851,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Anselm=Fishes from Tancred/Anselm). Cross-route (diadem/assembly), post-convergence, same convention as Waldrada/Edda and Dietmar/Torvald. Lion's failure mode ('cannot take a demotion gracefully') read as showcase-anxiety, met by Fishes' virtue (understands too many sides to condemn cleanly) offering the one piece of doctrine that actually helps. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_kheldar",
@@ -809,7 +866,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Emmerich=Lion from Jost/Emmerich, Kheldar=Scorpion from Kheldar/Kest above). Direct mechanical tie: Emmerich's own note ('requisitions clerk') is exactly the job that should catch Kheldar's own note ('manifest discrepancy thread') -- the chain is built on the clerk quietly choosing not to catch him. Platonic/rivalry chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_dietmar",
@@ -823,7 +881,8 @@
     "notes": "Both units already carry the Lion sign from their own established chains (Emmerich from Jost/Emmerich, Dietmar from Dietmar/Torvald) -- a third sign-mirror pairing (after the Crab and Vessel mirrors), deliberately leaned into: two men whose shared failure mode ('cannot take a demotion gracefully') collide directly when one uses the other as material instead of treating him as a person. Both diadem-route. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_torvald",
@@ -837,7 +896,8 @@
     "notes": "Both signs reused verbatim (Emmerich=Lion from Jost/Emmerich, Torvald=Crab from Ricberta/Torvald above). Cross-route (diadem/assembly), post-convergence. Direct mechanical tie: Emmerich's own note ('requisitions clerk') applied literally to Torvald's own note ('last of a plague-gutted order') -- what an honest requisition line for a unit of one actually looks like. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_rinsa",
@@ -851,7 +911,8 @@
     "notes": "Emmerich=Lion reused from Jost/Emmerich. Rinsa's own already-stated sign, the Vessel, reused verbatim. Lion's failure mode ('cannot take a demotion gracefully') isolated from actual competence by Vessel's own total lack of an audience -- each envies what the other has too much or too little of. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_emmerich_kest",
@@ -865,7 +926,8 @@
     "notes": "Emmerich=Lion reused from Jost/Emmerich. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. A smaller-scale echo of the Kest/Kheldar rivalry chain, deliberately: same thief, different discrepancy-professional, different resolution (help instead of a working peace). Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_waldrada",
@@ -879,7 +941,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Waldrada=Scales from Waldrada/Edda). Both diadem-route mounted couriers -- Archer's failure mode ('says the true thing at the worst moment') as the literal mechanism that forces Scales' failure mode ('delay disguised as deliberation') into the open. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_tancred",
@@ -893,7 +956,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Tancred=Goat from Tancred/Anselm). Both diadem-route. Archer's speed against Goat's unglamorous repeated work. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_maren",
@@ -907,7 +971,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Maren=Crab from Avatar/Maren). Archer's own function (the scout who comes back with the thing you needed) complicated by Crab's failure mode (loyalty to people that shows as blame when the news is bad) -- resolved practically, not just emotionally. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_brandt",
@@ -921,7 +986,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Brandt=Bull from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence. Archer's failure mode ('says the true thing at the worst moment') as the literal friction, resolved by Bull's virtue ('holds ground nobody else could') reframed as complementary rather than competing roles. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_solveig",
@@ -935,7 +1001,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Sigrun=Archer from Ricberta/Sigrun, Solveig=Vessel from Brandt/Solveig) -- same unit, same sign, not reassigned. Cross-route (diadem Sigrun, assembly Solveig), post-convergence, both couriers by trade -- the professional mirror is the whole hook. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_gunnar",
@@ -949,7 +1016,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Gunnar=Goat from Gunnar/Edda). Archer's own habit (ranges out fast, returns with news) checked by Goat's virtue (exacting, patient craft) -- speed reframed as a habit rather than a requirement. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_edda",
@@ -963,7 +1031,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Edda=Maiden from Waldrada/Edda). Maiden's virtue ('notices the discrepancy nobody else did') catches a compression Sigrun didn't know she was making -- speed as a habit that costs the record accuracy. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_anselm",
@@ -977,7 +1046,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Anselm=Fishes from Tancred/Anselm). Archer's failure mode ('says the true thing at the worst moment') turned into the exact permission Fishes' failure mode ('understands the enemy too well to fight them') needed -- news without the obligation to resolve it. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_kheldar",
@@ -991,7 +1061,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Kheldar=Scorpion from Kheldar/Kest). Sigrun is diadem; Kheldar is route 'both'. Archer's failure mode is the accusation and her virtue is the test. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_dietmar",
@@ -1005,7 +1076,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Dietmar=Lion from Dietmar/Torvald). Both diadem-route. Archer's failure mode is the wound and her virtue ('comes back with the thing you needed') is the repair; ties to Dietmar's one Act 3 gate-holding deed map. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_torvald",
@@ -1019,7 +1091,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Torvald=Crab from Dietmar/Torvald). Archer's own function (ranges out, returns with news) set against a post that generates none -- Torvald's Crab loyalty read as its own form of unreceived dispatch. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_rinsa",
@@ -1033,7 +1106,8 @@
     "notes": "Sigrun=Archer reused from Ricberta/Sigrun. Rinsa's own already-stated sign, the Vessel, reused verbatim. Archer's own function (ranges out, returns with news) set against Vessel's failure mode ('belongs to everyone and therefore to nobody') -- two professions built around carrying something for someone else, argued from opposite ends of what that costs. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_sigrun_kest",
@@ -1047,7 +1121,8 @@
     "notes": "Both signs reused verbatim (Sigrun=Archer from Ricberta/Sigrun, Kest's own already-stated sign, the Twins). Both diadem-route. Ties to Kest's own note (Nikaia, 'six hundred people inside walls built for twenty thousand'). Does not touch her withheld reveal. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_tancred",
@@ -1061,7 +1136,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Tancred=Goat from Tancred/Anselm). Both diadem-route. Scales' failure mode ('delay disguised as deliberation') met directly by Goat's virtue (measures people by what they build, not by snap verdicts) -- a support about being taken seriously in the weighing, not absolved of its outcome. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_maren",
@@ -1075,7 +1151,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Maren=Crab from Avatar/Maren). Scales' failure mode ('delay disguised as deliberation') given a real cost by Crab's virtue (loyalty to people, not causes) -- Maren's practical answer to a question Waldrada's been treating as abstract. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_brandt",
@@ -1089,7 +1166,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Brandt=Bull from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence. Bull's 'holds ground nobody else could' answers Scales' years of deliberation with a plain rule. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_solveig",
@@ -1103,7 +1181,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Solveig=Vessel from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence; both fliers (gp_flier). Scales' years of deliberation set against Vessel's inherited impossibility of deliberating at all. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_gunnar",
@@ -1117,7 +1196,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Gunnar=Goat from Gunnar/Edda). Cross-route (diadem/assembly), post-convergence. Scales' kept-open option made into an actual marked route by Goat's exacting craft. Platonic chain, capped at A. Final-batch chain: with this one the 153-chain grid is fully drafted.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_edda",
@@ -1131,7 +1211,8 @@
     "notes": "Waldrada=Scales is new, off her own note ('resentful Assembly flier; loyalty subplot') read as backstory affiliation, not current playable route -- her units.route field is diadem, so she is a defector FROM the assembly, which resolves the apparent contradiction rather than being a data error. The Scales' own failure mode ('delay disguised as deliberation') is the shape of a years-long refusal to say outright which side she actually serves. Edda=Maiden is new, off her own note ('village reciter' -- keeps the record, notices the discrepancy nobody else did -- the Maiden's virtue/failure pair exactly). This chain only makes sense post-convergence: chapter numbering jumps from d10/a10 to shared b/c/k/m-prefixed chapters starting around ch_b15, and Waldrada joins diadem (ch_d02) while Edda joins assembly (ch_a02) -- flagged so a future writer doesn't place this scene inside either Act 1 branch.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_anselm",
@@ -1145,7 +1226,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Anselm=Fishes from Tancred/Anselm). Scales' failure mode ('delay disguised as deliberation') held contained to one question, contrasted with Fishes' failure mode ('understands the enemy too well to fight them') having spread to swallow everything -- the same doubt, differently bounded. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_kheldar",
@@ -1159,7 +1241,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Kheldar=Scorpion from Kheldar/Kest). Scales' failure mode ('delay disguised as deliberation') set against a man built entirely around never being pinned to one position -- committed permanence vs perpetual adjustability, neither one resolved as superior. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_dietmar",
@@ -1173,7 +1256,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Waldrada=Scales from Waldrada/Edda, Dietmar=Lion from Dietmar/Torvald above). Both diadem-route (ch_d01/ch_d02) -- a defector and the veteran who's built his whole identity on never having been one. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_torvald",
@@ -1187,7 +1271,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Torvald=Crab from Dietmar/Torvald). Cross-route (diadem/assembly), post-convergence. Crab's loyalty to a post rather than a side answers Scales' years of deliberation about sides. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_rinsa",
@@ -1201,7 +1286,8 @@
     "notes": "Waldrada=Scales reused from Waldrada/Edda. Rinsa's own already-stated sign, the Vessel, reused verbatim. Scales' failure mode ('delay disguised as deliberation') correctly diagnosed by Rinsa's professional expertise (someone who watches people actually resolve questions for a living) as something other than deliberation entirely. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_waldrada_kest",
@@ -1215,7 +1301,8 @@
     "notes": "Both signs reused verbatim (Waldrada=Scales from Waldrada/Edda, Kest's own already-stated sign, the Twins). Both diadem-route. Scales and Twins are two flavours of delayed commitment; deliberately does not touch Kest's withheld reveal. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_maren",
@@ -1229,7 +1316,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Maren=Crab from Avatar/Maren). Goat's virtue ('will do the unglamorous work for years') proven rather than argued -- Maren's own Crab failure mode (loyalty that shows in action, not words) sets the terms of what actually earns her trust. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_brandt",
@@ -1243,7 +1331,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Brandt=Bull from Brandt/Solveig). Goat's virtue (unglamorous work, sustained) recognized directly in Bull's own virtue (holds ground) as the same practice from two different classes -- climbing reframed as showing up, repeated. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_solveig",
@@ -1257,7 +1346,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Solveig=Vessel from Brandt/Solveig). Cross-route (diadem/assembly), post-convergence. Goat's virtue (measures people by what they build) offered as an alternative to Vessel's failure mode ('belongs to everyone and therefore to nobody') -- a support about being measured by choice rather than inheritance. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_gunnar",
@@ -1271,7 +1361,8 @@
     "notes": "Both units already carry the Goat sign from their own established chains (Tancred from Tancred/Anselm, Gunnar from Gunnar/Edda) -- a fourth sign-mirror pairing (after Crab, Vessel, and Lion), argued as two different expressions of the same virtue: institutional climb vs solitary craft, each checking the other's blind spot. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_edda",
@@ -1285,7 +1376,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Edda=Maiden from Waldrada/Edda). Maiden's virtue ('notices the discrepancy nobody else did') applied to Goat's own failure mode (measures people, including himself, by what's already built) -- the record-keeper insisting the unglamorous middle counts, not just the finished climb. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_anselm",
@@ -1299,7 +1391,8 @@
     "notes": "Both signs new, off each unit's own note. Tancred=Goat ('village recruit; Pardoner line' -- climbs, unglamorous work for years, measures people by what they've built -- a penitential class line built from humble origins is exactly that climb). Anselm=Fishes ('adrift monk; theology barometer' -- dissolves the boundary, understands the enemy too well to hate or fight them -- a monk whose faith has come unmoored into total ambivalence is the Fishes' failure mode as a starting condition, not an endpoint). Goat's own failure mode (measures people by output) is the exact friction the A-support resolves by Tancred explicitly refusing to apply it.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_kheldar",
@@ -1313,7 +1406,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Kheldar=Scorpion from Kheldar/Kest). Direct moral-code friction: Tancred's own note ('village recruit; Pardoner line') is explicitly a forgiveness/penance class line, set against Kheldar's own note ('manifest discrepancy thread') -- a penitent and an unrepentant profiteer, deliberately not resolved into either converting the other. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_dietmar",
@@ -1327,7 +1421,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Dietmar=Lion from Dietmar/Torvald). Goat's virtue (measured by what's built, the unglamorous middle) offered as the corrective to Lion's failure mode ('cannot take a demotion gracefully') -- ownership of one's own unglamorous history as a hedge against becoming someone else's legend. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_torvald",
@@ -1341,7 +1436,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Torvald=Crab from Dietmar/Torvald). Tancred is diadem; Torvald is assembly. Goat's climb through the Pardoner line finally gets a witness; Crab's dead order gets a last act. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_rinsa",
@@ -1355,7 +1451,8 @@
     "notes": "Both signs reused verbatim (Tancred=Goat from Tancred/Anselm, Rinsa's own already-stated sign, the Vessel). Tancred is diadem; Rinsa is route 'both'. Goat's unglamorous work given a concrete target, and Vessel's pouring-out given a small relief. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_tancred_kest",
@@ -1369,7 +1466,8 @@
     "notes": "Tancred=Goat reused from Tancred/Anselm. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Goat's virtue (unglamorous work, measured by what's built) offered as a concrete counter-example to Twins' failure mode ('won't commit while a better argument exists') -- showing rather than arguing. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_brandt",
@@ -1383,7 +1481,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Brandt=Bull from Brandt/Solveig). This is the class-unlock chain already referenced in units.u_brandt's own note ('Great shield via Maren support'), finally written -- kept platonic/mentorship, not romantic, consistent with the earlier decision (see the Brandt/Solveig and Ricberta/Brandt chains) to keep Brandt's canon class-unlock ally distinct from his actual romance-flagged option. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_solveig",
@@ -1397,7 +1496,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Solveig=Vessel from Brandt/Solveig). Crab's loyalty to people over institutions pushes back against Vessel's failure mode ('belongs to everyone and therefore to nobody') and gets a real accommodation instead of the deference either expected. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_gunnar",
@@ -1411,7 +1511,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Gunnar=Goat from Gunnar/Edda). Both assembly-route. Goat's sustained exacting craft applied to Crab's scarcity triage; a hunter's tracking skill turned into a way of finding the unfed. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_edda",
@@ -1425,7 +1526,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Edda=Maiden from Waldrada/Edda). Both assembly-route, so no convergence framing needed. Maiden's record-keeping applied to Crab's hand-kept names. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_anselm",
@@ -1439,7 +1541,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Maren=Crab from Avatar/Maren, Anselm=Fishes from Tancred/Anselm). Both faith-tree healers (cls_tr_faith), assembly-route, direct doctrine-vs-practice friction. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_kheldar",
@@ -1453,7 +1556,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Kheldar=Scorpion from Kheldar/Kest). Crab's virtue (loyal past reason, to people not causes) as the one thing in Kheldar's orbit he can't out-negotiate, since she isn't negotiating. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_dietmar",
@@ -1467,7 +1571,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Dietmar=Lion from Dietmar/Torvald). Cross-route (assembly/diadem), post-convergence. Lion's need for an audience is met, unexpectedly, by a queue of people the revolution cost. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_torvald",
@@ -1481,7 +1586,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Torvald=Crab from Dietmar/Torvald). A third Crab-Crab pairing -- distinct angle: a healer's scarcity-triage meets a survivor's inherited habit of self-erasure, both forms of loyalty to something numerically dwindling (the dole line's resources, a dead order's men), resolved by making the loyalty additive instead of subtractive. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_rinsa",
@@ -1495,7 +1601,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Rinsa's own already-stated sign, the Vessel). Assembly framing per Rinsa's own note ('the oracle's waiting list is full of your plague dead... why the crown stopped sending the parish lists'). Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_maren_kest",
@@ -1509,7 +1616,8 @@
     "notes": "Both signs reused verbatim (Maren=Crab from Avatar/Maren, Kest's own already-stated sign, the Twins). Cross-route (assembly/diadem), post-convergence. Deliberately leaves Kest's withheld reveal unspoken -- the blank line gestures at it without claiming it, per her own note. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_solveig",
@@ -1523,7 +1631,8 @@
     "notes": "Brandt=Bull is new, off his own note ('gate sergeant', cls_tr_lance/gp_armor) -- a defensive tank who literally holds a gate, the most literal possible read of the Bull's 'will not be moved,' chosen deliberately over a more oblique match. Solveig=Vessel is new, off her own note ('highland pegasus courier; living-prophecy family' -- inherited into a role she didn't choose and carries for others, the Vessel's failure mode 'belongs to everyone and therefore to nobody' read as family inheritance rather than Rinsa's professional/oracular version of the same sign). Brandt's existing 'Great shield via Maren support' note (units.u_brandt) is a separate class-unlock chain, preserved as-is and not folded into this pairing -- this is Brandt's distinct, actually-romance-flagged option, per the original skeleton note.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_gunnar",
@@ -1537,7 +1646,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Gunnar=Goat from Gunnar/Edda). Both assembly-route. Bull's virtue ('holds ground nobody else could') and Goat's virtue ('will do the unglamorous work for years') read as literally complementary combat roles (gate + overwatch) before becoming a philosophical point about measuring one's own worth. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_edda",
@@ -1551,7 +1661,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Edda=Maiden from Waldrada/Edda). Both assembly-route. Bull's failure mode (mistakes stubbornness for principle) softened into a workable rule by Maiden's record-keeping. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_anselm",
@@ -1565,7 +1676,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Anselm=Fishes from Tancred/Anselm). Both assembly-route. Bull's need for a plain thing said against Fishes' habit of qualifying everything. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_kheldar",
@@ -1579,7 +1691,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Kheldar=Scorpion from Kheldar/Kest). Brandt is assembly; Kheldar is route 'both'. Bull's immovability against Scorpion's leverage, resolved in the one place where honesty is the shortest route. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_dietmar",
@@ -1593,7 +1706,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Dietmar=Lion from Dietmar/Torvald). Bull's virtue (holds ground, needs no audience to know it held) offered as a model to Lion's failure mode ('cannot take a demotion gracefully') -- a plainer measure of worth underneath the need to be watched. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_torvald",
@@ -1607,7 +1721,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Torvald=Crab from Dietmar/Torvald). Both assembly-route. Bull's virtue ('holds ground nobody else could') set beside Crab's virtue (loyal past reason) as two adjacent, structurally similar postures on the same wall, differentiated by what's still watching. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_rinsa",
@@ -1621,7 +1736,8 @@
     "notes": "Both signs reused verbatim (Brandt=Bull from Brandt/Solveig, Rinsa's own already-stated sign, the Vessel). Brandt is assembly; Rinsa is route 'both'. Bull's 'holds ground nobody else could' turned into holding a door for the one person who holds it for everyone else. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_brandt_kest",
@@ -1635,7 +1751,8 @@
     "notes": "Brandt=Bull reused from Brandt/Solveig. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Bull's virtue ('holds ground nobody else could') read literally as an answer to Twins' failure mode ('won't commit while a better argument exists') -- standing still long enough for a decision to resolve, rather than running from it. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_gunnar",
@@ -1649,7 +1766,8 @@
     "notes": "Both signs reused verbatim (Solveig=Vessel from Brandt/Solveig, Gunnar=Goat from Gunnar/Edda). Vessel's failure mode ('belongs to everyone and therefore to nobody,' always known, always expected) met by Goat's own solitary expertise -- mapping the blind spots a prophecy never accounted for. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_edda",
@@ -1663,7 +1781,8 @@
     "notes": "Both signs reused verbatim (Solveig=Vessel from Brandt/Solveig, Edda=Maiden from Waldrada/Edda). Maiden's virtue ('notices the discrepancy nobody else did') applied directly to Vessel's failure mode ('belongs to everyone and therefore to nobody') -- catching that even Solveig's own account of herself has been edited for an audience. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_anselm",
@@ -1677,7 +1796,8 @@
     "notes": "Both signs reused verbatim (Solveig=Vessel from Brandt/Solveig, Anselm=Fishes from Tancred/Anselm). Both assembly-route. Vessel's inherited certainty and Fishes' dissolved certainty traded rather than reconciled. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_kheldar",
@@ -1691,7 +1811,8 @@
     "notes": "Both signs reused verbatim (Solveig=Vessel from Brandt/Solveig, Kheldar=Scorpion from Kheldar/Kest). Solveig is assembly; Kheldar is route 'both'. Vessel's inherited gift and Scorpion's leverage economy meet at the one thing neither can monetize. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_dietmar",
@@ -1705,7 +1826,8 @@
     "notes": "Both signs reused verbatim (Solveig=Vessel from Brandt/Solveig, Dietmar=Lion from Dietmar/Torvald). Cross-route (assembly/diadem), post-convergence. Two people raised inside a story bigger than themselves, one chosen and one inherited. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_torvald",
@@ -1719,7 +1841,8 @@
     "notes": "Both signs reused verbatim (Solveig=Vessel from Brandt/Solveig, Torvald=Crab from Dietmar/Torvald). Vessel's failure mode ('belongs to everyone and therefore to nobody') practicing its way toward a chosen, specific act of giving, met by Crab's own duty-bound giving finally naming what it's missing: choice. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_rinsa",
@@ -1733,7 +1856,8 @@
     "notes": "Both units already carry the Vessel sign from their own established chains (Solveig from Brandt/Solveig, Rinsa from her own units row / Rinsa/Kest) -- deliberately paired as a mirror rather than avoided: two Vessels, argued as genuinely distinct (Solveig's family-inherited emptying vs Rinsa's chosen, professional one), with the mirroring itself as the chain's actual subject rather than a coincidence to write around. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_solveig_kest",
@@ -1747,7 +1871,8 @@
     "notes": "Solveig=Vessel reused from Brandt/Solveig. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Vessel's failure mode (inherited, always expected) set against Twins' failure mode (won't commit while a better argument exists) -- inherited certainty envying earned indecision, and vice versa. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_edda",
@@ -1761,7 +1886,8 @@
     "notes": "Gunnar=Goat is new, off his own note ('old huntsman; crossbow-certified' -- decades of solitary, unglamorous, exacting work, the Goat's own virtue read as sustained craft rather than Tancred's institutional-climb version of the same sign). Edda=Maiden reused from the Waldrada/Edda chain above -- same unit, same sign, not reassigned.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_anselm",
@@ -1775,7 +1901,8 @@
     "notes": "Both signs reused verbatim (Gunnar=Goat from Gunnar/Edda, Anselm=Fishes from Tancred/Anselm). Goat's virtue (sustained, exacting, unglamorous craft) offered as an alternate model to Fishes' failure mode ('understands the enemy too well to fight them') -- exactness without doctrine as an answer to doctrine dissolving into ambivalence. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_kheldar",
@@ -1789,7 +1916,8 @@
     "notes": "Both signs reused verbatim (Gunnar=Goat from Gunnar/Edda, Kheldar=Scorpion from Kheldar/Kest). Goat's own lack of ambition or debt makes him the one person Scorpion's whole leverage-based method can't read -- not a puzzle to solve, just company with nothing at stake. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_dietmar",
@@ -1803,7 +1931,8 @@
     "notes": "Both signs reused verbatim (Gunnar=Goat from Gunnar/Edda, Dietmar=Lion from Dietmar/Torvald). Cross-route (assembly/diadem). Goat's virtue (unglamorous work, no audience required) as the direct counter-example to Lion's failure mode ('cannot take a demotion gracefully') -- competence that never needed witnessing in the first place. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_torvald",
@@ -1817,7 +1946,8 @@
     "notes": "Gunnar=Goat reused from Gunnar/Edda. Torvald=Crab reused from Dietmar/Torvald above -- same unit, same sign. Both assembly-route, both the roster's oldest recruitable veterans outside the jagen pair itself. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_rinsa",
@@ -1831,7 +1961,8 @@
     "notes": "Gunnar=Goat reused from Gunnar/Edda. Rinsa's own already-stated sign, the Vessel, reused verbatim. Goat's virtue (unglamorous, solitary, exacting craft) recognized directly in Vessel's own professional practice (the descent, done hundreds of times, for strangers) -- two very different jobs built on the same discipline. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_gunnar_kest",
@@ -1845,7 +1976,8 @@
     "notes": "Both signs reused verbatim (Gunnar=Goat from Gunnar/Edda, Kest=Twins her own already-stated sign). A hunter's patient single-mindedness set against a thief's arguing-both-sides indecision -- Goat's virtue (sustained, exacting craft) as the literal fix for the Twins' failure mode (won't commit while a better argument exists). Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_edda_anselm",
@@ -1859,7 +1991,8 @@
     "notes": "Both signs reused verbatim (Edda=Maiden from Waldrada/Edda, Anselm=Fishes from Tancred/Anselm). Both assembly-route. Direct tie: Edda's own note ('village reciter') as the record-keeper who values Anselm's own note ('theology barometer') -- his doubt-riddled caveats -- as the truest theology in her whole collection, rather than something to be edited into false confidence. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_edda_kheldar",
@@ -1873,7 +2006,8 @@
     "notes": "Both signs reused verbatim (Edda=Maiden from Waldrada/Edda, Kheldar=Scorpion from Kheldar/Kest). Direct tie: Edda's own note ('village reciter,' keeper of the record) applied to Kheldar's own note ('manifest discrepancy thread,' a man who exists to not be pinned down) -- the negotiation over what gets recorded is the whole chain. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_edda_dietmar",
@@ -1887,7 +2021,8 @@
     "notes": "Both signs reused verbatim (Edda=Maiden from Waldrada/Edda, Dietmar=Lion from Dietmar/Torvald). Lion's failure mode ('cannot take a demotion gracefully') read as a preference for legend over an unfinished, unflattering true account; Maiden's virtue ('notices the discrepancy nobody else did') is the literal mechanism that catches him substituting one for the other. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_edda_torvald",
@@ -1901,7 +2036,8 @@
     "notes": "Both signs reused verbatim (Edda=Maiden from Waldrada/Edda, Torvald=Crab from Dietmar/Torvald). Maiden's virtue ('notices the discrepancy nobody else did') deliberately not forced to closure, respecting Crab's own pace on a wound that's still his to carry. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_edda_rinsa",
@@ -1915,7 +2051,8 @@
     "notes": "Edda=Maiden reused from Waldrada/Edda. Rinsa's own already-stated sign, the Vessel, reused verbatim. Direct tie: Edda's own note ('village reciter,' the record-keeper) turned toward Rinsa's own note (the one unit who's actually descended) -- the first time anyone in the archive records the guide instead of the destination. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_edda_kest",
@@ -1929,7 +2066,8 @@
     "notes": "Edda=Maiden reused from Waldrada/Edda. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Maiden's virtue ('notices the discrepancy nobody else did') brushes directly against Kest's own withheld reveal (her twin brother's grief, per her own note, 'never at recruitment... only once a support earns the reveal') -- this chain notices the gap without claiming it, consistent with that note's own instruction. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_anselm_kheldar",
@@ -1943,7 +2081,8 @@
     "notes": "Both signs reused verbatim (Anselm=Fishes from Tancred/Anselm, Kheldar=Scorpion from Kheldar/Kest). Fishes' virtue ('understands the enemy too well to hate them') turned on a man whose whole trade depends on not being understood at all -- Scorpion's failure mode ('carries the grudge that keeps everyone honest') recontextualized as a man who's never had anyone hold him accountable without an angle. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_anselm_dietmar",
@@ -1957,7 +2096,8 @@
     "notes": "Both signs reused verbatim (Anselm=Fishes from Tancred/Anselm, Dietmar=Lion from Dietmar/Torvald). Cross-route (assembly/diadem), post-convergence. Fishes' understanding both sides meets Lion's need for a flattering account; the honest one turns out to be survivable. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_anselm_torvald",
@@ -1971,7 +2111,8 @@
     "notes": "Both signs reused verbatim (Anselm=Fishes from Tancred/Anselm, Torvald=Crab from Dietmar/Torvald). Both assembly-route. Crab's loyalty to a dead order finds a carrier in Fishes' dissolved doctrine, which is at least willing to repeat exactly. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_anselm_rinsa",
@@ -1985,7 +2126,8 @@
     "notes": "Both signs reused verbatim from their own established chains (Anselm=Fishes from Tancred/Anselm, Rinsa=Vessel from her own units row / the Rinsa/Kest chain). Direct thematic tie: Rinsa's own note calls her 'the only unit who has BEEN down there' regarding the Venerated's death, and Anselm's own note calls him a 'theology barometer' -- this chain is the one place a doctrinal crisis meets someone whose authority comes from experience, not doctrine, before the Act 3 question about the Venerated is ever asked. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_anselm_kest",
@@ -1999,7 +2141,8 @@
     "notes": "Anselm=Fishes reused from Tancred/Anselm. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. This chain approaches the edge of Kest's withheld reveal (her twin brother's grief) more closely than most, but stops short of naming it outright, consistent with her own note that the reveal surfaces gradually across her support web and is 'never at recruitment' -- here it's Anselm's own doctrine of sitting in unresolved multiplicity that lets the gesture happen without forcing the confession. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_kheldar_dietmar",
@@ -2013,7 +2156,8 @@
     "notes": "Both signs reused verbatim (Kheldar=Scorpion from Kheldar/Kest, Dietmar=Lion from Dietmar/Torvald). Direct ideological friction: Dietmar's own note ('revolution-generation; obsolescence arc') as an idealist confronting the transactional peace Kheldar's own note ('manifest discrepancy thread') literally profits from -- neither convinces the other, which is the point. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_kheldar_torvald",
@@ -2027,7 +2171,8 @@
     "notes": "Both signs reused verbatim (Kheldar=Scorpion from Kheldar/Kest, Torvald=Crab from Dietmar/Torvald). Kheldar is route 'both'; Torvald is assembly. Scorpion's leverage habit refused at the one moment a debt cannot be priced; ties to the Edda/Torvald record chain. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_kheldar_rinsa",
@@ -2041,7 +2186,8 @@
     "notes": "Kheldar=Scorpion reused from Kheldar/Kest. Rinsa's own already-stated sign, the Vessel, reused verbatim. Scorpion's whole method (leverage via what someone has to lose) meets Vessel's failure mode ('belongs to everyone and therefore to nobody') from the one angle it can't work: nothing personal left to leverage. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_kheldar_kest",
@@ -2055,7 +2201,8 @@
     "notes": "Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Kheldar=Scorpion is new, off his own note ('smuggler merchant-spy... manifest discrepancy thread' -- an information broker who trades in what he remembers and what he can hold over someone, the Scorpion's virtue 'carries the grudge that keeps everyone honest' read as leverage rather than personal grievance). Rivalry-to-working-peace chain between Nikaia's two underworld professionals; capped at A, no romance flag (deliberately platonic -- two people whose whole skillset is not attaching to anything).",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_dietmar_torvald",
@@ -2069,7 +2216,8 @@
     "notes": "Dietmar=Lion is new, off his own note ('revolution-generation; obsolescence arc' -- an old-guard hero whose identity depends on being seen as one, now fading, the Lion's failure mode 'cannot take a demotion gracefully' as the literal obsolescence arc). Torvald=Crab is new, off his own note ('last of a plague-gutted order; force-deployed' -- loyal past reason to an order that no longer exists to give orders, the Crab's virtue/failure pair exactly) -- a third distinct Crab (after Ricberta's military-secrecy and Maren's medical-scarcity readings), argued here as institutional loyalty that survives its own institution's death; the repetition is deliberate, not a shortcut, per the signs tab's own allowance for 18 units over 12 signs. Both jagens, cross-route (diadem/assembly), so this only makes sense post-convergence, same convention as Waldrada/Edda. Platonic chain, capped at A (no S) -- non-romantic chains in this pass cap at A, reserving S for the 10 romance-flagged chains.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_dietmar_rinsa",
@@ -2083,7 +2231,8 @@
     "notes": "Both signs reused verbatim (Dietmar=Lion from Dietmar/Torvald, Rinsa's own already-stated sign, the Vessel). Both-route/diadem convergence. Lion's need for an audience meets the one place with none; ties to Rinsa's own note ('the only unit who has BEEN down there'). Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_dietmar_kest",
@@ -2097,7 +2246,8 @@
     "notes": "Both signs reused verbatim (Dietmar=Lion from Dietmar/Torvald, Kest's own already-stated sign, the Twins). Both diadem-route. Lion's need for a verdict on whether he still matters met by Twins' talent for arguing both sides. Deliberately does not touch Kest's withheld reveal or the decan token, per her own note. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_torvald_rinsa",
@@ -2111,7 +2261,8 @@
     "notes": "Torvald=Crab reused from Dietmar/Torvald. Rinsa's own already-stated sign, the Vessel, reused verbatim. Crab's loyalty (duty held past reason) offered concretely to Vessel's failure mode ('belongs to everyone and therefore to nobody') -- an offer to hold the door for the one person who holds it for everyone else. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_torvald_kest",
@@ -2125,7 +2276,8 @@
     "notes": "Torvald=Crab reused from Ricberta/Torvald above. Kest's sign (the Twins) is her own already-stated sign, reused verbatim. Direct thematic tie to Kest's own note (grieving a twin brother, hidden until supports 'earn the reveal') and Torvald's own note (sole survivor of a wiped order) -- both carry an unspoken grief the chain gestures at without cashing in the full reveal, consistent with her own note that the reveal is meant to surface gradually across her support web, not in any single chain. Platonic chain, capped at A.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   },
   {
     "chain_id": "sup_rinsa_kest",
@@ -2139,6 +2291,7 @@
     "notes": "Rinsa's sign (the Vessel) is already stated on her own units row, reused verbatim, not reassigned. Kest=Twins is new, off her own note ('prodigious thief... picking through the ruin of an economy rather than preying on' -- implies a thief who constantly argues the moral case for her own targets, the Twins' own virtue/failure -- sees the case against her own position, won't commit while a better argument exists -- matches a Locke-Lamora-archetype code-bound thief exactly). Twins-won't-commit x Vessel-belongs-to-nobody is two different roads to the same non-attachment, which the S-support is built to break, not resolve away.",
     "reveals": null,
     "reveals_at_rank": null,
-    "reveals_about": null
+    "reveals_about": null,
+    "head_start_points": null
   }
 ]

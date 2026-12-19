@@ -27,6 +27,8 @@ func _initialize() -> void:
 	_reset()
 	_settle_tests()
 	_reset()
+	_head_start_tests()
+	_reset()
 	await _map_integration_test()
 	_reset()
 	print("%d checks, %d failed" % [_checks, _failures])
@@ -264,3 +266,20 @@ func _map_integration_test() -> void:
 	if is_instance_valid(again):
 		again.queue_free()
 	await process_frame
+
+## Canon's head start (supports.head_start_points; Ricberta and Sigrun have 3, story ledger Q235-Q237): it counts
+## toward ranks but is never banked, and it can't open a conversation before the pair has earned on a map.
+func _head_start_tests() -> void:
+	var rs := "sup_ricberta_sigrun"
+	var jr := "sup_jost_ricberta"
+	check(_sup.head_start(rs) == 3 and _sup.head_start(jr) == 0, "canon gives Ricberta and Sigrun a head start of 3, Jost and Ricberta none")
+	check(_sup.points(rs) == 3 and _sup.points_to_next(rs) == 0, "the head start counts before anything is banked")
+	check(_sup.settle_map("map_hs_apart").is_empty() and _sup.current_rank(rs) == "",
+		"a map where they earned nothing together opens nothing")
+	_sup.begin_map()
+	_sup.record_turn_end({"u_ricberta": Vector2i(0, 0), "u_sigrun": Vector2i(1, 0), "u_jost": Vector2i(0, 1)}, "diadem")
+	var ups: Array = _sup.settle_map("map_hs_together")
+	check(_sup.current_rank(rs) == "C", "one turn side by side opens their C (head start 3 + 1)")
+	check(_sup.current_rank(jr) == "", "the same single point leaves a pair with no head start short of C")
+	check(int(_gs.support_points.get(rs, 0)) == 1 and _sup.points(rs) == 4, "only the earned point is banked; the head start is never saved")
+	check(ups.size() == 1 and ups[0]["chain_id"] == rs, "the rank-up is reported once")

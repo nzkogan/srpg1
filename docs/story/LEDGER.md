@@ -2289,3 +2289,21 @@ quicker, who laughs first. That's worth Nick's own hand when he rewrites the cha
 from supports.gd: C needs 3 points, a map pays at most 3 per chain, and the two first share a map at d02. A head
 start of 3 would open their C conversation after d02, their first fight together, instead of a map or more later.
 Nothing is built yet. It's an exception to the systems freeze and needs Nick's yes.
+
+### The head start: a yes to the freeze exception (2026-12-19)
+
+> Yes, most folks only have one romantic pairing so far, this is not a big deal
+
+**Built** (tools/canon_edits/ricberta_sigrun_head_start.py, game/scripts/supports.gd):
+- **Canon.** The supports tab has a new column, `head_start_points`: points a chain counts as already banked on a new
+  playthrough. Blank means none. sup_ricberta_sigrun has 3, the cost of C. It's the only chain with one.
+- **The rule.** The head start counts toward ranks but is never saved, and it can't open a conversation on its own.
+  A chain ranks up only after a map where the pair earned points together. So Ricberta and Sigrun's C opens after
+  the first map where they spend even one turn within two tiles of each other. That's d02 at the earliest, since
+  Ricberta joins there. Without the head start, it takes a full map's worth of turns side by side.
+- **What doesn't change.** On an Assembly run Sigrun never appears, so the head start does nothing. Every other
+  chain is unaffected.
+- **Checks.** Validator at baseline. 8 new checks in test_support_earning. The full suite passes.
+
+**The exception, on the record.** This is the first rule added since the 2026-11-17 freeze, at Nick's word. The
+supports system already existed; this adds one data column and one small rule to it.
