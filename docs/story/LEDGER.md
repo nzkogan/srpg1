@@ -1934,3 +1934,43 @@ That's your thesis about belief played out on the player: people fight hard for 
 219. Where does the pact ending sit: after the Idol is defeated, on the Hierophant branch, or on a route of its own?
 220. What must the player have done for the Avatar to reach it?
 221. Who is the player who'd like the new god, and what does it give them that the pact doesn't?
+
+### Q219 (answered 2026-12-19)
+
+> Idol is defeated
+
+**Claude's reading.** The good ending follows the Idol. On the Enlightened One branch, his ascension is corrupted, the
+company fights the false god directly, and once it's defeated the Avatar makes and embodies the pact among the
+living. The god fails, and people agree with each other instead.
+
+**Where this meets canon.**
+- **The Idol's aftermath already leaves room.** Canon's Perverse ending: he "is exposed while still alive rather than
+  killed", and "a remnant decides the defeat was itself a hidden necessary step and continues practicing in secret"
+  (the Great Disappointment anchor). The pact would come after that, made in a world where a remnant still believes.
+- **The collision: the telemetry now points the wrong way.** Canon decides between the two outcomes with hidden
+  signals (ascension_signals). Sanctification happens when the debts behind his power were "genuinely offered, not
+  extracted", and the signals read how the *player* behaved:
+  - dispersal over kills,
+  - the Unstained's refusal honored,
+  - Kest's arc closed as restitution,
+  - the forge used to help rather than extract,
+  - Maren's defection mended with genuine amends.
+
+  A kind, honest player makes the god genuine, which is now the bad ending. A careless, extractive player corrupts the
+  ascension, which leads to the Idol and the good ending. So the kindest play reaches the bad ending, the opposite of
+  your pro-social pact. Either that's a deliberate, bitter twist, or the signals need re-reading (Q222).
+- **Canon changes waiting** (nothing is edited yet):
+  - the GOOD/BAD labels on the endings tab,
+  - a new ending row for the pact, whose name and words are yours,
+  - the Idol chapter (ch_e32_perverse) changing from a terminal chapter into the road to the good ending,
+  - the telemetry's direction, once Q222 is answered.
+
+**Priors moved.**
+- The endings (Nick's): Sanctification gives a new god, the bad ending some players will like. The Idol is defeated,
+  then the Avatar's pact follows, the good ending. The Hierophant branch ends with his failed bid (Q179, Q181).
+
+## Round 2h (asked 2026-12-19)
+
+222. Canon's telemetry makes the god genuine when the player has been kind and honest, which is now the bad ending.
+     So the kindest player gets the bad ending. Is that the twist you want, or should the signals be re-read?
+223. What is the good ending called?
