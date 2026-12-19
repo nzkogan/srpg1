@@ -1076,3 +1076,55 @@ The Hierophant thread is resting. These open questions move the most canon, in o
 3. **Q81.** In one sentence, what did the Venerated actually teach before anyone argued about it?
 4. **Q2.** Picture the ending you like best. What is the last image on screen before the credits?
 5. **Q98.** What are "part 1" and "part 2": canon's acts, two halves of this game, or this game and its sequel?
+
+### Q6 and Q5: the hero (answered 2026-12-19)
+
+> The avatar reflects secular neoliberal humanism; the avatar wants peace and for people to have the opportunity to
+> succeed on their own terms. The hero is a clerk because any decent Bildungsroman starts small, and we need
+> something that is reflective of a life of the mind, but not in an elitist fashion.
+
+**Claude's reading.**
+- **Q6.** The Avatar is the game's secular humanist. The Avatar wants peace, and wants people to have the chance to
+  succeed on their own terms. The answer doesn't separate chapter 1 from the last chapter. In a Bildungsroman the want
+  may stay the same while the person changes; Q147 asks what changes.
+- **Q5.** A clerk because a coming-of-age story starts small, and because a clerk lives a life of the mind without
+  being a scholar or a noble. Literate, not learned. Useful, not grand.
+
+**Where this meets canon.**
+- **"Secular" puts the hero inside your laws.** Binding takes authority defined by conviction, and a convinced atheist
+  can bind and resist binding (Q57, Q69). The Avatar's class, the Strategist, already has **authority** as its second
+  art ("orders not swords"). If the Avatar is a *convinced* secularist, the hero is one of the few people in the world
+  who can do what Sargath did. If the Avatar is merely unsure, the hero can't. Q148 asks which.
+- **"Provenance: no paperwork exists."** That's the Strategist class's canon note. A clerk whose own records don't
+  exist is a Bildungsroman opening waiting to be used, and it's yours to decide what it means.
+- **The birth sign is a grudge.** The Avatar is born under the Scorpion: "carries the grudge that keeps everyone
+  honest", failing "carries it long after it stopped being useful". Canon never says what the grudge is. A hero who
+  wants peace and carries a grudge is a flaw already built in.
+- **"Neoliberal" lands on the Enlightened One.** The Company of the Road teaches that grace is credit "extended to
+  someone who cannot cover it", and the Enlightened One is generous on fair terms. His ending turns on whether the
+  debts were "genuinely offered, not extracted". That is the central argument about markets, given a god. If the
+  Avatar's worldview is opportunity on one's own terms, the Enlightened One branch puts the hero's own ideology on
+  trial. That would fit Q1's "humanist in both the positive and negative light".
+- **Literacy is already power.** Ricberta is secretly literate, and literacy is a deputy tiebreak. The Anzu answers
+  whoever can read the register. Q54, never answered, asked whether literacy is power over gods. A clerk is the
+  literate commoner.
+
+**Priors moved.**
+- The hero (low → medium): a secular humanist clerk who wants peace and fair chances. There's still nothing personal:
+  no family, history, grudge or wound.
+- The themes (low → medium): the hero's own politics are part of what the game examines, most directly on the
+  Enlightened One branch.
+- New hypothesis, unconfirmed: the hero and Sargath are both people of the written word with authority. Sargath used
+  it to bind gods. The question is what the clerk does with it.
+
+## Round 1p (asked 2026-12-19)
+
+147. A Bildungsroman ends with someone changed. What does the Avatar understand in the last chapter that they didn't
+     in the first?
+148. Is the Avatar a convinced secularist or an uncertain one? Under your rules, only the convinced can bind.
+149. Is the Enlightened One the Avatar's own worldview made into a god?
+150. Q1 said the story is humanist "in both the positive and negative light". What does the Avatar's humanism get
+     wrong?
+151. Pug ends as a master magician and Garion as a king. What is the clerk at the end?
+152. The Avatar is born under the Scorpion and carries a grudge. Against whom, and for what?
+153. Who taught the Avatar to read, and who gave them the post at the tally house?
