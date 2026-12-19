@@ -1666,3 +1666,50 @@ teaching and the trials contradict each other. It may be the most important ques
 199. Which sect misreads the teaching most dangerously, and what does it get wrong?
 200. Can anyone know their own purpose while alive, or is it only visible afterwards?
 201. Is the Avatar's arc a refutation of the Venerated, or proof the Venerated was right?
+
+### Q197 (answered 2026-12-19)
+
+> The trial judges virtu and ethos
+
+**Claude's reading.** This resolves the contradiction. Purpose is given, and every free act carries it out, so the
+trial doesn't ask *whether* a soul fulfilled its purpose. It asks *how*. With what **virtù**, the excellence or force
+brought to the acting, and with what **ethos**, the character shown in it. The what is given; the how is judged.
+
+**The word matters.** "Virtu" can mean two very different things:
+- **Machiavelli's virtù**: the skill and nerve to act and bend fortune, with morality set aside. Cesare Borgia had
+  it.
+- **Virtue in the older sense** (Latin *virtus*, Aristotle's *aretē*): excellence of character, courage first.
+
+A Machiavellian trial rewards the bold and effective, while the older sense rewards the good. With ethos alongside,
+the trial might judge both: what a soul could do, and what it was. Q202 asks which you mean.
+
+**Where this meets canon.**
+- **The signs already give everyone a virtue and a failing.** The Ram is "decisive under pressure" and "cannot sit
+  still long enough to be told the plan". The Scorpion "carries the grudge that keeps everyone honest" and carries it
+  "long after it stopped being useful". If ethos is judged, the trial might ask which of its two halves a life lived
+  by (Q203). That's a reading of what's already in the workbook, not an addition.
+- **Machiavelli sets virtù against *fortuna*.** If the purpose given at birth is a soul's fortune, virtù is what it
+  made of that fortune (Q204). Fortune's wheel is a big dramatic symbol waiting to be used.
+- **The Hierophant offered a counterfeit ethos.** His sermon said belief in him *signals* strength of character.
+  Ethos is also one of Aristotle's three means of persuasion, the speaker's credibility. The Hierophant persuades by
+  ethos and promises ethos. The trial weighs the real thing. His own trial is where the counterfeit is tested (Q205).
+- **It's consistent with the thieves.** Stealing grain isn't defining (Q139), and the trial weighs character and
+  excellence, not offences.
+- **Three judgments, now sharp.**
+  - The crown counts deeds (the docket).
+  - The Hierophant claims belief is character.
+  - The soul trial weighs virtù and ethos.
+
+**Priors moved.**
+- The soul trial (Nick's, high): purpose is given; what's judged is the virtù and ethos with which it was lived.
+- The signs (load-bearing): each sign's virtue and failing are the raw material of ethos.
+
+## Round 2b (asked 2026-12-19)
+
+202. Machiavelli's virtù (the skill and nerve to act, morality aside) or virtue in the older sense (excellence of
+     character)?
+203. Every sign gives a virtue and a failing. Does the trial ask which of the two a life was lived by?
+204. Machiavelli sets virtù against fortune. Is the purpose given at birth the fortune, and virtù what a soul makes of
+     it?
+205. The Hierophant told the crowd belief proves character. At his own trial, what does his ethos show?
+206. Who in the cast has great virtù and poor ethos, and who has the reverse?
