@@ -1236,3 +1236,44 @@ already yours, so keep going with the specifics.
 165. Does the Avatar know their own birthday?
 166. Where does a clerk look for their own family's record, and who keeps it?
 167. Who in the company is the first to feel like family, and when does the Avatar notice?
+
+### Q161 (answered 2026-12-19)
+
+> The avatar finds out their origins, and they are ordinary (though lowkey I am tempted to do otherwise on a
+> narcissistic angle; the Kohanim may be descended from Moses, technically)
+
+**Claude's reading.** The answer is ordinary: the Avatar's origins are nothing special. That fits the hollow summit
+and the thesis that lineage, like belief, is something people make matter. The temptation is a grand lineage, and the
+example you reach for is the Kohanim, the hereditary priestly line.
+
+**A fact check that turns out to be useful.** The Kohanim descend from **Aaron**, Moses's brother, not from Moses.
+Moses's own descendants were ordinary Levites. There's a stranger story in the text, though. Judges 18:30 names the
+priest of an idol shrine at Dan as "Jonathan, the son of Gershom, the son of Manasseh". In the Hebrew, the *nun* that
+turns "Moses" into "Manasseh" is written raised above the line. Rabbinic tradition (Bava Batra 109b) says the priest
+was Moses's grandson, and that a copyist added the letter to spare Moses the shame. A great lineage hidden by one
+scribe's letter is very close to canon's First Register, where a page lost in copying lets a name slip out of the
+world. This is offered as a source, not a suggestion.
+
+**Where this meets canon.** Canon already leans toward the grand version, as drafted text:
+- The prologue roster says Sargath is the ancestor of **"the Strategist line"**, and the Strategist is the Avatar's
+  class.
+- Nashar, the prologue's scribe, carries **"The Unwritten Ledger"**. He is the ancestor of **"the surveyor, and the
+  whole clerk thread"**, and he teaches "protect-the-unit, and the ending". The player "spends the map vaguely
+  protecting him without knowing why".
+- Every other prologue unit's "ancestor_of" names a *class* (Tasme → "the riding column", Bel-Iddin → "General, Great
+  shield"). So these most likely mean lineages of craft, not blood. Read your way, they stay that: the Avatar
+  inherits Sargath's art and Nashar's trade, not their blood. Q169 checks.
+
+**Priors moved.**
+- The hero's origins (Nick's): ordinary. A grand lineage tempts you and isn't chosen.
+- Canon's prologue (drafted): Sargath and Nashar are ancestors of crafts the Avatar practices. That gives the
+  prologue a reason to matter to the present without a bloodline.
+
+## Round 1s (asked 2026-12-19)
+
+168. If the Avatar learned they came from someone great and it *still* mattered little, would that make the summit
+     hollower than an ordinary answer, or less hollow?
+169. The prologue says Sargath is the ancestor of "the Strategist line" and Nashar of "the whole clerk thread". Are
+     those lineages of craft or of blood?
+170. What ordinary thing does the Avatar learn: a name, a trade, a village, a grave?
+171. Who tells the Avatar, or where is it written down?
