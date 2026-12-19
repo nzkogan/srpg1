@@ -2011,3 +2011,54 @@ living is what people make once the god has failed them.
 223. What is the pact ending called?
 224. In *Three Houses* each route validates its lord's view. Whose perspective does each of your four endings
      validate: Sanctification, the pact, Subterfuge (mercy) and the War (execution)?
+
+### Q224 (answered 2026-12-19)
+
+> Sanctification validates the Venerated, who might need to be a net new character looking at our list so far; the
+> pact validates the Avatar; subterfuge validates Kheldar; War validates Ricberta
+
+**Claude's reading.** Each ending has a "lord", in the *Three Houses* sense: a character whose way of seeing the world
+that ending proves right.
+
+| Ending | Whose view it validates |
+|---|---|
+| Sanctification (the new god) | the Venerated |
+| The pact (after the Idol) | the Avatar |
+| Subterfuge (mercy for the Hierophant) | Kheldar |
+| The War (execution) | Ricberta |
+
+**Where this meets canon.**
+- **The Venerated, and Sanctification.** It fits: the Venerated taught that everyone has a divine purpose (Q81), and
+  Sanctification gives the world a single, genuinely good god. But the Venerated is history (90 to 40 years before),
+  not a character on screen. You suspect a new character is needed. Canon already has one figure who might be the
+  Venerated walking unrecognized: **"the small odd traveler"** (npc_errand), a "hidden god" in the "Emmaus register",
+  present in all three acts, with "zero mechanical payoff; never confirmed". On the road to Emmaus, the risen Jesus
+  walks with two disciples who don't recognize him until he breaks bread (Luke 24). This is TRUTH.md #2's question
+  (is the Venerated dead?), and it's yours to answer (Q225).
+- **Kheldar, and Subterfuge.** Kheldar is the smuggler merchant-spy who appears in chapter 1 unkillable and escapes on
+  turn 6, and who has the "manifest discrepancy thread". Subterfuge is his world: the movement goes underground and
+  the real business carries on out of sight. Canon doesn't say what Kheldar *believes* (Q226). (The open Q17 still
+  stands: he shares Silk's real name from the Belgariad.)
+- **Ricberta, and the War.** Ricberta is a levy sergeant who is secretly literate, with literacy as a deputy
+  tiebreak. In her support with Maren, she'd rather a man go hungry a week than lose his post. The War is the
+  execution branch: the trial's broken impartiality sets off a long, grinding conflict. What she believes that the
+  War proves right isn't in canon (Q227).
+- **The route problem.** Ricberta joins only on the **Diadem** route (in ch_d02). The War is on the Hierophant branch,
+  open to either route. An Assembly player could reach the ending that validates her without ever having met her.
+  Kheldar joins on both routes, so he has no such problem (Q228).
+
+**Priors moved.**
+- The endings (Nick's): each validates one character's view. The Venerated (perhaps a new character), the Avatar,
+  Kheldar and Ricberta are the four "lords".
+- The Venerated (history → possibly on screen): the ending that validates the Venerated may need the Venerated
+  present.
+
+## Round 2j (asked 2026-12-19)
+
+225. Should the Venerated appear on screen, and as what? Canon already has "the small odd traveler", a hidden god in
+     the Emmaus register who is never confirmed.
+226. What does Kheldar believe that Subterfuge proves right?
+227. What does Ricberta believe that the War proves right?
+228. Ricberta joins only on the Diadem route. What does the War mean on an Assembly run, where she's never met?
+
+Still open: Q223, the pact ending's name.
