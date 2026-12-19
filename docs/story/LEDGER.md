@@ -1423,3 +1423,59 @@ meant.
 181. When the player has backed the Hierophant's bid, what does its failure look like on screen?
 182. On Sanctification, does the Enlightened One stand on the field for the company to protect, and what can he do
      there?
+
+### Q181: how the Hierophant falls (answered 2026-12-19)
+
+> We see the hierophant buried alive by what appears to be an avalanche from the mountain; the fire still burns- a
+> later sidequest returns to the site, touching the flame transports you to the underworld where the soul trial of
+> the hierophant takes place, you defeat all of his allies to be able to damage him, then he falls relatively
+> easily. The reward is an eternal flame tome
+
+**Claude's reading.**
+- **The fall.** His bid for godhood ends with the Hierophant buried alive under what *appears* to be an avalanche
+  from the mountain. So there is a mountain (Q116).
+- **The sign survives the man.** The fire he swore would burn forever goes on burning. He failed, and his sign
+  didn't.
+- **The flame is a portal.** In a later sidequest the company returns to the site. Touching the flame carries them
+  to the underworld, into the Hierophant's own soul trial. That's your Q55 law (trials seen through portals to the
+  underworlds), and it gives the eternal fire a second meaning.
+- **The trial as a battle.** The Hierophant can't be hurt until all his allies are defeated. Then he "falls
+  relatively easily". His strength was never his own: it was the people standing with him. That's your invocation
+  fraction (Q26) as a boss fight: a god-claimant is as strong as his believers, and alone he is small. It's also the
+  hollow summit again, a big figure who turns out small.
+- **The reward** is an eternal flame tome, a reason-art weapon taken from the fire.
+
+**Where this meets canon.**
+- **"What appears to be" matches canon's scar discipline:** "every scar supports at least two incompatible
+  explanations and the game confirms none" (regions). An avalanche that might be judgment and might be snow is
+  exactly that. Q184 asks whether you want it left open.
+- **Which branch?** On execution he dies at Kaisareia by sentence. The avalanche needs him alive and free, which
+  points to the mercy branch (Subterfuge: the movement goes underground and "a second battle" follows). Q183 checks.
+- **The reward fits what's built.** Named sacred texts already drop as weapons (the Miroslav Gospel at the March
+  Shrine, the Zographos Codex). A dropped tome needs no new system. It isn't a legendary weapon; those four are
+  forged only.
+- **The shield doesn't fit what's built.** Nothing in the combat rules makes a boss immune until its allies fall.
+  The prologue statue has its own separate attack, but that's a different rule. "Defeat all his allies to damage him"
+  is a new mechanic, and systems are frozen (Q188).
+- **It's a new paralogue on the Hierophant branch,** after the vertical slice. It needs an underworld look; the
+  ground palettes today are balkan, maghreb and cave. That's a brief for Antigravity when the time comes.
+- **The word "tome" now means two things.** Q93's ancient tome translates the ceremony's runes and reveals Samigina.
+  The eternal flame tome is a weapon. Q187 asks whether they meet.
+
+**Priors moved.**
+- The Hierophant (very high): he preaches, is sentenced, bids for godhood, and is buried alive, while his fire burns
+  on. His soul trial is a playable sidequest reached through the flame, and alone he is weak.
+- The portal law (Nick's, now concrete): the eternal flame is the game's first named door to an underworld.
+- Systems: this sidequest wants one new rule (the shield). It's a decision for you, not for the build.
+
+## Round 1x (asked 2026-12-19)
+
+183. Which branch does the avalanche happen on: mercy, execution, or both?
+184. "What appears to be an avalanche": what else could it have been, and should the game ever say?
+185. The fire still burns after his bid fails. Is his prophecy true after all, or is something else keeping it lit?
+186. Who are the allies in his soul trial: his believers, the acolyte, the starving thieves of the siege, someone
+     else?
+187. Does Samigina, or the tome that names Samigina, appear in his trial?
+188. "Defeat his allies before he can be hurt" is a new combat rule, and systems are frozen. Lift the freeze for this
+     one fight, or have it play out within the existing rules?
+189. Where is the mountain, and is it the "Mount" of his sermon?
