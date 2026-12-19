@@ -2312,3 +2312,29 @@ supports system already existed; this adds one data column and one small rule to
 
 238. On an Assembly run Ricberta crosses over, and Sigrun, who is Diadem-only, stays behind on the other side. What
      becomes of the seed between them?
+
+### Answer to Round 2q (2026-12-19): a new support system, and the two of them
+
+> We're going to give a post chapter menu option to let finite character interactions happen if people want to
+> enhance supports, the being near each other in battle maps bit was always a little arbitrary. Ricberta is a little
+> rigid in pure of heart Sigrun has similar values but playfully nudges her to open up
+
+Q238 (the seed on an Assembly run) is still open. This answer went somewhere else, and both parts are worth having.
+
+**The two of them.** Ricberta is a little rigid and pure of heart. Sigrun shares her values but playfully nudges her
+to open up. That's the chemistry engine Q237 needed: the same values, different temperatures. It gives a support
+scene its rhythm, with one character holding a line and the other teasing at it.
+
+**Where it rubs against canon:**
+- **"Pure of heart" vs one drafted line.** In the drafted Maren chain (DRAFTED, provisional) Ricberta would "rather
+  he go hungry a week than lose his post". That's protective, but it's a hard call made over someone's head. Pure of
+  heart can carry it if she's wrong for good reasons. Nick's to judge when he rewrites.
+- **Sigrun's sign is the Archer:** "says the true thing at the worst moment". Playful nudging is close kin to that.
+  The drafted chain has her quiet and tactful instead, not saying it in front of others, which is the opposite
+  temperature. Again Nick's to rewrite.
+- **Rigid and pure of heart, among comrades forced into war crimes (Q234).** She saw it and didn't do it, or did it
+  and it broke something. Not asked yet; a later question.
+
+**The system.** A post-chapter menu option. The player spends a finite number of interactions on pairs to raise
+their supports, instead of relying only on who stood near whom in battle. That's a new mechanic, at Nick's word,
+like the head start. Design questions went to Nick before building.
