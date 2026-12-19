@@ -256,6 +256,17 @@ func _certification() -> void:
 	check(r["ok"] and _eq.unit_arts("u_jost") == ["axe", "lance"], "Jost certifies as a Billman and now knows axe AND lance")
 	check(_eq.can_wield("u_jost", "wpn_halberd"), "...so he can wield the halberd")
 	check(_p.stats_for("u_jost")["spd"] == 8 + int(_p.param("jump_spd")), "hybrids (infantry) carry no shape overlay")
+	# the Templar (Nick, story ledger Q239): lance + faith, open at level 15 to any lance unit
+	_reset(); _gs.gold = 5000
+	_p.state("u_ricberta"); _gs.progression["u_ricberta"]["level"] = 15
+	var tem_opt := {}
+	for o in _p.promotion_options("u_ricberta"):
+		if o["class_id"] == "cls_templar": tem_opt = o
+	check(not tem_opt.is_empty() and not tem_opt["locked"], "a lance unit is offered the Templar, unlocked")
+	check(not _eq.can_wield("u_ricberta", "wpn_faith_basic"), "before certifying, Ricberta can't wield a rite")
+	r = _p.promote("u_ricberta", "cls_templar")
+	check(r["ok"] and _eq.unit_arts("u_ricberta") == ["lance", "faith"], "Ricberta certifies as a Templar and knows lance AND faith")
+	check(_eq.can_wield("u_ricberta", "wpn_faith_basic") and _eq.can_wield("u_ricberta", "wpn_lance_mid"), "...so she wields rites and lances")
 	# the personal milestone and the shadow line
 	_reset(); _gs.gold = 5000
 	_p.state("u_avatar"); _gs.progression["u_avatar"]["level"] = 15

@@ -810,5 +810,19 @@
     "notes": "DRAFTED, not placed on any unit. The axe+lance pair the halberd needs (weapons.wpn_halberd req_arts) -- no existing class has it. Added 2026-10-02 so the overlap-weapon proficiency rule has a wielder; the first user is the enemy archetype ea_billman.",
     "unlock_map_id": "map_tp19",
     "map_actions": null
+  },
+  {
+    "class_id": "cls_templar",
+    "name": "Templar",
+    "tier": "hybrid",
+    "art_primary": "lance",
+    "art_secondary": "faith",
+    "movement": "infantry",
+    "promotes_from": "cls_tr_lance",
+    "signature_skill": null,
+    "provenance": "setting-new",
+    "notes": "ADDED 2026-12-19 (Nick, story ledger Q239: 'Create Templar for lance + faith, lots of faith users is fine, players need to heal somehow'). The holy knight: on an Assembly run Ricberta becomes one, a celibate knight (Q238, Q239). DRAFTED, to confirm: hybrid tier, infantry movement, no signature skill, no unlock map (open at lv15 like an order class). TK: which faith's knights, and where the class opens (Q239). Does not heal: the game has no heal action; faith is an attack art.",
+    "unlock_map_id": null,
+    "map_actions": null
   }
 ]

@@ -2395,3 +2395,31 @@ will be rewritten (Nick).
 ## Round 2r (asked 2026-12-19)
 
 239. Which faith does Ricberta take her vows in, and what does that order ask of a knight?
+
+### Q239 (answered in part, 2026-12-19)
+
+> Create Templar for lance + faith, lots of faith users is fine, players need to heal somehow. Ricberta will be a
+> celibate knight in the faith of the venerated right? It can be a long arch
+
+**Built: the Templar** (tools/canon_edits/templar_class.py). It's a lance + faith hybrid, certified from Trained
+(lance) at level 15 and open to any lance unit. In game, a Templar Ricberta wields both rites and lances. Validator
+at baseline; 4 new checks in test_progression; the full suite passes. The drafted details (infantry movement, no
+signature skill, no unlock map) are in its canon note and in PROMOTION_DESIGN.md's guesses.
+
+**A gap Nick should know about: nothing in the game heals on command.** Faith is an attack art. HP comes back only
+from a few weapon effects (heal_allies heals the allies beside the wielder on each hit; renew; drain) and the
+Simurgh mount. "Players need to heal somehow" assumes a heal action that was never built. So the Templar can't heal
+yet, and neither can any Bishop. Building a heal action would be a new mechanic. Asked.
+
+**"In the faith of the Venerated, right?"** As far as canon goes, yes: all five sects venerate the Venerated and
+disagree about them. TRUTH.md #2 says no depiction is accepted by all five. So "the faith of the Venerated" doesn't
+yet say which order she joins. Which sect is closest to the Venerated is TRUTH.md #2's open question, and it's
+Nick's to answer. Q239 stays open on that half.
+
+**Celibate, and a long arc.** The vow closes the door on the hollow (Q238) for good. She doesn't just lose Sigrun;
+she promises never to look for what Sigrun would have been. That's big symbolism, the kind Nick asked for.
+
+**A tension to weigh.** The War ending validates Ricberta (Q231), and Sanctification validates the Venerated. A
+Ricberta who spends a long arc as the Venerated's sworn knight is pulled toward the Sanctification ending, not the
+War. That could be the arc itself: a knight whose vows and whose ending disagree. It could also be a contradiction.
+Nick's call.

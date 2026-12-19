@@ -58,7 +58,9 @@ ability picks the new class can't offer are dropped. Hybrids are not a recertifi
 **Hybrid unlocks** (`classes.unlock_map_id`, drafted, thematic): Billman = Throat Pass (map_tp19, where the
 halberd-bearers stand), Ferryman = the Drowned March's lake (map_p_poemen), Pardoner = the mercy chapter
 (map_h33_mercy), Ash Ascetic = the Stepped Coast's lake (map_p_pambo), Miasma Warden = the Dove Colony
-(map_p_karkadann). Until then they show red and locked, with the map to win.
+(map_p_karkadann). Until then they show red and locked, with the map to win. The **Templar** (lance + faith, from
+Trained (lance); added 2026-12-19 at Nick's word, story ledger Q239) has no unlock map yet and is offered at level 15
+like an order class. Where it opens waits on which faith's knights they are (Q239).
 
 **Late joiners.** The first time a unit is fielded (not merely looked at), if it is more than 3 levels under the
 squad median it is raised to **median - 3** by its own expected growth (no dice, so it is repeatable). Units
@@ -342,6 +344,8 @@ the +5 growth and the silver weapons immediately, and nobody has to optimise a l
 - First-pass numbers: the fee curve, the +25 jump, the +5 growth, the EXP formula and the ability values are all
   rows in `promotion_rules` / `abilities` and want playtesting.
 - The unlock maps are my thematic guesses; canon doesn't say when hybrids open.
+- The Templar's details are guesses: hybrid tier, infantry movement, no signature skill or class ability, no unlock
+  map. It doesn't heal, because no class does: there is no heal action, and faith is an attack art.
 - Support partners don't share EXP (an easy, thematic addition).
 
 ## Where it lives
