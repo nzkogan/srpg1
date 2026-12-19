@@ -1900,3 +1900,37 @@ crime and the founding pact belong to one family, 780 years apart, and the playe
 **Priors moved.**
 - The ending (high): in the good ending the Avatar, Sargath's heir, makes and embodies the pact among the living,
   answering the prologue's founding crime.
+
+### Q218 (answered 2026-12-19)
+
+> New god is the 'bad' ending, though for a certain type of player they may like it
+
+**Claude's reading.** The new god, the Enlightened One's Sanctification, is the *bad* ending, though some players
+will like it. That makes the good ending, the Avatar's pact among the living, an ending canon doesn't have yet.
+
+**A good irony comes with it.** On Sanctification, the company fights to *protect* the new god, and the game is over
+if the god falls (Q177, Q179). The player defends the bad ending with everything they have and may enjoy doing it.
+That's your thesis about belief played out on the player: people fight hard for the thing that ends their plurality.
+
+**Where this meets canon.**
+- **The endings tab disagrees.** It labels Sanctification "route_enlightened_one, GOOD branch" and the Perverse
+  ending (the Idol) "BAD branch". Your answer reverses that framing. Nothing in the workbook is changed yet; it waits
+  until the good ending's place is settled (Q219).
+- **Canon's endings as they stand:**
+  - Enlightened One branch: Sanctification (a new god, now "bad") or The Idol (a false god fought and exposed).
+  - Hierophant branch: Subterfuge (mercy) or The War (execution).
+
+  None of the four is a pact among the living. The good ending needs a home: after one of these, inside one of them,
+  or on a route of its own.
+- **Sanctification already reads well as the bad ending.** Canon says "a true, actually-good singular god still ends
+  the plurality the whole game has protected". It was always the ending where something good costs everything else.
+
+**Priors moved.**
+- The endings (rearranged): the pact among the living is the good ending, and the new god is a bad ending some
+  players will like. Canon's GOOD/BAD labels on the Enlightened One route are out of date.
+
+## Round 2g (asked 2026-12-19)
+
+219. Where does the pact ending sit: after the Idol is defeated, on the Hierophant branch, or on a route of its own?
+220. What must the player have done for the Avatar to reach it?
+221. Who is the player who'd like the new god, and what does it give them that the pact doesn't?
