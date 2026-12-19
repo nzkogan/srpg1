@@ -688,3 +688,72 @@ A plain map, so we're reading the same timeline. Nothing here is new.
      recognize in Samigina that frightens them?
 113. Belial lies "unless constrained". Does anyone in the story constrain Belial, or does the lie simply go
      unchallenged until the tome?
+
+### Q84 to Q86, and the shape of the trial (answered 2026-12-19)
+
+> The hierophant knows about the acolyte. The acolyte was someone whose mission was to resurrect belief in an old
+> demon. The hierophant's trial is a sermon on the Mount. The hierophant is breadcrumbed hints about the acolyte
+> throughout the act.
+
+**Claude's reading.**
+- **Q86.** The Hierophant knows about the acolyte, so the mirror isn't only for the player. The Hierophant can see it,
+  or partly see it.
+- **Q84 and Q85, in part.** The acolyte's life's work was **rekindling** belief in an old demon, presumably Samigina.
+  That is your Q26 law (dormant gods can be woken) given a person. It's also close to what the Hierophant's own sect
+  does: the Continuing Word is restorationist ("everything was lost and has now been given back, whole"), and it
+  teaches that the deposed patrons were promoted, not defeated. So the acolyte and the Hierophant may be doing the
+  same work, centuries apart.
+- **The trial is a Sermon on the Mount.** The game's largest moral decision is framed as a sermon, not a debate or a
+  cross-examination.
+- **The hints.** "The hierophant is breadcrumbed hints" can be read two ways: someone leaves the Hierophant clues, or
+  the Hierophant is the trail the player follows. "Throughout the act" doesn't say which act. Q114 asks.
+- **Two mirrors, then.** Samigina mirrors the hero, who also keeps accounts (Q94). The acolyte mirrors the Hierophant
+  (Q71): both rekindle.
+
+**Where this meets canon.**
+- **There's no mount.** The trial (ch_h32) is set at loc_kaisareia_walls, the capital's granary district, where "the
+  synod's colossus is fed". It has no map on purpose: the deputy and epithet machinery processes it, and the Avatar
+  or whoever holds the commission recommends the sentence. A sermon fits a chapter with no map. The mount does not
+  fit a granary district.
+- **Kaisareia's patron is Bael** (pat_01, "the first of them all"), the Ram's first decan. Samigina is the Ram's
+  second. The trial is held on ground belonging to Samigina's neighbor in the same sign. Kaisareia is also where the
+  Avatar started as a clerk, at the tally house.
+- **The Hierophant has no identity in canon** beyond what the_hierophant tab says: "Does NOT resolve: the
+  Hierophant's own name/identity beyond Methodios's herald role." Methodios is the Nathan of Gaza figure. He preaches
+  across Act 2, is never recruitable, and survives either verdict.
+
+**Editor's note: the source text already carries your thesis.** The Sermon on the Mount (Matthew 5 to 7, KJV)
+contains the exact argument of the Belial herring:
+- "Not every one that saith unto me, Lord, Lord, shall enter into the kingdom of heaven; but he that doeth the will"
+  (7:21). Saying the right name loses to how you lived.
+- "Beware of false prophets ... Ye shall know them by their fruits" (7:15 to 16). That is a line about Methodios and
+  about conduct over creed.
+- "Judge not, that ye be not judged" (7:1), spoken *at a trial*.
+- "Forgive us our debts, as we forgive our debtors" (6:12) is the Company of the Road's doctrine in the Lord's
+  Prayer, inside the sermon.
+- "Ye have heard that it was said ... But I say unto you" is the sermon's repeated form: old law revised by a new
+  speaker. That is the Continuing Word's "new scripture still arriving".
+
+There's a twist on the received reading as well. In the Gospels the sermon is given freely on a hillside, and at his
+real trial the accused "answered him to never a word" (Matthew 27:14). Your version puts the sermon *inside* the
+trial. Who speaks, and to whom, decides what that twist means (Q115).
+
+**Priors moved.**
+- The Hierophant (high → very high, as a dramatic engine): the trial is the thesis spoken aloud. The Hierophant knows
+  the acolyte's story, and the acolyte did what the Hierophant's sect does.
+- The trial's setting (canon → in question): a mount and a granary district can't both be the setting unless the
+  mount is figurative or the trial moves. Q116 asks.
+- New hypothesis, unconfirmed: the acolyte and the Hierophant are a pair across time, a rekindler then and a
+  rekindler now. The hero and Samigina are a second pair, two keepers of accounts.
+
+## Round 1j (asked 2026-12-19)
+
+114. "The hierophant is breadcrumbed hints": does someone leave the Hierophant clues, or is the Hierophant the trail
+     the player follows? Which act?
+115. Who preaches at the trial, and who are they preaching to?
+116. Canon sets the trial in Kaisareia's granary district. Where is the mount, or is "the Mount" a figure of speech?
+117. When did the acolyte live, and did they manage to wake the old demon?
+118. How does the Hierophant know about the acolyte?
+119. Does the Hierophant see the acolyte as a warning, a forerunner, or themself?
+120. The sermon you're echoing contains "forgive us our debts, as we forgive our debtors", the Company of the Road's
+     own doctrine. Does the trial speak to the Enlightened One's story too, or only to the Hierophant's?
