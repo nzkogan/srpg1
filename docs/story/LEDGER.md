@@ -483,3 +483,44 @@ patrons tab (its sign and decan). This is evidence for Nick's choice, not a reco
     demon face a trial too, under your rules?
 89. During the Kaisareia trial, does the player see the acolyte's trial through a portal?
 90. Who in the cast, or among the people they meet, is a convinced atheist? Who is an agnostic?
+
+### Q83. The Hierophant's mirror (answered 2026-12-19)
+
+> The characters begin to think it references Belial and it is a red herring, it is Gamigin.
+
+**Claude's reading.** The Kaisareia trial mirrors the soul trial of an acolyte of **Gamigin**, the spirit that
+"giveth an account of ye dead soules of them that dye in sin". The characters are first led to believe it points to
+**Belial**, and that belief is a red herring. The misdirection runs from a political reading (Belial hands out
+"preferments of senatorships" and won't tell the truth without offerings) to a moral one (Gamigin keeps the account
+of sinners' souls). That suits a trial canon already describes as one that "performed impartiality the outcome
+then violated".
+
+**Where canon already sets this up.**
+- A ready-made herring: the world map draws Belial's seal beside Ur-Nashet, with the note "the king made next after
+  the first" (locations.loc_ur_nashet, a drafted first guess from PATRONS_DESIGN). The prologue's own script is
+  tested never to show the name (test_scenes).
+- Gamigin is canon's pat_04, spelled **Samigina**, a marquis of the Ram, the Diadem's sign. The Diadem is the state
+  that stages the trial. Under the calendar rules, the trial chapter (ch_h32, the Continuing Word's calendar, chapter
+  32) falls under the Maiden, "the one who keeps the record".
+- The Goetia's Gamigin appears "in ye forme of a litle horse or asse and then into humane shape", not as a winged
+  bull. If the herring reaches back to Ur-Nashet, the winged bull on the terrace belongs to neither of them as
+  written (Zagan is the Goetia's winged bull).
+
+**Priors moved.**
+- The Hierophant (Nick's, high): mirrored by an acolyte of Gamigin, with Belial as the decoy the characters chase
+  first.
+- New hypothesis, unconfirmed: Gamigin is a demon of accounts. Its office (an account of souls) sits close to the
+  game's ledgers, registers and clerk hero. Q94 asks whether that is meant.
+- Open: whether the Belial herring is only about the trial, or also about Ur-Nashet and the missing name (Q91).
+
+## Round 1g (asked 2026-12-19)
+
+91. Does the Belial herring reach back to Ur-Nashet (the world map already shows Belial's seal there), or is it only
+    about the trial?
+92. What clue makes the characters suspect Belial?
+93. Who first works out that it is Gamigin, and how?
+94. Gamigin keeps the account of sinners' souls. Is Gamigin the setting's clerk of souls, and does that mirror your
+    clerk hero?
+95. Canon spells the spirit Samigina; the manuscript says Gamigin. Which name does the game use?
+96. Belial is the spirit that lies unless constrained. Does it matter to you that the decoy is the liar?
+97. Gamigin's seal "is to be worne by the Magician when he Invocateth". Who wears it in the present?
