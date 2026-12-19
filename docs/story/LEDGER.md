@@ -2190,3 +2190,33 @@ Ricberta has the same doubts and keeps her post anyway.
 ## Round 2m (asked 2026-12-19)
 
 234. What has been happening to the people closest to Ricberta, and at whose hands?
+
+### Q234 (answered 2026-12-19)
+
+> Ricberta saw comrades in arms forced to do war crimes, and her family was pushed by taxes to live in poverty, and
+> her father died
+
+**Three wounds, all of them people.** Her comrades were made to do terrible things. Her family was taxed into
+poverty. Her father died. In Q233 she named the cause first. Every concrete grievance here is a person. That's the
+Crab exactly: "the loyalty is to people, not to the cause, and it shows." The sign and Nick's answers now agree,
+with the gap between what she says and what drives her as the seam.
+
+**Where canon already stands next to this:**
+- **The weighbridge is a tax scene.** ch_d02, the chapter where she joins on the Diadem route, is a requisition
+  writ sealed in Kaisareia, "twice what that house can spare", enforced on a house that has already said no. The
+  scene (sc_d02_pre, DRAFTED, provisional) has her objecting to the figures. So on a Diadem run, the first thing
+  the player sees her do is help collect the kind of levy that put her own family into poverty. Whether she sees it
+  that way, and whether the scene should say so, is Nick's.
+- **Whose taxes and whose crimes is implied, not stated.** She's a Diadem levy sergeant, and canon's Diadem is
+  "small, dry, damaged; feeding it is the entire Act 1 problem", and it holds "the Cindered Plains (occupied)". Both
+  point at the Diadem as the hand. Nick hasn't said so.
+- **Her father's death** has no cause yet. It might come from the poverty, the war, or neither.
+
+**Priors moved.** Ricberta is now the cast's clearest case of the Diadem's cost borne by its own people. That also
+sharpens the War ending she validates (Q231). Her life is the case against how wars get paid for, and the War is
+her ending.
+
+## Round 2n (asked 2026-12-19)
+
+235. On a Diadem run Ricberta has the same comrades, the same family and the same dead father, and she stays a
+     Diadem sergeant. What keeps her there?
