@@ -1843,3 +1843,38 @@ It's Aristotle's habituation (we become good by doing good) with a direction add
 214. Who in the cast is least willing to improve, and what would it take to change them?
 215. Can a soul fail its trial only by refusing to grow?
 216. Is there a moment where the pact is spoken aloud, or does the game only ever show it?
+
+### Q213 (answered 2026-12-19)
+
+> The pact is among the living, and in the 'good' ending Sargath makes (and embodies) it
+
+**Claude's reading.**
+- **The pact is among the living.** It's made between people, not with gods.
+- **In the "good" ending, Sargath makes it and embodies it.** This can be read two ways, and the difference is huge:
+  1. "Sargath" stands for Sargath's line, meaning the Avatar. The heir of the man who made the gods sign makes the
+     living sign with each other instead, and becomes that pact.
+  2. Sargath himself, the king the player commanded in the prologue, returns, perhaps through the cycle of rebirth,
+     and makes the pact that undoes his first one.
+
+  Q217 asks which.
+- **"Embodies" rhymes with Sanctification.** There, the Enlightened One becomes grace-as-credit "made literal and
+  singular". Here, someone becomes the pact among the living, an idea made flesh but human, not divine.
+
+**Where this meets canon.**
+- **The founding crime gets its answer.** Sargath "did not kill the patrons; he WROTE THEM DOWN, which turned gods
+  into signatories". The game opens with the player performing that crime "before knowing it is one". If the good
+  ending has Sargath, or Sargath's blood, write the opposite pact, the game's first act and last act mirror each other.
+  That's the biggest symbol available to it.
+- **Which ending is "good"?** In canon the endings tab calls Sanctification the Enlightened One route's "GOOD branch".
+  Even so, canon says it's "AMBIVALENT ON PURPOSE: a true, actually-good singular god still ends the plurality the
+  whole game has protected". A pact among the living sits uneasily beside a new god. The good ending may be
+  Sanctification with the pact made alongside the god, or an ending canon doesn't have yet (Q218).
+
+**Priors moved.**
+- The ending (medium → high): the good ending is a pact among the living, made and embodied by Sargath or Sargath's
+  heir. The founding crime is answered by a founding pact.
+
+## Round 2f (asked 2026-12-19)
+
+217. In the good ending, is it the Avatar who makes the pact (Sargath's heir), or Sargath himself, returned?
+218. Which ending is the "good" one: Sanctification, or one canon doesn't have yet?
