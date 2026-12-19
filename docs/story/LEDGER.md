@@ -524,3 +524,64 @@ then violated".
 95. Canon spells the spirit Samigina; the manuscript says Gamigin. Which name does the game use?
 96. Belial is the spirit that lies unless constrained. Does it matter to you that the decoy is the liar?
 97. Gamigin's seal "is to be worne by the Magician when he Invocateth". Who wears it in the present?
+
+### Q91 to Q93 (answered 2026-12-19)
+
+> Belial is just about the trial. They suspect Belial because they believe the power lies in the 'truth' they
+> pursue: the real answer is in how lives were lived. The fact that is Gamigin is revealed in part 2; the characters
+> find an ancient tome translating runes shown in the ceremony at the end of part 1
+
+**Claude's reading.**
+- **Q91.** The herring belongs to the trial alone. It does not reach back to Ur-Nashet, so whoever Ur-Nashet's patron
+  is stays an open question.
+- **Q92.** The herring is the thesis in miniature. The characters chase Belial because they think the trial's power
+  lies in the *truth* they are after, which is doctrine, the right answer, the correct name. The real key is how
+  lives were lived. Gamigin keeps "an account of ye dead soules", a record of deeds rather than beliefs. So the
+  characters make the same mistake the setting's believers make: they think the true creed decides your fate, when
+  conduct does. This is your Q55 law (trials are shaped by behavior) turned into a mystery plot.
+- **Q93.** It is a two-stage reveal. A ceremony at the end of "part 1" shows runes that no one can read. In "part 2"
+  the characters find an ancient tome that translates them, and the translation names Gamigin.
+
+**Where this meets canon.**
+- **"Part 1" and "part 2" are not canon words.** Canon has a prologue and Acts 1 to 3, with an act-break flashback
+  between each pair (F1 between Acts 1 and 2, F2 between Acts 2 and 3). The trial is ch_h32, in Act 3, on the
+  Hierophant branch only. If "part 1" ends with the ceremony and the trial comes after the tome, the trial can't be
+  where the runes first appear. That points to an earlier ceremony, so Q98 asks what the parts are.
+- **No ceremony ends Act 1 in canon.** Act 1's last chapters are ch_d10 (Vashti Gate) and ch_a10 (the King's Chapel,
+  Vetch), and then F1, the scribes' quarter where the First Register is copied under deadline and a page is lost. The
+  closest canon has to a rite with writing in it is the prologue: Sargath "wrote the gods down" at Ur-Nashet.
+- **Translation is already a load-bearing motif, and the tome would be its honest twin.** The Continuing Word
+  translates through a seer's stone, bowl or hat, reading "what is not there". Canon's README says "learning moved
+  east and came back translated", and the center keeps "translations whose originals no longer exist". Methodios is
+  named for the missionary who made a script so people could read scripture in their own tongue. The Anzu bargains
+  with whoever can read the register. A tome that translates *correctly* would stand against the seer's stone, which
+  translates falsely. Q103 asks if that contrast is meant.
+- **"Runes" is a new word for this world.** Canon's oldest writing is the Hundred Cities' (Akkadian register,
+  cuneiform by implication). Runes in the English sense are Germanic. Q100 asks what the marks are.
+- **Belial's seal still sits on the world map at Ur-Nashet** (locations.loc_ur_nashet, a drafted first guess). Since
+  the herring is only about the trial, that seal can no longer be a planted clue. It's a leftover guess that a
+  player could read as one. Q105 asks whether it stays.
+
+**Priors moved.**
+- The thesis (Q1, high → very high): conduct outweighs creed, and the plot now makes the characters act out the
+  mistake before they correct it.
+- The Hierophant's trial (high): the Belial herring is confined to it. The Gamigin reveal needs two beats, the
+  ceremony and the tome, spread across the story.
+- Structure (low, newly shaken): "part 1 / part 2" may mean the acts, halves of one game, or this game and its
+  sequel. Until that is answered, where the ceremony and the tome go is unknown.
+- New hypothesis, unconfirmed: the tome is the counterweight to the Continuing Word's seer stone. One translates
+  honestly and slowly; the other quickly and falsely.
+
+## Round 1h (asked 2026-12-19)
+
+98. What are "part 1" and "part 2": canon's acts, two halves of this game, or this game and its sequel?
+99. What is the ceremony at the end of part 1, who performs it, and what is it for?
+100. You called them runes. Whose writing is it, and how old? Is it the Hundred Cities' script, or something else?
+101. Why can't anyone in the cast read the runes when they first see them?
+102. Who wrote the ancient tome, and why would anyone have written a key to those runes?
+103. The Continuing Word translates through a seer's stone, reading what isn't there. Is the tome its honest
+     opposite, and does a character have to choose between them?
+104. Where do the characters find the tome, and what does it cost them to get it?
+105. Belial's seal sits beside Ur-Nashet on the world map as an old guess. Since the herring belongs to the trial,
+     should that seal stay, change, or come off?
+106. When the characters learn it is Gamigin, what do they understand about the trial that they didn't before?
