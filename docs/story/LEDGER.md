@@ -822,3 +822,46 @@ endgame on this branch is "a literal conquest: march, forced conversion, crusade
 
 Still open from earlier and now more urgent: Q115 (who preaches at the trial, and to whom), Q109 (what sends a
 playthrough to this branch) and Q116 (where the mount is).
+
+### Q115 (answered 2026-12-19)
+
+> The hierophant preaches to the crowd after the party's docket. After the sermon sentencing is carried out
+
+**Claude's reading.** The trial now runs in three beats, in this order:
+1. **The docket.** The crown reads out the party's record of mercies and kills.
+2. **The sermon.** The Hierophant turns to the crowd and preaches.
+3. **The sentence.** It's recommended and carried out.
+
+The player decides *after* hearing both the party's record and the Hierophant's sermon. The sermon is the last word
+before the verdict.
+
+This also settles Q121 as I read it: the docket stays the party's. The party is judged first, and then the accused
+speaks. Tell me if that's wrong.
+
+**Where this meets canon and the build.**
+- The built trial (TRIAL_DESIGN.md) runs docket → recommendation. Your order puts a speech between them. That's a
+  scene slot, not a new mechanic, so it fits the systems freeze. Until you write the sermon, the slot would hold
+  `TK: the Hierophant's sermon (Nick)`. Nothing is built yet.
+- "Carried out" means the sentence happens on the spot. On the execution branch, the Hierophant dies at Kaisareia,
+  in front of the crowd that just heard the sermon. Canon's Hus anchor fits: Hus was burned the day he was condemned.
+- The crowd is new. Canon's trial has the crown, the Avatar or deputy, and Methodios, and no public. The trial is set
+  in the granary district, which was a battlefield two chapters earlier (k21, k22).
+
+**Editor's note.** The order is strong. The sermon becomes a *reply*: the party's deeds are read aloud, and then the
+accused answers to the people rather than to the court. In the Passion, the accused is silent before the governor,
+and the crowd chooses who is released. You've reversed both: the accused speaks, and the crowd listens. The question
+now is what the crowd does with what it hears (Q126).
+
+**Priors moved.**
+- The trial (drafted mechanic → Nick's scene): the shape is docket, sermon, sentence. It's yours now. The docket
+  machinery stays as the first beat.
+- The sermon (unwritten): it is the most important missing text in the Hierophant's story. It's where the thesis gets
+  said aloud, where the Sermon on the Mount echo lands, and maybe where the acolyte breadcrumbs pay off.
+
+## Round 1l (asked 2026-12-19)
+
+123. In two to five sentences, what does the Hierophant tell the crowd?
+124. Does the sermon answer the party's docket it has just heard, or does it ignore the party completely?
+125. Who is in the crowd, and what have they just lived through?
+126. Does the crowd do anything, during the sermon or after it?
+127. Does the acolyte come up in the sermon, so that this is where the breadcrumbs pay off?
