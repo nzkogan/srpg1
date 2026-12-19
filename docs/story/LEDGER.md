@@ -1878,3 +1878,25 @@ It's Aristotle's habituation (we become good by doing good) with a direction add
 
 217. In the good ending, is it the Avatar who makes the pact (Sargath's heir), or Sargath himself, returned?
 218. Which ending is the "good" one: Sanctification, or one canon doesn't have yet?
+
+### Q217 (answered 2026-12-19)
+
+> The Avatar makes it, as Sargath's heir
+
+**Claude's reading.** In the good ending, the Avatar makes the pact among the living and embodies it. Sargath wrote
+the gods into a treaty. His heir, a clerk with no powers, writes the living into one with each other. The founding
+crime and the founding pact belong to one family, 780 years apart, and the player has played both ends of it.
+
+**Where this meets canon.**
+- **The no-powers rule holds.** The Avatar makes the pact with no inherited power. Blood matters for its meaning, not
+  for any force it carries. The clerk's tools are writing and witness. Nashar's trade, "the whole clerk thread", is
+  how Sargath's heir answers Sargath.
+- **The hollow summit holds.** Learning they're Sargath's heir mattered little to the Avatar. What the heir *does*
+  with the inheritance is what matters, and that's done with the found family.
+- **Still open: which ending this is** (Q218), and what makes the game reach it. Canon decides Sanctification by
+  hidden telemetry (ascension_signals: dispersal vs. kills, respect for the Unstained, Kest's restitution, forge use,
+  Maren's defection). The good ending would need its own conditions.
+
+**Priors moved.**
+- The ending (high): in the good ending the Avatar, Sargath's heir, makes and embodies the pact among the living,
+  answering the prologue's founding crime.
