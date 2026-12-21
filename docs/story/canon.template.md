@@ -84,7 +84,11 @@ What keeps them awake is “complexity and scope and being fair and just” (Q24
 much of themselves, and “what is the right balance” (Q246).
 
 Before the game begins they had the chance to take something. They learned of “an inheritance due someone else he could
-access easily but decided to notify the children impacted first” (Q247).
+access easily but decided to notify the children impacted first” (Q247). They needed the money: they had “spent all his savings finding work” and were “on the edge of
+poverty” (Q248).
+
+From there the story is about “gaining authority, influence, and ability and trying to use that fairly as a tactician
+under difficult circumstances” (Q248).
 
 The Avatar starts as a clerk because “any decent Bildungsroman starts small” (Q5), and because the story wants “a life
 of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where they begin. It isn't who they are.

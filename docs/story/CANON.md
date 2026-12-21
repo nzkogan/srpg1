@@ -84,7 +84,11 @@ What keeps them awake is “complexity and scope and being fair and just” (Q24
 much of themselves, and “what is the right balance” (Q246).
 
 Before the game begins they had the chance to take something. They learned of “an inheritance due someone else he could
-access easily but decided to notify the children impacted first” (Q247).
+access easily but decided to notify the children impacted first” (Q247). They needed the money: they had “spent all his savings finding work” and were “on the edge of
+poverty” (Q248).
+
+From there the story is about “gaining authority, influence, and ability and trying to use that fairly as a tactician
+under difficult circumstances” (Q248).
 
 The Avatar starts as a clerk because “any decent Bildungsroman starts small” (Q5), and because the story wants “a life
 of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where they begin. It isn't who they are.
@@ -284,7 +288,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q248.** What would that inheritance have changed for the Avatar, if they had kept it?
+- **Q249.** On the night of chapter 1, why does anyone follow the Avatar's orders?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate

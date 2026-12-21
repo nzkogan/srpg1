@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 249. Move a question to "Answers" when Nick answers it.
+Next number: 250. Move a question to "Answers" when Nick answers it.
 
-- **Q248.** What would that inheritance have changed for the Avatar, if they had kept it?
+- **Q249.** On the night of chapter 1, why does anyone follow the Avatar's orders?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -573,3 +573,11 @@ them. What happens on them?*
 
 > The avatar learned of an inheritance due someone else he could access easily but decided to notify the children
 > impacted first
+
+### Q248: the edge of poverty, and the Avatar's arc (2026-12-21)
+
+*Q248: What would that inheritance have changed for the Avatar, if they had kept it?*
+
+> As an orphan in a large city he spent all his savings finding work, he's on the edge of poverty, the arc of the
+> story is him gaining authority, influence, and ability and trying to use that fairly as a tactician under difficult
+> circumstances
