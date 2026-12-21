@@ -353,7 +353,9 @@ the +5 growth and the silver weapons immediately, and nobody has to optimise a l
   map. Since the heal action (HEAL_DESIGN.md) it heals, as every faith class does.
 - The Exarch (cls_exarch, Sigrun's senior form on the Sanctification route) is in canon but never offered. No signal
   says a run is on the Sanctification route before its last map (`ascension_signals` isn't built), so there is
-  nothing to gate it on yet. When and how she becomes one is Nick's open question.
+  nothing to gate it on yet. Nick (ledger Q241): she is blessed by the Enlightened One after heroic deeds, in a
+  chapter set at the time final (paragon) classes open. His road is only e31-e32, so where that chapter sits is
+  open (Q242).
 - Support partners don't share EXP (an easy, thematic addition).
 
 ## Where it lives

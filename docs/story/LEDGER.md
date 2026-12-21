@@ -2549,3 +2549,39 @@ clean arc in two words. It also lands on the Balkan palette the Diadem maps alre
 
 241. On the Sanctification route, Sigrun stops being a Vitez and becomes an Exarch. What happens to her, in the
      story, that makes her one?
+
+### Q241 (answered 2026-12-21)
+
+> She is blessed by the enlightened one following heroic deeds in a chapter calibrated to when it's time to unlock final classes
+
+**How this reads against canon.**
+- **Whose blessing.** The Enlightened One of the Company of the Road: canon's Act 3 antagonist, whose ascension
+  is ch_e32. Sanctification (end_sanctified) is the GOOD branch of his road. So the Exarch is his deputy.
+- **Q240 is answered by this.** It asked whose authority Sigrun carries. It's the Enlightened One's. That's the
+  Byzantine exarch exactly: an emperor's deputy sent out to a far province.
+- **"Final classes"** are the paragon tier: level 30, one paragon deed (boss kill, solo hold, no-hit map, capture),
+  and a fee. "Heroic deeds" sits right on that deed gate. On the sword line her paragon is the Fianna, so on his
+  road the Exarch would join it, or replace it, as her second certification.
+
+**Where it collides with the timeline.**
+- **His road is short.** It splits from the Hierophant's only after Kaisareia (k22) and is two chapters long: e31,
+  The Ledger Comes Due, then e32. A blessing on his road gives Sigrun the Exarch for the last battle or two at most.
+- **Sanctification is settled late.** Whether e32 is Sanctification or The Idol is decided by the hidden telemetry
+  only after e31 ends. So any blessing earlier than that comes before anyone knows which god he'll be.
+- **What leads to his road is unsettled.** Canon doesn't say what sends a run down his road rather than the
+  Hierophant's (Q109, open).
+- **The one place canon puts him earlier.** The Company's seat is r16, The Toll League (Act 2, chapter 18). Every
+  run passes through it.
+
+**Not built yet.** The gate's chapter depends on where the deed happens, so I've left the Exarch's `TK` in canon
+as it is.
+
+**Editor's note: what the Company brings to a blessing.** Canon's line on the sect is that it markets to the
+suffering: "the payment has already been made, on your behalf, and you were not consulted." A blessing from its
+god is that same gift, given to the one person in the party who already lives by a faith. Whether she owes him
+for it is the kind of dramatic symbolism you like. It's also a question for you, not me.
+
+## Round 2u (asked 2026-12-21)
+
+242. His road lasts only the last two chapters, and his seat (r16, the Toll League) comes in Act 2 on every run.
+     Where and when does Sigrun do the heroic deed that earns his blessing?
