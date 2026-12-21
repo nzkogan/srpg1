@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 248. Move a question to "Answers" when Nick answers it.
+Next number: 249. Move a question to "Answers" when Nick answers it.
 
-- **Q247.** What has the Avatar already given up, before chapter 1, because it was the fair thing to do?
+- **Q248.** What would that inheritance have changed for the Avatar, if they had kept it?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -566,3 +566,10 @@ them. What happens on them?*
 
 > The Avatar thinks about complexity and scope and being fair and just; secondarily wondering if he sacrifices too
 > much of themselves and what is the right balance
+
+### Q247: the inheritance (2026-12-21)
+
+*Q247: What has the Avatar already given up, before chapter 1, because it was the fair thing to do?*
+
+> The avatar learned of an inheritance due someone else he could access easily but decided to notify the children
+> impacted first

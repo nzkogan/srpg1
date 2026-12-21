@@ -83,6 +83,9 @@ much: “the journey and the people involved are what he cared about”. (Q147)
 What keeps them awake is “complexity and scope and being fair and just” (Q246), and after that, whether they give up too
 much of themselves, and “what is the right balance” (Q246).
 
+Before the game begins they had the chance to take something. They learned of “an inheritance due someone else he could
+access easily but decided to notify the children impacted first” (Q247).
+
 The Avatar starts as a clerk because “any decent Bildungsroman starts small” (Q5), and because the story wants “a life
 of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where they begin. It isn't who they are.
 
