@@ -1017,7 +1017,36 @@ def main():
     # --- c15 pacing: calm is scheduled, not optional -------------------------
     CALM = {"warm", "wondrous"}
     HEAVY = {"grim", "desolate"}
+    # Act 3 forks into two roads (e31.. and h31.., both after ch_k22) that share a route/column and overlap in
+    # number, so each road is paced on its own: the shared chapters, then that road's.
+    by_id = {r["chapter_id"]: r for r in tabs["chapters"]}
+    def road_of(cid, seen=()):
+        r = by_id.get(cid)
+        ups = [u.strip() for u in str((r or {}).get("unlock_after") or "").split("|") if u.strip()]
+        if not ups or cid in seen:
+            return None
+        if "ch_k22" in ups:
+            return cid
+        return road_of(ups[0], seen + (cid,))
+    paced = []
     for key, chs in by_route.items():
+        roads = defaultdict(list)
+        shared = []
+        for r in chs:
+            root = road_of(r["chapter_id"])
+            (roads[root] if root else shared).append(r)
+        if not roads:
+            paced.append((key, chs))
+        for root in sorted(roads):
+            paced.append((key, shared + roads[root]))
+    # a shared chapter is paced once per road; report it once, at its worst
+    c15_found = {}
+    def fail_once(check, sev, ent, msg):
+        n = int(msg.split(" ")[0]) if msg[:1].isdigit() else 0
+        kind = msg.split(" ", 1)[1] if n else msg
+        if (ent, kind) not in c15_found or c15_found[(ent, kind)][0] < n:
+            c15_found[(ent, kind)] = (n, check, sev, ent, msg)
+    for key, chs in paced:
         chs = sorted(chs, key=lambda r: order.get(r["chapter_id"], (9, 99)))
         run = 0
         since_calm = 0
@@ -1026,16 +1055,19 @@ def main():
                 continue           # a memory sits outside the campaign's pacing
             tone = (r.get("tonal_register") or "").strip()
             if not tone:
-                fail("c15", "warning", f"chapters.{r['chapter_id']}", "no tonal_register assigned")
+                fail_once("c15", "warning", f"chapters.{r['chapter_id']}", "no tonal_register assigned")
                 continue
             run = run + 1 if tone in HEAVY else 0
             if run > 2:
-                fail("c15", "warning", f"chapters.{r['chapter_id']}",
+                fail_once("c15", "warning", f"chapters.{r['chapter_id']}",
                      f"{run} consecutive heavy chapters on route/column {key}")
             since_calm = 0 if tone in CALM else since_calm + 1
             if since_calm > 4:
-                fail("c15", "warning", f"chapters.{r['chapter_id']}",
+                fail_once("c15", "warning", f"chapters.{r['chapter_id']}",
                      f"{since_calm} chapters since the last warm or wondrous one")
+
+    for _n, check, sev, ent, msg in c15_found.values():
+        fail(check, sev, ent, msg)
 
     # --- c16 one new system per chapter, and never before its teaching -------
     taught = {}

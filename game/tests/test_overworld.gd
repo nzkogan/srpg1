@@ -205,7 +205,8 @@ func _run() -> void:
 	var order: Array[String] = []
 	for e in ow.locations["loc_caravanserai"]["chapters"]:
 		order.append(e.chapter["chapter_id"])
-	check(order.size() == 5 and order.slice(0, 3) == ["ch_b15", "ch_r16", "ch_e31"], "a place's chapters are in story order, acts first (%s)" % str(order))
+	# the Enlightened One's road: e31, the four shared chapters (stand-ins at the caravanserai), then the two endings (36)
+	check(order.size() == 9 and order.slice(0, 7) == ["ch_b15", "ch_r16", "ch_e31", "ch_e32", "ch_e33", "ch_e34", "ch_e35"], "a place's chapters are in story order, acts first (%s)" % str(order))
 	_free(ow)
 	await process_frame
 

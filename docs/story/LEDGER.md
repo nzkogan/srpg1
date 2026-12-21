@@ -2585,3 +2585,36 @@ for it is the kind of dramatic symbolism you like. It's also a question for you,
 
 242. His road lasts only the last two chapters, and his seat (r16, the Toll League) comes in Act 2 on every run.
      Where and when does Sigrun do the heroic deed that earns his blessing?
+
+### Q242: the road gets longer (2026-12-21)
+
+> We should just make more chapters, the sanctification plot arc should be six chapters
+
+Asked to settle the shape before building, Nick chose: **split at the last** (e31 to e35 shared, then Sanctification
+or The Idol), and **chapter rows only** for now.
+
+**Done** (tools/canon_edits/enlightened_road_six.py).
+- **The road.** e31, The Ledger Comes Due, stays first. Four new chapters, ch_e32 to ch_e35, follow it. Each has
+  `TK` in place of its title and story job, no map and no tonal register.
+- **The endings.** Sanctification and The Idol keep their ids, but move to number 36 and now open after e35. The
+  road now mirrors the Hierophant's, h31 to h36.
+- **Placement.** The four new chapters stand at the caravanserai, where e31 and both endings already are. That's a
+  stand-in. Where each chapter happens is Nick's.
+- **In play.** A chapter with no map can't be won, so a run stops at e32 ("no scene is built yet") until those
+  chapters get maps. The vertical slice isn't affected.
+- **A validator fix.** The pacing check (c15) had been reading both Act 3 roads as one sequence ordered by chapter
+  number. Each road is now paced on its own, after the shared chapters. The new baseline is 0 blocking, 19 warnings,
+  12 info. The 8 new warnings are the four chapters with no map and the four with no tone.
+
+**How it moves Q241 and Q242.** The collision is gone. Sigrun's blessing goes in one of e32 to e35, and which one
+is a calibration once those chapters have maps: whichever one the squad reaches near level 30, when final classes
+open. The Idol question still holds: she's blessed before anyone knows whether he becomes a true god or the Idol.
+
+**Editor's note: pacing.** The validator already says Act 3 has gone five chapters or more without a warm or
+wondrous one, on both roads. Four empty chapters are room for one. A warm chapter just before a god is made, or
+unmade, would make the ending land harder. That's your call, and so are the tones.
+
+## Round 2v (asked 2026-12-21)
+
+243. Between The Ledger Comes Due and the split, the Enlightened One's road now has four chapters with nothing in
+     them. What happens on them?
