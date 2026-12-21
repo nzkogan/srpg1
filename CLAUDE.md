@@ -16,7 +16,8 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   historically marginalized civilizations made flesh; twists on the received reading of myths and legends; big,
   dramatic symbolism; adventure in the vein of Feist and Eddings), but don't rewrite his sentences. When he says
   "you decide" or "draft it", push back once. Existing `DRAFTED` material is provisional until he rewrites or
-  confirms it. `TRUTH.md` is his to answer; keep pressing for it, never answer it.
+  confirms it. Canon should not read "like an obsessive accountant" (Nick, 2026-12-21): the clerk's desk is where the
+  Avatar starts, so don't reach for ledgers, audits and debts as everyone's metaphor. `TRUTH.md` is his to answer; keep pressing for it, never answer it.
 - **Plan here, build graphics in Antigravity.** Antigravity is Nick's collaborator for graphics and hands-on Godot
   work, and is better at it. Conceptualize and specify here; write execution briefs in `docs/briefs/` (see its
   README). When its work lands, read it as a teammate's: bring canon and docs into line with it and list questions
@@ -49,6 +50,10 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   (see `game/art/README.md`); placeholders stand in until files exist.
 - `docs/characters/<id>.md` one sheet per character (canon facts, Nick's Look and review notes, a portrait prompt),
   written by `tools/make_character_sheets.py`, which keeps the Look and Review notes sections when it regenerates.
+- `docs/story/LEDGER.md` Nick's answers verbatim and the open questions; read it before asking him anything.
+  `LEDGER_ARCHIVE.md` is frozen research: search it by question number, don't read it whole. `CANON.md` is the readable
+  canon, generated: edit `canon.template.md` and run `python3 tools/make_canon_doc.py` after any change to the ledger,
+  chapters or units (CI checks it). Its voice is plain and about people and places.
 - `docs/design/*_DESIGN.md` one doc per built system, each with "Drafted guesses to confirm" and "Not built".
 - `tools/` flipbook/timeline generators, `run_tests.sh`, and `canon_edits/` (every scripted workbook change, kept so it
   can be re-run or reversed). `blender/` scripts for the F0 block-out (the glb is in Git LFS).

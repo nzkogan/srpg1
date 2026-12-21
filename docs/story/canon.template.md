@@ -1,0 +1,220 @@
+# The story so far
+
+{{stamp}}
+
+Text in “curly quotes” is Nick's own words, with the number of the question it answers. Anything marked *open* has no
+answer yet. Everything else retells the workbook, much of which is still a draft for Nick to confirm or replace.
+
+## What it's about
+
+“This game is about how people's beliefs shape the arcs of civilizations, and how many of these beliefs are
+arbitrary.” (Q1) Gods and demons are real because people believe in them. The harm done in their names is real too, and
+so is the kindness.
+
+Under that is something plainer: “The real truth is to love one another and do your best to prioritize those you love
+most.” (Q25)
+
+## How the world works
+
+**Gods** live on belief. A forgotten god doesn't die, it sleeps, and it can be woken. The more people believe and the
+fewer call on the god, the stronger each call is, so those in power “are incentivized to grow belief in a god, but
+hoard the power of invocation.” (Q27)
+
+**Magic** is words and gestures moving the elements. It's stronger through objects that gods, demons or people have
+marked by what they did.
+
+**The dead** go to the heaven they believed in, and every heaven goes stale. The souls there know it. To leave, a soul
+faces a trial shaped by how it lived, and then it returns to the cycle of rebirth. Someone with no faith goes straight
+back. Being rebaptised after death is “something of a curse” (Q58): it makes the trial harder.
+
+**Conviction** is what lets a person bind a god or a soul. A convinced atheist has it as surely as a saint does.
+
+## Before the game
+
+**Eight hundred years ago**, every valley had its own city, and every city its own god. Then Sargath of Ur-Nashet made
+the first empire. He didn't kill the other cities' gods. He wrote their names in a book and bound them to its terms, and
+the world still lives with what he did.
+
+The player takes part in it. In {{ch_f00}}, you lead Sargath's warband into the city on the night it falls. One gifted
+mage can bring down the river wall in a single spell. The god's statue takes everyone, hitting it together, turn after
+turn. When it's done, the scribe writes down the god's name with a hand across the page, and you never see it.
+
+**For seven centuries after that** there was one realm and one church. The church held everything together, and it was
+lying. *Open: about what.*
+
+**Ninety years ago** came the Venerated, who taught “that everyone has a divine purpose and that free will in any form
+is the execution of that purpose.” (Q81) Then the Venerated was gone. Did they die? Where is the tomb? When were they
+even born? People have been fighting over it ever since. The truth, which the game keeps back until late, is that “The
+Venerated is alive.” (Q230) *Open: what they did.*
+
+**Forty years ago** the realm split over who should rule. The war ended last year because everyone was exhausted.
+
+## The world you walk into
+
+**The Diadem** has the crown, the old capital at Kaisareia, a great library and a fleet. It doesn't have enough to eat.
+
+**The Assembly** is ruled by great houses that elect their leader, from Vetch, on the edge of a drowned country. The
+plague hit it hard, and it may no longer have enough living members to rule.
+
+Five faiths have five answers to the Venerated:
+
+- **The Unstained**, in Vashti, on rich volcanic ground with bad air. The lords who hosted the experiments there
+  still hold office. They'll take no sacrament from guilty hands.
+- **The Continuing Word**, in the Drowned March, where a bell tower breaks the surface in dry years. They say everything
+  lost has been given back, whole, to a person nobody had heard of.
+- **The Company of the Road**, in the caravan cities. A stranger's generosity once kept them from starving, and they
+  think that's what grace is.
+- **The King's Chapel**, in the two capitals. Obedience belongs to the throne.
+- **The silent**, on a coast of ruined harbours left high above the sea. They won't give themselves a name or settle
+  anyone's argument. They may be the closest to the truth.
+
+## The hero
+
+The Avatar is young, bookish and argumentative. The player chooses whether they are a man or a woman.
+
+“The avatar's family was killed by zealous bandits.” (Q154) Monks took them in and taught them to read, then sent them
+to the city at sixteen “when monastery life didn't suit them.” (Q154) They still love the monks' patience and wisdom,
+and never could share their faith.
+
+They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
+being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
+much: “the journey and the people involved are what he cared about”. (Q147)
+
+The Avatar starts as a clerk because “any decent Bildungsroman starts small” (Q5), and because the story wants “a life
+of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where they begin. It isn't who they are.
+
+## Act 1: feeding people
+
+You start on one side of the old war or the other. Both routes begin with hungry or sick people and not enough to give
+them.
+
+**With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. A smuggler named
+Kheldar slips away, and later joins you. In {{ch_d02}} the army takes food from a house that can't refuse, and a
+thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital
+costs the villages on the way. {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first
+sight of the silent, living in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
+
+**With the Assembly**, it starts at a city gate in {{ch_a01}}, with a medicine cart, a crowd and looters. In {{ch_a02}} a
+preacher is winning over a half-emptied town one person at a time. {{ch_a03}} is a ruin, an escape and a holy relic
+you can take or give back. {{ch_a07}} is a cliff to hold, above the drowned country. At {{ch_a09}} new scripture is still
+arriving. The act ends at {{ch_a10}}, with the church of your own capital shutting its gate on you.
+
+Afterwards both routes share a memory, {{ch_f01}}. Sargath's book is being copied, a page is lost, and nobody notices.
+*Open: whose name was on it.*
+
+## Act 2: the company comes apart
+
+{{ch_x11}} is the triumph: the whole army on one field. Then the crown splits it in two and names a second-in-command.
+
+On the Diadem side, {{ch_v21}} and {{ch_v22}} make you the occupier. Waldrada, who came to you from the Assembly's
+side, won't carry the orders any longer. She changes sides for good. On the Assembly side, {{ch_m21}} and {{ch_m22}} go down among the prophets
+of the drowned town, who are baptising the dead.
+
+At {{ch_c21}} the crown declares that faith means obeying the throne. Anselm, the monk who has been asking the hard
+question all along, leaves, and doesn't come back. In {{ch_b15}} you meet Rinsa, who takes grieving people down to the
+oracle of the dead and brings them up again, and won't say whether it's real. {{ch_r16}} is the country of the
+Company of the Road, warm and generous, and the Enlightened One comes from there.
+
+The two columns take different roads, {{ch_ct19}} and {{ch_tp19}}. Maren the healer walks out if you abandon the sick of
+the Ashland, and you can win her back. Then {{ch_rf20}}: two camps in sight of each other, and everyone looking to see
+who's still there.
+
+A second memory follows, {{ch_f02}}. You defend the old church on the day people stop believing in it, and you can't win.
+
+## Act 3: two men who would be god
+
+In {{ch_k21}} and {{ch_k22}} the capital turns on itself. The food meant for its people has been feeding a colossus. After
+that the road divides. *Open: what decides which way.*
+
+### The Hierophant
+
+He comes out of the Continuing Word, and he wants one answer for everyone, by conquest if need be. Methodios, his prophet,
+believes in him completely. You take him alive in {{ch_h31}}.
+
+In {{ch_h32}} your own record is read out first, the mercies and the killings. Then he preaches. Believe in him, he
+says, and be blessed in this world and the next; it's belief that shows “their strength of character (as opposed to
+their actual deeds).” (Q123) He pours salt on the ground, calls down a beam of light, lights a torch from it and says the
+fire will burn forever. In the crowd are “The starving poor who stole grain during the siege” (Q135), and they need it to
+be true.
+
+You recommend mercy or death.
+
+- **Mercy** leads to {{ch_h33_mercy}}. His followers go underground and come back for another fight.
+- **Death** leads to war, in three battles, against people who were your friends an act ago.
+
+His bid to become a god fails either way. He is “buried alive by what appears to be an avalanche from the mountain; the
+fire still burns” (Q181). Go back later and touch the flame, and you find his soul on trial in the underworld, guarded by
+the thieves who believed him. Beating them sets them free.
+
+Hints run through the whole act about someone he knows of, “whose mission was to resurrect belief in an old demon.”
+(Q84) Everyone suspects the demon is Belial. That's a false trail: it is Samigina.
+
+### The Enlightened One
+
+He comes out of the Company of the Road, and he is kind. He gives freely, on fair terms, to people who have nothing. The
+frightening thing about him is how good he is at it.
+
+His road runs six chapters. {{ch_e31}} looks back at what your choices have cost. Then “A faction of the old guard
+religions merges to confront and kill the enlightened one” (Q243). *Open: who joins, and what the next three chapters
+are.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
+
+In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
+manner that is massively broadcast to the people” (Q243). A chapter or two before the end, the Venerated walks on screen.
+
+Then it goes one of two ways.
+
+- **{{ch_e32_sanctified}}.** It was real. The old gods of the Hundred Cities rise against being swallowed into one, and
+  you fight them.
+- **{{ch_e32_perverse}}.** “On the idol it's a scam” (Q244). You fight him. *Open: how you find out.*
+
+## The endings
+
+There's no single true ending. “we're walking that Three Houses line of multiple valid endings” (Q222), and each one
+proves somebody right.
+
+- **Sanctification** proves the Venerated right. There is one good god, and the many are gone. It's “the 'bad' ending,
+  though for a certain type of player they may like it” (Q218).
+- **The pact** proves the Avatar right. It comes after the Idol falls. “The Avatar makes it, as Sargath's heir” (Q217):
+  a promise among the living to know themselves and each other better, and to turn that “in to greater kindness” (Q211).
+- **Subterfuge** proves Kheldar right.
+- **The War** proves Ricberta right.
+
+## The company
+
+- **{{u_ricberta}}** is a levy sergeant who can read and hides it. She saw “comrades in arms forced to do war crimes, and
+  her family was pushed by taxes to live in poverty, and her father died.” (Q234) She's “a little rigid” and, on the likeliest reading of
+  the sentence, “pure of heart” (the support answer).
+- **{{u_sigrun}}** is a courier who shares Ricberta's values and “playfully nudges her to open up” (the support answer).
+  They fall for each other, and it's easy: “sometimes people vibe” (Q237). If the war puts them on different sides, “both
+  feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows.
+- **{{u_kest}}** is a thief from a shrunken city who argues with herself aloud. The other voice used to be her twin
+  brother's. The worthless thing she stole carries his birth sign, and it will matter. *Open: what it proves.*
+- **{{u_kheldar}}** is a smuggler who says everyone owes him and hardly ever collects.
+- **{{u_rinsa}}** has taken hundreds of strangers down to the dead, and belongs to none of them.
+- **{{u_waldrada}}** is an Assembly flier in Diadem service, until she can't bear it.
+- **{{u_jost}}** is a bandit who sleeps through anything unless somebody is in danger.
+- **{{u_tancred}}** is a village recruit on the way to joining an order that forgives.
+- **{{u_emmerich}}** is an anxious young official with one thing they know they're good at.
+- **{{u_dietmar}}** is an old paladin wondering whether the last brave thing is strategy or vanity.
+- **{{u_maren}}** is a healer born in the plague, who is tired of speeches.
+- **{{u_brandt}}** holds the city gate the same way every time.
+- **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+- **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.
+- **{{u_edda}}** carries the village's stories by heart and has never written one down.
+- **{{u_anselm}}** is a monk adrift, who can argue every side of the question.
+- **{{u_torvald}}** is the last of an order the plague killed, still keeping its watch.
+- **{{u_avatar}}** is in the middle of them, with no family at the start and this one by the end.
+
+## Off the road
+
+Eight optional chapters follow hermits who won't tell you what to believe, and old creatures that keep their own terms:
+
+{{paralogues}}
+
+## Every chapter, in order
+
+{{chapters}}
+
+## What Nick still has to decide
+
+{{open}}

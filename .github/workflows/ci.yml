@@ -29,6 +29,8 @@ jobs:
         run: |
           python3 export_canon_json.py
           git diff --exit-code -- game/data || (echo "game/data is stale: run python3 export_canon_json.py and commit" && exit 1)
+      - name: The readable canon is current, and quotes Nick word for word
+        run: python3 tools/make_canon_doc.py --check
       - name: Install Godot
         run: |
           curl -sSL -o godot.zip "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
