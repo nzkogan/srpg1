@@ -2628,8 +2628,9 @@ unmade, would make the ending land harder. That's your call, and so are the tone
 **How this reads against canon.**
 - **The old guard.** Canon has five sects, each a different answer to what the Venerated did. The Company of the
   Road is the newest kind: "a confession, not a people", recruiting loudly in the open. So "the old guard
-  religions" reads as some or all of the other four (the Unstained, the Continuing Word, the Court, the Coast)
-  setting their quarrel aside against him. Which of them join is open.
+  religions" reads as some or all of the other four (the Unstained, the Continuing Word, the Court, the silent
+  coast) setting their quarrel aside against him. Which of them join is open. The silent coast's doctrine is
+  "renunciation; refuse to adjudicate", so it may be the one that stays out.
 - **The battle is already half-built.** Sanctification's map is a defend map, and Q179 already made the
   Enlightened One the one unit there who can't fall. "Protect him for a long time" fits that exactly, with a long
   turn limit. What's missing is him as a unit on the map, and a roster.
