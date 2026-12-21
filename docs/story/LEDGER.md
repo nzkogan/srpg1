@@ -2692,3 +2692,24 @@ miracle is sometimes true, and the player's conduct is what makes it so.
 ## Round 2x (asked 2026-12-21)
 
 245. On The Idol, how does the party find out the ascension was a scam?
+
+### The ascension battle goes at e35 (2026-12-21)
+
+> Put battle at e35
+
+**Done** (tools/canon_edits/ascension_at_e35.py).
+- **ch_e35's story job** is now your Q243 and Q244 answers, word for word. Its title is still `TK`, and it still
+  has no map.
+- **ch_e35's notes** say what its map must do when it's built:
+  - a defend objective with a long turn limit;
+  - the Enlightened One as a unit, whose death loses the map (the Q179 exception, moved here from Sanctification);
+  - the merged old guard as the enemies (which sects: `TK`);
+  - the hidden ascension_signals deciding the split when the chapter ends.
+- **e32 to e34's notes** name the arc they build toward.
+- **Both endings' notes** now say what they follow: a real ascension, or a scam with him still alive.
+- **The rules.** map_grid.gd's `TK` for the exception now points at ch_e35.
+- Validator at baseline (0 / 19 / 12).
+
+**What this leaves on Sanctification.** Its map is still a defend map, from when the protect battle was there.
+Now that the ending is what follows his ascension (the patrons resisting absorption into him), defend may no
+longer be its shape. That's a question for when the ending's map is reworked.

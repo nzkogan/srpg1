@@ -3505,9 +3505,9 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	_check_cargo_lost()
 	_check_avatar_fallen(pid)
 
-## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the one exception is the
-## Enlightened One's Sanctification (map_e32_sanctified, ledger Q179), where the new god's death is game over
-## instead. It waits on the Enlightened One existing as a unit on that map; nothing is exempted yet.
+## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the one exception is the battle to
+## protect the Enlightened One's ascension, ch_e35 (ledger Q179, moved there by Q244), where his death is game
+## over instead. It waits on ch_e35 having a map with him as a unit on it; nothing is exempted yet.
 const AVATAR_ID := "u_avatar"
 
 func _check_avatar_fallen(pid: String) -> void:
