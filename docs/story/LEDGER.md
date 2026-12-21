@@ -2659,3 +2659,36 @@ single map, and the big symbolism you value. It hangs on Q239.
 ## Round 2w (asked 2026-12-21)
 
 244. On a run that ends in The Idol, does this ascension still happen, and if it does, what do the people see?
+
+### Q244 (answered 2026-12-21)
+
+> On the idol it's a scam
+
+**How this reads against canon.**
+- **The ascension happens on every run of his road.** On Sanctification it's real. On The Idol it's staged. So the
+  protect battle doesn't belong to either ending. It sits before the split, in the last shared chapter (e35), and
+  the player defends him through it without knowing which one it is. That's my reading of where it goes. Canon
+  doesn't change until you confirm it.
+- **It fixes the placement problem from Q243.** On The Idol the party fights him "while still alive". A faked
+  departure leaves him alive to be found. Canon's Idol aftermath already says he's "exposed while still alive
+  rather than killed", and a remnant decides the defeat was a hidden necessary step. That's what happens after a
+  staged ascension is exposed: some believers keep the faith anyway.
+- **What each ending now follows.** Sanctification: he's really gone up, and the patrons of the Hundred Cities
+  resist being absorbed into him (canon's existing battle). The Idol: the broadcast is a lie, and the party goes
+  after the man who told it.
+- **The telemetry decides what the player was protecting.** Canon's hidden ascension_signals measure whether the
+  debts behind his power were freely given or extracted, and they come from how the player played. So whether the
+  ascension the player defended was real or a con depends on the player's own run. That's a strong use of a system
+  that was otherwise invisible.
+- **Sigrun.** She's blessed before this battle on both branches. On The Idol, her Exarch title was given by a
+  con man.
+
+**Editor's note: the old trick behind it.** Rome deified its rulers with witnesses. Livy says Proculus Julius swore
+he saw Romulus taken up into the sky (1.16). Cassius Dio says Livia paid a senator, Numerius Atticus, a million
+sesterces to swear he saw Augustus ascend from the pyre (56.46). An ascension "massively broadcast to the people"
+that is a scam on one road and real on the other turns that received reading of apotheosis on its head: here the
+miracle is sometimes true, and the player's conduct is what makes it so.
+
+## Round 2x (asked 2026-12-21)
+
+245. On The Idol, how does the party find out the ascension was a scam?
