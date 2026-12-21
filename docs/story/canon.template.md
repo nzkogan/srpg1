@@ -80,6 +80,9 @@ They “wanted to know about themself and subconsciously find a family.” (Q154
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
 much: “the journey and the people involved are what he cared about”. (Q147)
 
+What keeps them awake is “complexity and scope and being fair and just” (Q246), and after that, whether they give up too
+much of themselves, and “what is the right balance” (Q246).
+
 The Avatar starts as a clerk because “any decent Bildungsroman starts small” (Q5), and because the story wants “a life
 of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where they begin. It isn't who they are.
 

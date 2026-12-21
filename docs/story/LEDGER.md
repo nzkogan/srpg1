@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 247. Move a question to "Answers" when Nick answers it.
+Next number: 248. Move a question to "Answers" when Nick answers it.
 
-- **Q246.** When the Avatar lies awake, before any of this is about the fate of the world, what are they thinking about?
+- **Q247.** What has the Avatar already given up, before chapter 1, because it was the fair thing to do?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -559,3 +559,10 @@ them. What happens on them?*
 ### The ascension battle goes at e35 (2026-12-21)
 
 > Put battle at e35
+
+### Q246: what keeps the Avatar awake (2026-12-21)
+
+*Q246: When the Avatar lies awake, before any of this is about the fate of the world, what are they thinking about?*
+
+> The Avatar thinks about complexity and scope and being fair and just; secondarily wondering if he sacrifices too
+> much of themselves and what is the right balance
