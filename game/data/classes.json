@@ -672,6 +672,20 @@
     "map_actions": "breach|mine"
   },
   {
+    "class_id": "cls_sigrun_personal",
+    "name": "TK: Sigrun's class name",
+    "tier": "personal",
+    "art_primary": "sword",
+    "art_secondary": "faith",
+    "movement": "infantry",
+    "promotes_from": null,
+    "signature_skill": null,
+    "provenance": "no paperwork exists",
+    "notes": "Sigrun. ADDED 2026-12-21 (Nick, story ledger: 'Diadem needs a healer early, Sigrun could be one'): sword + faith, so the courier keeps her blade and heals from d01, the Diadem route's first map. Her stats are unchanged (Nick). TK: the class's name is Nick's.",
+    "unlock_map_id": null,
+    "map_actions": null
+  },
+  {
     "class_id": "cls_bogatyr",
     "name": "Bogatyr",
     "tier": "paragon",

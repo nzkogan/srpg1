@@ -2458,3 +2458,36 @@ and the Simurgh are unchanged. a03 3/20 → 3/20, winning faster (5.7 → 4.3 tu
 
 **Seen in passing, not new:** with autoplay's base-stat party, the late maps (h33, h34) are 0/20 with or without
 healing. That's a difficulty question for later. It doesn't come from healing.
+
+### An early Diadem healer (2026-12-21)
+
+> Diadem needs a healer early, Sigrun could be one
+> We need a healer before that
+
+"Before that" means before level 15, the earliest a Diadem unit could certify into a faith class. Asked how. Nick
+chose a sword + faith class of her own, and her stats kept as they are.
+
+**Built** (tools/canon_edits/sigrun_healer.py):
+- **The class.** Sigrun is now on a personal class, sword + faith and on foot, like Gunnar's, Edda's and Rinsa's.
+  She keeps her sword and heals from d01, the Diadem route's first map. With MAG 3, a heal restores 13.
+- **Its name is Nick's.** In canon and on screen it reads `TK: Sigrun's class name` until he names it.
+- **Checks.** Validator at baseline. 4 new checks in test_heal. test_forge and test_paragon used Sigrun as their
+  certifiable sword unit; their helpers now set the class directly. The full suite passes, including
+  test_autoplay's difficulty floor.
+
+**Autoplay, 20 seeds, before → after.** The slice gets a little easier:
+- d01: 20/20 either way, HP lost 25% → 18%.
+- d02: 20/20 either way, HP lost 17% → 15%.
+- d03: 19/20 → 20/20.
+- Karkadann: 20/20 either way, HP lost 24% → 21%.
+- d05: 17/20 → 19/20.
+
+The templates lose less HP across the board (gorge 26% → 14%). Late and paralogue maps barely move.
+
+**A consequence to know: nobody walks the sword order line now.** Sigrun was the only Trained (sword) unit. A
+personal class is kept for good, with a level-15 milestone instead of certification. So no one in the roster can
+become a Swordmaster or any other sword order class. Kest's shadow line and the Avatar's Strategist are separate.
+Whether that matters is Nick's call. It could also be a reason to let a personal class certify later.
+
+**Editor's note.** Her sign is the Archer: "the scout who comes back with the thing you needed". A courier who
+rides out and comes back with healing is that sign made literal. The class name could carry it.

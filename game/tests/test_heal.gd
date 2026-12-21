@@ -19,6 +19,7 @@ func _initialize() -> void:
 	await process_frame
 	await _player_heal()
 	await _no_healer_no_help()
+	await _sigrun_heals_from_d01()
 	await _templar_heals()
 	await _enemy_heal()
 	print("%d checks, %d failed" % [_checks, _failures])
@@ -92,8 +93,27 @@ func _player_heal() -> void:
 	await process_frame
 
 func _no_healer_no_help() -> void:
+	var m: Node = await _load("map_d10")
+	check(not m.status_text.contains("[H] heal"), "d10 (no faith unit) doesn't list [H] heal")
+	m.queue_free()
+	await process_frame
+
+## Sigrun heals from d01, the Diadem route's first map (Nick, 2026-12-21): sword + faith, her stats unchanged.
+func _sigrun_heals_from_d01() -> void:
 	var m: Node = await _load("map_d01")
-	check(not m.status_text.contains("[H] heal"), "d01 (no faith unit) doesn't list [H] heal")
+	var sig := _index_of(m, "u_sigrun")
+	check(sig >= 0 and m.can_heal(m.units[sig]), "Sigrun deploys on d01 and can heal")
+	check(m.status_text.contains("[H] heal"), "d01 lists [H] heal")
+	check(str(m.units[sig].get("weapon_art", "")) == "sword", "she still fights with a sword")
+	var other := ""
+	for pid in m.unit_positions:
+		if pid != "u_sigrun" and pid != "u_avatar":
+			other = pid
+			break
+	var dir := _beside(m, other, "u_sigrun")
+	m.unit_hp[other] = 1
+	m._select_unit(sig)
+	check(m.heal_toward(dir) and int(m.unit_hp[other]) == 1 + 10 + int(m.units[sig].get("mag", 0)), "Sigrun heals for 10 + MAG (13)")
 	m.queue_free()
 	await process_frame
 
