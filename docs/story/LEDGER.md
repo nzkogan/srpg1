@@ -2618,3 +2618,43 @@ unmade, would make the ending land harder. That's your call, and so are the tone
 
 243. Between The Ledger Comes Due and the split, the Enlightened One's road now has four chapters with nothing in
      them. What happens on them?
+
+### Q243 (answered 2026-12-21)
+
+> A faction of the old guard religions merges to confront and kill the enlightened one, culminating in a battle
+> where you must protect him for a long time as he 'ascends' and leaves this mortal plane in a manner that is
+> massively broadcast to the people; this 'locks in' his holiness to the populace writ large
+
+**How this reads against canon.**
+- **The old guard.** Canon has five sects, each a different answer to what the Venerated did. The Company of the
+  Road is the newest kind: "a confession, not a people", recruiting loudly in the open. So "the old guard
+  religions" reads as some or all of the other four (the Unstained, the Continuing Word, the Court, the Coast)
+  setting their quarrel aside against him. Which of them join is open.
+- **The battle is already half-built.** Sanctification's map is a defend map, and Q179 already made the
+  Enlightened One the one unit there who can't fall. "Protect him for a long time" fits that exactly, with a long
+  turn limit. What's missing is him as a unit on the map, and a roster.
+- **The enemies change.** Canon has Sanctification's enemies as the deposed patrons of the Hundred Cities, the
+  Lesser Key, resisting absorption. Your answer has them as the merged old guard. They could fight side by side
+  (priests and the patrons they serve), or one could replace the other. Your call.
+- **Ascension as broadcast.** "Locks in his holiness to the populace" makes the ascension partly an act of public
+  belief. That fits canon's rule that belief is a material force: patrons fade when belief does. A god whose
+  holiness is made by being seen by everyone at once is that rule at full scale.
+- **Prior 6 moves.** He gets a real enemy on his own road: the faiths he'd replace. The ambivalence canon wants
+  (a good god still ends the plurality) now has a face. The plurality fights back, and the player is defending
+  the one who ends it.
+
+**What it leaves open.**
+- **Where the battle sits.** Is it the Sanctification ending itself (36), or the last shared chapter (e35)?
+  It can't be e35 as the endings stand: on The Idol branch, the party fights him "while still alive", which
+  doesn't fit a man who has already left the mortal plane. Q244 asks.
+- **The broadcast and the runes.** Early on (Q107, open) you pictured runes appearing at a moment of becoming a
+  god. A broadcast ascension may be where they appear. That's for when you get to it.
+
+**Editor's note: the lovers, again.** Ricberta swore to "the faith of the venerated", and Sigrun is blessed by
+the Enlightened One. If Ricberta's order (Q239: which sect it is) is one of the old guard, then on his road the
+two of them stand on opposite sides of the battle that makes him a god. That's the mirror from Q238 turned into a
+single map, and the big symbolism you value. It hangs on Q239.
+
+## Round 2w (asked 2026-12-21)
+
+244. On a run that ends in The Idol, does this ascension still happen, and if it does, what do the people see?
