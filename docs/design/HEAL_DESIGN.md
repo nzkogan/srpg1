@@ -7,7 +7,7 @@ Simurgh mount.
 ## The rule
 
 - **Who.** Any unit whose class has the faith art, primary or secondary. At the start that's Maren (Trained
-  (faith)) and Anselm (Martyr) on the Assembly route, and Sigrun (the Exarch, her own sword + faith class) on the Diadem route. After certifying, it's also Bishop, Great shield,
+  (faith)) and Anselm (Martyr) on the Assembly route, and Sigrun (the Vitez, her own sword + faith class) on the Diadem route. She loses it if she certifies as a Swordmaster (sword only); the Exarch, her senior form, isn't reachable yet. After certifying, it's also Bishop, Great shield,
   Valkyrie, Seraph knight, Templar, Ferryman, Pardoner, Miasma Warden and Krivis. Units canon's units table doesn't
   hold (the prologue's roster, guests) heal if their weapon art is faith, so Ilat can heal in the prologue.
 - **How.** [H], or Heal in the action menu, then an arrow key or a click on an adjacent ally. It restores

@@ -276,6 +276,16 @@ func _certification() -> void:
 	_p.state("u_kest"); _gs.progression["u_kest"]["level"] = 15
 	var kest_opts: Array = _p.promotion_options("u_kest")
 	check(kest_opts.size() == 1 and kest_opts[0]["class_id"] == "cls_thief", "Kest's line: Footpad -> Thief")
+	# the Vitez (Nick: "Will just be a swordmaster if no Sanctification"): Sigrun certifies into the Swordmaster,
+	# never into the Exarch (the Sanctification route's senior form, not gated yet) and not into her own milestone
+	_reset(); _gs.gold = 5000
+	_p.state("u_sigrun"); _gs.progression["u_sigrun"]["level"] = 15
+	check(_p.class_id_of("u_sigrun") == "cls_vitez" and _eq.unit_arts("u_sigrun") == ["sword", "faith"], "Sigrun starts a Vitez: sword AND faith")
+	var sig_opts: Array = _p.promotion_options("u_sigrun")
+	check(sig_opts.size() == 1 and sig_opts[0]["class_id"] == "cls_swordmaster" and not sig_opts[0]["locked"], "the Vitez is offered the Swordmaster, and only that")
+	check(not _p.promote("u_sigrun", "cls_exarch")["ok"] and not _p.promote("u_sigrun", "cls_vitez")["ok"], "neither the Exarch nor a Vitez milestone")
+	r = _p.promote("u_sigrun", "cls_swordmaster")
+	check(r["ok"] and _p.class_id_of("u_sigrun") == "cls_swordmaster" and _eq.unit_arts("u_sigrun") == ["sword"], "she certifies as a Swordmaster and the faith goes")
 	# natives are already promoted
 	check(_p.promotion_options("u_dietmar").is_empty() and not _p.promote("u_dietmar", "cls_paladin")["ok"], "Dietmar has nothing to certify")
 

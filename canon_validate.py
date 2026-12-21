@@ -862,6 +862,17 @@ def main():
             fail("c07", "blocking", f"encounter_spawns.{sid}",
                  "kind 'den' requires a spawn_interval")
 
+    # --- c07x certifies_into: a personal class's certification targets are real classes, and promoted ones
+    for c in tabs["classes"]:
+        for target in split_multi(c.get("certifies_into")):
+            row = next((x for x in tabs["classes"] if x["class_id"] == target), None)
+            if row is None:
+                fail("c07", "blocking", f"classes.{c['class_id']}", f"certifies_into '{target}' is not a class")
+            elif c.get("tier") != "personal":
+                fail("c07", "blocking", f"classes.{c['class_id']}", "only a personal class may carry certifies_into")
+            elif row.get("tier") not in ("order", "hybrid", "personal"):
+                fail("c07", "blocking", f"classes.{c['class_id']}", f"certifies_into '{target}' is not a promoted class")
+
     # --- c08 promotion reachability ------------------------------------------
     class_ids = ids["classes"]
     promotes_into = defaultdict(list)

@@ -2513,3 +2513,39 @@ character sheet. Validator at baseline; the full suite passes.
 ## Round 2s (asked 2026-12-21)
 
 240. An exarch carries someone else's authority. Whose authority does Sigrun carry?
+
+### Vitez and Exarch (2026-12-21)
+
+> Well, exarch should be a senior version on the sanctification route, vitez will be the junior version
+
+> Will just be a swordmaster if no Sanctification
+
+**Done** (tools/canon_edits/vitez_exarch.py, tools/canon_edits/vitez_certifies.py).
+- Sigrun now starts as the **Vitez** (cls_vitez: personal, sword + faith, infantry). She heals from d01 as before.
+- The **Exarch** (cls_exarch) is a new row: personal, sword + faith, promotes from the Vitez. It's in canon but
+  never offered, with a `TK` on its note for the gate.
+- At level 15 the Vitez certifies into the **Swordmaster**, and only that. A new canon column,
+  `classes.certifies_into`, says so, and the validator checks it. The Swordmaster is sword only, so a certified
+  Sigrun stops healing.
+- test_progression pins it: the Swordmaster offered, the Exarch refused, the faith gone after. Validator at
+  baseline; the full suite passes.
+
+**What this leaves open.**
+- **Diadem loses its early healer at Sigrun's certification.** On a non-Sanctification run, she's the healer for
+  chapters 1 to 3, then a Swordmaster. So the Diadem side needs another faith unit by roughly her level 15, or
+  players hold her back from certifying to keep the heals. That second outcome is a real choice, and could be a good
+  one: keep the medic, or make the duelist. It's Nick's call which it should be.
+- **The Exarch can't be gated yet.** The game only learns a run is on the Sanctification route at its last map
+  (ch_e32, from the unbuilt ascension_signals), so nothing earlier can switch the Exarch on.
+- **Q240 changes shape.** It asked whose authority Sigrun carries as an exarch. Now the title belongs to the Sigrun
+  of one route only, so it asks whose authority she takes up on the Sanctification route, and what that costs her.
+
+**Editor's note: what the word brings with it.** *Vitez* is the Hungarian *vitéz*, and the South Slavic *vitez*:
+a knight, a hero, a brave one. In Hungary it was also a granted rank, a commoner soldier raised for courage. So the
+pair is a soldier's honor below a churchman's office, a rise from earned courage to delegated sanctity. That's a
+clean arc in two words. It also lands on the Balkan palette the Diadem maps already use.
+
+## Round 2t (asked 2026-12-21)
+
+241. On the Sanctification route, Sigrun stops being a Vitez and becomes an Exarch. What happens to her, in the
+     story, that makes her one?

@@ -331,7 +331,15 @@ func promotion_options(unit_id: String) -> Array:
 	if cur.is_empty():
 		return out
 	if cur["tier"] == "personal":
-		out.append(_option(cur))
+		# a personal class certifies into what canon's certifies_into lists (the Vitez: the Swordmaster), else it
+		# keeps its own level-15 milestone
+		var targets := str(cur.get("certifies_into", "") if cur.get("certifies_into") != null else "")
+		for t in targets.split("|", false):
+			var cls = Canon.find_by("classes", "class_id", t.strip_edges())
+			if cls != null:
+				out.append(_option(cls))
+		if out.is_empty():
+			out.append(_option(cur))
 		return out
 	for cls in Canon.get_table("classes"):
 		if cls.get("promotes_from") != cur["class_id"]:

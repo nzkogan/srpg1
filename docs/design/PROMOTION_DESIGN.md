@@ -49,6 +49,11 @@ level after.** Because levels never reset and nothing is capped, the *only* thin
 The menu is which class, never when: the four order classes of the unit's art (one per movement type), plus any
 hybrid sibling whose unlock map you've won. Personal-class units (Avatar, Gunnar, Edda, Kheldar) have a
 *milestone* at 15 -- same cost, jump, growth and slot, no class change. Kest advances Footpad -> Thief.
+A personal class can instead name where it certifies, in canon's `classes.certifies_into` (pipe-separated; the
+validator checks the targets exist and are order, hybrid or personal). Sigrun's Vitez (sword + faith, her junior
+holy-warrior class) certifies into the Swordmaster, which is sword only, so she stops healing when she certifies.
+Nick, 2026-12-21: "exarch should be a senior version on the sanctification route, vitez will be the junior version"
+and "Will just be a swordmaster if no Sanctification".
 Dietmar and Torvald are already order tier and have nothing to certify.
 
 **Recertification.** A certified order-class unit may switch to another order class *of the same art* for half the
@@ -345,7 +350,10 @@ the +5 growth and the silver weapons immediately, and nobody has to optimise a l
   rows in `promotion_rules` / `abilities` and want playtesting.
 - The unlock maps are my thematic guesses; canon doesn't say when hybrids open.
 - The Templar's details are guesses: hybrid tier, infantry movement, no signature skill or class ability, no unlock
-  map. It doesn't heal, because no class does: there is no heal action, and faith is an attack art.
+  map. Since the heal action (HEAL_DESIGN.md) it heals, as every faith class does.
+- The Exarch (cls_exarch, Sigrun's senior form on the Sanctification route) is in canon but never offered. No signal
+  says a run is on the Sanctification route before its last map (`ascension_signals` isn't built), so there is
+  nothing to gate it on yet. When and how she becomes one is Nick's open question.
 - Support partners don't share EXP (an easy, thematic addition).
 
 ## Where it lives
