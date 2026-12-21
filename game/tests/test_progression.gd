@@ -356,7 +356,8 @@ func _abilities() -> void:
 	check(dpool.has("ab_charge") and dpool.has("ab_focus_lance") and not dpool.has("ab_skirmisher"), "Dietmar (Paladin): lance focus and Charge (riding), no infantry skill")
 	var apool: Array = []
 	for row in _p.pool("u_avatar"): apool.append(row["ability_id"])
-	check(apool[0] == "ab_orders" and apool.has("ab_improvise"), "the avatar's own skills come first")
+	check(apool[0] == "ab_monk_training" and _p.ability_row("ab_monk_training")["avoid"] > 0, "the Avatar's first pick is the monks' training: harder to hit (ledger Q249)")
+	check(apool.slice(0, 3) == ["ab_monk_training", "ab_orders", "ab_improvise"], "the avatar's own skills come first")
 	var gpool: Array = []
 	for row in _p.pool("u_gunnar"): gpool.append(row["ability_id"])
 	check(gpool.has("ab_deadshot"), "Gunnar has Deadshot")

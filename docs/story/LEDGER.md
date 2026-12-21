@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 250. Move a question to "Answers" when Nick answers it.
+Next number: 251. Move a question to "Answers" when Nick answers it.
 
-- **Q249.** On the night of chapter 1, why does anyone follow the Avatar's orders?
+- **Q250.** Why do these monks teach fighting?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -581,3 +581,13 @@ them. What happens on them?*
 > As an orphan in a large city he spent all his savings finding work, he's on the edge of poverty, the arc of the
 > story is him gaining authority, influence, and ability and trying to use that fairly as a tactician under difficult
 > circumstances
+
+### Q249: how the first fight starts (2026-12-21)
+
+*Q249: On the night of chapter 1, why does anyone follow the Avatar's orders?*
+
+> The Avatar uses his training from the monks to fend off several attackers, Sigrun and Dietmar join to help asking
+> 'what's going on?' essentially. From the training the Avatar should have a personal skill increasing Avoid. I've
+> always had a soft spot for dodge tanks. Maybe we switch the avatar's weapon to gauntlets instead of sword.
+
+Built: the skill (`ab_monk_training`, +15 avoid; the name is his to give). The gauntlets are a "maybe": not built.

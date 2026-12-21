@@ -405,6 +405,21 @@
     "notes": "Drafted with cls_billman: the hook that pulls riders down."
   },
   {
+    "ability_id": "ab_monk_training",
+    "name": "TK: name the monks' training",
+    "pool": "class:cls_strategist",
+    "cond": "always",
+    "hit": 0,
+    "avoid": 15,
+    "crit": 0,
+    "dodge": 0,
+    "dmg": 0,
+    "guard": 0,
+    "speed": 0,
+    "exp_pct": 0,
+    "notes": "NICK (ledger Q249): \"From the training the Avatar should have a personal skill increasing Avoid.\" The +15 is DRAFTED."
+  },
+  {
     "ability_id": "ab_orders",
     "name": "Orders",
     "pool": "class:cls_strategist",

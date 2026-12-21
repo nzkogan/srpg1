@@ -72,8 +72,8 @@ Five faiths have five answers to the Venerated:
 
 The Avatar is young, bookish and argumentative. The player chooses whether they are a man or a woman.
 
-“The avatar's family was killed by zealous bandits.” (Q154) Monks took them in and taught them to read, then sent them
-to the city at sixteen “when monastery life didn't suit them.” (Q154) They still love the monks' patience and wisdom,
+“The avatar's family was killed by zealous bandits.” (Q154) Monks took them in, taught them to read and to fight,
+and sent them to the city at sixteen “when monastery life didn't suit them.” (Q154) They still love the monks' patience and wisdom,
 and never could share their faith.
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
@@ -98,7 +98,8 @@ of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where th
 You start on one side of the old war or the other. Both routes begin with hungry or sick people and not enough to give
 them.
 
-**With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. A smuggler named
+**With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. The Avatar “uses
+his training from the monks to fend off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named
 Kheldar slips away, and later joins you. In {{ch_d02}} the army takes food from a house that can't refuse, and a
 thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital
 costs the villages on the way. {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first
