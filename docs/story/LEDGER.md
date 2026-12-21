@@ -2491,3 +2491,25 @@ Whether that matters is Nick's call. It could also be a reason to let a personal
 
 **Editor's note.** Her sign is the Archer: "the scout who comes back with the thing you needed". A courier who
 rides out and comes back with healing is that sign made literal. The class name could carry it.
+
+### Sigrun's class (2026-12-21)
+
+> Exarch
+
+**Done** (tools/canon_edits/exarch_name.py). The class is cls_exarch, "Exarch", on screen, in canon and on her
+character sheet. Validator at baseline; the full suite passes.
+
+**Editor's note: what the word brings with it.**
+- **Two old senses.** In Byzantium an exarch governed a far province on the emperor's behalf, Ravenna or Carthage,
+  holding civil and military power at once. In the Orthodox church an exarch is a patriarch's deputy, sent out to
+  oversee distant churches. Both are someone sent far away carrying another's authority, which suits a courier, and
+  suits a setting with a Kaisareia and a Thessala in it.
+- **A gap between the name and the rider.** An exarch is a high office, and Sigrun is a courier on a dispatch
+  route. The title can be a promise she grows into, an irony, or an office canon hasn't shown yet. Nick's call.
+- **A mirror across the routes.** On a Diadem run, Sigrun is a sword-bearing Exarch beside Ricberta. On an
+  Assembly run, Ricberta becomes a sworn Templar without her (Q238). The two lovers who never happen each end up
+  holding a holy office on opposite sides of the war. That's the big symbolism Nick values, if he wants it.
+
+## Round 2s (asked 2026-12-21)
+
+240. An exarch carries someone else's authority. Whose authority does Sigrun carry?

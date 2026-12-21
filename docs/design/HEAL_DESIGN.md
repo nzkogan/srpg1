@@ -7,7 +7,7 @@ Simurgh mount.
 ## The rule
 
 - **Who.** Any unit whose class has the faith art, primary or secondary. At the start that's Maren (Trained
-  (faith)) and Anselm (Martyr) on the Assembly route, and Sigrun (her own sword + faith class) on the Diadem route. After certifying, it's also Bishop, Great shield,
+  (faith)) and Anselm (Martyr) on the Assembly route, and Sigrun (the Exarch, her own sword + faith class) on the Diadem route. After certifying, it's also Bishop, Great shield,
   Valkyrie, Seraph knight, Templar, Ferryman, Pardoner, Miasma Warden and Krivis. Units canon's units table doesn't
   hold (the prologue's roster, guests) heal if their weapon art is faith, so Ilat can heal in the prologue.
 - **How.** [H], or Heal in the action menu, then an arrow key or a click on an adjacent ally. It restores
@@ -31,7 +31,7 @@ Simurgh mount.
 - The 60% threshold for enemy healers, and that healing always beats attacking for them when it applies.
 - Healing reaches only adjacent allies (range 1), and cargo wagons can be healed like anyone.
 - ~~The Diadem route has no healer until level 15.~~ Settled 2026-12-21: Sigrun heals from d01 with a sword + faith
-  personal class (tools/canon_edits/sigrun_healer.py). Its name is still TK, and Nick's to give.
+  personal class, the Exarch (tools/canon_edits/sigrun_healer.py, exarch_name.py).
 - The auto-player heals allies under 50%. It's a measuring stick, not a design choice.
 
 ## Not built

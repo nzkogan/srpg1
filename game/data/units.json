@@ -66,7 +66,7 @@
     "route": "diadem",
     "join_chapter_id": "ch_d01",
     "join_condition": "auto",
-    "base_class_id": "cls_sigrun_personal",
+    "base_class_id": "cls_exarch",
     "growth_profile_id": "gp_cavalry",
     "venerated_candidate": "no",
     "deputy_candidate": "yes",
