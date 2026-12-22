@@ -229,7 +229,7 @@ proves somebody right.
 - **{{u_brandt}}** guards the city gate, a long way from the drowned lake he grew up beside. He's “very nostalgic for
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
-  “he breaks down and sobs with regret” (Q261).
+  “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.
 - **{{u_edda}}** carries the village's stories by heart and has never written one down.
