@@ -52,4 +52,8 @@ if ADD not in cell.value:
 ADD = ' "Tyra chose it, knowing exactly what it said about Brandt" (Q267)'
 if ADD not in cell.value:
     cell.value += ADD
+ADD = (' "Brandt had a crush on her as a youth, nothing came of it until that one night stand, no rape just a somewhat '
+       'cowardly man and a hurt woman" (Q268)')
+if ADD not in cell.value:
+    cell.value += ADD
 wb.save('canon.xlsx')

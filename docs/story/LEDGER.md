@@ -13,7 +13,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 Next number: 269. Move a question to "Answers" when Nick answers it.
 
-- **Q268.** What did Brandt do to Tyra? (In the myth, Orion is drunk and forces himself on a woman. How much of that does the name accuse him of?)
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -722,3 +721,10 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q267: Who chose the name Orion, and why? (Asked with the Greek myth: a giant hunter, drunk, who forces himself on a king's daughter and is blinded and thrown out.)*
 
 > Tyra chose it, knowing exactly what it said about Brandt
+
+### Q268: Brandt and Tyra (2026-12-22)
+
+*Q268: What did Brandt do to Tyra? (In the myth, Orion is drunk and forces himself on a woman. How much of that does the name accuse him of?)*
+
+> Brandt had a crush on her as a youth, nothing came of it until that one night stand, no rape just a somewhat cowardly
+> man and a hurt woman
