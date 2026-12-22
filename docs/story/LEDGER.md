@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 254. Move a question to "Answers" when Nick answers it.
+Next number: 255. Move a question to "Answers" when Nick answers it.
 
-- **Q253.** What has the old monk told the Avatar about the night their parents died, and what has he left out?
+- **Q254.** Who did the killers want to bring back from the dead?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -629,3 +629,10 @@ them?*
 ### The raiders' name (2026-12-22)
 
 > Yes, call the raiders the drowned men
+
+### Q253: the old monk's lie, and the tome (2026-12-22)
+
+*Q253: What has the old monk told the Avatar about the night their parents died, and what has he left out?*
+
+> The old monk told the avatar the raiders wanted to steal their chartreuse, but they were actually trying to find an
+> old tome showing the rites necessary to revive the dead.

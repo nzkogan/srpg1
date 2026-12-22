@@ -84,6 +84,10 @@ three years to rebuild their stocks. Then one of the monks' leaders “sought th
 secret for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. That was about forty
 years ago. The monk is still alive, and old. *Open: what it cost.*
 
+The old monk has lied about the night the parents died. He told the Avatar the raiders came for the liqueur, “but they
+were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) *Open: who they
+wanted to revive, and where the tome is now.*
+
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
 much: “the journey and the people involved are what he cared about”. (Q147)
