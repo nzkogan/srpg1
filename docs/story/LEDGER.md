@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 300. Move a question to "Answers" when Nick answers it.
+Next number: 301. Move a question to "Answers" when Nick answers it.
 
-- **Q299.** Orion is beating on Brandt's chest, asking why he wasn't worth it. What does Brandt do?
+- **Q300.** The reunion scene, start to finish, in Nick's words. Does Brandt ever answer “why wasn't I worth it”?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -967,3 +967,9 @@ and gives the rules for Chi Riposte.
 *Q298: After the battle, Brandt tells Orion "You deserved better, lad". What does Orion say back?*
 
 > Orion beats on Brandt's chest asking why he wasn't worth it, lotta rage, lotta baggage, hard for a youth to channel
+
+### Q299: what Brandt does (2026-12-22)
+
+*Q299: Orion is beating on Brandt's chest, asking why he wasn't worth it. What does Brandt do?*
+
+> he takes it, then pulls him in and holds him
