@@ -50,7 +50,8 @@ Afterwards: "The Avatar keeps the secret, the monk's knowledge remains, people m
 portrait when the chapter is built. "Solveig presents to the town council, then they
 vote. The council is a big circle of folks sitting down around a fire" (Q305). "She tells them
 the truth, including what she stands to gain" (Q306). "Bijou speaks first, they ask
-where the town will go" (Q307). Open: her words, and who answers Bijou (Q308).
+where the town will go" (Q307). "The Avatar answers, they tell them the monks took
+them in" (Q308). Open: Solveig's and the Avatar's words, and how the vote goes (Q309).
 
 ## What the game already has
 
