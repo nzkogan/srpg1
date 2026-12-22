@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 285. Move a question to "Answers" when Nick answers it.
+Next number: 286. Move a question to "Answers" when Nick answers it.
 
-- **Q284.** Kindra has nowhere else to go. When the dam breaks, who takes them in?
+- **Q285.** Why do the monks open their doors to Kindra when nobody else will?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -836,3 +836,12 @@ Voice note: the people of Kindra don't talk like hippies.
 
 Editor's note: the comparison is to how the Roma have been treated. It is a reference for the prejudice, not a word for
 the game's text or a model for the people of Kindra.
+
+### Q284: who takes Kindra in (2026-12-22)
+
+*Q284: When the dam breaks and Kindra is gone, who takes them in?* He also answers the note asking for the outsiders' word
+for them.
+
+> the monks take them in; people call them invert
+
+Editor's note: "invert" was also a real late-19th-century term for gay people. Raised with Nick; his to keep or change.
