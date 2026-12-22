@@ -231,7 +231,8 @@ proves somebody right.
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
   Brandt is 29. The mother is Tyra, a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
-  just doesn't know the face.
+  just doesn't know the face. They meet before the battle in *The Drowned March*, and “if
+  the son dies it's a game over” (Q265).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
@@ -312,7 +313,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q265.** Is Brandt's reunion in The Drowned March (Act 2), and does it come before the fighting or after?
+- **Q266.** What is the son's name, and who chose it?
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

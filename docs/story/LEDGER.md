@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 266. Move a question to "Answers" when Nick answers it.
+Next number: 267. Move a question to "Answers" when Nick answers it.
 
-- **Q265.** Is Brandt's reunion in The Drowned March (Act 2), and does it come before the fighting or after?
+- **Q266.** What is the son's name, and who chose it?
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -32,6 +32,7 @@ The five in `TRUTH.md` are open too, apart from the parts of the second one he h
 
 Each needs his go-ahead before the workbook changes.
 
+- Brandt's son isn't on the map of The Drowned March yet, so his death can't end the game (Q265).
 - It calls Sanctification the good branch and The Idol the bad one. He has it the other way round, scare quotes
   included (Q218, Q222), and the hidden signals follow the workbook.
 - It has no row for the pact ending (Q217, Q219).
@@ -704,3 +705,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 ### After Q263: Tyra (2026-12-22)
 
 > We need to figure out when the party is in that part of the continent. The barmaid's name is Tyra.
+
+### Q265: the reunion comes first (2026-12-22)
+
+*Q265: Does he meet his son before the fighting in The Drowned March, or after it?*
+
+> He meets his son before; if the son dies it's a game over
