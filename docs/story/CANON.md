@@ -242,6 +242,7 @@ proves somebody right.
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
+  And “the sunstone is protected by a mythical beast” (Q273).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -323,7 +324,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q273.** Who has the sunstone now, and what do they lose if it's destroyed?
+- **Q274.** What is the beast that guards the sunstone, and why does it guard it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

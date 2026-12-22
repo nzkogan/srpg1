@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 274. Move a question to "Answers" when Nick answers it.
+Next number: 275. Move a question to "Answers" when Nick answers it.
 
-- **Q273.** Who has the sunstone now, and what do they lose if it's destroyed?
+- **Q274.** What is the beast that guards the sunstone, and why does it guard it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -762,3 +762,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 
 > Gunnar is 45 Solveig is 36; Solveig's prophecy is that she will haunt whoever she falls in love with provided the 'sun
 > still shines'; she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue
+
+### Q273: who has the sunstone (2026-12-22)
+
+*Q273: Who has the sunstone now, and what do they lose if it's destroyed?*
+
+> the sunstone is protected by a mythical beast

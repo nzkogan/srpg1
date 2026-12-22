@@ -14,6 +14,7 @@ col = {c.value: c.column for c in ws[1] if c.value}
 rows = {ws.cell(row=r, column=1).value: r for r in range(2, ws.max_row + 1)}
 for uid in ('u_solveig', 'u_gunnar'):
     ws.cell(row=rows[uid], column=col['history']).value = QUOTE
+ws.cell(row=rows['u_solveig'], column=col['history']).value += ' "the sunstone is protected by a mythical beast" (Q273)'
 note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
 note.value = note.value.replace('old huntsman', 'huntsman')
 wb.save('canon.xlsx')
