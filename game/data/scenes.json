@@ -437,6 +437,17 @@
     "depends_on_units": "u_brandt",
     "summary": "At the refugee camp, Orion learns that the man who saved him is his father.",
     "status": "drafted",
-    "word_count": "183"
+    "word_count": "173"
+  },
+  {
+    "scene_id": "sc_m21_goodbye",
+    "chapter_id": "ch_m21",
+    "type": "post-battle",
+    "speaker_ids": "u_brandt|npc_tyra|npc_orion",
+    "depends_on_flags": null,
+    "depends_on_units": "u_brandt",
+    "summary": "The next morning, before the company rides. Tyra gives Brandt the amulet.",
+    "status": "drafted",
+    "word_count": "109"
   }
 ]

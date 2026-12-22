@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 305. Move a question to "Answers" when Nick answers it.
+Next number: 306. Move a question to "Answers" when Nick answers it.
 
-- **Q304.** The morning after: Tyra's goodbye, with the half salary, the amulet and “Don't die, you dunce”.
+- **Q305.** Kindra is a pure democracy. How does the town decide to let the dam go?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1011,3 +1011,13 @@ before"?*
 
 > In battle Brandt tells Tyra 'stay behind me, and keep him close'; Orion switches his style up at first post-battle,
 > saying 'Mom, why are you talking to the man like that? He just saved us'
+
+### Q304: Tyra's goodbye (2026-12-22)
+
+*Q304: The morning after: the goodbye, ending on "Don't die, you dunce".* The first clause is a cut to the reunion (Q300).
+
+> Cut the better version of me; Brandt- Tyra, I know the way back into your life isn't on horseback on my way out
+> of town. But I promise-. Tyra- I don't need your words now, he does (gesturing at Orion). Brandt presses a pouch
+> of gold into Tyra's hand ("take this"), bends down on one knee and looks at Orion. Brandt: Orion, you've got the
+> heart of a lion from your mother. Be brave and stand tall, I'll be back and I want you to tell me everything. And
+> Tyra-. Tyra- you can tell me when you're back, take this and Brandt? Brandt: yes Tyra? Tyra: Don't die you dunce.

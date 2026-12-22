@@ -26,8 +26,8 @@ This builds the vehicle so a script, once authored, has somewhere to go; until t
 
 Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the Second Writ guard, equivalent because that chapter has no pre-battle scene).
 
-- **The first scene in Nick's own words (2026-12-22):** `sc_m21_reunion`, after The Drowned March (ledger Q300, Q303), with
-  one line before it (`sc_m21_pre`). A scene that needs a unit no longer plays if that unit has died.
+- **The first scene in Nick's own words (2026-12-22):** `sc_m21_reunion`, after The Drowned March (ledger Q300, Q303), then
+  `sc_m21_goodbye` (Q304), with one line before the battle (`sc_m21_pre`). A scene that needs a unit no longer plays if that unit has died.
 
 ## Scripts and the dialogue screen (2026-11-18, vertical slice)
 

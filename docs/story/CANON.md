@@ -260,8 +260,9 @@ proves somebody right.
   beats on his chest. Brandt “takes it, then pulls him in and holds him” (Q299), looking at Tyra: “I can't give you ten
   years back, but I can give you everything I have” (Q300). He “promises to give half his salary to Tyra and asks for a
   chance at a family once the journey is complete” (Q264). She “partially forgives him” (Q264) and gives him an amulet:
-  “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
-  Brandt: “Don't die, you dunce” (Q270).
+  “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). In the morning he
+  presses “a pouch of gold into Tyra's hand” (Q304), kneels, and tells his son: “Be brave and stand tall, I'll be back and I
+  want you to tell me everything” (Q304). Tyra's goodbye: “Don't die, you dunce” (Q270).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
@@ -370,7 +371,7 @@ the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## What Nick still has to decide
 
-- **Q304.** The morning after: Tyra's goodbye, with the half salary, the amulet and “Don't die, you dunce”.
+- **Q305.** Kindra is a pure democracy. How does the town decide to let the dam go?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
