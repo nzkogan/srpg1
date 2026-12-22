@@ -103,12 +103,12 @@ func _run() -> void:
 	var by_map := {}
 	for c in cargo:
 		by_map[c["map_id"]] = int(by_map.get(c["map_id"], 0)) + 1
-	check(by_map == {"map_d03": 3, "map_a01": 1, "map_f01": 4}, "canon has three wagons on d03, the cart on a01 and four copyists in the scribes' quarter (%s)" % str(by_map))
+	check(by_map == {"map_d03": 3, "map_a01": 1, "map_f01": 4, "map_m21": 6}, "canon has three wagons on d03, the cart on a01, six civilians on m21 and four copyists in the scribes' quarter (%s)" % str(by_map))
 	var needs := {}
 	for mrow in _canon.get_table("maps"):
 		if mrow.get("cargo_needed") != null:
 			needs[mrow["map_id"]] = int(mrow["cargo_needed"])
-	check(needs == {"map_d03": 2, "map_a01": 1, "map_f01": 3}, "d03 needs 2 of its 3 delivered, a01 needs its 1, the copyists 3 of 4 (%s)" % str(needs))
+	check(needs == {"map_d03": 2, "map_a01": 1, "map_f01": 3, "map_m21": 1}, "d03 needs 2 of its 3 delivered, a01 needs its 1, the copyists 3 of 4 (%s)" % str(needs))
 
 	# ---- miasma
 	_reset()
@@ -275,6 +275,29 @@ func _run() -> void:
 	check(m.unit_hp["cargo_a01_cart"] == cart_hp - 2, "the cart takes the miasma's damage (%d -> %d)" % [cart_hp, m.unit_hp["cargo_a01_cart"]])
 	_move(m, "cargo_a01_cart", Vector2i(8, 2), Vector2i(8, 1))
 	check(m.map_won and m.delivered == ["cargo_a01_cart"], "delivering the cart wins a01 (it needs just the one)")
+	m.queue_free()
+	await process_frame
+
+	# ---- m21: Orion and five civilians (ledger Q265, Q266). Orion must live; the others may fall
+	_reset()
+	m = await _setup("map_m21", ["u_brandt"], [Vector2i(10, 6)])
+	check(m.units.size() == 7 and m._cargo_is_people() and m._must_survive().size() == 1, "m21 has Orion and five civilians")
+	check(m.status_label.text.contains("Civilians: 0 safe, 6 to escort -- Orion must live") and m.status_label.text.contains("[W] civilian"), "the status line says so (%s)" % m.status_label.text)
+	m._kill_unit("cargo_m21_orion")
+	check(m.map_lost and m.status_label.text.contains("Orion has died"), "Orion's death is defeat (%s)" % m.status_label.text)
+	m.queue_free()
+	await process_frame
+	_reset()
+	m = await _setup("map_m21", ["u_brandt"], [Vector2i(10, 6)])
+	_move(m, "cargo_m21_orion", Vector2i(9, 2), Vector2i(9, 1))
+	check(m.delivered == ["cargo_m21_orion"] and not m.map_won and m.info_label.text.contains("Orion is safe (1 of 6)"), "Orion across isn't a win while others are still on the causeway")
+	for i in range(1, 4):
+		m._kill_unit("cargo_m21_civilian%d" % i)
+	check(not m.map_lost and not m.map_won, "civilians falling doesn't end the battle")
+	_move(m, "cargo_m21_civilian4", Vector2i(9, 2), Vector2i(9, 1))
+	check(not m.map_won, "one is still out there")
+	m._kill_unit("cargo_m21_civilian5")
+	check(m.map_won and m.status_text.contains("2 of 6 civilians"), "once nobody is left behind, it is won (%s)" % m.status_text)
 	m.queue_free()
 	await process_frame
 

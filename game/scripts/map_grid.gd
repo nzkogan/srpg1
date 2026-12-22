@@ -436,9 +436,10 @@ func _cargo_rows() -> Array:
 		var movement := str(cu.get("movement", "armor"))
 		rows.append({
 			"punit_id": cu["cargo_id"], "name": cu["name"], "cargo": true, "level": 1,
+			"person": cu.get("person") == "yes", "must_survive": cu.get("must_survive") == "yes",
 			"hp": int(cu["hp"]), "str": 0, "mag": 0, "dex": 0, "spd": 0, "lck": 0, "def": int(cu["def"]), "res": int(cu["res"]),
 			"movement_type": movement, "move": MOVEMENT_TYPE_DEFAULT_MOVE.get(movement, 4),
-			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "cargo -- cannot fight",
+			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "a civilian: cannot fight" if cu.get("person") == "yes" else "cargo -- cannot fight",
 			"deploy_row": int(cu["spawn_row"]), "deploy_col": int(cu["spawn_col"]),
 		})
 	return rows
@@ -754,7 +755,7 @@ func action_entries() -> Array:
 	if roster:
 		out.append({"label": "Switch weapon", "key": KEY_E})
 	if _cargo_needed() > 0:
-		out.append({"label": "Select cargo", "key": KEY_W})
+		out.append({"label": "Select civilian" if _cargo_is_people() else "Select cargo", "key": KEY_W})
 	out.append({"label": "End turn", "key": KEY_N})
 	if not _is_flashback():
 		out.append({"label": "Suspend", "key": KEY_P})
@@ -3436,6 +3437,25 @@ func _is_cargo(pid: String) -> bool:
 			return bool(u.get("cargo", false))
 	return false
 
+## Whether this map's cargo is people (cargo_units.person): the screen then says civilians.
+func _cargo_is_people() -> bool:
+	return units.any(func(u): return bool(u.get("person", false)))
+
+## The cargo whose death loses the map (cargo_units.must_survive), e.g. Orion on The Drowned March (ledger Q265).
+func _must_survive() -> Array:
+	return units.filter(func(u): return bool(u.get("must_survive", false)))
+
+## Whether the escort is finished. With someone who must survive: they are across and nobody is left behind on the
+## map. Otherwise maps.cargo_needed deliveries.
+func _cargo_done() -> bool:
+	var key := _must_survive()
+	if key.is_empty():
+		return delivered.size() >= _cargo_needed()
+	return _cargo_remaining() == 0 and key.all(func(u): return delivered.has(str(u["punit_id"])))
+
+func _cargo_total() -> int:
+	return units.filter(func(u): return bool(u.get("cargo", false))).size()
+
 ## Cargo units still on the map.
 func _cargo_remaining() -> int:
 	var n := 0
@@ -3453,7 +3473,7 @@ func _select_next_cargo() -> void:
 		if _is_cargo(pid) and unit_positions.has(pid):
 			_select_unit(idx)
 			return
-	info_text = "There is no cargo left on the map."
+	info_text = "There is no one left to escort." if _cargo_is_people() else "There is no cargo left on the map."
 
 ## A cargo unit reaches the goal: it leaves the map and counts as delivered. Every main unit
 ## that is alive and within delivery_radius of the goal at that moment has ESCORTED it and
@@ -3467,7 +3487,11 @@ func _deliver(pid: String) -> void:
 		view.remove_unit_token(pid)
 	unit_positions.erase(pid)
 	delivered.append(pid)
-	var lines: Array[String] = ["%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_needed()]]
+	var lines: Array[String] = []
+	if _cargo_is_people():
+		lines.append("%s is safe (%d of %d)." % [cargo_name, delivered.size(), _cargo_total()])
+	else:
+		lines.append("%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_needed()])
 	var radius := int(Progression.param("delivery_radius"))
 	for other in unit_positions.keys():
 		if _is_cargo(other) or not Progression.is_known_unit(other) or _distance(unit_positions[other], escape_pos) > radius:
@@ -3475,19 +3499,33 @@ func _deliver(pid: String) -> void:
 		var row = Canon.find_by("units", "unit_id", other)
 		_credit_objective(other)
 		lines.append_array(_earn_deed(other, "ep_delivery", str(row["name"]) if row != null else other))
-	if delivered.size() >= _cargo_needed() and not map_won:
-		map_won = true
-		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
-		info_text = "Victory. " + " ".join(lines)
+	if _cargo_done() and not map_won:
+		_win_escort(lines)
 		return
 	info_text = " ".join(lines)
 	_update_status_label()
 
-## Cargo lost: if the cargo still on the map plus what was delivered can no longer reach
+func _win_escort(lines: Array[String]) -> void:
+	map_won = true
+	if _cargo_is_people():
+		status_text = "SAFE. %d of %d civilians reached the far side." % [delivered.size(), _cargo_total()]
+	else:
+		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
+	info_text = ("Victory. " + " ".join(lines)).strip_edges()
+
+## Cargo lost: someone who must survive is dead, or the cargo still on the map plus what was delivered can no longer reach
 ## cargo_needed, the map is lost.
 func _check_cargo_lost() -> void:
 	if _cargo_needed() <= 0 or map_won or map_lost or units.is_empty():
 		return
+	for u in _must_survive():
+		var pid := str(u["punit_id"])
+		if not unit_positions.has(pid) and not delivered.has(pid):
+			map_lost = true
+			status_text = "DEFEAT. %s has died." % u["name"]
+			info_text = "Defeat. Press Escape to leave."
+			_update_forecast()
+			return
 	if delivered.size() + _cargo_remaining() < _cargo_needed():
 		map_lost = true
 		status_text = "DEFEAT. Too much of the cargo is lost."
@@ -3504,6 +3542,8 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	unit_positions.erase(pid)
 	_check_cargo_lost()
 	_check_avatar_fallen(pid)
+	if _is_cargo(pid) and not _must_survive().is_empty() and not map_won and not map_lost and _cargo_done():
+		_win_escort([])                      # the last one still on the map fell after Orion was across
 
 ## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the one exception is the battle to
 ## protect the Enlightened One's ascension, ch_e35 (ledger Q179, moved there by Q244), where his death is game
@@ -3615,7 +3655,12 @@ func _update_status_label() -> void:
 		alive, " (+%d neutral)" % neutral if neutral > 0 else "", attacked_this_turn.size(), MAX_STATUE_ATTACKERS_PER_TURN, moved_this_turn.size(), units.size()
 	]
 	if _cargo_needed() > 0:
-		header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
+		if _cargo_is_people():
+			header += " -- Civilians: %d safe, %d to escort" % [delivered.size(), _cargo_remaining()]
+			for u in _must_survive():
+				header += " -- %s must live" % u["name"]
+		else:
+			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
 	lines.append(header)
 	var controls := "[Space] / right-click: actions -- [F] attack -- [Tab] retarget -- [E] weapon -- [N] / Enter: next turn -- click a tile to move"
 	for u in units:
@@ -3633,7 +3678,7 @@ func _update_status_label() -> void:
 		controls = controls.replace("[E] weapon", "[T] talk -- [E] weapon")
 		controls += " -- [P] suspend -- [F5] quick save"
 	if _cargo_needed() > 0:
-		controls = controls.replace("[E] weapon", "[W] cargo -- [E] weapon")
+		controls = controls.replace("[E] weapon", "[W] %s -- [E] weapon" % ("civilian" if _cargo_is_people() else "cargo"))
 	for u in units:
 		if _is_roster_unit(u) and Progression.can_bribe(u.get("punit_id", "")):
 			controls = controls.replace("[E] weapon", "[B] bribe -- [E] weapon")

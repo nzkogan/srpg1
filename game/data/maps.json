@@ -421,7 +421,7 @@
     "forced_deploy_ids": null,
     "deploy_slots": 8,
     "approaches": "the causeway (foot)|open floodwater (flying only)",
-    "cargo_needed": null,
+    "cargo_needed": 1,
     "enemy_polity_id": "pol_diadem",
     "breach_symbols": null,
     "image_stage": null,

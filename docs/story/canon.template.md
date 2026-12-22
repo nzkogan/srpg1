@@ -230,7 +230,7 @@ proves somebody right.
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
-  Brandt is 29. The mother is Tyra, a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
+  Brandt is 29. The mother is Tyra, a barmaid, and the son, Orion, “knows who his father is and knows he's been a bum” (Q263); he
   just doesn't know the face. They meet before the battle in *The Drowned March*, and “if
   the son dies it's a game over” (Q265).
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.

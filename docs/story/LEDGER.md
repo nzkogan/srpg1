@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 267. Move a question to "Answers" when Nick answers it.
+Next number: 268. Move a question to "Answers" when Nick answers it.
 
-- **Q266.** What is the son's name, and who chose it?
+- **Q267.** Who chose the name Orion, and why?
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -32,7 +32,6 @@ The five in `TRUTH.md` are open too, apart from the parts of the second one he h
 
 Each needs his go-ahead before the workbook changes.
 
-- Brandt's son isn't on the map of The Drowned March yet, so his death can't end the game (Q265).
 - It calls Sanctification the good branch and The Idol the bad one. He has it the other way round, scare quotes
   included (Q218, Q222), and the hidden signals follow the workbook.
 - It has no row for the pact ending (Q217, Q219).
@@ -711,3 +710,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q265: Does he meet his son before the fighting in The Drowned March, or after it?*
 
 > He meets his son before; if the son dies it's a game over
+
+### Q266: Orion (2026-12-22)
+
+*Q266: What is the son's name, and who chose it?*
+
+> Put him on the drowned march map now along with another five civilians; his name is Orion

@@ -222,7 +222,11 @@ barracks lists them under "Other deeds" with progress.
   - A main unit that is alive and **within 2 tiles of the goal** (`delivery_radius`) when a wagon is delivered has
     escorted it and earns the deed (one delivery is enough). **W** selects the next cargo unit (the number keys only
     reach the first nine units).
-  - Maps with the older "escort" shape and no cargo (x11, m21) are unchanged.
+  - Maps with the older "escort" shape and no cargo (x11) are unchanged.
+  - **The Drowned March (m21) escorts people** (Nick, 2026-12-22, ledger Q265 and Q266): Orion and five civilians,
+    `cargo_units.person = yes`, so the screen says civilians. Orion is `must_survive`: if he dies the map is lost. It is
+    won when he is across and nobody is left on the causeway. DRAFTED: their hit points and start tiles, that the other
+    five may die without ending the game, and Brandt taking Kheldar's place in the default squad.
   - Not modelled: civilians chasing the cart and looters killing them (a01's own note), the wagons' defence and the
     cart's HP (first-pass numbers), and who stayed *with* the cargo along the way -- only who is near at the end.
 
