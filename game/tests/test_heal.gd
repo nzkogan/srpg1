@@ -18,6 +18,7 @@ func check(cond: bool, label: String) -> void:
 func _initialize() -> void:
 	await process_frame
 	await _player_heal()
+	await _far_heal()
 	await _no_healer_no_help()
 	await _sigrun_heals_from_d01()
 	await _templar_heals()
@@ -89,6 +90,54 @@ func _player_heal() -> void:
 	m.unit_hp["u_ricberta"] = max_hp - 2
 	m._select_unit(maren)
 	check(m.heal_toward(dir) and int(m.unit_hp["u_ricberta"]) == max_hp, "a heal never passes max HP")
+	m.queue_free()
+	await process_frame
+
+## Far heal (Nick, 2026-12-22, ledger Q287): from far_heal_level, an ally up to far_heal_range away, far_heal_uses a battle.
+func _far_heal() -> void:
+	var gs: Node = root.get_node("GameState")
+	var prog: Node = root.get_node("Progression")
+	var m: Node = await _load("map_a02")
+	var maren := _index_of(m, "u_maren")
+	var me: Vector2i = m.unit_positions["u_maren"]
+	var reach := int(prog.param("far_heal_range"))
+	var uses := int(prog.param("far_heal_uses"))
+	var step := Vector2i(1, 0) if me.x + reach + 1 < m.grid[0].length() else Vector2i(-1, 0)
+	for pid in m.unit_positions.keys():
+		if pid not in ["u_maren", "u_brandt"]:
+			m.unit_positions[pid] = Vector2i(m.unit_positions[pid].x, 0)
+	m.unit_positions["u_brandt"] = me + step * reach
+	m.unit_hp["u_brandt"] = 1
+	m._select_unit(maren)
+	gs.progression["u_maren"]["level"] = int(prog.param("far_heal_level")) - 1
+	check(m.far_heals_left(m.units[maren]) == 0 and not m.heal_at(me + step * reach), "too low a level: no far heal")
+	gs.progression["u_maren"]["level"] = int(prog.param("far_heal_level"))
+	check(m.far_heals_left(m.units[maren]) == uses, "at the level, every far heal is ready")
+	m._begin_heal()
+	check(m.info_text.contains("up to %d tiles" % reach), "the heal prompt offers it")
+	m.unit_positions["u_brandt"] = me + step * (reach + 1)
+	check(not m.heal_at(me + step * (reach + 1)) and m.info_text.contains("too far"), "past the range is refused")
+	check(not m.attacked_this_turn.has("u_maren") and m.far_heals_left(m.units[maren]) == uses, "and a refusal costs nothing")
+	m.unit_positions["u_brandt"] = me + step * reach
+	var mag := int(m.units[maren].get("mag", 0))
+	var max_hp := int(m.defender_row_for("u_brandt").get("hp", 0))
+	m._heal_mode = true
+	m._heal_click(me + step * reach)
+	check(int(m.unit_hp["u_brandt"]) == mini(max_hp, 1 + int(prog.param("far_heal_base")) + mag), "a click heals from afar for less than a close heal")
+	check(m.attacked_this_turn.has("u_maren") and m.info_text.contains("from afar"), "it takes the action, and says so (%s)" % m.info_text)
+	var snap: Dictionary = m.capture_state()
+	m.far_heals_used.clear()
+	m._restore_progress(snap)
+	check(m.far_heals_left(m.units[maren]) == uses - 1, "a suspended battle remembers it")
+	for i in uses - 1:
+		m.attacked_this_turn.clear()
+		m.unit_hp["u_brandt"] = 1
+		m.heal_at(me + step * reach)
+	m.attacked_this_turn.clear()
+	m.unit_hp["u_brandt"] = 1
+	check(m.far_heals_left(m.units[maren]) == 0 and not m.heal_at(me + step * reach), "then there are none left this battle")
+	m.unit_positions["u_brandt"] = me + step
+	check(m.heal_at(me + step), "but a heal beside the healer still works")
 	m.queue_free()
 	await process_frame
 

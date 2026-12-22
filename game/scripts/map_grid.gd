@@ -168,6 +168,7 @@ var wall_destroyed := false
 var statue_hp := 0
 var statue_max_hp := 0
 var statue_destroyed := false
+var far_heals_used: Dictionary = {}     # punit_id -> far heals cast this battle (see far_heals_left)
 var attacked_this_turn: Dictionary = {} # punit_id -> true, reset every turn
 var moved_this_turn: Dictionary = {} # punit_id -> true, reset every turn
 ## Setter rather than a call at each of the four places a map can be won
@@ -1872,6 +1873,8 @@ func _supply_toward(dir: Vector2i) -> void:
 # art restores heal_base + its MAG to an adjacent wounded ally, never past max HP. It takes the healer's action and
 # earns heal_exp. Enemy faith units heal too, on their phase (_enemy_try_heal). The numbers are canon's
 # promotion_rules rows (heal_base, heal_exp, enemy_heal_below_pct).
+# Far heal (Nick, 2026-12-22, ledger Q287: "a white magic equivalent of physic"): from far_heal_level, a roster healer
+# may also pick a wounded ally up to far_heal_range tiles away, far_heal_uses times a battle, for far_heal_base + MAG.
 
 ## Whether a player unit can heal: its class has the faith art (roster units, by their current class), or, for a unit
 ## canon's units table doesn't hold (the prologue's roster, guests), its weapon art is faith. Cargo never heals.
@@ -1887,6 +1890,13 @@ func can_heal(unit: Dictionary) -> bool:
 func heal_amount(mag: int) -> int:
 	return int(Progression.param("heal_base")) + mag
 
+## How many far heals this unit can still cast this battle: 0 below far_heal_level, and for anyone who can't heal.
+func far_heals_left(unit: Dictionary) -> int:
+	var pid := str(unit.get("punit_id", ""))
+	if not can_heal(unit) or not _is_roster_unit(unit) or Progression.level(pid) < int(Progression.param("far_heal_level")):
+		return 0
+	return maxi(0, int(Progression.param("far_heal_uses")) - int(far_heals_used.get(pid, 0)))
+
 func _begin_heal() -> void:
 	if units.is_empty() or map_won or map_lost:
 		return
@@ -1900,6 +1910,9 @@ func _begin_heal() -> void:
 		return
 	_heal_mode = true
 	info_text = "Heal: which ally? Arrow key or click an adjacent unit (any other key cancels)."
+	var far := far_heals_left(unit)
+	if far > 0:
+		info_text += " Or click an ally up to %d tiles away (%d left this battle)." % [int(Progression.param("far_heal_range")), far]
 
 func _heal_key(keycode: int) -> void:
 	if ARROW_DIRS.has(keycode):
@@ -1910,14 +1923,21 @@ func _heal_key(keycode: int) -> void:
 
 func _heal_click(tile: Vector2i) -> void:
 	var pos: Vector2i = unit_positions.get(units[selected_unit_index].get("punit_id", ""), Vector2i(-1, -1)) if not units.is_empty() else Vector2i(-1, -1)
-	if _distance(pos, tile) == 1:
-		heal_toward(tile - pos)
+	if _distance(pos, tile) == 1 or (_occupant(tile).has("ally") and tile != pos):
+		heal_at(tile)
 	else:
 		_heal_mode = false
 		info_text = "Heal cancelled."
 
 ## The selected unit heals the ally one step in `dir`. Public so the auto-player and tests can call it.
 func heal_toward(dir: Vector2i) -> bool:
+	if units.is_empty():
+		_heal_mode = false
+		return false
+	return heal_at(unit_positions.get(units[selected_unit_index].get("punit_id", ""), Vector2i(-1, -1)) + dir)
+
+## The selected unit heals the ally on `tile`: beside it, or further off with a far heal.
+func heal_at(tile: Vector2i) -> bool:
 	_heal_mode = false
 	if units.is_empty() or map_won or map_lost:
 		return false
@@ -1926,10 +1946,18 @@ func heal_toward(dir: Vector2i) -> bool:
 	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
 	if pos == Vector2i(-1, -1) or attacked_this_turn.has(pid) or not can_heal(unit):
 		return false
-	var who := _occupant(pos + dir)
-	if not who.has("ally"):
-		info_text = "There is no one beside %s to heal." % unit.get("name")
+	var who := _occupant(tile)
+	var far := _distance(pos, tile) > 1
+	if not who.has("ally") or tile == pos:
+		info_text = "There is no one %s to heal." % ("there" if far else "beside %s" % unit.get("name"))
 		return false
+	if far:
+		if far_heals_left(unit) <= 0:
+			info_text = "%s can only heal an ally close by%s." % [unit.get("name"), " now: no far heals are left this battle" if far_heals_used.has(pid) else ""]
+			return false
+		if _distance(pos, tile) > int(Progression.param("far_heal_range")):
+			info_text = "That is too far to heal: %d tiles at most." % int(Progression.param("far_heal_range"))
+			return false
 	var ally: String = who["ally"]
 	var label := _occupant_label(who)
 	var max_hp := int(defender_row_for(ally).get("hp", 0))
@@ -1937,10 +1965,13 @@ func heal_toward(dir: Vector2i) -> bool:
 	if now <= 0 or now >= max_hp:
 		info_text = "%s is not hurt." % _cap(label)
 		return false
-	var gained := mini(max_hp, now + heal_amount(int(unit.get("mag", 0)))) - now
+	var mag := int(unit.get("mag", 0))
+	var gained := mini(max_hp, now + (int(Progression.param("far_heal_base")) + mag if far else heal_amount(mag))) - now
 	unit_hp[ally] = now + gained
+	if far:
+		far_heals_used[pid] = int(far_heals_used.get(pid, 0)) + 1
 	attacked_this_turn[pid] = true
-	var lines: Array[String] = ["%s heals %s for %d HP." % [unit.get("name"), label, gained]]
+	var lines: Array[String] = ["%s heals %s for %d HP%s." % [unit.get("name"), label, gained, " from afar (%d left)" % far_heals_left(unit) if far else ""]]
 	lines.append_array(_award_heal_exp(unit, pid))
 	info_text = " ".join(lines)
 	_update_status_label()
@@ -3152,7 +3183,7 @@ func capture_state() -> Dictionary:
 		"version": BATTLE_SAVE_VERSION, "map_id": map_id, "title": str(map_row.get("title", map_id)),
 		"location_id": str(chapter.get("location_id", "")) if chapter != null and chapter.get("location_id") != null else "",
 		"turn": turn, "selected": selected_unit_index, "state": state, "supports": Supports.snapshot_map_points(),
-		"positions": positions, "hp": unit_hp.duplicate(), "moved": moved_this_turn.duplicate(), "attacked": attacked_this_turn.duplicate(),
+		"positions": positions, "hp": unit_hp.duplicate(), "moved": moved_this_turn.duplicate(), "attacked": attacked_this_turn.duplicate(), "far_heals": far_heals_used.duplicate(),
 		"struck": struck_units.duplicate(), "fought": fought_units.duplicate(), "hold": hold,
 		"enemies": enemy_rows, "dens": den_rows, "enemy_log": enemy_log.duplicate(),
 		"bribed": bribed_count, "charge_stuck": charge_stuck.duplicate(), "move_cost": move_cost.duplicate(), "morphs": morphs.duplicate(true), "morph_tried": morph_tried.duplicate(), "horses": horses_captured, "provoked": provoked_by, "miracle": miracle_used.keys(), "sapper_used": sapper_used, "breached": breached.keys().map(func(p): return _v2a(p)),
@@ -3215,6 +3246,7 @@ func _restore_progress(snap: Dictionary) -> void:
 	turn = int(snap["turn"])
 	moved_this_turn = (snap.get("moved", {}) as Dictionary).duplicate()
 	attacked_this_turn = (snap.get("attacked", {}) as Dictionary).duplicate()
+	far_heals_used = (snap.get("far_heals", {}) as Dictionary).duplicate()
 	struck_units = (snap.get("struck", {}) as Dictionary).duplicate()
 	fought_units = (snap.get("fought", {}) as Dictionary).duplicate()
 	hold_streak.clear()

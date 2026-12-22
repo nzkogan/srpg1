@@ -94,7 +94,7 @@ tome. The Venerated's tomb is a place of regular pilgrimage for them, “their M
 Venerated. *Open: who has the tome.*
 
 The Avatar finds out the old monk lied by taking Kindra's herb at the monastery, “attuned to a vision of the past”
-(Q286).
+(Q286). They confront him. And “the monk doesn't deny it, the Avatar forgives” (Q287).
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
 for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,
@@ -251,7 +251,7 @@ proves somebody right.
   flood” (Q276).
   In that paralogue, the “party evacuates the town before the dam breaks” (Q277).
   The town, Kindra (Q281), is in the “western portion of the high plateau” (Q278). There, “the water at high
-  elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is “LSD-ish, providing empathy, abstract
+  elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is Kindred (Q287), “LSD-ish, providing empathy, abstract
   reasoning, and visual impact” (Q281).
   With it, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282).
   They haven't let him go because “they have nowhere else to go and they're ashamed of it; their use of the herb makes
@@ -341,7 +341,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q287.** What does the Avatar do when they come out of the vision and the old monk is there?
+- **Q288.** The old monk doesn't deny it. What does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

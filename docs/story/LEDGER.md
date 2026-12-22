@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 288. Move a question to "Answers" when Nick answers it.
+Next number: 289. Move a question to "Answers" when Nick answers it.
 
-- **Q287.** What does the Avatar do when they come out of the vision and the old monk is there?
+- **Q288.** The old monk doesn't deny it. What does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -863,3 +863,12 @@ Editor's note: "invert" was also a real late-19th-century term for gay people. R
 > may have your wish. Know that this stone binds my nature, you may be in danger." Solveig replies "We must accept risk
 > if we are to put fate in our own hands." The gargoyle replies then "perhaps we are both ready for our sunset". The
 > avatar finds out the old monk lies by doing the Kindred drug at the monastery and is attuned to a vision of the past.
+
+### Q287: the Avatar and the old monk (2026-12-22)
+
+*Q287: What does the Avatar do when they come out of the vision and the old monk is there?* He also names the herb, asks
+for healing at a distance, and settles that lore can belong to one route.
+
+> yes, the herb is called Kindred; the Avatar confronts the monk; the monk doesn't deny it, the Avatar forgives. We need
+> a white magic equivalent of physic before this. And it's ok if some lore is route exclusive, that what replayability
+> is, baby

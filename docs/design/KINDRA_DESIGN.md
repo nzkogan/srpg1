@@ -28,12 +28,11 @@ is his is quoted; the rest is a proposal.
 - Escorting civilians: a count, how many are needed, and people who must survive (`cargo_units`, `maps.cargo_needed`;
   The Drowned March).
 - A unit whose death loses the map (`maps.must_live_ids`): Solveig would need it here.
+- Healing at a distance, from level 10 (`HEAL_DESIGN.md`).
 - Kindra on the world map (`loc_kindra`), with no chapter.
 
 ## What it would need
 
-- **Healing at a distance.** Heal only reaches an adjacent ally (`HEAL_DESIGN.md`). Nothing in the game heals from
-  further away.
 - **The three touches:** an action only Solveig has, beside the gargoyle, counted to three. The first one turns him
   from neutral to hostile.
 - **A gargoyle who isn't killed by damage.** Open: what happens if his HP reaches 0 before the third touch.
@@ -41,7 +40,7 @@ is his is quoted; the rest is a proposal.
 
 ## To settle
 
-- Solveig is on the Assembly route only, and can die before this. A run without her has no Kindra as written, and then
-  the Avatar needs another way to learn that the old monk lied.
+- Solveig is on the Assembly route only. Settled: "it's ok if some lore is route exclusive" (Q287). A Diadem run never
+  learns that the old monk lied. Open: a run where she has died.
 - When the chapter opens. It has to come after the party can heal at a distance.
-- Whether the herb's name is Kindred: he wrote "the Kindred drug".
+- ~~The herb's name.~~ Settled: Kindred (Q287).

@@ -26,10 +26,19 @@ Simurgh mount.
   (`tools/autoplay.gd` step 5: a healer tends the most hurt ally under half HP it can reach, before fighting).
   Tests: `game/tests/test_heal.gd`.
 
+## Far heal (2026-12-22)
+
+Nick (ledger, Q287): "We need a white magic equivalent of physic before this", where "this" is Kindra. From
+`far_heal_level`, a roster unit who can heal may also click a wounded ally up to `far_heal_range` tiles away. It
+restores `far_heal_base` + MAG and can be cast `far_heal_uses` times a battle by each healer. It costs the action and earns the
+same EXP. A suspended battle keeps the count. Code: `map_grid.gd` (`far_heals_left`, `heal_at`); rows from
+`tools/canon_edits/far_heal.py`.
+
 ## Drafted guesses to confirm
 
 - The 60% threshold for enemy healers, and that healing always beats attacking for them when it applies.
-- Healing reaches only adjacent allies (range 1), and cargo wagons can be healed like anyone.
+- Far heal's four numbers: level 10, 6 tiles, 3 a battle, 5 + MAG.
+- Cargo wagons can be healed like anyone.
 - ~~The Diadem route has no healer until level 15.~~ Settled 2026-12-21: Sigrun heals from d01 with a sword + faith
   personal class, the Exarch (tools/canon_edits/sigrun_healer.py, exarch_name.py).
 - The auto-player heals allies under 50%. It's a measuring stick, not a design choice.
@@ -39,4 +48,5 @@ Simurgh mount.
 - A heal effect in the view (a number or glow on the healed unit). That's view work for Antigravity, in
   `map_view.gd`. The rules only write the message line.
 - Staves or any separate healing item. A heal uses no weapon and spends no uses.
-- Ranged heals, area heals, status cures.
+- Area heals, status cures. Enemies and the auto-player never far heal.
+- A name for the far heal. Physic is Fire Emblem's, so the game just says "heals from afar" until Nick names it.

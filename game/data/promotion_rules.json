@@ -576,6 +576,30 @@
     "notes": "Heal: EXP the healer earns per heal, before multipliers (a fight with an equal-level enemy pays exp_base = 10)."
   },
   {
+    "param_id": "prm_far_heal_level",
+    "value": 10,
+    "text": null,
+    "notes": "Far heal: the level at which a roster unit who can heal may heal an ally who isn't beside them. Nick, 2026-12-22 (story ledger, Q287): a white magic equivalent of Physic. DRAFTED level."
+  },
+  {
+    "param_id": "prm_far_heal_range",
+    "value": 6,
+    "text": null,
+    "notes": "Far heal: how many tiles away the ally may be. DRAFTED."
+  },
+  {
+    "param_id": "prm_far_heal_uses",
+    "value": 3,
+    "text": null,
+    "notes": "Far heal: times per battle, for each healer. A heal beside the healer is never limited. DRAFTED."
+  },
+  {
+    "param_id": "prm_far_heal_base",
+    "value": 5,
+    "text": null,
+    "notes": "Far heal: HP restored is far_heal_base + the healer's MAG (a heal beside the healer is heal_base + MAG). DRAFTED."
+  },
+  {
     "param_id": "prm_enemy_heal_below_pct",
     "value": 60,
     "text": null,
