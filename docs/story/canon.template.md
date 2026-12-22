@@ -240,6 +240,8 @@ proves somebody right.
   “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
   Brandt: “Don't die, you dunce” (Q270).
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
+  should dictate the way life is lived” (Q271).
 - **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.
 - **{{u_edda}}** carries the village's stories by heart and has never written one down.
 - **{{u_anselm}}** is a monk adrift, who can argue every side of the question.

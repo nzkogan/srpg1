@@ -185,7 +185,7 @@ func raise_rank(chain_id: String) -> String:
 ## What the epilogue's support clause needs (canon epilogue_generation D9:
 ## "paired_with unit_id + tier, OR unpaired"). Considers every chain the unit
 ## has reached at least rank C in this playthrough and picks the closest
-## bond: the highest rank, ties broken by chain_id order so the result is
+## bond: the highest rank (at S, a chain marked preferred first), ties broken by chain_id order so the result is
 ## deterministic. Pass ids of units who should not count as partners (e.g.
 ## ones who are also dead) in exclude_partners.
 ##
@@ -205,7 +205,9 @@ func support_status(unit_id: String, exclude_partners: Array = []) -> Dictionary
 		var rank := current_rank(chain_id)
 		if rank == "":
 			continue
-		var score := RANKS.find(rank)
+		var score := RANKS.find(rank) * 2
+		if rank == "S" and str(_by_id[chain_id].get("preferred")) == "yes":
+			score += 1            # Nick's preferred ending beats another romance at S (supports.preferred)
 		if score > best_score or (score == best_score and chain_id < best_chain):
 			best_score = score
 			best_chain = chain_id
