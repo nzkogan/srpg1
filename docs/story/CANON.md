@@ -230,6 +230,8 @@ proves somebody right.
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
+  Brandt is 29. The mother is a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
+  just doesn't know the face.
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
@@ -310,7 +312,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q263.** Who raised Brandt's child, and what did they say about the father?
+- **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
