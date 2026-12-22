@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 289. Move a question to "Answers" when Nick answers it.
+Next number: 290. Move a question to "Answers" when Nick answers it.
 
-- **Q288.** The old monk doesn't deny it. What does he say?
+- **Q289.** Where does the Avatar's boon come from: who or what gives it to them?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -872,3 +872,11 @@ for healing at a distance, and settles that lore can belong to one route.
 > yes, the herb is called Kindred; the Avatar confronts the monk; the monk doesn't deny it, the Avatar forgives. We need
 > a white magic equivalent of physic before this. And it's ok if some lore is route exclusive, that what replayability
 > is, baby
+
+### Q288: what the old monk says (2026-12-22)
+
+*Q288: The old monk doesn't deny it. What does he say?*
+
+> he says he wanted to protect the avatar and that he succeeded; the avatar sensed the demon part via kindred and was
+> shocked, the monk volunteered the rest. The avatar receives a boon following the revelation; not sure if it should open
+> up a class or just improve might or add a combat skill

@@ -95,6 +95,8 @@ Venerated. *Open: who has the tome.*
 
 The Avatar finds out the old monk lied by taking Kindra's herb at the monastery, “attuned to a vision of the past”
 (Q286). They confront him. And “the monk doesn't deny it, the Avatar forgives” (Q287).
+He says “he wanted to protect the avatar and that he succeeded” (Q288). The Avatar “sensed the demon part via kindred
+and was shocked, the monk volunteered the rest” (Q288). *Open: the boon the Avatar receives afterwards.*
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
 for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,
@@ -341,7 +343,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q288.** The old monk doesn't deny it. What does he say?
+- **Q289.** Where does the Avatar's boon come from: who or what gives it to them?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

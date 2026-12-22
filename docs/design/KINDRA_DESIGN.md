@@ -11,7 +11,8 @@ is his is quoted; the rest is a proposal.
 3. "Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the gargoyle
    loses its sense of self and fights back. The party needs to have long range healing options by this point." (Q286)
 4. The sunstone is destroyed and the dam breaks. The monks take the town in (Q284, Q285).
-5. At the monastery, the Avatar takes the herb and sees the past (Q286).
+5. At the monastery, the Avatar takes the herb and sees the past (Q286), confronts the old monk and forgives him (Q287).
+   "The avatar receives a boon following the revelation" (Q288).
 
 ## Nick's scene
 
@@ -42,5 +43,8 @@ is his is quoted; the rest is a proposal.
 
 - Solveig is on the Assembly route only. Settled: "it's ok if some lore is route exclusive" (Q287). A Diadem run never
   learns that the old monk lied. Open: a run where she has died.
+- **The Avatar's boon.** Nick: "not sure if it should open up a class or just improve might or add a combat skill"
+  (Q288). Proposal: a combat skill that adds damage, given the way Tyra's amulet is (an ability with the pool
+  `gift:<map>:<unit>`: always on, no slot). It needs no new system. A class would leave a Diadem Avatar without one.
 - When the chapter opens. It has to come after the party can heal at a distance.
 - ~~The herb's name.~~ Settled: Kindred (Q287).
