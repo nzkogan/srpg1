@@ -46,4 +46,7 @@ if ADD not in cell.value:
 ADD = ' The amulet: "It was her mother\'s, she kept it for Orion" (Q269)'
 if ADD not in cell.value:
     cell.value += ADD
+ADD = ' "Orion is still upset; Tyra tells him \'Don\'t die, you dunce\'" (Q270)'
+if ADD not in cell.value:
+    cell.value += ADD
 wb.save('canon.xlsx')
