@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 294. Move a question to "Answers" when Nick answers it.
+Next number: 295. Move a question to "Answers" when Nick answers it.
 
-- **Q293.** The last lesson, in the monastery yard: what do the old monk and the Avatar say, and what is it called?
+- **Q294.** The old monk calls Haagenti "our patron". Whose patron is he?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -913,3 +913,22 @@ comes from) is still open.*
 *Q292: Haagenti takes back the wisdom. What happens to what the old monk already taught other people?*
 
 > they keep it, what he taught can't be taken back
+
+### Q293: the last lesson (2026-12-22)
+
+*Q293: The last lesson, in the monastery yard: what do the old monk and the Avatar say, and what is it called?* The skill
+is Soul Induction.
+
+> Old Monk- (smiling) what a blessing it is to see you shining on this day where I might teach you one final
+> lesson. Avatar- As long as you aren't worried about throwing out your back master, I am happy to learn. Old Monk:
+> This lesson is built on one I taught you long ago. Do you recall the chi riposte? Avatar- Of course, I use a
+> defensive stance to absorb my target's force and reverse it. Old Monk - good, then you are ready. Sense the power
+> that you have used in response, concentrate it within yourself, This rhythm will let you extract it in Soul
+> Induction like so, assume your stance." The old monk performs the routine, extracts the power from himself,
+> delivers a version of the blow. The avatar dutifully copies it. Old Monk - you learn far faster now than as a
+> stubborn child. I'm glad that I could see you in this state before the bill came due. Avatar - bill came do? What
+> do you mean? Aren't you done hiding things from me at this point? Old monk - I will after today young one. My
+> toughest choices are behind me, and I hope I have lent you the strength to make yours. I will see you on the
+> other side some day, don't judge me or our patron too harshly, we have all played our part. The monk steps back-
+> "As drink to my lips, my blood is bound, Haagenti I am yours, as then as is now". Haagenti materializes from
+> behind the monk, gives him a dark embrace and the old monk vanishes in to a portal to that heaven.

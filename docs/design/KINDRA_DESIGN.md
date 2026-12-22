@@ -14,7 +14,7 @@ is his is quoted; the rest is a proposal.
 5. At the monastery, the Avatar takes the herb and sees the past (Q286), confronts the old monk and forgives him (Q287).
    "The avatar receives a boon following the revelation" (Q288).
 
-## Nick's scene
+## Nick's scene: the dam (Q286)
 
 > Solveig: Your memory will stay with us forever, you may now rest
 >
@@ -23,6 +23,24 @@ is his is quoted; the rest is a proposal.
 > Solveig: We must accept risk if we are to put fate in our own hands.
 >
 > The gargoyle: perhaps we are both ready for our sunset
+
+## Nick's scene: the last lesson (Q293)
+
+At the monastery, after the Avatar has forgiven him. Verbatim.
+
+> Old Monk- (smiling) what a blessing it is to see you shining on this day where I might teach you one final
+> lesson. Avatar- As long as you aren't worried about throwing out your back master, I am happy to learn. Old Monk:
+> This lesson is built on one I taught you long ago. Do you recall the chi riposte? Avatar- Of course, I use a
+> defensive stance to absorb my target's force and reverse it. Old Monk - good, then you are ready. Sense the power
+> that you have used in response, concentrate it within yourself, This rhythm will let you extract it in Soul
+> Induction like so, assume your stance." The old monk performs the routine, extracts the power from himself,
+> delivers a version of the blow. The avatar dutifully copies it. Old Monk - you learn far faster now than as a
+> stubborn child. I'm glad that I could see you in this state before the bill came due. Avatar - bill came do? What
+> do you mean? Aren't you done hiding things from me at this point? Old monk - I will after today young one. My
+> toughest choices are behind me, and I hope I have lent you the strength to make yours. I will see you on the
+> other side some day, don't judge me or our patron too harshly, we have all played our part. The monk steps back-
+> "As drink to my lips, my blood is bound, Haagenti I am yours, as then as is now". Haagenti materializes from
+> behind the monk, gives him a dark embrace and the old monk vanishes in to a portal to that heaven.
 
 ## What the game already has
 
@@ -48,7 +66,8 @@ is his is quoted; the rest is a proposal.
   exists. Proposal: the player chooses it before an attack; it costs 5 HP and adds 5 damage to each blow, the forecast
   shows both, and it can't be used if it would kill the Avatar. Given the way Tyra's amulet is (`gift:<map>:<unit>`: no slot).
   Paying HP on purpose is new code; the nearest thing today is a weapon's recoil. "The old monk teaches it to
-  them, his last lesson" (Q289); "he's dying, the demon's pact is coming due" (Q290), and it takes "his soul, and all the wisdom he gained with it" (Q291), but "what he taught can't be taken back" (Q292), so the Avatar keeps the skill. Open: its
-  name.
+  them, his last lesson" (Q289); "he's dying, the demon's pact is coming due" (Q290), and it takes "his soul, and all the wisdom he gained with it" (Q291), but "what he taught can't be taken back" (Q292), so the Avatar keeps the skill. Its
+  name is Soul Induction (Q293). In the scene it builds on "the chi riposte", which turns a target's force back on
+  them; the game has no such skill today.
 - When the chapter opens. It has to come after the party can heal at a distance.
 - ~~The herb's name.~~ Settled: Kindred (Q287).

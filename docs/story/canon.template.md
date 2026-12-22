@@ -85,6 +85,10 @@ demons in secret for the knowledge and power” (Q251). The demon is Haagenti, w
 forty years ago. The monk is still alive, and old. It costs him “his soul, and all the
 wisdom he gained with it” (Q291). But “what he taught can't be taken back” (Q292).
 
+The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
+blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
+and the old monk vanishes in to a portal to that heaven.” (Q293)
+
 The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
 “were the last to be known in possession of it”, but “they gave it away long ago.” (after Q253) The rite works, with
