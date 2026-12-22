@@ -228,7 +228,8 @@ proves somebody right.
 - **Maren** is a healer born in the plague, who is tired of speeches.
 - **Brandt** guards the city gate, a long way from the drowned lake he grew up beside. He's “very nostalgic for
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
-  child out of a wedlock, he was pressured to leave” (Q260).
+  child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
+  “he breaks down and sobs with regret” (Q261).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
@@ -309,7 +310,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q261.** The company reaches the drowned country in Act 2. What happens when Brandt sees his child again?
+- **Q262.** What does Brandt's child do while he's sobbing?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
