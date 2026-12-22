@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 287. Move a question to "Answers" when Nick answers it.
+Next number: 288. Move a question to "Answers" when Nick answers it.
 
-- **Q286.** How does the Avatar find out that the old monk lied?
+- **Q287.** What does the Avatar do when they come out of the vision and the old monk is there?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -851,3 +851,15 @@ Editor's note: "invert" was also a real late-19th-century term for gay people. R
 *Q285: Why do the monks open their doors to Kindra when nobody else will?*
 
 > they took in the avatar, they don't turn people away
+
+### Q286: Solveig and the gargoyle, and the old monk's lie (2026-12-22)
+
+*Q286: How does the Avatar find out that the old monk lied?* He also wrote the scene at the dam. The plan is in
+`docs/design/KINDRA_DESIGN.md`.
+
+> Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the gargoyle loses
+> its sense of self and fights back. The party needs to have long range healing options by this point. Solveig tells the
+> gargoyle "Your memory will stay with us forever, you may now rest". The gargoyle replies "Protect those below and you
+> may have your wish. Know that this stone binds my nature, you may be in danger." Solveig replies "We must accept risk
+> if we are to put fate in our own hands." The gargoyle replies then "perhaps we are both ready for our sunset". The
+> avatar finds out the old monk lies by doing the Kindred drug at the monastery and is attuned to a vision of the past.
