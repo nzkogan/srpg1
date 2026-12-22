@@ -13,7 +13,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 Next number: 296. Move a question to "Answers" when Nick answers it.
 
-- **Q295.** With the old monk gone, what happens between Haagenti and the monastery?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -941,3 +940,9 @@ and gives the rules for Chi Riposte.
 > the whole monastery's, the other monks just don't know it; I do need to fix some of that dialogue, we'll do it later.
 > Chi Riposte is another combat skill for the avatar, let's them take a defensive stance where they take 10% more damage
 > in order to deliver 20% more damage in response
+
+### Q295: after the old monk (2026-12-22)
+
+*Q295: With the old monk gone, what happens between Haagenti and the monastery?*
+
+> The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on

@@ -88,7 +88,7 @@ wisdom he gained with it” (Q291). But “what he taught can't be taken back”
 The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
 blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
 and the old monk vanishes in to a portal to that heaven.” (Q293) Haagenti was “the whole monastery's” patron, and “the other monks just don't know
-it” (Q294).
+it” (Q294). “The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on” (Q295).
 
 The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs

@@ -42,6 +42,8 @@ At the monastery, after the Avatar has forgiven him. Verbatim. Nick will revise 
 > "As drink to my lips, my blood is bound, Haagenti I am yours, as then as is now". Haagenti materializes from
 > behind the monk, gives him a dark embrace and the old monk vanishes in to a portal to that heaven.
 
+Afterwards: "The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on" (Q295).
+
 ## What the game already has
 
 - Escorting civilians: a count, how many are needed, and people who must survive (`cargo_units`, `maps.cargo_needed`;
