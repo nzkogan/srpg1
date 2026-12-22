@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 251. Move a question to "Answers" when Nick answers it.
+Next number: 252. Move a question to "Answers" when Nick answers it.
 
-- **Q250.** Why do these monks teach fighting?
+- **Q251.** Who has tried to steal the monks' liqueur, and what happened?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -590,4 +590,17 @@ them. What happens on them?*
 > 'what's going on?' essentially. From the training the Avatar should have a personal skill increasing Avoid. I've
 > always had a soft spot for dodge tanks. Maybe we switch the avatar's weapon to gauntlets instead of sword.
 
-Built: the skill (`ab_monk_training`, +15 avoid; the name is his to give). The gauntlets are a "maybe": not built.
+Built: the skill (`ab_monk_training`, +15 avoid; the name is his to give). The gauntlets are settled in Q250.
+
+### Q250: the monks' stash, and the gauntlets (2026-12-22)
+
+*Q250: Why do these monks teach fighting?*
+
+> The monks make a version of St. Germain/Chartreuse, they learned martial arts to protect their stash. The avatar
+> switches to Gauntlets
+
+Built: the Strategist fights with gauntlets.
+
+### The Avatar's fighting style (2026-12-22)
+
+> His style is akin to drunken monkey, fuck it

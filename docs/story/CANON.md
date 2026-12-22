@@ -76,6 +76,9 @@ The Avatar is young, bookish and argumentative. The player chooses whether they 
 and sent them to the city at sixteen “when monastery life didn't suit them.” (Q154) They still love the monks' patience and wisdom,
 and never could share their faith.
 
+The monks make a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect their stash.”
+(Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer).
+
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
 much: “the journey and the people involved are what he cared about”. (Q147)
@@ -289,7 +292,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q250.** Why do these monks teach fighting?
+- **Q251.** Who has tried to steal the monks' liqueur, and what happened?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate

@@ -76,6 +76,9 @@ The Avatar is young, bookish and argumentative. The player chooses whether they 
 and sent them to the city at sixteen “when monastery life didn't suit them.” (Q154) They still love the monks' patience and wisdom,
 and never could share their faith.
 
+The monks make a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect their stash.”
+(Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer).
+
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
 much: “the journey and the people involved are what he cared about”. (Q147)

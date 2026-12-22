@@ -618,7 +618,7 @@
     "class_id": "cls_strategist",
     "name": "Strategist",
     "tier": "personal",
-    "art_primary": "sword",
+    "art_primary": "brawl",
     "art_secondary": "authority",
     "movement": "infantry",
     "promotes_from": null,
