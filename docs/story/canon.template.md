@@ -250,6 +250,7 @@ proves somebody right.
   The town, Kindra (Q281), is in the “western portion of the high plateau” (Q278). There, “the water at high
   elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is “LSD-ish, providing empathy, abstract
   reasoning, and visual impact” (Q281).
+  With it, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.
