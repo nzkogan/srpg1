@@ -11,10 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 304. Move a question to "Answers" when Nick answers it.
+Next number: 305. Move a question to "Answers" when Nick answers it.
 
-- **Q303.** At the camp, Orion now knows Brandt as the man who saved him. What does he say in place of “We've never seen
-  him before”?
+- **Q304.** The morning after: Tyra's goodbye, with the half salary, the amulet and “Don't die, you dunce”.
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1004,3 +1003,11 @@ off from the company.
 *Q302: When Brandt reaches them on the causeway, does Tyra know him, and what passes between them?*
 
 > She knows it's him and that why she is a bit less confrontational than Orion, she's a mixture of exhausted and grateful
+
+### Q303: Brandt's line in the battle, and Orion's new line (2026-12-22)
+
+*Q303: At the camp, Orion now knows Brandt as the man who saved him. What does he say in place of "We've never seen him
+before"?*
+
+> In battle Brandt tells Tyra 'stay behind me, and keep him close'; Orion switches his style up at first post-battle,
+> saying 'Mom, why are you talking to the man like that? He just saved us'

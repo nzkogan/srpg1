@@ -26,6 +26,9 @@ This builds the vehicle so a script, once authored, has somewhere to go; until t
 
 Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the Second Writ guard, equivalent because that chapter has no pre-battle scene).
 
+- **The first scene in Nick's own words (2026-12-22):** `sc_m21_reunion`, after The Drowned March (ledger Q300, Q303), with
+  one line before it (`sc_m21_pre`). A scene that needs a unit no longer plays if that unit has died.
+
 ## Scripts and the dialogue screen (2026-11-18, vertical slice)
 
 - A scene's script is `game/dialogue/<scene_id>.txt`: `Name: line` for speech, `> text` for narration, `#` for notes.

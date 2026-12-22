@@ -38,7 +38,18 @@ func _run() -> void:
 	var types := {}
 	for r in _s.rows():
 		types[r["type"]] = int(types.get(r["type"], 0)) + 1
-	check(_s.rows().size() == 38 and types == {"post-battle": 27, "pre-battle": 10, "narrative": 1}, "38 scenes: 27 after the battle, 10 before (Alexia's among them), 1 narrative (%s)" % str(types))
+	check(_s.rows().size() == 40 and types == {"post-battle": 28, "pre-battle": 11, "narrative": 1}, "40 scenes: 28 after the battle, 11 before (Alexia's among them), 1 narrative (%s)" % str(types))
+	# Brandt, Tyra and Orion (story ledger Q300, Q303): only once Brandt has joined, and only while he lives
+	check(_s.pending("ch_m21", "post-battle").is_empty(), "no reunion before Brandt has joined")
+	root.get_node("Progression").ensure("u_brandt")
+	check(_s.pending("ch_m21", "pre-battle") == ["sc_m21_pre"] and _s.pending("ch_m21", "post-battle") == ["sc_m21_reunion"], "with him, a line before the battle and the reunion after")
+	var reunion: Array = _s.script("sc_m21_reunion")
+	check(reunion.size() == 19 and reunion.all(func(l): return l["name"] == "" or l["speaker_id"] != ""), "every speaker in it is known (%d lines)" % reunion.size())
+	check(reunion.back()["text"] == "I can't give you ten years back, but I can give you everything I have.", "and it ends on Brandt's promise")
+	root.get_node("Epilogue").note_fall("u_brandt", "map_a01", {"type": "unknown"})
+	root.get_node("Epilogue").commit()
+	check(_s.pending("ch_m21", "post-battle").is_empty(), "if he has fallen, it never plays")
+	root.get_node("GameState").reset()
 
 	# ---- conditions
 	_gs.reset()
