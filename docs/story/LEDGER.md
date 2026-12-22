@@ -34,7 +34,6 @@ Each needs his go-ahead before the workbook changes.
   included (Q218, Q222), and the hidden signals follow the workbook.
 - It has no row for the pact ending (Q217, Q219).
 - It has no chapter for the Hierophant's soul trial (Q181).
-- It has none of the Avatar's history: the monks, the lie, the tome and the killers (Q247 to Q256).
 - The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) isn't built.
 
 ## Answers

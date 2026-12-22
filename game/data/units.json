@@ -12,7 +12,8 @@
     "deputy_candidate": "no",
     "notes": "level 1 administrator; squishy; voiced and argumentative",
     "birth_sign": "sgn_scorpion",
-    "birth_day": 4
+    "birth_day": 4,
+    "history": "NICK (story ledger): \"The avatar's family was killed by zealous bandits.\" (Q154) \"was taken in by monks, taught to read, and sent to the city at 16 when monastery life didn't suit them.\" (Q154) \"descendant of Sargath, but no powers, just his family targeted.\" (Q168) \"The Avatar thinks about complexity and scope and being fair and just; secondarily wondering if he sacrifices too much of themselves and what is the right balance\" (Q246) \"The avatar learned of an inheritance due someone else he could access easily but decided to notify the children impacted first\" (Q247) \"As an orphan in a large city he spent all his savings finding work, he's on the edge of poverty, the arc of the story is him gaining authority, influence, and ability and trying to use that fairly as a tactician under difficult circumstances\" (Q248) \"The Avatar uses his training from the monks to fend off several attackers, Sigrun and Dietmar join to help asking 'what's going on?' essentially.\" (Q249) \"His style is akin to drunken monkey\" (style) \"the monks thought the zealous bandits were the drowned men and proactively reached the avatar's village and saw his parents slain\" (Q252) \"The old monk told the avatar the raiders wanted to steal their chartreuse, but they were actually trying to find an old tome showing the rites necessary to revive the dead.\" (Q253) \"They suspected Sargath's heirs, as the family were the last to be known in possession of it; they gave it away long ago.\" (after Q253) \"The killers were an extremist band seeking to revive the venerated.\" (Q254) \"The Continuing Word, and they don't know\" (Q256)"
   },
   {
     "unit_id": "u_jost",
@@ -27,7 +28,8 @@
     "deputy_candidate": "no",
     "notes": "ford bandit; lucky sleeper",
     "birth_sign": "sgn_ram",
-    "birth_day": 6
+    "birth_day": 6,
+    "history": null
   },
   {
     "unit_id": "u_ricberta",
@@ -42,7 +44,8 @@
     "deputy_candidate": "yes",
     "notes": "levy sergeant; secretly literate (Baron cross option); literacy is a deputy tiebreak",
     "birth_sign": "sgn_crab",
-    "birth_day": 24
+    "birth_day": 24,
+    "history": null
   },
   {
     "unit_id": "u_emmerich",
@@ -57,7 +60,8 @@
     "deputy_candidate": "yes",
     "notes": "requisitions clerk; Baron showcase",
     "birth_sign": "sgn_lion",
-    "birth_day": 15
+    "birth_day": 15,
+    "history": null
   },
   {
     "unit_id": "u_sigrun",
@@ -72,7 +76,8 @@
     "deputy_candidate": "yes",
     "notes": "courier rider",
     "birth_sign": "sgn_archer",
-    "birth_day": 13
+    "birth_day": 13,
+    "history": null
   },
   {
     "unit_id": "u_waldrada",
@@ -87,7 +92,8 @@
     "deputy_candidate": "yes",
     "notes": "resentful Assembly flier; loyalty subplot",
     "birth_sign": "sgn_scales",
-    "birth_day": 10
+    "birth_day": 10,
+    "history": null
   },
   {
     "unit_id": "u_tancred",
@@ -102,7 +108,8 @@
     "deputy_candidate": "no",
     "notes": "village recruit; Pardoner line",
     "birth_sign": "sgn_goat",
-    "birth_day": 11
+    "birth_day": 11,
+    "history": null
   },
   {
     "unit_id": "u_maren",
@@ -117,7 +124,8 @@
     "deputy_candidate": "no",
     "notes": "winter-dole healer; Miasma Warden destination",
     "birth_sign": "sgn_crab",
-    "birth_day": 12
+    "birth_day": 12,
+    "history": null
   },
   {
     "unit_id": "u_brandt",
@@ -132,7 +140,8 @@
     "deputy_candidate": "yes",
     "notes": "gate sergeant; Great shield via Maren support",
     "birth_sign": "sgn_bull",
-    "birth_day": 4
+    "birth_day": 4,
+    "history": null
   },
   {
     "unit_id": "u_solveig",
@@ -147,7 +156,8 @@
     "deputy_candidate": "yes",
     "notes": "highland pegasus courier; living-prophecy family",
     "birth_sign": "sgn_vessel",
-    "birth_day": 24
+    "birth_day": 24,
+    "history": null
   },
   {
     "unit_id": "u_gunnar",
@@ -162,7 +172,8 @@
     "deputy_candidate": "yes",
     "notes": "old huntsman; crossbow-certified",
     "birth_sign": "sgn_goat",
-    "birth_day": 6
+    "birth_day": 6,
+    "history": null
   },
   {
     "unit_id": "u_edda",
@@ -177,7 +188,8 @@
     "deputy_candidate": "no",
     "notes": "village reciter",
     "birth_sign": "sgn_maiden",
-    "birth_day": 7
+    "birth_day": 7,
+    "history": null
   },
   {
     "unit_id": "u_anselm",
@@ -192,7 +204,8 @@
     "deputy_candidate": "yes",
     "notes": "adrift monk; theology barometer",
     "birth_sign": "sgn_fishes",
-    "birth_day": 11
+    "birth_day": 11,
+    "history": null
   },
   {
     "unit_id": "u_kheldar",
@@ -207,7 +220,8 @@
     "deputy_candidate": "no",
     "notes": "smuggler merchant-spy; ch1 cameo unkillable, escapes turn 6; manifest discrepancy thread",
     "birth_sign": "sgn_scorpion",
-    "birth_day": 27
+    "birth_day": 27,
+    "history": null
   },
   {
     "unit_id": "u_dietmar",
@@ -222,7 +236,8 @@
     "deputy_candidate": "no",
     "notes": "revolution-generation; obsolescence arc; one Act 3 gate-holding deed map",
     "birth_sign": "sgn_lion",
-    "birth_day": 2
+    "birth_day": 2,
+    "history": null
   },
   {
     "unit_id": "u_torvald",
@@ -237,7 +252,8 @@
     "deputy_candidate": "no",
     "notes": "last of a plague-gutted order; force-deployed on ch_a03",
     "birth_sign": "sgn_crab",
-    "birth_day": 30
+    "birth_day": 30,
+    "history": null
   },
   {
     "unit_id": "u_rinsa",
@@ -252,7 +268,8 @@
     "deputy_candidate": "no",
     "notes": "the descender: paid staff at the oracle of the dead, not clergy. Leads customers down into the dark, waits while they ask their one question, brings them up. Has done it hundreds of times. Sign: the Vessel. Bound for Ash Ascetic (brawl+reason). DIADEM: you cannot cross the wall at the Throat without a guide. ASSEMBLY: she comes down to you, because the oracle's waiting list is full of your plague dead and she wants to know why the crown stopped sending the parish lists. The only unit who has BEEN down there, which matters in the endgame when the question is whether the Venerated is dead: everyone else argues from documents.",
     "birth_sign": "sgn_vessel",
-    "birth_day": 6
+    "birth_day": 6,
+    "history": null
   },
   {
     "unit_id": "u_kest",
@@ -267,6 +284,7 @@
     "deputy_candidate": "no",
     "notes": "JIMMY THE HAND / LOCKE LAMORA archetype, gender-swapped: prodigious thief, guild-raised in Nikaia (shrunken city, six hundred people inside walls built for twenty thousand) -- works the abandoned quarters the state cannot afford to police, picking through the ruin of an economy rather than preying on a functioning one. Sign: the Twins. RECRUITMENT SCENE: caught mid-job in an abandoned house, arguing both sides of whether to take a single small worthless item -- a decan token, not clearly valuable and not clearly anyone's. She takes it despite herself. The recruiting unit does not need to understand the argument, only notice she was having one with someone who is not there. REVEAL WITHHELD AT RECRUITMENT: she is grieving a twin brother she believes she failed to protect, and the arguing-both-sides habit used to be a real second voice. This surfaces later, in supports, never at recruitment -- a first-time player should read the scene as ordinary Twins indecision, not grief, and only recontextualise it once a support earns the reveal. The token is HIS decan, not hers; inert and unremarked in Act 1-2, becomes relevant to the calendar schism in Act 3 (see calendar tab) -- a personal object turns out to be evidence in the document dispute the endgame runs on, without her knowing that when she pockets it. Bound for the shadow tier (Assassin/Trickster). NOTE: this is the one unit whose sign carries a hidden-trauma mechanism this deep -- not a template for the other 17 (see signs tab caution).",
     "birth_sign": "sgn_twins",
-    "birth_day": 2
+    "birth_day": 2,
+    "history": null
   }
 ]
