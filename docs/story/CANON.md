@@ -89,8 +89,9 @@ they were actually trying to find an old tome showing the rites necessary to rev
 “were the last to be known in possession of it”, but “they gave it away long ago.” (after Q253) The rite works, with
 “awful side effects” (after Q253). The killers were “an extremist band seeking to revive the venerated” (Q254), who
 was never dead. They came from the Continuing Word, which still doesn't know what was done in its name. Afterwards
-they split: “half returned and reintegrated into society” (Q257), and the other half went east and kept searching.
-*Open: who has the tome.*
+they split: “half returned and reintegrated into society” (Q257), and the other half went east, still hunting the
+tome. The Venerated's tomb is a place of regular pilgrimage for them, “their Mecca” (Q257), though it can't hold the
+Venerated. *Open: who has the tome.*
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
 for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,
@@ -306,7 +307,6 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q257, to check.** The half that went east: were they after the tome, or the Venerated's tomb?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
