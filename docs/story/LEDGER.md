@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 286. Move a question to "Answers" when Nick answers it.
+Next number: 287. Move a question to "Answers" when Nick answers it.
 
-- **Q285.** Why do the monks open their doors to Kindra when nobody else will?
+- **Q286.** How does the Avatar find out that the old monk lied?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -845,3 +845,9 @@ for them.
 > the monks take them in; people call them invert
 
 Editor's note: "invert" was also a real late-19th-century term for gay people. Raised with Nick; his to keep or change.
+
+### Q285: why the monks say yes (2026-12-22)
+
+*Q285: Why do the monks open their doors to Kindra when nobody else will?*
+
+> they took in the avatar, they don't turn people away
