@@ -240,9 +240,11 @@ proves somebody right.
   “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
   Brandt: “Don't die, you dunce” (Q270).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
+  And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
-- **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
+- **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
 - **Anselm** is a monk adrift, who can argue every side of the question.
 - **Torvald** is the last of an order the plague killed, still keeping its watch.
@@ -321,7 +323,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q272.** What does the prophecy about Solveig actually say?
+- **Q273.** Who has the sunstone now, and what do they lose if it's destroyed?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

@@ -240,9 +240,11 @@ proves somebody right.
   “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
   Brandt: “Don't die, you dunce” (Q270).
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
+  And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
-- **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.
+- **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.
 - **{{u_edda}}** carries the village's stories by heart and has never written one down.
 - **{{u_anselm}}** is a monk adrift, who can argue every side of the question.
 - **{{u_torvald}}** is the last of an order the plague killed, still keeping its watch.

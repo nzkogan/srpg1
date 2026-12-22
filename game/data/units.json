@@ -157,7 +157,7 @@
     "notes": "highland pegasus courier; living-prophecy family",
     "birth_sign": "sgn_vessel",
     "birth_day": 24,
-    "history": null
+    "history": "NICK (story ledger): \"Gunnar is 45 Solveig is 36; Solveig's prophecy is that she will haunt whoever she falls in love with provided the 'sun still shines'; she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue\" (Q272)"
   },
   {
     "unit_id": "u_gunnar",
@@ -170,10 +170,10 @@
     "growth_profile_id": "gp_archer",
     "venerated_candidate": "no",
     "deputy_candidate": "yes",
-    "notes": "old huntsman; crossbow-certified",
+    "notes": "huntsman; crossbow-certified",
     "birth_sign": "sgn_goat",
     "birth_day": 6,
-    "history": null
+    "history": "NICK (story ledger): \"Gunnar is 45 Solveig is 36; Solveig's prophecy is that she will haunt whoever she falls in love with provided the 'sun still shines'; she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue\" (Q272)"
   },
   {
     "unit_id": "u_edda",

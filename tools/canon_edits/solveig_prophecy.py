@@ -1,0 +1,19 @@
+"""Solveig's prophecy, and her and Gunnar's ages. 2026-12-22, Nick's words (story ledger, Q272), into units.history.
+
+Gunnar's note loses the word "old" (it said "old huntsman"): he is 45.
+The paralogue where the sunstone can be destroyed is not built: no chapter or map row yet.
+Run after avatar_history.py, which adds the column. Reverse: clear the two history cells, put "old " back."""
+import openpyxl
+
+QUOTE = ('NICK (story ledger): "Gunnar is 45 Solveig is 36; Solveig\'s prophecy is that she will haunt whoever she falls '
+         'in love with provided the \'sun still shines\'; she thinks it\'s inevitable, but the sun in question is a '
+         'sunstone that can be destroyed in a paralogue" (Q272)')
+wb = openpyxl.load_workbook('canon.xlsx')
+ws = wb['units']
+col = {c.value: c.column for c in ws[1] if c.value}
+rows = {ws.cell(row=r, column=1).value: r for r in range(2, ws.max_row + 1)}
+for uid in ('u_solveig', 'u_gunnar'):
+    ws.cell(row=rows[uid], column=col['history']).value = QUOTE
+note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
+note.value = note.value.replace('old huntsman', 'huntsman')
+wb.save('canon.xlsx')
