@@ -168,6 +168,7 @@ var wall_destroyed := false
 var statue_hp := 0
 var statue_max_hp := 0
 var statue_destroyed := false
+var riposte_stance: Dictionary = {}     # punit_id -> true, in the Chi Riposte stance until the next player turn
 var far_heals_used: Dictionary = {}     # punit_id -> far heals cast this battle (see far_heals_left)
 var attacked_this_turn: Dictionary = {} # punit_id -> true, reset every turn
 var moved_this_turn: Dictionary = {} # punit_id -> true, reset every turn
@@ -681,6 +682,8 @@ func _unhandled_input(event: InputEvent) -> void:
 			_begin_supply()
 		elif key_event.keycode == KEY_H:
 			_begin_heal()
+		elif key_event.keycode == KEY_K:
+			take_riposte()
 		elif key_event.keycode == KEY_G:
 			_morph()
 		elif key_event.keycode == KEY_R:
@@ -729,6 +732,8 @@ func action_entries() -> Array:
 		out.append({"label": "Attack", "key": KEY_F})
 	if not acted and can_heal(unit):
 		out.append({"label": "Heal", "key": KEY_H})
+	if not acted and can_riposte(unit):
+		out.append({"label": "Chi Riposte", "key": KEY_K})
 	if roster and not acted:
 		if Progression.can_capture(pid):
 			out.append({"label": "Capture", "key": KEY_C})
@@ -970,6 +975,7 @@ func _next_turn() -> void:
 		if map_lost:
 			return
 	turn += 1
+	riposte_stance.clear()
 	attacked_this_turn.clear()
 	moved_this_turn.clear()
 	move_cost.clear()
@@ -1867,6 +1873,38 @@ func _supply_toward(dir: Vector2i) -> void:
 	_update_status_label()
 	_update_forecast()
 
+# ------------------------------------------------------------------- Chi Riposte
+#
+# [K] (Nick, 2026-12-22, story ledger Q294): the Avatar takes a defensive stance instead of acting. Until the next player
+# turn, blows that land on them do riposte_take_pct more damage, and their answers do riposte_deal_pct more.
+
+func can_riposte(unit: Dictionary) -> bool:
+	return str(unit.get("punit_id", "")) == AVATAR_ID and _is_roster_unit(unit)
+
+func take_riposte() -> bool:
+	if units.is_empty() or map_won or map_lost:
+		return false
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	if not can_riposte(unit):
+		info_text = "Only the Avatar knows Chi Riposte."
+		return false
+	if not unit_positions.has(pid):
+		return false
+	if attacked_this_turn.has(pid):
+		info_text = "%s has already acted this turn." % unit.get("name")
+		return false
+	if _weapon_for_unit(unit).is_empty():
+		info_text = "%s has nothing to answer a blow with." % unit.get("name")
+		return false
+	riposte_stance[pid] = true
+	attacked_this_turn[pid] = true
+	info_text = "%s takes the Chi Riposte stance until your next turn: +%d%% damage taken, +%d%% damage in answer." % [
+		unit.get("name"), int(Progression.param("riposte_take_pct")), int(Progression.param("riposte_deal_pct"))]
+	_update_status_label()
+	_update_forecast()
+	return true
+
 # ------------------------------------------------------------------------ Heal
 #
 # [H] (Nick, 2026-12-19, story ledger: "design a heal action for faith classes"). Any unit whose class has the faith
@@ -2093,6 +2131,7 @@ func _skald_toward(dir: Vector2i) -> void:
 			return
 		moved_this_turn.erase(ally)
 		attacked_this_turn.erase(ally)
+		riposte_stance.erase(ally)
 		for i in units.size():
 			_refresh_token_color(i)
 		info_text = "%s sings %s's deeds back to life: %s may move and act again." % [unit.get("name"), _occupant_label(who), _occupant_label(who)]
@@ -2480,6 +2519,9 @@ func _combatant_for_unit(pid: String) -> Dictionary:
 	c["cur_hp"] = int(unit_hp.get(pid, 0))     # for the abilities' HP conditions
 	c["max_hp"] = int(row.get("hp", 0))
 	c.merge(Supports.combat_keys(Supports.best_partner(pid, unit_positions, chapter_route).get("effect", {})))
+	if riposte_stance.has(pid):
+		c["take_pct"] = int(Progression.param("riposte_take_pct"))
+		c["deal_pct"] = int(Progression.param("riposte_deal_pct"))
 	if Mounts.effect_of(pid) == "charge":
 		c["mount_effective_vs"] = ["riding"]               # the Karkadann: strong against the mounted
 		if _charged(pid):
@@ -3183,7 +3225,7 @@ func capture_state() -> Dictionary:
 		"version": BATTLE_SAVE_VERSION, "map_id": map_id, "title": str(map_row.get("title", map_id)),
 		"location_id": str(chapter.get("location_id", "")) if chapter != null and chapter.get("location_id") != null else "",
 		"turn": turn, "selected": selected_unit_index, "state": state, "supports": Supports.snapshot_map_points(),
-		"positions": positions, "hp": unit_hp.duplicate(), "moved": moved_this_turn.duplicate(), "attacked": attacked_this_turn.duplicate(), "far_heals": far_heals_used.duplicate(),
+		"positions": positions, "hp": unit_hp.duplicate(), "moved": moved_this_turn.duplicate(), "attacked": attacked_this_turn.duplicate(), "far_heals": far_heals_used.duplicate(), "riposte": riposte_stance.duplicate(),
 		"struck": struck_units.duplicate(), "fought": fought_units.duplicate(), "hold": hold,
 		"enemies": enemy_rows, "dens": den_rows, "enemy_log": enemy_log.duplicate(),
 		"bribed": bribed_count, "charge_stuck": charge_stuck.duplicate(), "move_cost": move_cost.duplicate(), "morphs": morphs.duplicate(true), "morph_tried": morph_tried.duplicate(), "horses": horses_captured, "provoked": provoked_by, "miracle": miracle_used.keys(), "sapper_used": sapper_used, "breached": breached.keys().map(func(p): return _v2a(p)),
@@ -3247,6 +3289,7 @@ func _restore_progress(snap: Dictionary) -> void:
 	moved_this_turn = (snap.get("moved", {}) as Dictionary).duplicate()
 	attacked_this_turn = (snap.get("attacked", {}) as Dictionary).duplicate()
 	far_heals_used = (snap.get("far_heals", {}) as Dictionary).duplicate()
+	riposte_stance = (snap.get("riposte", {}) as Dictionary).duplicate()
 	struck_units = (snap.get("struck", {}) as Dictionary).duplicate()
 	fought_units = (snap.get("fought", {}) as Dictionary).duplicate()
 	hold_streak.clear()
@@ -3721,6 +3764,8 @@ func _update_status_label() -> void:
 			break
 	if units.any(func(u): return can_heal(u)):
 		controls = controls.replace("[Tab] retarget", "[H] heal -- [Tab] retarget")
+	if units.any(func(u): return can_riposte(u)):
+		controls = controls.replace("[Tab] retarget", "[K] riposte -- [Tab] retarget")
 	var push_names: Array[String] = []
 	for u in units:
 		var push := Progression.push_name(u.get("punit_id", "")) if _is_roster_unit(u) else ""

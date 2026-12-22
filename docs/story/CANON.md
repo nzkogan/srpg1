@@ -87,7 +87,8 @@ wisdom he gained with it” (Q291). But “what he taught can't be taken back”
 
 The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
 blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
-and the old monk vanishes in to a portal to that heaven.” (Q293)
+and the old monk vanishes in to a portal to that heaven.” (Q293) Haagenti was “the whole monastery's” patron, and “the other monks just don't know
+it” (Q294).
 
 The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
@@ -353,7 +354,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q294.** The old monk calls Haagenti "our patron". Whose patron is he?
+- **Q295.** With the old monk gone, what happens between Haagenti and the monastery?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

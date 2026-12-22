@@ -26,7 +26,7 @@ is his is quoted; the rest is a proposal.
 
 ## Nick's scene: the last lesson (Q293)
 
-At the monastery, after the Avatar has forgiven him. Verbatim.
+At the monastery, after the Avatar has forgiven him. Verbatim. Nick will revise some of it (Q294).
 
 > Old Monk- (smiling) what a blessing it is to see you shining on this day where I might teach you one final
 > lesson. Avatar- As long as you aren't worried about throwing out your back master, I am happy to learn. Old Monk:
@@ -67,7 +67,7 @@ At the monastery, after the Avatar has forgiven him. Verbatim.
   shows both, and it can't be used if it would kill the Avatar. Given the way Tyra's amulet is (`gift:<map>:<unit>`: no slot).
   Paying HP on purpose is new code; the nearest thing today is a weapon's recoil. "The old monk teaches it to
   them, his last lesson" (Q289); "he's dying, the demon's pact is coming due" (Q290), and it takes "his soul, and all the wisdom he gained with it" (Q291), but "what he taught can't be taken back" (Q292), so the Avatar keeps the skill. Its
-  name is Soul Induction (Q293). In the scene it builds on "the chi riposte", which turns a target's force back on
-  them; the game has no such skill today.
+  name is Soul Induction (Q293). In the scene it builds on Chi Riposte, which the Avatar has
+  from the start (`RIPOSTE_DESIGN.md`).
 - When the chapter opens. It has to come after the party can heal at a distance.
 - ~~The herb's name.~~ Settled: Kindred (Q287).

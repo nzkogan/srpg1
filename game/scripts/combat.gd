@@ -210,7 +210,9 @@ static func damage(attacker: Dictionary, defender: Dictionary, weapon: Dictionar
 	var power := atk_power + might
 	if is_crit:
 		power *= 3
-	return maxi(0, int(round(power - mitigation)))
+	# Chi Riposte's stance (map_grid.take_riposte): percent more dealt by the one answering, percent more taken by them.
+	var pct: float = (100.0 + attacker.get("deal_pct", 0)) / 100.0 * (100.0 + defender.get("take_pct", 0)) / 100.0
+	return maxi(0, int(round((power - mitigation) * pct)))
 
 ## Combines the three above into one outcome, using the given RNG so results
 ## are reproducible in tests (pass a seeded RandomNumberGenerator).
