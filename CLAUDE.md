@@ -30,7 +30,7 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
 ## Layout
 
 - `canon.xlsx` workbook; `build_sqlite.py` -> `canon.db`; `export_canon_json.py` -> `game/data/*.json`;
-  `canon_validate.py` (rules c01-c16; baseline 0 blocking / 19 warning / 12 info).
+  `canon_validate.py` (rules c01-c16; baseline 0 blocking / 19 warning / 13 info).
 - `game/` the Godot project. Main scene `scenes/overworld.tscn`. Battle maps are `scenes/map_*.tscn` driven by
   `scripts/map_grid.gd` (the rules, the turn and input) and drawn by `scripts/map_view.gd` (every node, colour and
   pixel: tokens, tints, labels, forecast panel, action menu). The rules tell the view what changed and write

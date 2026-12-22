@@ -60,7 +60,7 @@ func _run() -> void:
 	# ---- the graph, as canon lays it out
 	var ow := _fresh()
 	await process_frame
-	check(ow.locations.size() == 38 and ow.edges.size() == 38, "38 locations (three of them memories) and 38 paths load (%d, %d)" % [ow.locations.size(), ow.edges.size()])
+	check(ow.locations.size() == 39 and ow.edges.size() == 39, "39 locations (three of them memories) and 39 paths load (%d, %d)" % [ow.locations.size(), ow.edges.size()])
 	var on_canvas := true
 	for lid in ow.locations:
 		var p: Vector2 = ow.locations[lid]["pos"]

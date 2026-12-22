@@ -158,5 +158,13 @@
     "status": "ruin",
     "region_id": "rgn_stepped_coast",
     "notes": "on the middle terrace, high above the waterline; the renunciants live in it"
+  },
+  {
+    "settlement_id": "set_kindra",
+    "name": "Kindra",
+    "polity_id": "pol_clans",
+    "status": "living",
+    "region_id": "rgn_drowned_march",
+    "notes": "NICK (story ledger): on the \"western portion of the high plateau\" (Q278), below the gargoyle's dam (Q274-Q277). \"the town is called Kindra, and the herb LSD-ish, providing empathy, abstract reasoning, and visual impact\" (Q281). DRAFTED: its polity, taken from who holds the plateau."
   }
 ]

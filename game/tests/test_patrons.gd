@@ -153,7 +153,7 @@ func _run() -> void:
 	# ---- the places
 	var L: Array = _canon.get_table("locations").filter(func(l): return str(l.get("location_id", "")).begins_with("loc_"))
 	var covered: bool = L.all(func(l): return not _pa.row(str(l.get("patron_id", ""))).is_empty() and ["angel", "demon", "balanced"].has(l.get("patron_side")))
-	check(L.size() == 38 and covered, "all 38 places have a patron pair and a side")
+	check(L.size() == 39 and covered, "all 39 places have a patron pair and a side")
 	var kais = _canon.find_by("locations", "location_id", "loc_kaisareia_walls")
 	var lake = _canon.find_by("locations", "location_id", "loc_lake_shore")
 	check(kais["patron_id"] == "pat_01" and kais["patron_side"] == "demon" and lake["patron_id"] == "pat_41" and _pa.row("pat_41")["demon_name"] == "Focalor", "the capital is Bael's, the drowned lake Focalor's")
@@ -283,7 +283,7 @@ func _run() -> void:
 	root.add_child(ow)
 	await process_frame
 	var seals: Array = ow.get_children().filter(func(n): return n.get_script() == _sigil)
-	check(seals.size() == 38, "every place on the world map wears its patron's seal (%d)" % seals.size())
+	check(seals.size() == 39, "every place on the world map wears its patron's seal (%d)" % seals.size())
 	check(ow.info_label.text.contains("The old city's patron here was"), "the world map names a place's old patron: %s" % ow.info_label.text.substr(0, 160))
 	ow.queue_free()
 	await process_frame

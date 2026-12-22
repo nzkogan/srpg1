@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 282. Move a question to "Answers" when Nick answers it.
+Next number: 283. Move a question to "Answers" when Nick answers it.
 
-- **Q281.** What is the gargoyle's town called? (Not Nyingma: Q280.)
+- **Q282.** What have the people of Kindra seen or felt, with the herb, about the gargoyle in their dam?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -812,3 +812,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q280: Does the town keep the name Nyingma? It is the name of a living school of Tibetan Buddhism, the oldest.*
 
 > we can do a new name
+
+### Q281: Kindra (2026-12-22)
+
+*Q281: What do the people who live there call their town?*
+
+> the town is called Kindra, and the herb LSD-ish, providing empathy, abstract reasoning, and visual impact

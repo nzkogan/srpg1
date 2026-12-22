@@ -247,8 +247,9 @@ proves somebody right.
   He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
   flood” (Q276).
   In that paralogue, the “party evacuates the town before the dam breaks” (Q277).
-  The town is in the “western portion of the high plateau” (Q278). There, “the water at high
-  elevation provides the opportunity to grow rare herbs that get people high” (Q279). *Open: the town's name.*
+  The town, Kindra (Q281), is in the “western portion of the high plateau” (Q278). There, “the water at high
+  elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is “LSD-ish, providing empathy, abstract
+  reasoning, and visual impact” (Q281).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -330,7 +331,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q281.** What is the gargoyle's town called? (Not Nyingma: Q280.)
+- **Q282.** What have the people of Kindra seen or felt, with the herb, about the gargoyle in their dam?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
