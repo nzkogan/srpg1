@@ -252,8 +252,11 @@ proves somebody right.
   the son dies it's a game over” (Q265). “Tyra chose” the name Orion,
   “knowing exactly what it said about Brandt” (Q267). He'd had “a crush on her as a youth”, and
   “nothing came of it until that one night stand”. There was “no rape just a somewhat cowardly man and a hurt woman”
-  (Q268). After the battle Brandt tells them who he is. His first words to Orion
-  are 'You deserved better, lad' (Q297). “Orion beats on Brandt's chest asking why he wasn't worth it” (Q298). Brandt “takes it, then pulls him in and holds him” (Q299). He “promises to give half his salary to Tyra and asks for a
+  (Q268). After the battle he finds them at the refugee
+  camp. Tyra says it's “Been a longtime since you had anything useful to say, that's for sure” (Q300). Brandt tells his son
+  “you deserved better than only seeing me now” (Q300), and Orion works out who he is. “Was I not worth it?” (Q300) The boy
+  beats on his chest. Brandt “takes it, then pulls him in and holds him” (Q299), looking at Tyra: “I can't give you ten
+  years back, but I can give you everything I have” (Q300). He “promises to give half his salary to Tyra and asks for a
   chance at a family once the journey is complete” (Q264). She “partially forgives him” (Q264) and gives him an amulet:
   “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
   Brandt: “Don't die, you dunce” (Q270).
@@ -365,7 +368,8 @@ the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## What Nick still has to decide
 
-- **Q300.** The reunion scene, start to finish, in Nick's words. Does Brandt ever answer “why wasn't I worth it”?
+- **Q301.** In the reunion Orion says “We've never seen him before”, but they meet before the battle (Q265). What does Orion
+  see of Brandt before or during the fight?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

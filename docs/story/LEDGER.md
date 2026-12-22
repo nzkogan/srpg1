@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 301. Move a question to "Answers" when Nick answers it.
+Next number: 302. Move a question to "Answers" when Nick answers it.
 
-- **Q300.** The reunion scene, start to finish, in Nick's words. Does Brandt ever answer “why wasn't I worth it”?
+- **Q301.** In the reunion Orion says “We've never seen him before”, but they meet before the battle (Q265). What does Orion
+  see of Brandt before or during the fight?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -973,3 +974,19 @@ and gives the rules for Chi Riposte.
 *Q299: Orion is beating on Brandt's chest, asking why he wasn't worth it. What does Brandt do?*
 
 > he takes it, then pulls him in and holds him
+
+### Q300: the reunion (2026-12-22)
+
+*Q300: The reunion scene, start to finish. Does Brandt ever tell him why?* After *The Drowned March*. Still to come in the
+scene: the salary, the amulet and Tyra's goodbye (Q264, Q269, Q270).
+
+> Avatar- is everyone ok? And what's going with you Brandt? I'm surprised you made it through that battle. Brandt-
+> I...I have someone, no, some people I need find. Avatar-we ride tomorrow, do what you must. Enters scene at
+> refuge camp. Brandt-...Tyra...I don't know what to say. Tyra- Been a longtime since you had anything useful to
+> say, that's for sure. Brandt- And Orion...look at that, you've got your mother's eyes. Orion- why are you talking
+> to this man like that Mom? We've never seen him before. Tyra- Orion, sometimes- Brandt- aye lad you deserved
+> better than only seeing me now. As does your mother. And deserve to see a better version of me now.
+> Orion-wait...Mom, is this my dad? Tyra- sweetheart, I never wanted you to find out this way...yes, this man is
+> your father. Orion- but how? And how could you? (Facing Brandt) And why would you leave me? Was I not worth it?
+> Brandt- never that Orion... Orion-how could you? How could you? (Sobs while beating Brandt's chest). Brandt hugs
+> Orion while locking eye contact with Tyra: I can't give you ten years back, but I can give you everything I have.
