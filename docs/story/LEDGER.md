@@ -625,3 +625,7 @@ them?*
 > The leader of the monks made the pact with the demon before the first knowledge of the venerated about 40 years
 > ago, he's old now; the monks thought the zealous bandits were the drowned men and proactively reached the avatar's
 > village and saw his parents slain
+
+### The raiders' name (2026-12-22)
+
+> Yes, call the raiders the drowned men
