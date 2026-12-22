@@ -29,7 +29,7 @@ ws.cell(row=rows['u_solveig'], column=col['history']).value += (
     ' Where the town is: "western portion of the high plateau" (Q278)')
 ws.cell(row=rows['u_solveig'], column=col['history']).value += (
     ' "it\'s called Nyingma, and the water at high elevation provides the opportunity to grow rare herbs that get people '
-    'high" (Q279; the name is under review, Q280)')
+    'high" (Q279; the name is dropped: "we can do a new name", Q280)')
 note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
 note.value = note.value.replace('old huntsman', 'huntsman')
 wb.save('canon.xlsx')

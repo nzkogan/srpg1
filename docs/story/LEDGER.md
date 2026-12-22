@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 281. Move a question to "Answers" when Nick answers it.
+Next number: 282. Move a question to "Answers" when Nick answers it.
 
-- **Q280.** Does the town keep the name Nyingma? It is the name of a living school of Tibetan Buddhism, the oldest.
+- **Q281.** What is the gargoyle's town called? (Not Nyingma: Q280.)
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -806,3 +806,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q279: What is the gargoyle's town called, and what do the people there love about it?*
 
 > it's called Nyingma, and the water at high elevation provides the opportunity to grow rare herbs that get people high
+
+### Q280: a new name for the town (2026-12-22)
+
+*Q280: Does the town keep the name Nyingma? It is the name of a living school of Tibetan Buddhism, the oldest.*
+
+> we can do a new name
