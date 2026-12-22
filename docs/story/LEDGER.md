@@ -11,8 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 265. Move a question to "Answers" when Nick answers it.
+Next number: 266. Move a question to "Answers" when Nick answers it.
 
+- **Q265.** Is Brandt's reunion in The Drowned March (Act 2), and does it come before the fighting or after?
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -699,3 +700,7 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q263: Who raised Brandt's child, and what did they say about the father?*
 
 > Brandt is 29, a barmaid is the mother, the son knows who his father is and knows he's been a bum
+
+### After Q263: Tyra (2026-12-22)
+
+> We need to figure out when the party is in that part of the continent. The barmaid's name is Tyra.

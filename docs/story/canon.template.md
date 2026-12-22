@@ -226,11 +226,11 @@ proves somebody right.
 - **{{u_emmerich}}** is an anxious young official with one thing they know they're good at.
 - **{{u_dietmar}}** is an old paladin wondering whether the last brave thing is strategy or vanity.
 - **{{u_maren}}** is a healer born in the plague, who is tired of speeches.
-- **{{u_brandt}}** guards the city gate, a long way from the drowned lake he grew up beside. He's “very nostalgic for
+- **{{u_brandt}}** guards the city gate at Vetch. He grew up beside the drowned lake. He's “very nostalgic for
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
-  Brandt is 29. The mother is a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
+  Brandt is 29. The mother is Tyra, a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
   just doesn't know the face.
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.

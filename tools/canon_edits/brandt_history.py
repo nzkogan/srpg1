@@ -13,7 +13,7 @@ for r in range(2, ws.max_row + 1):
             'nostalgic for fishing, sailing and drinking. He\'s a good time." (Q259) Why he left the water: "Brandt is '
             'an alcoholic womanizer with a child out of a wedlock, he was pressured to leave" (Q260) When they meet again: "When '
             'Brandt sees his child he breaks down and sobs with regret" (Q261) "The child is ten and doesn\'t recognize him" (Q262) "Brandt is 29, a barmaid is '
-            'the mother, the son knows who his father is and knows he\'s been a bum" (Q263)')
+            'the mother, the son knows who his father is and knows he\'s been a bum" (Q263) "The barmaid\'s name is Tyra." (after Q263)')
         break
 else:
     raise SystemExit('no u_brandt row')

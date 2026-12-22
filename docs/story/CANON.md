@@ -226,11 +226,11 @@ proves somebody right.
 - **Emmerich** is an anxious young official with one thing they know they're good at.
 - **Dietmar** is an old paladin wondering whether the last brave thing is strategy or vanity.
 - **Maren** is a healer born in the plague, who is tired of speeches.
-- **Brandt** guards the city gate, a long way from the drowned lake he grew up beside. He's “very nostalgic for
+- **Brandt** guards the city gate at Vetch. He grew up beside the drowned lake. He's “very nostalgic for
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
-  Brandt is 29. The mother is a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
+  Brandt is 29. The mother is Tyra, a barmaid, and the son “knows who his father is and knows he's been a bum” (Q263); he
   just doesn't know the face.
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
@@ -312,6 +312,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
+- **Q265.** Is Brandt's reunion in The Drowned March (Act 2), and does it come before the fighting or after?
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
