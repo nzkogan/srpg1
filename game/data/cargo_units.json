@@ -126,6 +126,20 @@
     "person": "yes"
   },
   {
+    "cargo_id": "cargo_m21_tyra",
+    "map_id": "map_m21",
+    "name": "Tyra",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 17,
+    "notes": "map_m21: Orion's mother (NICK, ledger Q264, Q301). Hit points and must_survive DRAFTED",
+    "must_survive": "yes",
+    "person": "yes"
+  },
+  {
     "cargo_id": "cargo_m21_civilian1",
     "map_id": "map_m21",
     "name": "Civilian (first)",

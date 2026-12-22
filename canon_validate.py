@@ -428,6 +428,15 @@ def main():
             fail("c07", "blocking", f"cargo_units.{cid}", f"spawn ({r}, {c}) is outside {cu['map_id']}'s {m['width']}x{m['height']} grid")
         if cu.get("movement") not in ("infantry", "armor", "riding", "flying"):
             fail("c07", "blocking", f"cargo_units.{cid}", f"movement '{cu.get('movement')}' is not a movement type")
+    people = {cu["cargo_id"] for cu in tabs["cargo_units"]} | {u["unit_id"] for u in tabs["units"]}
+    for mid, m in maps_by_id.items():
+        for part in str(m.get("start_tiles") or "").split("|"):
+            if not part:
+                continue
+            who, _, at = part.partition(":")
+            rc = at.split(",")
+            if who not in people or len(rc) != 2 or not all(x.isdigit() for x in rc) or int(rc[0]) >= m["height"] or int(rc[1]) >= m["width"]:
+                fail("c07", "blocking", f"maps.{mid}", f"start_tiles '{part}' is not a known person on a tile inside the map (id:row,col)")
     for mid, m in maps_by_id.items():
         need = m.get("cargo_needed")
         if need in (None, "", 0):

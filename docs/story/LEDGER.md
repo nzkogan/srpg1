@@ -11,10 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 302. Move a question to "Answers" when Nick answers it.
+Next number: 303. Move a question to "Answers" when Nick answers it.
 
-- **Q301.** In the reunion Orion says “We've never seen him before”, but they meet before the battle (Q265). What does Orion
-  see of Brandt before or during the fight?
+- **Q302.** Tyra is right beside Brandt on the causeway. Does she know him, and what passes between them?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -990,3 +989,11 @@ scene: the salary, the amulet and Tyra's goodbye (Q264, Q269, Q270).
 > your father. Orion- but how? And how could you? (Facing Brandt) And why would you leave me? Was I not worth it?
 > Brandt- never that Orion... Orion-how could you? How could you? (Sobs while beating Brandt's chest). Brandt hugs
 > Orion while locking eye contact with Tyra: I can't give you ten years back, but I can give you everything I have.
+
+### Q301: what Orion sees of Brandt first (2026-12-22)
+
+*Q301: What does Orion see of Brandt before the scene at the camp?* On the map: Brandt, Orion and Tyra start together, cut
+off from the company.
+
+> He sees Brandt heroically go the extra mile to save him; this should be reflected on the battle map, Brandt is next to
+> him and Tyra

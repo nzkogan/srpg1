@@ -442,6 +442,32 @@
     "drop_weapon_id": null
   },
   {
+    "spawn_id": "spn_m21_mook4",
+    "map_id": "map_m21",
+    "kind": "mook",
+    "enemy_id": "ea_privateer",
+    "row": 10,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED: chases Brandt, Orion and Tyra up the causeway (ledger Q301).",
+    "drop_weapon_id": null
+  },
+  {
+    "spawn_id": "spn_m21_mook3",
+    "map_id": "map_m21",
+    "kind": "mook",
+    "enemy_id": "ea_privateer",
+    "row": 10,
+    "col": 8,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED: chases Brandt, Orion and Tyra up the causeway (ledger Q301).",
+    "drop_weapon_id": null
+  },
+  {
     "spawn_id": "spn_m22_den",
     "map_id": "map_m22",
     "kind": "den",

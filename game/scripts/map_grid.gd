@@ -396,7 +396,26 @@ func _build_units() -> Array:
 		result.append(base)
 	result.append_array(_guest_rows(roster_ids.size()))
 	result.append_array(_cargo_rows())
+	_apply_start_tiles(result)
 	return result
+
+## maps.start_tiles ("id:row,col|..."): people who start away from the deploy row, e.g. Brandt beside his son on The
+## Drowned March (Nick, 2026-12-22, ledger Q301). Only if the first one named is on the map.
+func _apply_start_tiles(rows: Array) -> void:
+	var text = map_row.get("start_tiles")
+	if text == null or str(text) == "":
+		return
+	var tiles := {}
+	for part in str(text).split("|", false):
+		var at := part.get_slice(":", 1).split(",")
+		tiles[part.get_slice(":", 0)] = Vector2i(int(at[1]), int(at[0]))
+	var lead: String = tiles.keys()[0]
+	if not rows.any(func(u): return str(u["punit_id"]) == lead):
+		return
+	for u in rows:
+		if tiles.has(str(u["punit_id"])):
+			u["deploy_row"] = tiles[str(u["punit_id"])].y
+			u["deploy_col"] = tiles[str(u["punit_id"])].x
 
 ## The guests with the company right now (Alexia), as roster rows deployed after the squad.
 ## A guest fights with her class's basic art, earns nothing and has no supports.
@@ -3451,7 +3470,7 @@ func _place_surveyor() -> void:
 		counted += 1
 	if counted == 0:
 		return
-	surveyor_pos = Vector2i(total / counted, int(units[0].get("deploy_row", deploy_row)))
+	surveyor_pos = Vector2i(total / counted, deploy_row if deploy_row >= 0 else int(units[0].get("deploy_row", deploy_row)))
 	if Deputy.map_kind(map_id) != "writ":
 		return
 	if view != null:
@@ -3753,7 +3772,7 @@ func _update_status_label() -> void:
 				if u.get("must_survive", false) or _must_live_ids().has(str(u.get("punit_id", ""))):
 					must.append(str(u["name"]))
 			if not must.is_empty():
-				header += " -- %s must live" % " and ".join(must)
+				header += " -- %s must live" % (", ".join(must.slice(0, -1)) + " and " + must[-1] if must.size() > 1 else must[0])
 		else:
 			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
 	lines.append(header)
