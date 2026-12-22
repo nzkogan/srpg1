@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 308. Move a question to "Answers" when Nick answers it.
+Next number: 309. Move a question to "Answers" when Nick answers it.
 
-- **Q307.** When Solveig finishes, who in the circle speaks first, and what do they say?
+- **Q308.** Bijou asks where the town will go. Who answers, and what do they say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1033,3 +1033,9 @@ before"?*
 *Q306: What does Solveig say to the circle at Kindra?*
 
 > She tells them the truth, including what she stands to gain
+
+### Q307: the first voice in the circle (2026-12-22)
+
+*Q307: When Solveig finishes, who in the circle speaks first, and what do they say?*
+
+> Bijou speaks first, they ask where the town will go

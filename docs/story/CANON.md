@@ -304,7 +304,8 @@ that flooded a town” (Q274). Now “he's tired and ready to die” (Q275), but
 go, because they have nowhere else to live.
 
 In an optional chapter, planned but not built yet, “Solveig presents to the town council, then they vote” (Q305). The council is
-“a big circle of folks sitting down around a fire” (Q305). She “tells them the truth, including what she stands to gain” (Q306). Then the “party evacuates the town before the dam breaks” (Q277). To break
+“a big circle of folks sitting down around a fire” (Q305). She “tells them the truth, including what she stands to gain” (Q306).
+“Bijou speaks first, they ask where the town will go” (Q307). Then the “party evacuates the town before the dam breaks” (Q277). To break
 the stone, “Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the
 gargoyle loses its sense of self and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for
 our sunset” (Q286).
@@ -372,7 +373,7 @@ the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## What Nick still has to decide
 
-- **Q307.** When Solveig finishes, who in the circle speaks first, and what do they say?
+- **Q308.** Bijou asks where the town will go. Who answers, and what do they say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
