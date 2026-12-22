@@ -11,9 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 252. Move a question to "Answers" when Nick answers it.
+Next number: 253. Move a question to "Answers" when Nick answers it.
 
-- **Q251.** Who has tried to steal the monks' liqueur, and what happened?
+- **Q252.** When the Avatar was brought to the monastery as a child, what did the leader who made the bargain know about
+  them?
+- **Q251, still to settle.** Which of the 72 is it? The two who turn water into wine are Haagenti (48) and Zagan (61).
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -604,3 +606,11 @@ Built: the Strategist fights with gauntlets.
 ### The Avatar's fighting style (2026-12-22)
 
 > His style is akin to drunken monkey, fuck it
+
+### Q251: the raid, and the secret bargain (2026-12-22)
+
+*Q251: Who has tried to steal the monks' liqueur, and what happened?*
+
+> A Viking style war band from the north did it initially, and the monks didn't replenish their stocks for three
+> years; one of their leaders sought the blessing of one of the 72 demons in secret for the knowledge and power,
+> perhaps one most akin to Bacchus
