@@ -77,10 +77,10 @@ and sent them to the city at sixteen “when monastery life didn't suit them.”
 and never could share their faith.
 
 The monks make a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect their stash.”
-(Q250) “A Viking style war band from the north” (Q251) robbed them first, and it took three years to rebuild their
-stocks. Then “one of their leaders sought the blessing of one of the 72 demons in secret for the knowledge and power”
-(Q251). *Open: which demon, and what it cost.* So the Avatar fights with their hands, in a style “akin to drunken
-monkey” (the style answer).
+(Q250) “A Viking style war band from the north” (Q251) robbed them first, out of the Drowned March, and it took three
+years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72 demons in secret
+for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. *Open: what it cost.* So the
+Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer).
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
@@ -297,7 +297,6 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 - **Q252.** When the Avatar was brought to the monastery as a child, what did the leader who made the bargain know about
   them?
-- **Q251, still to settle.** Which of the 72 is it? The two who turn water into wine are Haagenti (48) and Zagan (61).
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
