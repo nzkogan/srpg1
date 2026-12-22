@@ -87,7 +87,8 @@ forty years ago. The monk is still alive, and old. *Open: what it cost.*
 The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
 “were the last to be known in possession of it”, but “they gave it away long ago.” (after Q253) The rite works, with
-“awful side effects” (after Q253). *Open: who the killers wanted to bring back, and who has the tome.*
+“awful side effects” (after Q253). The killers were “an extremist band seeking to revive the venerated” (Q254), who
+was never dead. *Open: which faith they came from, and who has the tome.*
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
 for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,

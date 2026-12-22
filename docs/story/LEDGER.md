@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 256. Move a question to "Answers" when Nick answers it.
+Next number: 257. Move a question to "Answers" when Nick answers it.
 
-- **Q254.** Who did the killers want to bring back from the dead?
+- **Q256.** Which faith did the killers come from, and does that faith know what they did?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
@@ -645,3 +645,9 @@ them?*
 > necromancy. We'll call the chartreuse jardineur from now on.
 
 Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals Samigina.
+
+### Q254: who the killers wanted to revive (2026-12-22)
+
+*Q254: Who did the killers want to bring back from the dead?*
+
+> The killers were an extremist band seeking to revive the venerated.
