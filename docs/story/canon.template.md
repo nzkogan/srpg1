@@ -242,7 +242,8 @@ proves somebody right.
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
-  And “the sunstone is protected by a mythical beast” (Q273).
+  The stone is “embedded in the chest of the beast” (Q274) that protects it. It “extended his life indefinitely, a
+  reward for a service done 500 years ago, carrying boulders to dam a river that flooded a town” (Q274).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.

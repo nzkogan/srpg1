@@ -15,6 +15,9 @@ rows = {ws.cell(row=r, column=1).value: r for r in range(2, ws.max_row + 1)}
 for uid in ('u_solveig', 'u_gunnar'):
     ws.cell(row=rows[uid], column=col['history']).value = QUOTE
 ws.cell(row=rows['u_solveig'], column=col['history']).value += ' "the sunstone is protected by a mythical beast" (Q273)'
+ws.cell(row=rows['u_solveig'], column=col['history']).value += (
+    ' "we\'ll make the sunstone embedded in the chest of the beast. The sunstone extended his life indefinitely, a reward '
+    'for a service done 500 years ago, carrying boulders to dam a river that flooded a town." (Q274)')
 note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
 note.value = note.value.replace('old huntsman', 'huntsman')
 wb.save('canon.xlsx')
