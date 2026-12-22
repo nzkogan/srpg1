@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 284. Move a question to "Answers" when Nick answers it.
+Next number: 285. Move a question to "Answers" when Nick answers it.
 
-- **Q283.** Kindra knows the gargoyle is ready to die. Why haven't they let him go?
+- **Q284.** Kindra has nowhere else to go. When the dam breaks, who takes them in?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -826,3 +826,13 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 > they feel his exhaustion and know he's ready to die
 
 Voice note: the people of Kindra don't talk like hippies.
+
+### Q283: why Kindra hasn't let him go (2026-12-22)
+
+*Q283: They know he's ready to die. Why haven't they let him go?*
+
+> they have nowhere else to go and they're ashamed of it; their use of the herb makes them social outcasts elsewhere,
+> they're kind of treated like gypsies
+
+Editor's note: the comparison is to how the Roma have been treated. It is a reference for the prejudice, not a word for
+the game's text or a model for the people of Kindra.

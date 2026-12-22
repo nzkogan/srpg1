@@ -14,7 +14,7 @@ ROWS = {
                     'region_id': 'rgn_drowned_march',
                     'notes': 'NICK (story ledger): on the "western portion of the high plateau" (Q278), below the '
                              'gargoyle\'s dam (Q274-Q277). "the town is called Kindra, and the herb LSD-ish, providing '
-                             'empathy, abstract reasoning, and visual impact" (Q281). What they know of him: "they feel his exhaustion and know he\'s ready to die" (Q282). DRAFTED: its polity, taken from '
+                             'empathy, abstract reasoning, and visual impact" (Q281). What they know of him: "they feel his exhaustion and know he\'s ready to die" (Q282). Why they haven\'t let him go: "they have nowhere else to go and they\'re ashamed of it; their use of the herb makes them social outcasts elsewhere" (Q283). DRAFTED: its polity, taken from '
                              'who holds the plateau.'},
     'locations': {'location_id': 'loc_kindra', 'name': 'Kindra', 'region_id': 'rgn_drowned_march', 'route': 'both',
                   'chapters': 'P', 'acts': 'paralogue',

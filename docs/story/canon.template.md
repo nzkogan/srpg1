@@ -251,6 +251,8 @@ proves somebody right.
   elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is “LSD-ish, providing empathy, abstract
   reasoning, and visual impact” (Q281).
   With it, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282).
+  They haven't let him go because “they have nowhere else to go and they're ashamed of it; their use of the herb makes
+  them social outcasts elsewhere” (Q283).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.

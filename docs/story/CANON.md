@@ -251,6 +251,8 @@ proves somebody right.
   elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is “LSD-ish, providing empathy, abstract
   reasoning, and visual impact” (Q281).
   With it, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282).
+  They haven't let him go because “they have nowhere else to go and they're ashamed of it; their use of the herb makes
+  them social outcasts elsewhere” (Q283).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -332,7 +334,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q283.** Kindra knows the gargoyle is ready to die. Why haven't they let him go?
+- **Q284.** Kindra has nowhere else to go. When the dam breaks, who takes them in?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
