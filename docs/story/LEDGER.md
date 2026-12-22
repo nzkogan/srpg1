@@ -590,7 +590,7 @@ them. What happens on them?*
 > 'what's going on?' essentially. From the training the Avatar should have a personal skill increasing Avoid. I've
 > always had a soft spot for dodge tanks. Maybe we switch the avatar's weapon to gauntlets instead of sword.
 
-Built: the skill (`ab_monk_training`, +15 avoid; the name is his to give). The gauntlets are settled in Q250.
+Built: the skill (`ab_monk_training`, +15 avoid; he named it Drunken Monkey on 2026-12-22). The gauntlets are settled in Q250.
 
 ### Q250: the monks' stash, and the gauntlets (2026-12-22)
 

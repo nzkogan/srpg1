@@ -406,7 +406,7 @@
   },
   {
     "ability_id": "ab_monk_training",
-    "name": "TK: name the monks' training",
+    "name": "Drunken Monkey",
     "pool": "class:cls_strategist",
     "cond": "always",
     "hit": 0,

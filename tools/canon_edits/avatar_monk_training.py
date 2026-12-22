@@ -4,7 +4,7 @@ Nick (story ledger, Q249): "From the training the Avatar should have a personal 
 had a soft spot for dodge tanks."
 - abilities gets ab_monk_training, pool class:cls_strategist, +15 avoid, always on. It sits above ab_orders, so it is
   the Avatar's default pick in the one slot a unit starts with. Orders and Improvise stay in the pool.
-- The name is Nick's to give; the size is a drafted number, checked with autoplay.
+- The name is Nick's (2026-12-22: "Yes, name it Drunken Monkey"); the size is a drafted number, checked with autoplay.
 Reverse: delete the ab_monk_training row."""
 import openpyxl
 
@@ -17,7 +17,7 @@ if 'ab_monk_training' in rows:
 else:
     at = rows.index('ab_orders') + 1
     ws.insert_rows(at)
-row = {'ability_id': 'ab_monk_training', 'name': "TK: name the monks' training", 'pool': 'class:cls_strategist',
+row = {'ability_id': 'ab_monk_training', 'name': 'Drunken Monkey', 'pool': 'class:cls_strategist',
        'cond': 'always', 'hit': 0, 'avoid': 15, 'crit': 0, 'dodge': 0, 'dmg': 0, 'guard': 0, 'speed': 0, 'exp_pct': 0,
        'notes': "NICK (ledger Q249): \"From the training the Avatar should have a personal skill increasing Avoid.\" "
                 "The +15 is DRAFTED."}
