@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 258. Move a question to "Answers" when Nick answers it.
+Next number: 259. Move a question to "Answers" when Nick answers it.
 
-- **Q257.** What became of the killers after that night?
+- **Q257, to check.** The half that went east: were they after the tome, or the Venerated's tomb?
+- **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
@@ -657,3 +658,10 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q256: Which faith did the killers come from, and does that faith know what they did?*
 
 > The Continuing Word, and they don't know
+
+### Q257: after the killing (2026-12-22)
+
+*Q257: What became of the killers after that night?*
+
+> They split; half returned and reintegrated into society, the other half traveled east and continued their pursuit
+> of the tomb.

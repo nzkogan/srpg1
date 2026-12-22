@@ -88,8 +88,9 @@ The old monk has lied about the night the parents died. He told the Avatar the r
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
 “were the last to be known in possession of it”, but “they gave it away long ago.” (after Q253) The rite works, with
 “awful side effects” (after Q253). The killers were “an extremist band seeking to revive the venerated” (Q254), who
-was never dead. They came from the Continuing Word, which still doesn't know what was done in its name. *Open: what
-became of them, and who has the tome.*
+was never dead. They came from the Continuing Word, which still doesn't know what was done in its name. Afterwards
+they split: “half returned and reintegrated into society” (Q257), and the other half went east and kept searching.
+*Open: who has the tome.*
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
 for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,
