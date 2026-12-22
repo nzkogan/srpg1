@@ -250,7 +250,8 @@ proves somebody right.
   Brandt is 29. The mother is Tyra, a barmaid, and the son, Orion, “knows who his father is and knows he's been a bum” (Q263); he
   just doesn't know the face. They meet before the battle in *The Drowned March*, and “if
   the son dies it's a game over” (Q265). The boy doesn't know who he is yet, but
-  “sees Brandt heroically go the extra mile to save him” (Q301). “Tyra chose” the name Orion,
+  “sees Brandt heroically go the extra mile to save him” (Q301). Tyra does know, and she's “a mixture of
+  exhausted and grateful” (Q302). “Tyra chose” the name Orion,
   “knowing exactly what it said about Brandt” (Q267). He'd had “a crush on her as a youth”, and
   “nothing came of it until that one night stand”. There was “no rape just a somewhat cowardly man and a hurt woman”
   (Q268). After the battle he finds them at the refugee
@@ -369,7 +370,8 @@ the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## What Nick still has to decide
 
-- **Q302.** Tyra is right beside Brandt on the causeway. Does she know him, and what passes between them?
+- **Q303.** At the camp, Orion now knows Brandt as the man who saved him. What does he say in place of “We've never seen
+  him before”?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

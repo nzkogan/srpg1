@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 303. Move a question to "Answers" when Nick answers it.
+Next number: 304. Move a question to "Answers" when Nick answers it.
 
-- **Q302.** Tyra is right beside Brandt on the causeway. Does she know him, and what passes between them?
+- **Q303.** At the camp, Orion now knows Brandt as the man who saved him. What does he say in place of “We've never seen
+  him before”?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -997,3 +998,9 @@ off from the company.
 
 > He sees Brandt heroically go the extra mile to save him; this should be reflected on the battle map, Brandt is next to
 > him and Tyra
+
+### Q302: whether Tyra knows him (2026-12-22)
+
+*Q302: When Brandt reaches them on the causeway, does Tyra know him, and what passes between them?*
+
+> She knows it's him and that why she is a bit less confrontational than Orion, she's a mixture of exhausted and grateful
