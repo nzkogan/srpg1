@@ -97,7 +97,8 @@ The Avatar finds out the old monk lied by taking Kindra's herb at the monastery,
 (Q286). They confront him. And “the monk doesn't deny it, the Avatar forgives” (Q287).
 He says “he wanted to protect the avatar and that he succeeded” (Q288). The Avatar “sensed the demon part via kindred
 and was shocked, the monk volunteered the rest” (Q288). Afterwards the Avatar
-receives a boon, “a combat skill that uses HP to increase damage” (the boon answer). *Open: where it comes from.*
+receives a boon, “a combat skill that uses HP to increase damage” (the boon answer):
+“the old monk teaches it to them, his last lesson” (Q289).
 
 Under all of this runs a quiet difference between guilt and shame: “The monks emphasize guilt, the venerated and
 hierophant are more on the shame side.” (the boon answer)
@@ -347,7 +348,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q289.** Where does the Avatar's boon come from: who or what gives it to them?
+- **Q290.** Why is it the old monk's last lesson?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

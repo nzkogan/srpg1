@@ -47,7 +47,7 @@ is his is quoted; the rest is a proposal.
   (Q288), then: "a combat skill that uses HP to increase damage". Not built: nothing can award it until this chapter
   exists. Proposal: the player chooses it before an attack; it costs 5 HP and adds 5 damage to each blow, the forecast
   shows both, and it can't be used if it would kill the Avatar. Given the way Tyra's amulet is (`gift:<map>:<unit>`: no slot).
-  Paying HP on purpose is new code; the nearest thing today is a weapon's recoil. Open: its name, and where it comes
-  from (Q289).
+  Paying HP on purpose is new code; the nearest thing today is a weapon's recoil. "The old monk teaches it to
+  them, his last lesson" (Q289). Open: its name.
 - When the chapter opens. It has to come after the party can heal at a distance.
 - ~~The herb's name.~~ Settled: Kindred (Q287).

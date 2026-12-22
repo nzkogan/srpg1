@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 290. Move a question to "Answers" when Nick answers it.
+Next number: 291. Move a question to "Answers" when Nick answers it.
 
-- **Q289.** Where does the Avatar's boon come from: who or what gives it to them?
+- **Q290.** Why is it the old monk's last lesson?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -889,3 +889,9 @@ comes from) is still open.*
 > I think it's a combat skill that uses HP to increase damage. As a subtle sidenote I do want to emphasize the
 > differences in guilt based cultures and shame based ones. The monks emphasize guilt, the venerated and hierophant are
 > more on the shame side.
+
+### Q289: the last lesson (2026-12-22)
+
+*Q289: Where does the Avatar's boon come from: who or what gives it to them?*
+
+> the old monk teaches it to them, his last lesson
