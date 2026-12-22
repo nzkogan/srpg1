@@ -303,7 +303,8 @@ that flooded a town” (Q274). Now “he's tired and ready to die” (Q275), but
 (Q276). With Kindred, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282). They haven't let him
 go, because they have nowhere else to live.
 
-In an optional chapter, planned but not built yet, the “party evacuates the town before the dam breaks” (Q277). To break
+In an optional chapter, planned but not built yet, “Solveig presents to the town council, then they vote” (Q305). The council is
+“a big circle of folks sitting down around a fire” (Q305). Then the “party evacuates the town before the dam breaks” (Q277). To break
 the stone, “Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the
 gargoyle loses its sense of self and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for
 our sunset” (Q286).
@@ -371,7 +372,7 @@ the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## What Nick still has to decide
 
-- **Q305.** Kindra is a pure democracy. How does the town decide to let the dam go?
+- **Q306.** What does Solveig say to the circle at Kindra?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

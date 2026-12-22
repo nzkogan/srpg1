@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 306. Move a question to "Answers" when Nick answers it.
+Next number: 307. Move a question to "Answers" when Nick answers it.
 
-- **Q305.** Kindra is a pure democracy. How does the town decide to let the dam go?
+- **Q306.** What does Solveig say to the circle at Kindra?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1021,3 +1021,9 @@ before"?*
 > of gold into Tyra's hand ("take this"), bends down on one knee and looks at Orion. Brandt: Orion, you've got the
 > heart of a lion from your mother. Be brave and stand tall, I'll be back and I want you to tell me everything. And
 > Tyra-. Tyra- you can tell me when you're back, take this and Brandt? Brandt: yes Tyra? Tyra: Don't die you dunce.
+
+### Q305: how Kindra decides (2026-12-22)
+
+*Q305: How does the town decide to let the dam go?*
+
+> Solveig presents to the town council, then they vote. The council is a big circle of folks sitting down around a fire

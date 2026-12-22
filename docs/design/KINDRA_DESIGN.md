@@ -47,7 +47,8 @@ Afterwards: "The Avatar keeps the secret, the monk's knowledge remains, people m
 ## Who meets the company (Q296)
 
 "Bijou greets the party at the entrance of Kindra; they operate as a pure Marxist democracy." Bijou needs a row and a
-portrait when the chapter is built. Open: how the town decides to leave.
+portrait when the chapter is built. "Solveig presents to the town council, then they
+vote. The council is a big circle of folks sitting down around a fire" (Q305). Open: what Solveig says to them (Q306).
 
 ## What the game already has
 
