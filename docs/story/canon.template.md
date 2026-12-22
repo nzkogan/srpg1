@@ -226,7 +226,8 @@ proves somebody right.
 - **{{u_emmerich}}** is an anxious young official with one thing they know they're good at.
 - **{{u_dietmar}}** is an old paladin wondering whether the last brave thing is strategy or vanity.
 - **{{u_maren}}** is a healer born in the plague, who is tired of speeches.
-- **{{u_brandt}}** holds the city gate the same way every time.
+- **{{u_brandt}}** guards the city gate, a long way from the drowned lake he grew up beside. He's “very nostalgic for
+  fishing, sailing and drinking. He's a good time.” (Q259)
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.
 - **{{u_edda}}** carries the village's stories by heart and has never written one down.

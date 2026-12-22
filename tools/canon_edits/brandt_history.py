@@ -1,0 +1,17 @@
+"""Brandt grew up beside the drowned lake. 2026-12-22, Nick's words (story ledger, Q259), into units.history.
+
+Run after avatar_history.py, which adds the column. Reverse: clear the cell."""
+import openpyxl
+
+wb = openpyxl.load_workbook('canon.xlsx')
+ws = wb['units']
+col = [c.value for c in ws[1]].index('history') + 1
+for r in range(2, ws.max_row + 1):
+    if ws.cell(row=r, column=1).value == 'u_brandt':
+        ws.cell(row=r, column=col).value = (
+            'NICK (story ledger): asked who grew up beside the drowned lake and what they miss: "Brandt, very '
+            'nostalgic for fishing, sailing and drinking. He\'s a good time." (Q259)')
+        break
+else:
+    raise SystemExit('no u_brandt row')
+wb.save('canon.xlsx')

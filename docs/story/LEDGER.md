@@ -11,8 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 259. Move a question to "Answers" when Nick answers it.
+Next number: 261. Move a question to "Answers" when Nick answers it.
 
+- **Q260.** Why did Brandt leave the water?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -668,3 +669,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 ### Q257, settled: the tome, and the tomb (2026-12-22)
 
 > Tome, but I do like the making a trip to the tomb regularly as their Mecca.
+
+### Q259: Brandt, from the drowned country (2026-12-22)
+
+*Q259: Who in the company grew up beside the drowned lake, and what do they miss about it?*
+
+> Brandt, very nostalgic for fishing, sailing and drinking. He's a good time.
