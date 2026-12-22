@@ -247,7 +247,8 @@ proves somebody right.
   He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
   flood” (Q276).
   In that paralogue, the “party evacuates the town before the dam breaks” (Q277).
-  The town is in the “western portion of the high plateau” (Q278).
+  The town is in the “western portion of the high plateau” (Q278). It's “called Nyingma, and the water at
+  high elevation provides the opportunity to grow rare herbs that get people high” (Q279).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -329,7 +330,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q279.** What is the gargoyle's town called, and what do the people there love about it?
+- **Q280.** Does the town keep the name Nyingma? It is the name of a living school of Tibetan Buddhism, the oldest.
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
