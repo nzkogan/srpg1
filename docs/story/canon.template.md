@@ -253,7 +253,7 @@ proves somebody right.
   “knowing exactly what it said about Brandt” (Q267). He'd had “a crush on her as a youth”, and
   “nothing came of it until that one night stand”. There was “no rape just a somewhat cowardly man and a hurt woman”
   (Q268). After the battle Brandt tells them who he is. His first words to Orion
-  are 'You deserved better, lad' (Q297). He “promises to give half his salary to Tyra and asks for a
+  are 'You deserved better, lad' (Q297). “Orion beats on Brandt's chest asking why he wasn't worth it” (Q298). He “promises to give half his salary to Tyra and asks for a
   chance at a family once the journey is complete” (Q264). She “partially forgives him” (Q264) and gives him an amulet:
   “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
   Brandt: “Don't die, you dunce” (Q270).
