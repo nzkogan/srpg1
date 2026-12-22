@@ -72,15 +72,17 @@ Five faiths have five answers to the Venerated:
 
 The Avatar is young, bookish and argumentative. The player chooses whether they are a man or a woman.
 
-“The avatar's family was killed by zealous bandits.” (Q154) Monks took them in, taught them to read and to fight,
-and sent them to the city at sixteen “when monastery life didn't suit them.” (Q154) They still love the monks' patience and wisdom,
-and never could share their faith.
+“The avatar's family was killed by zealous bandits.” (Q154) Some monks took the attackers for “the drowned men”,
+raiders they knew, and went out to meet them. They reached the village and “saw his parents slain” (Q252). They took
+the child in, taught them to read and to fight, and sent them to the city at sixteen “when monastery life didn't suit
+them.” (Q154) They still love the monks' patience and wisdom, and never could share their faith.
 
 The monks make a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect their stash.”
 (Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer). “A Viking style
 war band from the north” (Q251) robbed them first, out of the Drowned March, and it took three years to rebuild their
 stocks. Then one of the monks' leaders “sought the blessing of one of the 72 demons in secret for the knowledge and
-power” (Q251). The demon is Haagenti, who turns water into wine. *Open: what it cost.*
+power” (Q251). The demon is Haagenti, who turns water into wine. That was about forty years ago. He is still alive,
+and old. *Open: what it cost.*
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
@@ -295,8 +297,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q252.** When the Avatar was brought to the monastery as a child, what did the leader who made the bargain know about
-  them?
+- **Q253.** What has the old monk told the Avatar about the night their parents died, and what has he left out?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate

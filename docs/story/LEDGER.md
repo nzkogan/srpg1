@@ -11,10 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 253. Move a question to "Answers" when Nick answers it.
+Next number: 254. Move a question to "Answers" when Nick answers it.
 
-- **Q252.** When the Avatar was brought to the monastery as a child, what did the leader who made the bargain know about
-  them?
+- **Q253.** What has the old monk told the Avatar about the night their parents died, and what has he left out?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
 - **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
@@ -617,3 +616,12 @@ Built: the Strategist fights with gauntlets.
 ### Q251, settled: whose leader, where from, which demon (2026-12-22)
 
 > Leader of the monks; drowned march is perfect locale for Viking style folks; demon is Haagenti
+
+### Q252: the old monk, and the village (2026-12-22)
+
+*Q252: When the Avatar was brought to the monastery as a child, what did the leader who made the bargain know about
+them?*
+
+> The leader of the monks made the pact with the demon before the first knowledge of the venerated about 40 years
+> ago, he's old now; the monks thought the zealous bandits were the drowned men and proactively reached the avatar's
+> village and saw his parents slain
