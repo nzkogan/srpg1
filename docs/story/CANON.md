@@ -246,6 +246,7 @@ proves somebody right.
   reward for a service done 500 years ago, carrying boulders to dam a river that flooded a town” (Q274).
   He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
   flood” (Q276).
+  In that paralogue, the “party evacuates the town before the dam breaks” (Q277).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -327,7 +328,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q277.** When the gargoyle dies, what happens to the dam and the town?
+- **Q278.** What is the town below the gargoyle's dam called, and where is it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

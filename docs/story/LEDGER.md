@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 278. Move a question to "Answers" when Nick answers it.
+Next number: 279. Move a question to "Answers" when Nick answers it.
 
-- **Q277.** When the gargoyle dies, what happens to the dam and the town?
+- **Q278.** What is the town below the gargoyle's dam called, and where is it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -787,3 +787,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q276: If the beast is ready to die, what has kept him alive until now?*
 
 > The dam still needs him, the town would flood; the beast is a gargoyle
+
+### Q277: the dam and the town (2026-12-22)
+
+*Q277: When the gargoyle dies, what happens to the dam and the town?*
+
+> The party evacuates the town before the dam breaks, the paralogue has logistics about evacuating the town downstream

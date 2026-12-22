@@ -22,6 +22,9 @@ ws.cell(row=rows['u_solveig'], column=col['history']).value += (
     ' Does the beast still want to live? "No, he\'s tired and ready to die" (Q275)')
 ws.cell(row=rows['u_solveig'], column=col['history']).value += (
     ' "The dam still needs him, the town would flood; the beast is a gargoyle" (Q276)')
+ws.cell(row=rows['u_solveig'], column=col['history']).value += (
+    ' "The party evacuates the town before the dam breaks, the paralogue has logistics about evacuating the town '
+    'downstream" (Q277)')
 note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
 note.value = note.value.replace('old huntsman', 'huntsman')
 wb.save('canon.xlsx')
