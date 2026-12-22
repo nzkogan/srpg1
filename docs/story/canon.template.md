@@ -96,7 +96,11 @@ Venerated. *Open: who has the tome.*
 The Avatar finds out the old monk lied by taking Kindra's herb at the monastery, “attuned to a vision of the past”
 (Q286). They confront him. And “the monk doesn't deny it, the Avatar forgives” (Q287).
 He says “he wanted to protect the avatar and that he succeeded” (Q288). The Avatar “sensed the demon part via kindred
-and was shocked, the monk volunteered the rest” (Q288). *Open: the boon the Avatar receives afterwards.*
+and was shocked, the monk volunteered the rest” (Q288). Afterwards the Avatar
+receives a boon, “a combat skill that uses HP to increase damage” (the boon answer). *Open: where it comes from.*
+
+Under all of this runs a quiet difference between guilt and shame: “The monks emphasize guilt, the venerated and
+hierophant are more on the shame side.” (the boon answer)
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
 for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,

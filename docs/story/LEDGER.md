@@ -880,3 +880,12 @@ for healing at a distance, and settles that lore can belong to one route.
 > he says he wanted to protect the avatar and that he succeeded; the avatar sensed the demon part via kindred and was
 > shocked, the monk volunteered the rest. The avatar receives a boon following the revelation; not sure if it should open
 > up a class or just improve might or add a combat skill
+
+### The boon, and guilt and shame (2026-12-22)
+
+*Asked whether the Avatar's boon should be a combat skill. He also sets a theme for the whole story. Q289 (where the boon
+comes from) is still open.*
+
+> I think it's a combat skill that uses HP to increase damage. As a subtle sidenote I do want to emphasize the
+> differences in guilt based cultures and shame based ones. The monks emphasize guilt, the venerated and hierophant are
+> more on the shame side.
