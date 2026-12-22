@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 279. Move a question to "Answers" when Nick answers it.
+Next number: 280. Move a question to "Answers" when Nick answers it.
 
-- **Q278.** What is the town below the gargoyle's dam called, and where is it?
+- **Q279.** What is the gargoyle's town called, and what do the people there love about it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -793,3 +793,10 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q277: When the gargoyle dies, what happens to the dam and the town?*
 
 > The party evacuates the town before the dam breaks, the paralogue has logistics about evacuating the town downstream
+
+### Q278: where the town is (2026-12-22)
+
+*Q278: What is the town below the gargoyle's dam called, and where is it?* Asked again with the painted map
+(`world_map_with_forges.png`) in front of him. The name is still open (Q279).
+
+> western portion of the high plateau

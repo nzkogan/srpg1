@@ -25,6 +25,8 @@ ws.cell(row=rows['u_solveig'], column=col['history']).value += (
 ws.cell(row=rows['u_solveig'], column=col['history']).value += (
     ' "The party evacuates the town before the dam breaks, the paralogue has logistics about evacuating the town '
     'downstream" (Q277)')
+ws.cell(row=rows['u_solveig'], column=col['history']).value += (
+    ' Where the town is: "western portion of the high plateau" (Q278)')
 note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
 note.value = note.value.replace('old huntsman', 'huntsman')
 wb.save('canon.xlsx')

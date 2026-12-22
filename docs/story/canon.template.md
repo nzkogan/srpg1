@@ -247,6 +247,7 @@ proves somebody right.
   He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
   flood” (Q276).
   In that paralogue, the “party evacuates the town before the dam breaks” (Q277).
+  The town is in the “western portion of the high plateau” (Q278).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.
