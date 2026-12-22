@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 277. Move a question to "Answers" when Nick answers it.
+Next number: 278. Move a question to "Answers" when Nick answers it.
 
-- **Q276.** If the beast is ready to die, what has kept him alive until now?
+- **Q277.** When the gargoyle dies, what happens to the dam and the town?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -781,3 +781,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q275: After 500 years, does the beast still want to live?*
 
 > No, he's tired and ready to die
+
+### Q276: why the beast is still alive (2026-12-22)
+
+*Q276: If the beast is ready to die, what has kept him alive until now?*
+
+> The dam still needs him, the town would flood; the beast is a gargoyle

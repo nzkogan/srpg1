@@ -244,7 +244,8 @@ proves somebody right.
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   The stone is “embedded in the chest of the beast” (Q274) that protects it. It “extended his life indefinitely, a
   reward for a service done 500 years ago, carrying boulders to dam a river that flooded a town” (Q274).
-  Now “he's tired and ready to die” (Q275).
+  He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
+  flood” (Q276).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -326,7 +327,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q276.** If the beast is ready to die, what has kept him alive until now?
+- **Q277.** When the gargoyle dies, what happens to the dam and the town?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

@@ -244,7 +244,8 @@ proves somebody right.
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   The stone is “embedded in the chest of the beast” (Q274) that protects it. It “extended his life indefinitely, a
   reward for a service done 500 years ago, carrying boulders to dam a river that flooded a town” (Q274).
-  Now “he's tired and ready to die” (Q275).
+  He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
+  flood” (Q276).
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.
