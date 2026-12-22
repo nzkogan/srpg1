@@ -232,7 +232,8 @@ proves somebody right.
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
   Brandt is 29. The mother is Tyra, a barmaid, and the son, Orion, “knows who his father is and knows he's been a bum” (Q263); he
   just doesn't know the face. They meet before the battle in *The Drowned March*, and “if
-  the son dies it's a game over” (Q265).
+  the son dies it's a game over” (Q265). “Tyra chose” the name Orion,
+  “knowing exactly what it said about Brandt” (Q267). *Open: what it says.*
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **{{u_gunnar}}** is an old huntsman who says it's the ground that disagrees with the plan.
 - **{{u_edda}}** carries the village's stories by heart and has never written one down.

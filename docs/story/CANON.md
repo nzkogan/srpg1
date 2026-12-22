@@ -232,7 +232,8 @@ proves somebody right.
   “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
   Brandt is 29. The mother is Tyra, a barmaid, and the son, Orion, “knows who his father is and knows he's been a bum” (Q263); he
   just doesn't know the face. They meet before the battle in *The Drowned March*, and “if
-  the son dies it's a game over” (Q265).
+  the son dies it's a game over” (Q265). “Tyra chose” the name Orion,
+  “knowing exactly what it said about Brandt” (Q267). *Open: what it says.*
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
@@ -313,7 +314,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q267.** Who chose the name Orion, and why?
+- **Q268.** What did Brandt do to Tyra? (In the myth, Orion is drunk and forces himself on a woman. How much of that does the name accuse him of?)
 - **Q264.** When does the son realize the sobbing man is his father, and what does he say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

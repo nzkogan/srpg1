@@ -49,4 +49,7 @@ cell = ws.cell(row=row_of(ws, 'u_brandt'), column=cols(ws)['history'])
 ADD = ' The son: "his name is Orion" (Q266)'
 if ADD not in cell.value:
     cell.value += ADD
+ADD = ' "Tyra chose it, knowing exactly what it said about Brandt" (Q267)'
+if ADD not in cell.value:
+    cell.value += ADD
 wb.save('canon.xlsx')
