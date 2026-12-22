@@ -297,7 +297,7 @@ that flooded a town” (Q274). Now “he's tired and ready to die” (Q275), but
 go, because they have nowhere else to live.
 
 In an optional chapter, planned but not built yet, “Solveig presents to the town council, then they vote” (Q305). The council is
-“a big circle of folks sitting down around a fire” (Q305). Then the “party evacuates the town before the dam breaks” (Q277). To break
+“a big circle of folks sitting down around a fire” (Q305). She “tells them the truth, including what she stands to gain” (Q306). Then the “party evacuates the town before the dam breaks” (Q277). To break
 the stone, “Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the
 gargoyle loses its sense of self and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for
 our sunset” (Q286).

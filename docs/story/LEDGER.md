@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 307. Move a question to "Answers" when Nick answers it.
+Next number: 308. Move a question to "Answers" when Nick answers it.
 
-- **Q306.** What does Solveig say to the circle at Kindra?
+- **Q307.** When Solveig finishes, who in the circle speaks first, and what do they say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1027,3 +1027,9 @@ before"?*
 *Q305: How does the town decide to let the dam go?*
 
 > Solveig presents to the town council, then they vote. The council is a big circle of folks sitting down around a fire
+
+### Q306: what Solveig tells Kindra (2026-12-22)
+
+*Q306: What does Solveig say to the circle at Kindra?*
+
+> She tells them the truth, including what she stands to gain

@@ -48,7 +48,8 @@ Afterwards: "The Avatar keeps the secret, the monk's knowledge remains, people m
 
 "Bijou greets the party at the entrance of Kindra; they operate as a pure Marxist democracy." Bijou needs a row and a
 portrait when the chapter is built. "Solveig presents to the town council, then they
-vote. The council is a big circle of folks sitting down around a fire" (Q305). Open: what Solveig says to them (Q306).
+vote. The council is a big circle of folks sitting down around a fire" (Q305). "She tells them
+the truth, including what she stands to gain" (Q306). Open: her words, and who answers her (Q307).
 
 ## What the game already has
 
