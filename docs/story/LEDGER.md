@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 257. Move a question to "Answers" when Nick answers it.
+Next number: 258. Move a question to "Answers" when Nick answers it.
 
-- **Q256.** Which faith did the killers come from, and does that faith know what they did?
+- **Q257.** What became of the killers after that night?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
 - **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
@@ -34,6 +34,7 @@ Each needs his go-ahead before the workbook changes.
   included (Q218, Q222), and the hidden signals follow the workbook.
 - It has no row for the pact ending (Q217, Q219).
 - It has no chapter for the Hierophant's soul trial (Q181).
+- It has none of the Avatar's history: the monks, the lie, the tome and the killers (Q247 to Q256).
 - The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) isn't built.
 
 ## Answers
@@ -651,3 +652,9 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 *Q254: Who did the killers want to bring back from the dead?*
 
 > The killers were an extremist band seeking to revive the venerated.
+
+### Q256: the killers' faith (2026-12-22)
+
+*Q256: Which faith did the killers come from, and does that faith know what they did?*
+
+> The Continuing Word, and they don't know
