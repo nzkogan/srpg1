@@ -258,21 +258,7 @@ proves somebody right.
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
-  The stone is “embedded in the chest of the beast” (Q274) that protects it. It “extended his life indefinitely, a
-  reward for a service done 500 years ago, carrying boulders to dam a river that flooded a town” (Q274).
-  He is a gargoyle (Q276). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would
-  flood” (Q276).
-  In that paralogue, the “party evacuates the town before the dam breaks” (Q277).
-  The town, Kindra (Q281), is in the “western portion of the high plateau” (Q278). There, “the water at high
-  elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is Kindred (Q287), “LSD-ish, providing empathy, abstract
-  reasoning, and visual impact” (Q281).
-  With it, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282).
-  They haven't let him go because “they have nowhere else to go and they're ashamed of it; their use of the herb makes
-  them social outcasts elsewhere” (Q283). Outsiders “call them invert” (Q284). When Kindra floods, “the monks take
-  them in” (Q284): “they took in the avatar, they don't turn people away” (Q285).
-  To break the stone, “Solveig must reach the gargoyle and place her hand upon its chest three times. After the first
-  time the gargoyle loses its sense of self and fights back.” (Q286) His last words to her before it: “perhaps we are
-  both ready for our sunset” (Q286).
+  That story is under Kindra, below.
   She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
   should dictate the way life is lived” (Q271).
 - **Gunnar** is a huntsman of 45 who says it's the ground that disagrees with the plan.
@@ -293,6 +279,28 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 - The Interior of the Flats
 - The Open Road
 - The Buried Works
+
+## Kindra
+
+Kindra (Q281) is a town in the “western portion of the high plateau” (Q278), below a dam. There, “the water at high
+elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is Kindred (Q287),
+“LSD-ish, providing empathy, abstract reasoning, and visual impact” (Q281). The people who live there “have nowhere else
+to go and they're ashamed of it; their use of the herb makes them social outcasts elsewhere” (Q283). Outsiders “call them
+invert” (Q284).
+
+A gargoyle (Q276) keeps the dam standing. The sunstone in Solveig's prophecy is “embedded in the chest of the beast”
+(Q274). It “extended his life indefinitely, a reward for a service done 500 years ago, carrying boulders to dam a river
+that flooded a town” (Q274). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would flood”
+(Q276). With Kindred, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282). They haven't let him
+go, because they have nowhere else to live.
+
+In an optional chapter, planned but not built yet, the “party evacuates the town before the dam breaks” (Q277). To break
+the stone, “Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the
+gargoyle loses its sense of self and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for
+our sunset” (Q286).
+
+When Kindra floods, “the monks take them in” (Q284): “they took in the avatar, they don't turn people away” (Q285). At
+the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## Every chapter, in order
 
