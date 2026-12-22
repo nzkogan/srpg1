@@ -227,7 +227,8 @@ proves somebody right.
 - **Dietmar** is an old paladin wondering whether the last brave thing is strategy or vanity.
 - **Maren** is a healer born in the plague, who is tired of speeches.
 - **Brandt** guards the city gate, a long way from the drowned lake he grew up beside. He's “very nostalgic for
-  fishing, sailing and drinking. He's a good time.” (Q259)
+  fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
+  child out of a wedlock, he was pressured to leave” (Q260).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
@@ -308,7 +309,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q260.** Why did Brandt leave the water?
+- **Q261.** The company reaches the drowned country in Act 2. What happens when Brandt sees his child again?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
