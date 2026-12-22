@@ -82,7 +82,8 @@ their stash.” (Q250) So the Avatar fights with their hands, in a style “akin
 Viking style war band from the north” (Q251) robbed them first. These were the drowned men, out of the Drowned March,
 and it took three years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72
 demons in secret for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. That was about
-forty years ago. The monk is still alive, and old. *Open: what it costs him.*
+forty years ago. The monk is still alive, and old. It costs him “his soul, and all the
+wisdom he gained with it” (Q291).
 
 The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
@@ -348,7 +349,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q291.** What does Haagenti collect when the old monk's pact comes due?
+- **Q292.** Haagenti takes back the wisdom. What happens to what the old monk already taught other people?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

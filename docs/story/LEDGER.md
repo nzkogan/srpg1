@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 292. Move a question to "Answers" when Nick answers it.
+Next number: 293. Move a question to "Answers" when Nick answers it.
 
-- **Q291.** What does Haagenti collect when the old monk's pact comes due?
+- **Q292.** Haagenti takes back the wisdom. What happens to what the old monk already taught other people?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -901,3 +901,9 @@ comes from) is still open.*
 *Q290: Why is it the old monk's last lesson?*
 
 > he's dying, the demon's pact is coming due
+
+### Q291: what Haagenti collects (2026-12-22)
+
+*Q291: What does Haagenti collect when the old monk's pact comes due?*
+
+> his soul, and all the wisdom he gained with it
