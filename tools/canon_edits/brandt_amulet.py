@@ -35,12 +35,15 @@ ws = wb['abilities']
 r = row_of(ws, 'ab_tyras_amulet') or ws.max_row + 1
 for k, v in {'ability_id': 'ab_tyras_amulet', 'name': "Tyra's amulet", 'pool': 'gift:map_m21:u_brandt',
              'cond': 'always', 'hit': 10, 'avoid': 0, 'crit': 0, 'dodge': 0, 'dmg': 0, 'guard': 0, 'speed': 0,
-             'exp_pct': 0, 'notes': 'A gift from Tyra. It takes no ability slot.'}.items():
+             'exp_pct': 0, 'notes': "A gift from Tyra. It was her mother's. It takes no ability slot."}.items():
     ws.cell(row=r, column=cols(ws)[k]).value = v
 
 ws = wb['units']
 cell = ws.cell(row=row_of(ws, 'u_brandt'), column=cols(ws)['history'])
 ADD = f' "{QUOTE}" (Q264)'
+if ADD not in cell.value:
+    cell.value += ADD
+ADD = ' The amulet: "It was her mother\'s, she kept it for Orion" (Q269)'
 if ADD not in cell.value:
     cell.value += ADD
 wb.save('canon.xlsx')
