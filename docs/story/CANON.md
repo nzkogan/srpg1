@@ -77,10 +77,10 @@ and sent them to the city at sixteen “when monastery life didn't suit them.”
 and never could share their faith.
 
 The monks make a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect their stash.”
-(Q250) “A Viking style war band from the north” (Q251) robbed them first, out of the Drowned March, and it took three
-years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72 demons in secret
-for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. *Open: what it cost.* So the
-Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer).
+(Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer). “A Viking style
+war band from the north” (Q251) robbed them first, out of the Drowned March, and it took three years to rebuild their
+stocks. Then one of the monks' leaders “sought the blessing of one of the 72 demons in secret for the knowledge and
+power” (Q251). The demon is Haagenti, who turns water into wine. *Open: what it cost.*
 
 They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
 being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
