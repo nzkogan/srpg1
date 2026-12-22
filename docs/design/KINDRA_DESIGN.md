@@ -48,6 +48,7 @@ is his is quoted; the rest is a proposal.
   exists. Proposal: the player chooses it before an attack; it costs 5 HP and adds 5 damage to each blow, the forecast
   shows both, and it can't be used if it would kill the Avatar. Given the way Tyra's amulet is (`gift:<map>:<unit>`: no slot).
   Paying HP on purpose is new code; the nearest thing today is a weapon's recoil. "The old monk teaches it to
-  them, his last lesson" (Q289); "he's dying, the demon's pact is coming due" (Q290), and it takes "his soul, and all the wisdom he gained with it" (Q291). Open: its name.
+  them, his last lesson" (Q289); "he's dying, the demon's pact is coming due" (Q290), and it takes "his soul, and all the wisdom he gained with it" (Q291), but "what he taught can't be taken back" (Q292), so the Avatar keeps the skill. Open: its
+  name.
 - When the chapter opens. It has to come after the party can heal at a distance.
 - ~~The herb's name.~~ Settled: Kindred (Q287).
