@@ -44,6 +44,11 @@ At the monastery, after the Avatar has forgiven him. Verbatim. Nick will revise 
 
 Afterwards: "The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on" (Q295).
 
+## Who meets the company (Q296)
+
+"Bijou greets the party at the entrance of Kindra; they operate as a pure Marxist democracy." Bijou needs a row and a
+portrait when the chapter is built. Open: how the town decides to leave.
+
 ## What the game already has
 
 - Escorting civilians: a count, how many are needed, and people who must survive (`cargo_units`, `maps.cargo_needed`;

@@ -82,13 +82,7 @@ their stash.” (Q250) So the Avatar fights with their hands, in a style “akin
 Viking style war band from the north” (Q251) robbed them first. These were the drowned men, out of the Drowned March,
 and it took three years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72
 demons in secret for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. That was about
-forty years ago. The monk is still alive, and old. It costs him “his soul, and all the
-wisdom he gained with it” (Q291). But “what he taught can't be taken back” (Q292).
-
-The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
-blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
-and the old monk vanishes in to a portal to that heaven.” (Q293) Haagenti was “the whole monastery's” patron, and “the other monks just don't know
-it” (Q294). “The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on” (Q295).
+forty years ago. The monk is still alive, and old.
 
 The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
 they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
@@ -105,6 +99,13 @@ He says “he wanted to protect the avatar and that he succeeded” (Q288). The 
 and was shocked, the monk volunteered the rest” (Q288). Afterwards the Avatar
 receives a boon, “a combat skill that uses HP to increase damage” (the boon answer):
 “the old monk teaches it to them, his last lesson” (Q289). And “he's dying, the demon's pact is coming due” (Q290).
+It costs him “his soul, and all the
+wisdom he gained with it” (Q291). But “what he taught can't be taken back” (Q292).
+
+The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
+blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
+and the old monk vanishes in to a portal to that heaven.” (Q293) Haagenti was “the whole monastery's” patron, and “the other monks just don't know
+it” (Q294). “The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on” (Q295).
 
 Under all of this runs a quiet difference between guilt and shame: “The monks emphasize guilt, the venerated and
 hierophant are more on the shame side.” (the boon answer)
@@ -251,7 +252,8 @@ proves somebody right.
   the son dies it's a game over” (Q265). “Tyra chose” the name Orion,
   “knowing exactly what it said about Brandt” (Q267). He'd had “a crush on her as a youth”, and
   “nothing came of it until that one night stand”. There was “no rape just a somewhat cowardly man and a hurt woman”
-  (Q268). After the battle Brandt tells them who he is. He “promises to give half his salary to Tyra and asks for a
+  (Q268). After the battle Brandt tells them who he is. His first words to Orion
+  are 'You deserved better, lad' (Q297). He “promises to give half his salary to Tyra and asks for a
   chance at a family once the journey is complete” (Q264). She “partially forgives him” (Q264) and gives him an amulet:
   “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). Tyra's goodbye to
   Brandt: “Don't die, you dunce” (Q270).
@@ -286,7 +288,8 @@ Kindra (Q281) is a town in the “western portion of the high plateau” (Q278),
 elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is Kindred (Q287),
 “LSD-ish, providing empathy, abstract reasoning, and visual impact” (Q281). The people who live there “have nowhere else
 to go and they're ashamed of it; their use of the herb makes them social outcasts elsewhere” (Q283). Outsiders “call them
-invert” (Q284).
+invert” (Q284). They “operate as a pure Marxist democracy” (Q296), and it's Bijou who “greets the party at the entrance”
+(Q296).
 
 A gargoyle (Q276) keeps the dam standing. The sunstone in Solveig's prophecy is “embedded in the chest of the beast”
 (Q274). It “extended his life indefinitely, a reward for a service done 500 years ago, carrying boulders to dam a river
@@ -362,6 +365,7 @@ the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## What Nick still has to decide
 
+- **Q298.** After the battle, Brandt tells Orion “You deserved better, lad”. What does Orion say back?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

@@ -11,8 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 296. Move a question to "Answers" when Nick answers it.
+Next number: 299. Move a question to "Answers" when Nick answers it.
 
+- **Q298.** After the battle, Brandt tells Orion “You deserved better, lad”. What does Orion say back?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -946,3 +947,17 @@ and gives the rules for Chi Riposte.
 *Q295: With the old monk gone, what happens between Haagenti and the monastery?*
 
 > The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on
+
+### Q296: who meets the company at Kindra (2026-12-22)
+
+*Kindra has no people in it yet. (An editor's note, not a numbered question at the time.)*
+
+> Bijou greets the party at the entrance of Kindra; they operate as a pure Marxist democracy.
+
+"They" is read as the town, not Bijou.
+
+### Q297: Brandt's first words to Orion (2026-12-22)
+
+*Q297: After the battle, what's the first thing Brandt says to Orion?*
+
+> The first thing Brandt says to Orion is 'You deserved better, lad'
