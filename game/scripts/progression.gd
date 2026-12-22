@@ -565,6 +565,20 @@ func ability_effects(unit_id: String) -> Array:
 		var row := ability_row(id)
 		if not row.is_empty():
 			out.append(row)
+	out.append_array(gifts(unit_id))
+	return out
+
+## Ability rows given to one unit by winning one map (pool "gift:<map_id>:<unit_id>"), e.g. Tyra's amulet for Brandt.
+## They always apply, take no slot and are in nobody's pool. With a map_id: what winning that map gives them.
+func gifts(unit_id: String, map_id := "") -> Array:
+	_index()
+	var out: Array = []
+	for row in _abilities:
+		var parts := String(row["pool"]).split(":")
+		if parts[0] != "gift" or parts[2] != unit_id:
+			continue
+		if parts[1] == map_id or (map_id == "" and GameState.won_maps.has(parts[1])):
+			out.append(row)
 	return out
 
 ## "+8 hit, +2 crit while wielding sword" -- one line describing an ability row.

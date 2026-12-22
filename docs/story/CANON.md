@@ -235,7 +235,8 @@ proves somebody right.
   the son dies it's a game over” (Q265). “Tyra chose” the name Orion,
   “knowing exactly what it said about Brandt” (Q267). He'd had “a crush on her as a youth”, and
   “nothing came of it until that one night stand”. There was “no rape just a somewhat cowardly man and a hurt woman”
-  (Q268).
+  (Q268). After the battle Brandt tells them who he is. He “promises to give half his salary to Tyra and asks for a
+  chance at a family once the journey is complete” (Q264). She “partially forgives him” (Q264) and gives him an amulet.
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
 - **Gunnar** is an old huntsman who says it's the ground that disagrees with the plan.
 - **Edda** carries the village's stories by heart and has never written one down.
@@ -316,7 +317,7 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 
 ## What Nick still has to decide
 
-- **Q264.** When does the son realize the sobbing man is his father, and what does he say?
+- **Q269.** How did Tyra get the amulet, and why does she still have it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

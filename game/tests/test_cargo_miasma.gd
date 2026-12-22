@@ -282,7 +282,7 @@ func _run() -> void:
 	_reset()
 	m = await _setup("map_m21", ["u_brandt"], [Vector2i(10, 6)])
 	check(m.units.size() == 7 and m._cargo_is_people() and m._must_survive().size() == 1, "m21 has Orion and five civilians")
-	check(m.status_label.text.contains("Civilians: 0 safe, 6 to escort -- Orion must live") and m.status_label.text.contains("[W] civilian"), "the status line says so (%s)" % m.status_label.text)
+	check(m.status_label.text.contains("Civilians: 0 safe, 6 to escort -- Brandt and Orion must live") and m.status_label.text.contains("[W] civilian"), "the status line says so (%s)" % m.status_label.text)
 	m._kill_unit("cargo_m21_orion")
 	check(m.map_lost and m.status_label.text.contains("Orion has died"), "Orion's death is defeat (%s)" % m.status_label.text)
 	m.queue_free()
@@ -298,6 +298,24 @@ func _run() -> void:
 	check(not m.map_won, "one is still out there")
 	m._kill_unit("cargo_m21_civilian5")
 	check(m.map_won and m.status_text.contains("2 of 6 civilians"), "once nobody is left behind, it is won (%s)" % m.status_text)
+	await process_frame
+	check(m.status_text.contains("Brandt receives Tyra's amulet (+10 hit)"), "and Tyra gives Brandt the amulet (%s)" % m.status_text)
+	var last: Dictionary = _p.ability_effects("u_brandt").back()
+	check(last["ability_id"] == "ab_tyras_amulet" and _p.ability_effects("u_brandt").size() == _p.chosen("u_brandt").size() + 1, "he has it for good, on top of his slots")
+	check(not _p.pool("u_brandt").has(last) and _p.gifts("u_jost").is_empty(), "nobody can pick it, and nobody else has it")
+	m.queue_free()
+	await process_frame
+	_reset()
+	check(_p.gifts("u_brandt").is_empty(), "before the battle he doesn't have it")
+	m = await _setup("map_m21", ["u_brandt", "u_avatar"], [Vector2i(10, 6), Vector2i(10, 7)])
+	m._kill_unit("u_brandt")
+	check(m.map_lost and m.status_label.text.contains("Brandt has fallen"), "Brandt's death there is defeat (%s)" % m.status_label.text)
+	m.queue_free()
+	await process_frame
+	_reset()
+	m = await _setup("map_d03", ["u_brandt", "u_avatar"], [Vector2i(10, 6), Vector2i(10, 7)])
+	m._kill_unit("u_brandt")
+	check(not m.map_lost, "but not on other maps")
 	m.queue_free()
 	await process_frame
 

@@ -315,7 +315,10 @@ def main():
             kind, _, val = tag.partition(":")
             ok = (tag == "any" or (kind == "art" and val in MATRIX_ARTS) or (kind == "move" and val in MATRIX_MOVES)
                   or (kind == "tier" and val in ("commoner", "trained", "order", "hybrid", "paragon", "shadow", "personal"))
-                  or (kind == "class" and val in class_by_id))
+                  or (kind == "class" and val in class_by_id)
+                  # gift:<map_id>:<unit_id>: the unit has it for good once the map is won, without a slot
+                  or (kind == "gift" and val.partition(":")[0] in {m["map_id"] for m in tabs["maps"]}
+                      and val.partition(":")[2] in {u["unit_id"] for u in tabs["units"]}))
             if not ok:
                 fail("c07", "blocking", f"abilities.{aid}", f"pool tag '{tag}' does not resolve")
         for col in ("hit", "avoid", "crit", "dodge", "dmg", "guard", "speed", "exp_pct"):

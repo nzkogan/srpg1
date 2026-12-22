@@ -28,7 +28,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_d02",
@@ -59,7 +60,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_d03",
@@ -90,7 +92,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_a01",
@@ -121,7 +124,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_a02",
@@ -152,7 +156,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_a03",
@@ -183,7 +188,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_x11",
@@ -214,7 +220,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_b15",
@@ -245,7 +252,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_d05",
@@ -276,7 +284,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_f00",
@@ -307,7 +316,8 @@
     "image_h": 3,
     "image_note": "the statue of the patron, the one people can still see; it goes still only once it is rubble (the figure breaks when the statue does)",
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_v21",
@@ -338,7 +348,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_v22",
@@ -369,7 +380,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_c21",
@@ -400,7 +412,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_m21",
@@ -431,7 +444,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": "u_brandt"
   },
   {
     "map_id": "map_m22",
@@ -462,7 +476,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_r16",
@@ -493,7 +508,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_e31",
@@ -524,7 +540,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_e32_sanctified",
@@ -555,7 +572,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_e32_perverse",
@@ -586,7 +604,8 @@
     "image_h": 4,
     "image_note": "the Idol: a false godhood assembled from what was taken",
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_h31",
@@ -617,7 +636,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_h33_mercy",
@@ -648,7 +668,8 @@
     "image_h": 4,
     "image_note": "the movement gone underground: the same image kept in hiding (a visual callback to the Idol)",
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_h34_war1",
@@ -679,7 +700,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_h34_war2",
@@ -710,7 +732,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_h34_war3",
@@ -741,7 +764,8 @@
     "image_h": 4,
     "image_note": "the Hierophant's colossus, convergent with the Idol",
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_poemen",
@@ -772,7 +796,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_pambo",
@@ -803,7 +828,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_shadhavar",
@@ -834,7 +860,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_simurgh",
@@ -865,7 +892,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_karkadann",
@@ -896,7 +924,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_anzu",
@@ -927,7 +956,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_huma",
@@ -958,7 +988,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_p_buried_works",
@@ -989,7 +1020,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_d07",
@@ -1020,7 +1052,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_d10",
@@ -1051,7 +1084,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_a07",
@@ -1082,7 +1116,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_a09",
@@ -1113,7 +1148,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_a10",
@@ -1144,7 +1180,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_k21",
@@ -1175,7 +1212,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_k22",
@@ -1206,7 +1244,8 @@
     "image_h": 6,
     "image_note": "the synod's colossus, fed from the granary district",
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_ct19",
@@ -1237,7 +1276,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_tp19",
@@ -1268,7 +1308,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_rf20",
@@ -1299,7 +1340,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_f01",
@@ -1330,7 +1372,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_f02",
@@ -1361,7 +1404,8 @@
     "image_h": 3,
     "image_note": "the church's image on its dais, on the day it stopped being believed",
     "palette": "balkan",
-    "template": "no"
+    "template": "no",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_forest",
@@ -1392,7 +1436,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_town",
@@ -1423,7 +1468,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_castle",
@@ -1454,7 +1500,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_gorge",
@@ -1485,7 +1532,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "balkan",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_port",
@@ -1516,7 +1564,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_medina",
@@ -1547,7 +1596,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_kasbah",
@@ -1578,7 +1628,8 @@
     "image_h": null,
     "image_note": null,
     "palette": "maghreb",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   },
   {
     "map_id": "map_t_cave",
@@ -1609,6 +1660,7 @@
     "image_h": null,
     "image_note": null,
     "palette": "cave",
-    "template": "yes"
+    "template": "yes",
+    "must_live_ids": null
   }
 ]

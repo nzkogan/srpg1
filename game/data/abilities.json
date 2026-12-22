@@ -643,5 +643,20 @@
     "speed": 2,
     "exp_pct": 0,
     "notes": "Drafted signature skill for the Immortal: a passive approximation of ranks that close as men fall -- steady blows, harder to hurt, and enough speed back to offset the weight of the armour."
+  },
+  {
+    "ability_id": "ab_tyras_amulet",
+    "name": "Tyra's amulet",
+    "pool": "gift:map_m21:u_brandt",
+    "cond": "always",
+    "hit": 10,
+    "avoid": 0,
+    "crit": 0,
+    "dodge": 0,
+    "dmg": 0,
+    "guard": 0,
+    "speed": 0,
+    "exp_pct": 0,
+    "notes": "A gift from Tyra. It takes no ability slot."
   }
 ]

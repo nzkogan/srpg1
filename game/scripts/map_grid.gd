@@ -1017,6 +1017,10 @@ func _on_map_won() -> void:
 	var held := _settle_morphs()
 	if not held.is_empty():
 		_reward_text = (_reward_text + " " + " ".join(held)).strip_edges()
+	if newly and not _is_flashback():
+		for u in units:
+			for gift in Progression.gifts(str(u.get("punit_id", "")), map_id):
+				_reward_text = (_reward_text + " %s receives %s (%s)." % [u["name"], gift["name"], Progression.describe_ability(gift)]).strip_edges()
 	if map_id == "map_x11":
 		Deputy.ensure_decided()       # the Second Writ is won: the crown's pick stands if it was never contested
 	var forged: Array[String] = []
@@ -3550,11 +3554,23 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 ## over instead. It waits on ch_e35 having a map with him as a unit on it; nothing is exempted yet.
 const AVATAR_ID := "u_avatar"
 
+## maps.must_live_ids: company members whose death also loses this map, e.g. Brandt beside his son on The Drowned
+## March (Nick, 2026-12-22, ledger Q264). If one isn't on the map, nothing changes.
+func _must_live_ids() -> PackedStringArray:
+	var ids = map_row.get("must_live_ids")
+	return str(ids).split("|", false) if ids != null else PackedStringArray()
+
+func _unit_name(pid: String) -> String:
+	for u in units:
+		if u.get("punit_id", "") == pid:
+			return str(u.get("name", pid))
+	return pid
+
 func _check_avatar_fallen(pid: String) -> void:
-	if pid != AVATAR_ID or map_won or map_lost:
+	if map_won or map_lost or not (pid == AVATAR_ID or _must_live_ids().has(pid)):
 		return
 	map_lost = true
-	status_text = "DEFEAT. The Avatar has fallen."
+	status_text = "DEFEAT. The Avatar has fallen." if pid == AVATAR_ID else "DEFEAT. %s has fallen." % _unit_name(pid)
 	info_text = "Defeat. Press Escape to leave."
 	_update_forecast()
 
@@ -3657,8 +3673,12 @@ func _update_status_label() -> void:
 	if _cargo_needed() > 0:
 		if _cargo_is_people():
 			header += " -- Civilians: %d safe, %d to escort" % [delivered.size(), _cargo_remaining()]
-			for u in _must_survive():
-				header += " -- %s must live" % u["name"]
+			var must: Array[String] = []
+			for u in units:
+				if u.get("must_survive", false) or _must_live_ids().has(str(u.get("punit_id", ""))):
+					must.append(str(u["name"]))
+			if not must.is_empty():
+				header += " -- %s must live" % " and ".join(must)
 		else:
 			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
 	lines.append(header)

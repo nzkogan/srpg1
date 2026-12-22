@@ -380,6 +380,8 @@ func _ability_text(u: String, opt: Dictionary) -> Array[String]:
 	var lines: Array[String] = []
 	var slots := Progression.slots(u)
 	lines.append("Choose up to %d. New slots come every %d levels and on certification; picks are free to change any time." % [slots, int(Progression.param("slots_every"))])
+	for gift in Progression.gifts(u):
+		lines.append("[b]%s[/b]: %s. [color=%s]%s[/color]" % [gift["name"], Progression.describe_ability(gift), DIM, gift["notes"]])
 	if opt.is_empty():
 		return lines
 	var row: Dictionary = opt["data"]

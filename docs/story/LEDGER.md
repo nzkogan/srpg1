@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 269. Move a question to "Answers" when Nick answers it.
+Next number: 270. Move a question to "Answers" when Nick answers it.
 
-- **Q264.** When does the son realize the sobbing man is his father, and what does he say?
+- **Q269.** How did Tyra get the amulet, and why does she still have it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -728,3 +728,11 @@ Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals
 
 > Brandt had a crush on her as a youth, nothing came of it until that one night stand, no rape just a somewhat cowardly
 > man and a hurt woman
+
+### Q264: after the battle (2026-12-22)
+
+*Q264: When does Orion realize the sobbing man is his father, and what does he say?*
+
+> Orion learns after Brandt tells them after the battle; Brandt also can't die in the fight if he makes it there or it's
+> Game Over; Brandt promises to give half his salary to Tyra and asks for a chance at a family once the journey is
+> complete. Tyra partially forgives him and gives him an amulet that gives a boon to his hit%.
