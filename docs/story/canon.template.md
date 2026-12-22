@@ -77,20 +77,21 @@ raiders they knew, and went out to meet them. They reached the village and “sa
 the child in, taught them to read and to fight, and sent them to the city at sixteen “when monastery life didn't suit
 them.” (Q154) They still love the monks' patience and wisdom, and never could share their faith.
 
-The monks make a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect their stash.”
-(Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer). “A Viking style
-war band from the north” (Q251) robbed them first. These were the drowned men, out of the Drowned March, and it took
-three years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72 demons in
-secret for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. That was about forty
-years ago. The monk is still alive, and old. *Open: what it cost.*
+The monks make jardineur, a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect
+their stash.” (Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer). “A
+Viking style war band from the north” (Q251) robbed them first. These were the drowned men, out of the Drowned March,
+and it took three years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72
+demons in secret for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. That was about
+forty years ago. The monk is still alive, and old. *Open: what it cost.*
 
-The old monk has lied about the night the parents died. He told the Avatar the raiders came for the liqueur, “but they
-were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) *Open: who they
-wanted to revive, and where the tome is now.*
+The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
+they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
+“were the last to be known in possession of it”, but “they gave it away long ago.” (after Q253) The rite works, with
+“awful side effects” (after Q253). *Open: who the killers wanted to bring back, and who has the tome.*
 
-They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed for
-being descended from Sargath. It gives the Avatar no powers, only a weakness to magic, and in the end it doesn't matter
-much: “the journey and the people involved are what he cared about”. (Q147)
+They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
+for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,
+and in the end it doesn't matter much: “the journey and the people involved are what he cared about”. (Q147)
 
 What keeps them awake is “complexity and scope and being fair and just” (Q246), and after that, whether they give up too
 much of themselves, and “what is the right balance” (Q246).
@@ -170,7 +171,8 @@ fire still burns” (Q181). Go back later and touch the flame, and you find his 
 the thieves who believed him. Beating them sets them free.
 
 Hints run through the whole act about someone he knows of, “whose mission was to resurrect belief in an old demon.”
-(Q84) Everyone suspects the demon is Belial. That's a false trail: it is Samigina.
+(Q84) Everyone suspects the demon is Belial. That's a false trail: it is Samigina. The proof is in an old tome, the
+same one the Avatar's parents died for.
 
 ### The Enlightened One
 
