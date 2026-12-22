@@ -18,6 +18,8 @@ ws.cell(row=rows['u_solveig'], column=col['history']).value += ' "the sunstone i
 ws.cell(row=rows['u_solveig'], column=col['history']).value += (
     ' "we\'ll make the sunstone embedded in the chest of the beast. The sunstone extended his life indefinitely, a reward '
     'for a service done 500 years ago, carrying boulders to dam a river that flooded a town." (Q274)')
+ws.cell(row=rows['u_solveig'], column=col['history']).value += (
+    ' Does the beast still want to live? "No, he\'s tired and ready to die" (Q275)')
 note = ws.cell(row=rows['u_gunnar'], column=col['notes'])
 note.value = note.value.replace('old huntsman', 'huntsman')
 wb.save('canon.xlsx')
