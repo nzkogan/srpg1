@@ -101,7 +101,8 @@ ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk calle
 scout had warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time.
 Haagenti, he says, “has watched you longer than I” (Q322). “Haagenti was one
 of the gods Sargath bound” (Q323), and the Avatar is Sargath's heir. “He wants to be freed from the book” (Q324). Sargath's book is “in the library of the
-capital city” (Q325): the great library at Kaisareia. *Open: how to free him.*
+capital city” (Q325): the great library at Kaisareia. To free him, “Sargath's heir has to strike his
+name out” (Q326).
 
 They confront the old monk: “The Avatar asks him why he never told them” (Q319).
 He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,
@@ -388,7 +389,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q326.** What has to happen to Sargath's book for Haagenti to go free?
+- **Q327.** The Avatar strikes out Haagenti's name. What does he do with his freedom?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

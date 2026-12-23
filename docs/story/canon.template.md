@@ -101,7 +101,8 @@ ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk calle
 scout had warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time.
 Haagenti, he says, “has watched you longer than I” (Q322). “Haagenti was one
 of the gods Sargath bound” (Q323), and the Avatar is Sargath's heir. “He wants to be freed from the book” (Q324). Sargath's book is “in the library of the
-capital city” (Q325): the great library at Kaisareia. *Open: how to free him.*
+capital city” (Q325): the great library at Kaisareia. To free him, “Sargath's heir has to strike his
+name out” (Q326).
 
 They confront the old monk: “The Avatar asks him why he never told them” (Q319).
 He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,
