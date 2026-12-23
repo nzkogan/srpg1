@@ -76,6 +76,6 @@ Chapter 1's opening is now in Nick's words, with TK lines where he hasn't writte
 
 ## Open for Nick
 
-- How does Hedron say where the poison is from? (Q345)
+- Over the drink, what does Hedron say about the poison? (Q346)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
