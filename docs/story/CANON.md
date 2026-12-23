@@ -314,7 +314,8 @@ our sunset” (Q286).
 
 When Kindra floods, “the monks take them in” (Q284): “they took in the avatar, they don't turn people away” (Q285). The door: “The old monk
 opens it, he says 'come in'” (Q313). Then “The weather is bad and they can't
-travel for a few days” (Q314). “The old monk suggests” that the Avatar try Kindred (Q315), and the herb is how the Avatar learns the old monk lied.
+travel for a few days” (Q314). “The old monk suggests” that the Avatar try Kindred (Q315). About what it might show, “He suspects
+enough and he's at peace with it” (Q316). The herb is how the Avatar learns the old monk lied.
 
 ## Every chapter, in order
 
@@ -376,7 +377,7 @@ travel for a few days” (Q314). “The old monk suggests” that the Avatar try
 
 ## What Nick still has to decide
 
-- **Q316.** When the old monk suggests Kindred, does he know what the Avatar will see?
+- **Q317.** The Avatar takes Kindred and sees the past. What's the first thing they see?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

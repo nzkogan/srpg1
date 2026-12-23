@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 317. Move a question to "Answers" when Nick answers it.
+Next number: 318. Move a question to "Answers" when Nick answers it.
 
-- **Q316.** When the old monk suggests Kindred, does he know what the Avatar will see?
+- **Q317.** The Avatar takes Kindred and sees the past. What's the first thing they see?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1092,3 +1092,9 @@ offers it is Q315.
 > The old monk suggests it, thinks he would benefit
 
 "He" is read as the Avatar.
+
+### Q316: what the old monk suspects (2026-12-23)
+
+*Q316: When the old monk suggests Kindred, does he know what the Avatar will see?*
+
+> He suspects enough and he's at peace with it
