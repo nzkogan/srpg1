@@ -97,7 +97,7 @@ The Avatar finds out the old monk lied by taking Kindra's herb at the monastery,
 (Q286). They see “the warpainted face of the zealots with strange runic markings” (Q317), and a loud bell is ringing. Their
 “parents' hands clasped, then gradually pull away from each other” (Q317). Then “a bull with wings” flies into the village
 and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a flower up to its face” (Q317), and the vision
-ends. The bull is Haagenti, and the toddler is the Avatar.
+ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318).
 
 They confront the old monk. And “the monk doesn't deny it, the Avatar forgives” (Q287).
 He says “he wanted to protect the avatar and that he succeeded” (Q288). The Avatar “sensed the demon part via kindred

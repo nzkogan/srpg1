@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 319. Move a question to "Answers" when Nick answers it.
+Next number: 320. Move a question to "Answers" when Nick answers it.
 
-- **Q318.** Why did Haagenti come to the village that night?
+- **Q319.** The Avatar comes out of the vision and finds the old monk. What's the first thing they say to him?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1110,3 +1110,11 @@ offers it is Q315.
 
 Read as: the winged bull is Haagenti (in the old demon books he appears as a bull with a griffin's wings), and the toddler
 is the Avatar. Both readings put to Nick. The monks who "saw his parents slain" (Q252) aren't in the vision.
+
+### Q318: why Haagenti came (2026-12-23)
+
+*Q318: Why did Haagenti come to the village that night?*
+
+> The old monk called him to save the village
+
+This confirms that the winged bull in the vision (Q317) is Haagenti.
