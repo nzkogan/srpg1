@@ -11,7 +11,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 343. Move a question to "Answers" when Nick answers it.
+Next number: 344. Move a question to "Answers" when Nick answers it.
 
 - **Q342.** What does the Avatar say to Hedron's "none of you lot strike me as day laborers either"?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
@@ -1289,3 +1289,10 @@ His edit the same day: "It was a slip get rid of the 'to' in to whom". So the li
 > either.'
 
 Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where Nick hasn't written yet.
+
+### Q343: the two gaps before the fight (2026-12-23)
+
+*Q343: Who tells the Avatar about the granary, and which of Sigrun and Dietmar asks what's going on?*
+
+> Some guy named Rickard tells them that shipments are passed due at the granary, but he can't be be arsed to see why
+> this late in the day. Sigrun asks what's going on.

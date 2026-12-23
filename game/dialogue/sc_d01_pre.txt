@@ -1,8 +1,9 @@
-# sc_d01_pre -- the opening, from NICK's answers (2026-12-23, story ledger Q328 to Q331 and Q249). Both spoken lines are his.
+# sc_d01_pre -- the opening, from NICK's answers (2026-12-23, story ledger Q328 to Q331, Q343 and Q249). The spoken lines are his.
 # The narration only puts his staging in order. A TK line is a gap for Nick to write: don't fill it.
 > The Avatar is about to clock out. The boss has already left.
-> TK: Who tells the Avatar about the granary, and how do they say they can't be arsed to go?
+> Rickard tells them that shipments are past due at the granary, but he can't be arsed to see why this late in the day.
 > By the time the Avatar gets there, night is falling. Several men are loading grain sacks onto a cart.
 Avatar: Who signed off on this?
 Thief: Who's askin'?
-> TK: Sigrun and Dietmar run in. Which of them asks what's going on, and how do they say it?
+> Sigrun and Dietmar run in.
+Sigrun: What's going on?

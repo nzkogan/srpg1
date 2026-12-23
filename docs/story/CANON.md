@@ -145,11 +145,12 @@ You start on one side of the old war or the other. Both routes begin with hungry
 them.
 
 **With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is
-“about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
+“about to clock out” (Q328) when “Some guy named Rickard” (Q343) says shipments are overdue at the granary, and that he
+can't be arsed to go and see why.
 “By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
 cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer “'who's
 askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several attackers” (Q249),
-and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
+and Sigrun and Dietmar run in to help. “Sigrun asks what's going on” (Q343). The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
 first sign is that “Their weapons are dipped in poison from the other side of the continent” (Q332). The one who
 recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He steps out of
 hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339).

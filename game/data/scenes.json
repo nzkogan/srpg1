@@ -344,12 +344,12 @@
     "scene_id": "sc_d01_pre",
     "chapter_id": "ch_d01",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|npc_granary_thief",
+    "speaker_ids": "u_avatar|npc_granary_thief|u_sigrun",
     "depends_on_flags": null,
     "depends_on_units": null,
     "summary": "The Avatar, about to clock out, finds several men loading grain sacks onto a cart and asks who signed off on this.",
     "status": "drafted",
-    "word_count": "76"
+    "word_count": "70"
   },
   {
     "scene_id": "sc_d01_post",

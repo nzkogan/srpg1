@@ -1,6 +1,6 @@
 """Chapter 1's opening: the granary scenes in Nick's words, replacing the 2026-11-18 placeholders. 2026-12-23.
 
-Story ledger Q249, Q328 to Q341. The scripts are game/dialogue/sc_d01_pre and sc_d01_post; word_count is filled from them.
+Story ledger Q249, Q328 to Q343. The scripts are game/dialogue/sc_d01_pre and sc_d01_post; word_count is filled from them.
 The unnamed thief becomes an npc so he can speak. The second scene needs Dietmar alive.
 Reverse: delete the npc_granary_thief row and restore the two scenes rows and scripts from git."""
 import re
@@ -25,7 +25,7 @@ put(wb['npcs'], 'npc_granary_thief', 'npc_orion', {
     'npc_id': 'npc_granary_thief', 'name': 'Thief', 'role': 'granary thief', 'act1': 'yes', 'act2': 'no', 'act3': 'no',
     'canon_dependent': 'no', 'notes': 'one of the men loading the cart in chapter 1 (NICK, ledger Q329, Q331)'})
 for sid, speakers, needs, summary in (
-        ('sc_d01_pre', 'u_avatar|npc_granary_thief', None,
+        ('sc_d01_pre', 'u_avatar|npc_granary_thief|u_sigrun', None,
          'The Avatar, about to clock out, finds several men loading grain sacks onto a cart and asks who signed off on this.'),
         ('sc_d01_post', 'u_dietmar|u_hedron', 'u_dietmar',
          'Dietmar is grazed by poison from the other side of the continent. Hedron has the antidote and offers it freely.')):
