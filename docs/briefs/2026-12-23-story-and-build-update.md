@@ -3,7 +3,7 @@
 A catch-up for Antigravity: what changed, where it lives, and where graphics work would help. This is a summary, not a
 build order. Nick decides what gets built next.
 
-**Where:** branch `claude/friendly-carson-vmktmw` in `nzkogan/srpg1`. None of it is on `main` yet.
+**Where:** `main` in `nzkogan/srpg1`, merged 2026-12-23.
 
 **Read first:** `docs/story/CANON.md`, the whole story in plain words. Every line in “curly quotes” there is Nick's.
 Nick's answers in full are in `docs/story/LEDGER.md`, by question number (Q301 and so on).
