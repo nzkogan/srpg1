@@ -73,6 +73,6 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- What was Kheldar doing at the granary that night? (Q335)
+- Who is Kheldar spying for? (Q336) And what will he be called? The name is borrowed from Eddings. (Q337)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

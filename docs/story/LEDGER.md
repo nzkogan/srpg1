@@ -11,9 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 336. Move a question to "Answers" when Nick answers it.
+Next number: 338. Move a question to "Answers" when Nick answers it.
 
-- **Q335.** What was Kheldar doing at the granary that night?
+- **Q336.** Who is Kheldar spying for that night?
+- **Q337.** What is Kheldar's own name? (Kheldar is the real name of Silk, the spy in Eddings' Belgariad, so it needs
+  changing before the game is released.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1239,3 +1241,11 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 > Kheldar, he's a worldly fellow
 
 *Note:* so he speaks to the company after the fight. The map still has him escape on turn 6 (the workbook's note on him).
+
+### Q335: what Kheldar was doing at the granary (2026-12-23)
+
+*Q335: What was Kheldar doing at the granary that night?*
+
+> He's a spy, the character is an Eddings homage anyway
+
+*Note:* Kheldar is he. The name is still open (Q337).
