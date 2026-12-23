@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 322. Move a question to "Answers" when Nick answers it.
+Next number: 323. Move a question to "Answers" when Nick answers it.
 
-- **Q321.** The old monk says “I wanted you to live, and that is not living.” What does the Avatar say or do?
+- **Q322.** In the talk (Q320), what does the old monk say about calling Haagenti that night?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1141,3 +1141,11 @@ This confirms that the winged bull in the vision (Q317) is Haagenti.
 
 Notes: "what's the child?" is probably "what's that, child?" "The Old Ones" is a new name for the 72 demons, in the old
 monk's mouth.
+
+### Q321: the forgiveness, and three changes to the talk (2026-12-23)
+
+*Q321: The old monk says "I wanted you to live, and that is not living." What does the Avatar say or do?* The changes are
+made in the copy in `docs/design/KINDRA_DESIGN.md`.
+
+> Cut 'could be wrong.' Switch ' rune-glazed' to 'men covered in...runes?' It was indeed 'what's that, child.' The
+> Avatar says he understands and embraces him.

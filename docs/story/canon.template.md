@@ -100,7 +100,8 @@ and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a
 ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318).
 
 They confront the old monk: “The Avatar asks him why he never told them” (Q319).
-He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it, the Avatar forgives” (Q287).
+He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,
+the Avatar forgives” (Q287): “The Avatar says he understands and embraces him” (Q321).
 He says “he wanted to protect the avatar and that he succeeded” (Q288). The Avatar “sensed the demon part via kindred
 and was shocked, the monk volunteered the rest” (Q288). Afterwards the Avatar
 receives a boon, “a combat skill that uses HP to increase damage” (the boon answer):
