@@ -102,7 +102,7 @@ scout had warned him that the zealots “were on the move” (Q322), and he knew
 Haagenti, he says, “has watched you longer than I” (Q322). “Haagenti was one
 of the gods Sargath bound” (Q323), and the Avatar is Sargath's heir. “He wants to be freed from the book” (Q324). Sargath's book is “in the library of the
 capital city” (Q325): the great library at Kaisareia. To free him, “Sargath's heir has to strike his
-name out” (Q326).
+name out” (Q326). That is kept for one of the endings, or a sequel (Q327).
 
 They confront the old monk: “The Avatar asks him why he never told them” (Q319).
 He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,

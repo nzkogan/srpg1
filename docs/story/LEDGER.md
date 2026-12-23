@@ -13,7 +13,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 Next number: 328. Move a question to "Answers" when Nick answers it.
 
-- **Q327.** The Avatar strikes out Haagenti's name. What does he do with his freedom?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1187,3 +1186,10 @@ gave away and nobody has found (Q253, Q255). Both readings put to Nick.
 *Q326: What has to happen to Sargath's book for Haagenti to go free?*
 
 > Sargath's heir has to strike his name out
+
+### Q327: parked: Haagenti's freedom (2026-12-23)
+
+*Q327: The Avatar strikes out Haagenti's name. What does he do with his freedom?* Parked. Don't ask again until the endings
+are being written.
+
+> Whoa whoa that's gotta be one of the endings/sequel material too big a jump

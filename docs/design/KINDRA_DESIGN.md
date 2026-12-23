@@ -70,7 +70,8 @@ vote. The council is a big circle of folks sitting down around a fire" (Q305). "
 the truth, including what she stands to gain" (Q306). "Bijou speaks first, they ask
 where the town will go" (Q307). "The Avatar answers, they tell them the monks took
 them in" (Q308). The vote: "They stand up one
-by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and what Haagenti does once he's free (Q327).
+by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words at the fire. Freeing Haagenti is for
+an ending or a sequel (Q327), so this chapter only hints at it.
 Haagenti had been watching the Avatar because "Haagenti was one of the gods Sargath bound" (Q323).
 "He wants to be freed from the book" (Q324), which is "in the library of the capital city" (Q325).
 "Sargath's heir has to strike his name out" (Q326). The talk with the old monk is written (Q319 to Q322, below).
