@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 324. Move a question to "Answers" when Nick answers it.
+Next number: 325. Move a question to "Answers" when Nick answers it.
 
-- **Q323.** Haagenti had watched the Avatar longer than the old monk had. Why was he watching a small child?
+- **Q324.** Sargath bound Haagenti, and the Avatar is Sargath's heir. What does Haagenti want from them?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1158,3 +1158,11 @@ end?"
 > The old monk- a scout let me know they were on the move and I knew we couldn't reach you in time. But I knew
 > someone who could, someone who has watched you longer than I, I suppose. Some of what you have heard of the Old
 > Ones is true, some is not. Haagenti saved you on my behalf.
+
+### Q323: why Haagenti was watching (2026-12-23)
+
+*Q323: Haagenti had watched the Avatar longer than the old monk had. Why was he watching a small child?*
+
+> Haagenti was one of the gods Sargath bound
+
+The Avatar is Sargath's heir (Q168).
