@@ -168,8 +168,8 @@ maneuvering was impacting government, generic stuff” (Q338).
 
 They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
-allies” (Q349). In {{ch_d02}} the army takes food from a house that can't
-refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
+allies” (Q349). In {{ch_d02}} they find “Soldiers loading a family's grain while the steward
+pleads” (Q350), and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
 {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
 

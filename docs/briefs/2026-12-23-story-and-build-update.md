@@ -76,6 +76,6 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- When the company reaches the weighbridge in chapter 2, what do they walk in on? (Q350)
+- At the weighbridge in chapter 2, who does the company end up fighting? (Q351)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 351. Move a question to "Answers" when Nick answers it.
+Next number: 352. Move a question to "Answers" when Nick answers it.
 
-- **Q350.** When the company reaches the weighbridge, what do they walk in on?
+- **Q351.** At the weighbridge, who does the company end up fighting?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1348,3 +1348,9 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 
 > The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the cash; Hedron is traveling that way
 > anyway to try and figure out what's going on with grain supplies with his trading allies
+
+### Q350: what they walk in on at the weighbridge (2026-12-23)
+
+*Q350: When the company reaches the weighbridge, what do they walk in on?*
+
+> Soldiers loading a family's grain while the steward pleads
