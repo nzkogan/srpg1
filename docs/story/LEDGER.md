@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 330. Move a question to "Answers" when Nick answers it.
+Next number: 331. Move a question to "Answers" when Nick answers it.
 
-- **Q329.** Night is falling when the Avatar reaches the granary. What do they walk in on?
+- **Q330.** The Avatar finds several men loading grain sacks onto a cart. What's the first thing the Avatar says to them?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1202,3 +1202,9 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 
 > The chapter starts with the Avatar about to clock out. His boss has already left, and someone tells him there are
 > issues at the grainary, but they can't be arsed to go. By the time the Avatar gets there night is falling.
+
+### Q329: what the Avatar walks in on (2026-12-23)
+
+*Q329: Night is falling when the Avatar reaches the granary. What do they walk in on?*
+
+> Several men loading grain sacks onto a cart
