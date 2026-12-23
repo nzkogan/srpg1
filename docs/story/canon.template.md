@@ -156,6 +156,7 @@ recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later
 hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339). He says it “brusquely, 'Step aside, I'm here to help'” (Q344).
 Dietmar asks: “Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?” (Q340)
 Hedron answers: “A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers either.” (Q341)
+“The Avatar says, 'for better or for worse you have a sharp eye. Can we buy you a drink?'” (Q342)
 Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). In {{ch_d02}} the army takes food from a house that can't

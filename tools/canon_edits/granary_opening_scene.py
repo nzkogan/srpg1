@@ -27,7 +27,7 @@ put(wb['npcs'], 'npc_granary_thief', 'npc_orion', {
 for sid, speakers, needs, summary in (
         ('sc_d01_pre', 'u_avatar|npc_granary_thief|u_sigrun', None,
          'The Avatar, about to clock out, finds several men loading grain sacks onto a cart and asks who signed off on this.'),
-        ('sc_d01_post', 'u_dietmar|u_hedron', 'u_dietmar',
+        ('sc_d01_post', 'u_dietmar|u_hedron|u_avatar', 'u_dietmar',
          'Dietmar is grazed by poison from the other side of the continent. Hedron has the antidote and offers it freely.')):
     lines = [l for l in open(f'game/dialogue/{sid}.txt').read().split('\n') if l.strip() and not l.startswith('#')]
     put(wb['scenes'], sid, None, {

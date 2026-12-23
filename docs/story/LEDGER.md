@@ -14,7 +14,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 Next number: 346. Move a question to "Answers" when Nick answers it.
 
 - **Q345.** How does Hedron tell them the poison is from the other side of the continent?
-- **Q342.** What does the Avatar say to Hedron's "none of you lot strike me as day laborers either"?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1303,3 +1302,9 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 *Q344: What does Hedron say as he steps out?*
 
 > Hedron tells the group brusquely, 'Step aside, I'm here to help'
+
+### Q342: the Avatar's reply to Hedron (2026-12-23)
+
+*Q342: What does the Avatar say to Hedron's "none of you lot strike me as day laborers either"?*
+
+> The Avatar says, 'for better or for worse you have a sharp eye. Can we buy you a drink?'
