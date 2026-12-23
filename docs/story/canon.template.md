@@ -150,8 +150,9 @@ them.
 cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer
 “'who's askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several
 attackers” (Q249), and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a
-conspiracy” (Q331). A smuggler named Kheldar slips away, and later joins you. In {{ch_d02}} the army takes food from a house that can't refuse, and a thief named Kest, caught in the
-act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
+conspiracy” (Q331), and the first sign is that “Their weapons are dipped in poison from the other side of the
+continent” (Q332). A smuggler named Kheldar slips away, and later joins you. In {{ch_d02}} the army takes food from a
+house that can't refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
 {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
 

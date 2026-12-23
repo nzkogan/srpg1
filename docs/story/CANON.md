@@ -150,8 +150,9 @@ them.
 cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer
 “'who's askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several
 attackers” (Q249), and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a
-conspiracy” (Q331). A smuggler named Kheldar slips away, and later joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a thief named Kest, caught in the
-act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
+conspiracy” (Q331), and the first sign is that “Their weapons are dipped in poison from the other side of the
+continent” (Q332). A smuggler named Kheldar slips away, and later joins you. In *The weighbridge* the army takes food from a
+house that can't refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
 
@@ -394,7 +395,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q332.** On the night of the granary fight, what's the first sign that these men aren't ordinary thieves?
+- **Q334.** Who recognizes the poison on the men's weapons, and how do they know it?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

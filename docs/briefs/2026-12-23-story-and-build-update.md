@@ -73,6 +73,6 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- What is the first sign that the men at the granary are not ordinary thieves? (Q332)
+- Who recognizes the poison on the granary thieves' weapons, and how? (Q334)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

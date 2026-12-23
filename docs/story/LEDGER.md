@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 334. Move a question to "Answers" when Nick answers it.
+Next number: 335. Move a question to "Answers" when Nick answers it.
 
-- **Q332.** On the night of the granary fight, what's the first sign that these men aren't ordinary thieves?
+- **Q334.** Who recognizes the poison on the men's weapons, and how do they know it?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1223,3 +1223,11 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 > they tell the Avatar 'who's askin'?' And start to fight. Ultimately it's a conspiracy
 
 *Note:* who is behind it is still open (Q333).
+
+### Q332: the first sign of the conspiracy (2026-12-23)
+
+*Q332: On the night of the granary fight, what's the first sign that these men aren't ordinary thieves?*
+
+> Their weapons are dipped in poison from the other side of the continent
+
+*Note:* story only. The game has no poison rule, and none is planned while systems are frozen.
