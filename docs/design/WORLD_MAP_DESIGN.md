@@ -58,7 +58,7 @@ chapter.
 
 - Map art: nodes are squares over soft regional ovals, not the painted map. The PNG would need new pins to match canon.
 - Random encounters, shops or events on the road; travel is free and instant in story time.
-- The painted map's extra places (Sarn and Kesh as separate oases, the herd camps): canon's `locations` doesn't have them.
+- The painted map's extra places (Sarn and Esselt as separate oases, the herd camps): canon's `locations` doesn't have them.
 - Unlocking by anything but a won chapter (flags, supports, the supply network that "some paralogues stay dark" on).
 
 ## Where it lives

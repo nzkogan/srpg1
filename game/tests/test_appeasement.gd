@@ -193,7 +193,7 @@ func _run() -> void:
 
 	# ---- the other offering: a vigil (a unit sits out the next chapter)
 	check(_p.param("appease_vigil_company") == 4 and _m.row("mnt_karkadann")["appease_vigil"].contains("doves") and _m.row("mnt_simurgh")["appease_vigil"] != null and _m.row("mnt_anzu")["appease_vigil"] != null and _m.row("mnt_shadhavar")["appease_vigil"] == null, "canon: a vigil for each creature that can leave; four others must remain")
-	_fresh(["u_jost", "u_brandt", "u_ricberta", "u_sigrun", "u_dietmar", "u_kheldar"], 0)
+	_fresh(["u_jost", "u_brandt", "u_ricberta", "u_sigrun", "u_dietmar", "u_hedron"], 0)
 	_m.add_to_stable("mnt_karkadann")
 	_m.add_to_stable("mnt_shadhavar")
 	check(_m.available_company() == 6, "six fielded and free")
@@ -254,7 +254,7 @@ func _run() -> void:
 	check(back2["resting"] == ["u_jost"], "the vigil survives a save")
 
 	# ---- the barracks offers it
-	_fresh(["u_jost", "u_brandt", "u_ricberta", "u_sigrun", "u_dietmar", "u_kheldar"], 0)
+	_fresh(["u_jost", "u_brandt", "u_ricberta", "u_sigrun", "u_dietmar", "u_hedron"], 0)
 	_m.add_to_stable("mnt_karkadann")
 	bs = load("res://scenes/barracks_screen.tscn").instantiate()
 	root.add_child(bs)

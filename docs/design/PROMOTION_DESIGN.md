@@ -47,7 +47,7 @@ level after.** Because levels never reset and nothing is capped, the *only* thin
   wielder).
 
 The menu is which class, never when: the four order classes of the unit's art (one per movement type), plus any
-hybrid sibling whose unlock map you've won. Personal-class units (Avatar, Gunnar, Edda, Kheldar) have a
+hybrid sibling whose unlock map you've won. Personal-class units (Avatar, Gunnar, Edda, Hedron) have a
 *milestone* at 15 -- same cost, jump, growth and slot, no class change. Kest advances Footpad -> Thief.
 A personal class can instead name where it certifies, in canon's `classes.certifies_into` (pipe-separated; the
 validator checks the targets exist and are order, hybrid or personal). Sigrun's Vitez (sword + faith, her junior
@@ -81,7 +81,7 @@ empty. Effects are flat hit / avoid / crit / dodge / damage / guard / attack spe
 forecast. Only passive combat effects: canon's map-action skills (Shove, Steal, Refresh, Provoke) need systems
 that don't exist.
 
-**Gold.** End-map income: **200 + 15 per enemy defeated, x1.5 with Kheldar alive** (his class is canon's
+**Gold.** End-map income: **200 + 15 per enemy defeated, x1.5 with Hedron alive** (his class is canon's
 "end-map income"), once per map per playthrough. Roughly 240 a map over Acts 1-2, so ~4,800 by the end of
 Act 2 against ~3,600 to certify twelve units at 300 -- enough to certify almost everyone around level 15-17,
 not enough to do it carelessly.
@@ -144,7 +144,7 @@ built. A first pass, all drafted:
 - **What it does**: the enemy leaves the map, takes the unit's action for the turn, counts as having fought (so a
   captor can still earn a no-hit map), and earns the **EXP of a kill** -- mercy is never worse than killing. It
   **drops nothing**, but each captive adds **25 gold** to the end-of-map income (`income_per_capture`, against 15
-  for a kill; Kheldar's x1.5 applies) -- the price of the weapon you didn't take.
+  for a kill; Hedron's x1.5 applies) -- the price of the weapon you didn't take.
 - **The deed**: each capture adds one to the unit's `ep_capture` count; the deed is earned at
   `epithets.count_needed` = **5** and announced then ("Gunnar earns a deed: capture ('Taker')."); until then the map
   reports "Gunnar has taken 3 of 5 captives." and the barracks shows "3 of 5". Counts are kept with the other deeds
@@ -179,9 +179,9 @@ A map action, drafted:
   pushed unit doesn't trigger objective tiles by landing on them.
 - Not modelled: pushes off a ledge (no ledges exist).
 
-## Kheldar's Bribe
+## Hedron's Bribe
 
-Canon: "Kheldar; end-map income, bribe one enemy to neutral" (the Factor class). A map action, drafted:
+Canon: "Hedron; end-map income, bribe one enemy to neutral" (the Factor class). A map action, drafted:
 
 - **How**: **B**, then an arrow key (or a click) on an adjacent enemy. B first lists what each adjacent enemy would
   cost, and you may cancel with any other key. He has to walk up to them -- a merchant with a purse, not a ranged
@@ -196,7 +196,7 @@ Canon: "Kheldar; end-map income, bribe one enemy to neutral" (the Factor class).
 - **Economics**: a neutral enemy is neither a kill nor a capture, so it adds nothing to the map's income; you paid to
   skip a fight, not to win one. It earns no EXP and no deed.
 - Not modelled: enemy `behavior` text (a preacher who converts, a looter who preys on civilians) -- a bribed enemy is
-  simply inert -- and Kheldar's Act-1 "ch1 cameo unkillable" rule.
+  simply inert -- and Hedron's Act-1 "ch1 cameo unkillable" rule.
 
 ## The miasma and delivery deeds
 
@@ -226,7 +226,7 @@ barracks lists them under "Other deeds" with progress.
   - **The Drowned March (m21) escorts people** (Nick, 2026-12-22, ledger Q265 and Q266): Orion and five civilians,
     `cargo_units.person = yes`, so the screen says civilians. Orion is `must_survive`: if he dies the map is lost. It is
     won when he is across and nobody is left on the causeway. DRAFTED: their hit points and start tiles, that the other
-    five may die without ending the game, and Brandt taking Kheldar's place in the default squad.
+    five may die without ending the game, and Brandt taking Hedron's place in the default squad.
     Since 2026-12-23 (ledger Q301) Tyra is there too and must also live. The three of them start cut off, halfway up the
     causeway (`maps.start_tiles`), with two privateers coming up behind (all drafted). Seven people to escort now.
     Brandt's death there also loses the map (`maps.must_live_ids`, ledger Q264). Winning gives him Tyra's amulet, an

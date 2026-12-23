@@ -1,5 +1,5 @@
 extends SceneTree
-## Headless checks for Kheldar's Bribe: who has it, what it costs, what a neutral
+## Headless checks for Hedron's Bribe: who has it, what it costs, what a neutral
 ## enemy does and doesn't do, and what refuses it.
 ## Run from the repo root:
 ##   godot --headless --path game --script res://tests/test_bribe.gd
@@ -72,7 +72,7 @@ func _run() -> void:
 	var R := Vector2i(1, 0)
 	# ---- canon
 	_reset()
-	check(_p.can_bribe("u_kheldar") and not _p.can_bribe("u_gunnar") and not _p.can_bribe("u_jost") and not _p.can_bribe("u_nobody"), "only Kheldar's Factor class can bribe")
+	check(_p.can_bribe("u_hedron") and not _p.can_bribe("u_gunnar") and not _p.can_bribe("u_jost") and not _p.can_bribe("u_nobody"), "only Hedron's Factor class can bribe")
 	check(_p.bribe_cost(5) == 90 and _p.bribe_cost(10) == 140 and _p.bribe_cost(0) == 40 and _p.bribe_cost(-3) == 40, "cost is 40 + 10 a level (Lv5 90, Lv10 140, never below 40)")
 	check(_p.bribe_limit() == 1, "one bribe a map (canon: 'bribe one enemy')")
 	check(_p.can_capture("u_gunnar") and _p.shove_distance("u_gunnar") == 1, "(the other kits are untouched)")
@@ -80,7 +80,7 @@ func _run() -> void:
 	# ---- a successful bribe
 	_reset()
 	_gs.gold = 200
-	var m: Node = await _setup(["u_kheldar", "u_jost"], [Vector2i(5, 5), Vector2i(2, 8)],
+	var m: Node = await _setup(["u_hedron", "u_jost"], [Vector2i(5, 5), Vector2i(2, 8)],
 		[{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}, {"arch": _arch("Bandit"), "pos": Vector2i(12, 5)}])
 	m.selected_unit_index = 0
 	_key(m, KEY_B)
@@ -90,13 +90,13 @@ func _run() -> void:
 	var e: Dictionary = m.enemies[0]
 	check(not m._bribe_mode and e.get("neutral", false), "an arrow key then pays the enemy off")
 	check(_gs.gold == 110 and m.bribed_count == 1, "it costs 90 gold (200 -> %d)" % _gs.gold)
-	check(m.attacked_this_turn.has("u_kheldar"), "and Kheldar's action")
+	check(m.attacked_this_turn.has("u_hedron"), "and Hedron's action")
 	check(e.token.bg.color == m.NEUTRAL_TOKEN_COLOR, "the token changes colour")
-	check(m.info_label.text.contains("Kheldar presses a purse into the hand of the Looter (90 gold)") and m.info_label.text.contains("110 gold left"), "(%s)" % m.info_label.text)
+	check(m.info_label.text.contains("Hedron presses a purse into the hand of the Looter (90 gold)") and m.info_label.text.contains("110 gold left"), "(%s)" % m.info_label.text)
 	check(not e.defeated and e.pos == Vector2i(6, 5) and e.hp == 20, "it is neither defeated nor moved nor hurt")
 	m._update_status_label()
 	check(m.status_label.text.contains("Enemies alive: 1 (+1 neutral)"), "the status line counts hostiles apart from the neutral one (%s)" % m.status_label.text.split("\n")[0])
-	check(m.status_label.text.contains("[B] bribe"), "the controls line lists [B] with Kheldar in the squad")
+	check(m.status_label.text.contains("[B] bribe"), "the controls line lists [B] with Hedron in the squad")
 	m.queue_free()
 	await process_frame
 
@@ -132,14 +132,14 @@ func _run() -> void:
 	m._shove_toward(Vector2i(1, 0))
 	check(m.enemies[0].pos == Vector2i(7, 5), "...Gunnar can shove it")
 	m._update_status_label()
-	check(not m.status_label.text.contains("[B] bribe"), "no [B] on the controls line without Kheldar")
+	check(not m.status_label.text.contains("[B] bribe"), "no [B] on the controls line without Hedron")
 	m.queue_free()
 	await process_frame
 
 	# a neutral enemy pays no income, and isn't a kill
 	_reset()
 	_gs.gold = 200
-	m = await _setup(["u_kheldar"], [Vector2i(5, 5)], [{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}, {"arch": _arch("Bandit"), "pos": Vector2i(12, 5)}])
+	m = await _setup(["u_hedron"], [Vector2i(5, 5)], [{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}, {"arch": _arch("Bandit"), "pos": Vector2i(12, 5)}])
 	_bribe(m, 0, R)
 	m.enemies[1].defeated = true
 	m._settle_rewards()
@@ -150,14 +150,14 @@ func _run() -> void:
 	# ---- refusals
 	_reset()
 	_gs.gold = 50
-	m = await _setup(["u_kheldar", "u_jost"], [Vector2i(5, 5), Vector2i(5, 6)],
+	m = await _setup(["u_hedron", "u_jost"], [Vector2i(5, 5), Vector2i(5, 6)],
 		[{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}, {"arch": _arch("Captain"), "pos": Vector2i(4, 5), "kind": "boss"}])
 	_bribe(m, 0, R)
-	check(not m.enemies[0].get("neutral", false) and _gs.gold == 50 and m.info_label.text.contains("wants 90 gold and you have 50") and not m.attacked_this_turn.has("u_kheldar"),
+	check(not m.enemies[0].get("neutral", false) and _gs.gold == 50 and m.info_label.text.contains("wants 90 gold and you have 50") and not m.attacked_this_turn.has("u_hedron"),
 		"too little gold: refused, free (%s)" % m.info_label.text)
 	_gs.gold = 500
 	_bribe(m, 0, Vector2i(-1, 0))
-	check(not m.enemies[1].get("neutral", false) and _gs.gold == 500 and m.info_label.text.contains("cannot be bought") and not m.attacked_this_turn.has("u_kheldar"),
+	check(not m.enemies[1].get("neutral", false) and _gs.gold == 500 and m.info_label.text.contains("cannot be bought") and not m.attacked_this_turn.has("u_hedron"),
 		"a boss can't be bought (%s)" % m.info_label.text)
 	_bribe(m, 0, Vector2i(0, 1))
 	check(m.info_label.text.contains("nobody there to bribe") and _gs.gold == 500, "an ally isn't an enemy to bribe")
@@ -166,7 +166,7 @@ func _run() -> void:
 	_bribe(m, 1, R)
 	check(m.info_label.text.contains("Jost has no Bribe action"), "a unit without the action can't")
 	m.selected_unit_index = 0
-	m.attacked_this_turn["u_kheldar"] = true
+	m.attacked_this_turn["u_hedron"] = true
 	m._bribe_toward(R)
 	check(not m.enemies[0].get("neutral", false) and m.info_label.text.contains("already acted"), "not after acting")
 	m.attacked_this_turn.clear()
@@ -184,14 +184,14 @@ func _run() -> void:
 	m.enemies[1].defeated = true
 	m.enemies[2].defeated = true
 	_key(m, KEY_B)
-	check(not m._bribe_mode and m.info_label.text.contains("no enemy beside Kheldar"), "B with nobody hostile adjacent doesn't start (a neutral isn't offered again)")
+	check(not m._bribe_mode and m.info_label.text.contains("no enemy beside Hedron"), "B with nobody hostile adjacent doesn't start (a neutral isn't offered again)")
 	m.queue_free()
 	await process_frame
 
 	# ---- cancelling and clicking
 	_reset()
 	_gs.gold = 500
-	m = await _setup(["u_kheldar", "u_jost"], [Vector2i(5, 5), Vector2i(2, 8)], [{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}])
+	m = await _setup(["u_hedron", "u_jost"], [Vector2i(5, 5), Vector2i(2, 8)], [{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}])
 	m.selected_unit_index = 0
 	_key(m, KEY_B)
 	_key(m, KEY_F)
@@ -211,7 +211,7 @@ func _run() -> void:
 	# the bribe resets per map: a fresh map has a fresh allowance
 	_reset()
 	_gs.gold = 500
-	m = await _setup(["u_kheldar"], [Vector2i(5, 5)], [{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}])
+	m = await _setup(["u_hedron"], [Vector2i(5, 5)], [{"arch": _arch("Looter"), "pos": Vector2i(6, 5)}])
 	check(m.bribed_count == 0, "a new map starts with nobody bribed")
 	m.queue_free()
 	await process_frame

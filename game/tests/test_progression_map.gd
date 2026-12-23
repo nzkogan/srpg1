@@ -161,14 +161,14 @@ func _run() -> void:
 
 	# ---- income and unlocks on a win
 	_reset()
-	m = await _setup(["u_jost", "u_kheldar"], [Vector2i(5, 5), Vector2i(5, 7)], [{"arch": _arch("A", "sword"), "pos": Vector2i(8, 5)}, {"arch": _arch("B", "sword"), "pos": Vector2i(9, 5)}])
+	m = await _setup(["u_jost", "u_hedron"], [Vector2i(5, 5), Vector2i(5, 7)], [{"arch": _arch("A", "sword"), "pos": Vector2i(8, 5)}, {"arch": _arch("B", "sword"), "pos": Vector2i(9, 5)}])
 	m.enemies[0].defeated = true
 	m.enemies[1].defeated = true
 	m.map_won = true
 	await process_frame
 	var expect: int = _p.map_income(2, true)
-	check(_gs.gold == expect and expect == 345, "winning pays 200 + 15 x 2 kills, x1.5 with Kheldar alive = %d (got %d)" % [345, _gs.gold])
-	check(m.status_label.text.contains("Income: +345 gold (Kheldar's cut)."), "the status line reports it (%s)" % m.status_label.text.replace("\n", " / "))
+	check(_gs.gold == expect and expect == 345, "winning pays 200 + 15 x 2 kills, x1.5 with Hedron alive = %d (got %d)" % [345, _gs.gold])
+	check(m.status_label.text.contains("Income: +345 gold (Hedron's cut)."), "the status line reports it (%s)" % m.status_label.text.replace("\n", " / "))
 	check(_gs.income_claimed.has("map_d05"), "claimed for this map")
 	m.queue_free()
 	await process_frame

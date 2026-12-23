@@ -355,10 +355,10 @@
     "scene_id": "sc_d01_post",
     "chapter_id": "ch_d01",
     "type": "post-battle",
-    "speaker_ids": "u_avatar|u_kheldar",
+    "speaker_ids": "u_avatar|u_hedron",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "Kheldar's manifest says what the Avatar's ledger says. The difference left on a boat. Kheldar offers credit against the shortfall, on fair terms.",
+    "summary": "Hedron's manifest says what the Avatar's ledger says. The difference left on a boat. Hedron offers credit against the shortfall, on fair terms.",
     "status": "drafted",
     "word_count": "87"
   },

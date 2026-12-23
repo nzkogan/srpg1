@@ -12,7 +12,7 @@ extends Node
 ## Versioning: SAVE_VERSION goes up when the format changes; _migrate() upgrades
 ## older saves in memory. A save from a NEWER build is refused, never guessed at.
 
-const SAVE_VERSION := 1
+const SAVE_VERSION := 2
 const SLOTS: Array[String] = ["auto", "1", "2", "3"]
 const MANUAL_SLOTS: Array[String] = ["1", "2", "3"]
 
@@ -134,9 +134,13 @@ func _read(path: String) -> Dictionary:
 		return {"ok": false, "error": "the save file is damaged (%s)" % problem, "data": {}}
 	return {"ok": true, "error": "", "data": data}
 
-## Upgrades an older save's envelope to SAVE_VERSION. Nothing to do at v1; this
-## is where "if version < 2" steps go when the format changes.
-func _migrate(data: Dictionary, _version: int) -> Dictionary:
+## Upgrades an older save's envelope to SAVE_VERSION.
+## v1 -> v2 (2026-12-23): Kheldar became Hedron, ids included (u_, sup_).
+func _migrate(data: Dictionary, version: int) -> Dictionary:
+	if version < 2:
+		var text := JSON.stringify(data, "", false, true).replace("kheldar", "hedron").replace("Kheldar", "Hedron")
+		data = JSON.parse_string(text)
+		data["version"] = 2
 	return data
 
 ## Loads a slot into GameState. Falls back to the slot's .bak if the main file

@@ -88,12 +88,12 @@ func _run() -> void:
 
 	# ---- who may ride
 	_gs.reset()
-	_join(["u_jost", "u_rinsa", "u_emmerich", "u_dietmar", "u_kheldar", "u_brandt"])
+	_join(["u_jost", "u_rinsa", "u_emmerich", "u_dietmar", "u_hedron", "u_brandt"])
 	check(_m.can_mount("u_jost", "mnt_warhorse")["ok"] and _m.can_mount("u_jost", "mnt_simurgh")["ok"], "an axe-wielding infantryman may take either kind")
 	check(not _m.can_mount("u_rinsa", "mnt_warhorse")["ok"] and _m.can_mount("u_rinsa", "mnt_warhorse")["reason"].contains("brawling"), "no mounted brawler (a declared gap)")
 	check(_m.can_mount("u_emmerich", "mnt_warhorse")["ok"] and not _m.can_mount("u_emmerich", "mnt_simurgh")["ok"] and _m.can_mount("u_emmerich", "mnt_simurgh")["reason"].contains("no reader has flown"), "a reader may ride but not fly (a declared gap)")
 	check(not _m.can_mount("u_dietmar", "mnt_warhorse")["ok"], "a Paladin already rides")
-	check(_m.can_mount("u_kheldar", "mnt_warhorse")["ok"], "a non-combatant may ride")
+	check(_m.can_mount("u_hedron", "mnt_warhorse")["ok"], "a non-combatant may ride")
 	check(not _m.can_mount("u_edda_not_joined", "mnt_warhorse")["ok"] and not _m.can_mount("u_jost", "mnt_nonsense")["ok"], "an unknown unit or mount is refused")
 
 	# ---- the stable

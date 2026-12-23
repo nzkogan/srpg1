@@ -11,11 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 338. Move a question to "Answers" when Nick answers it.
+Next number: 339. Move a question to "Answers" when Nick answers it.
 
-- **Q336.** Who is Kheldar spying for that night?
-- **Q337.** What is Kheldar's own name? (Kheldar is the real name of Silk, the spy in Eddings' Belgariad, so it needs
-  changing before the game is released.)
+- **Q338.** What did the River Kingdoms send Hedron to find out?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1249,3 +1247,14 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 > He's a spy, the character is an Eddings homage anyway
 
 *Note:* Kheldar is he. The name is still open (Q337).
+
+### Q336 and Q337: who Kheldar spies for, and his new name (2026-12-23)
+
+*Q336: Who is Kheldar spying for that night?*
+
+*Q337: What is Kheldar's own name? (Kheldar is the real name of Silk, the spy in Eddings' Belgariad.)*
+
+> we'll rename him Hedron; he's spying for the River Kingdom; looks like we have two Keshes, desert one is now Esselt
+
+*Note:* answers above this one still say Kheldar; he is Hedron everywhere else. The workbook calls his employers the River
+Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Esselt; the other Kesh is Feist's.

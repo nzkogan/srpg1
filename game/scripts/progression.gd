@@ -271,7 +271,7 @@ func describe_levelup(unit_name: String, up: Dictionary) -> String:
 # -------------------------------------------------------- gold and income
 
 ## Gold for winning a map: base + per enemy defeated, x(1 + factor bonus) if
-## Kheldar's Factor class is still on the map ("end-map income").
+## Hedron's Factor class is still on the map ("end-map income").
 func map_income(kills: int, factor_present: bool, captures: int = 0, routs: int = 0, talks: int = 0) -> int:
 	var gold := param("income_base") + param("income_per_kill") * kills + param("income_per_capture") * captures \
 		+ param("income_per_rout") * routs + param("income_per_talk") * talks
@@ -722,7 +722,7 @@ func push_name(unit_id: String) -> String:
 		return ""
 	return "Smite" if d >= int(param("smite_distance")) else "Shove"
 
-## Whether the unit's current class carries the Bribe action (Kheldar's Factor).
+## Whether the unit's current class carries the Bribe action (Hedron's Factor).
 func can_bribe(unit_id: String) -> bool:
 	return "bribe" in map_actions(unit_id)
 

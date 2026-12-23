@@ -175,7 +175,7 @@ func _exp_and_levels() -> void:
 
 func _income_and_unlocks() -> void:
 	check(_p.map_income(0, false) == 200 and _p.map_income(6, false) == 290, "income: 200 + 15 per kill")
-	check(_p.map_income(6, true) == 435, "Kheldar on the map: x1.5 (435)")
+	check(_p.map_income(6, true) == 435, "Hedron on the map: x1.5 (435)")
 	check(_p.award_income("map_x", 6, false) == 290 and _gs.gold == 290, "income is paid into gold")
 	check(_p.award_income("map_x", 6, false) == 0 and _gs.gold == 290, "once per map per playthrough")
 	check(_p.award_income("map_y", 0, true) == 300 and _gs.gold == 590, "another map pays again")

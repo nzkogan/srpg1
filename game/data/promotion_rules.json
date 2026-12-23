@@ -177,7 +177,7 @@
     "param_id": "prm_income_factor_bonus",
     "value": 0.5,
     "text": null,
-    "notes": "Income multiplier bonus if Kheldar (cls_factor, 'end-map income') is still on the map at the win."
+    "notes": "Income multiplier bonus if Hedron (cls_factor, 'end-map income') is still on the map at the win."
   },
   {
     "param_id": "prm_shape_infantry",
@@ -339,7 +339,7 @@
     "param_id": "prm_bribe_cost_base",
     "value": 40,
     "text": null,
-    "notes": "Bribe (Kheldar's map action): gold base price to turn an adjacent enemy neutral for the rest of the map."
+    "notes": "Bribe (Hedron's map action): gold base price to turn an adjacent enemy neutral for the rest of the map."
   },
   {
     "param_id": "prm_bribe_cost_per_level",
@@ -351,7 +351,7 @@
     "param_id": "prm_bribe_per_map",
     "value": 1,
     "text": null,
-    "notes": "Bribe: how many enemies Kheldar can turn per map (canon: 'bribe one enemy to neutral'). Bosses cannot be bribed."
+    "notes": "Bribe: how many enemies Hedron can turn per map (canon: 'bribe one enemy to neutral'). Bosses cannot be bribed."
   },
   {
     "param_id": "prm_delivery_radius",

@@ -151,8 +151,9 @@ cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They a
 “'who's askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several
 attackers” (Q249), and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a
 conspiracy” (Q331), and the first sign is that “Their weapons are dipped in poison from the other side of the
-continent” (Q332). The one who recognizes it is Kheldar, a
-smuggler and “a worldly fellow” (Q334), who later joins you. He's there that night because “He's a spy” (Q335). In {{ch_d02}} the army takes food from a
+continent” (Q332). The one who recognizes it is Hedron, a
+smuggler and “a worldly fellow” (Q334), who later joins you. He's there that night because “He's a spy” (Q335), and “he's spying for the River
+Kingdom” (Q336). In {{ch_d02}} the army takes food from a
 house that can't refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
 {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
@@ -240,7 +241,7 @@ proves somebody right.
   though for a certain type of player they may like it” (Q218).
 - **The pact** proves the Avatar right. It comes after the Idol falls. “The Avatar makes it, as Sargath's heir” (Q217):
   a promise among the living to know themselves and each other better, and to turn that “in to greater kindness” (Q211).
-- **Subterfuge** proves Kheldar right.
+- **Subterfuge** proves Hedron right.
 - **The War** proves Ricberta right.
 
 ## The company
@@ -253,7 +254,7 @@ proves somebody right.
   feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows.
 - **{{u_kest}}** is a thief from a shrunken city who argues with herself aloud. The other voice used to be her twin
   brother's. The worthless thing she stole carries his birth sign, and it will matter. *Open: what it proves.*
-- **{{u_kheldar}}** is a smuggler who says everyone owes him and hardly ever collects.
+- **{{u_hedron}}** is a smuggler who says everyone owes him and hardly ever collects.
 - **{{u_rinsa}}** has taken hundreds of strangers down to the dead, and belongs to none of them.
 - **{{u_waldrada}}** is an Assembly flier in Diadem service, until she can't bear it.
 - **{{u_jost}}** is a bandit who sleeps through anything unless somebody is in danger.

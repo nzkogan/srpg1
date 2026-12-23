@@ -104,8 +104,8 @@
     "notes": "middle oasis; the League's treaty was signed here and is re-read aloud yearly"
   },
   {
-    "settlement_id": "set_kesh",
-    "name": "Kesh",
+    "settlement_id": "set_esselt",
+    "name": "Esselt",
     "polity_id": "pol_league",
     "status": "living",
     "region_id": "rgn_the_throat",
