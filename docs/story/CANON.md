@@ -100,7 +100,7 @@ and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a
 ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318). A
 scout had warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time.
 Haagenti, he says, “has watched you longer than I” (Q322). “Haagenti was one
-of the gods Sargath bound” (Q323), and the Avatar is Sargath's heir. *Open: what Haagenti wants from them.*
+of the gods Sargath bound” (Q323), and the Avatar is Sargath's heir. “He wants to be freed from the book” (Q324). *Open: where Sargath's book is now.*
 
 They confront the old monk: “The Avatar asks him why he never told them” (Q319).
 He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,
@@ -387,7 +387,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q324.** Sargath bound Haagenti, and the Avatar is Sargath's heir. What does Haagenti want from them?
+- **Q325.** Where is Sargath's book now? (Canon has two old books: the one the gods are bound in, and the tome the
+  zealots wanted. Are they the same one? See Q255.)
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
