@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 342. Move a question to "Answers" when Nick answers it.
+Next number: 343. Move a question to "Answers" when Nick answers it.
 
-- **Q341.** Dietmar asks who he is and why he's at a granary at sundown. What does Hedron answer?
+- **Q342.** What does the Avatar say to Hedron's "none of you lot strike me as day laborers either"?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1276,3 +1276,16 @@ Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Es
 *Q340: What does Dietmar say to Hedron after the antidote?*
 
 > 'To whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?'
+
+His edit the same day: "It was a slip get rid of the 'to' in to whom". So the line is:
+
+> 'Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?'
+
+### Q341: what Hedron answers (2026-12-23)
+
+*Q341: Dietmar asks who he is and why he's at a granary at sundown. What does Hedron answer?*
+
+> 'A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers
+> either.'
+
+Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where Nick hasn't written yet.

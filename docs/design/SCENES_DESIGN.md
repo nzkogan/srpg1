@@ -28,6 +28,8 @@ Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the 
 
 - **The first scene in Nick's own words (2026-12-22):** `sc_m21_reunion`, after The Drowned March (ledger Q300, Q303), then
   `sc_m21_goodbye` (Q304), with one line before the battle (`sc_m21_pre`). A scene that needs a unit no longer plays if that unit has died.
+- **Chapter 1's opening (2026-12-23):** `sc_d01_pre` and `sc_d01_post` hold Nick's lines (ledger Q328 to Q341). `TK:` lines mark
+  what he hasn't written. The second scene needs Dietmar alive. The old placeholder, where Hedron offered grain on credit, is gone.
 
 ## Scripts and the dialogue screen (2026-11-18, vertical slice)
 

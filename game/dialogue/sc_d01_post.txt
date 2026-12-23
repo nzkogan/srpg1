@@ -1,9 +1,7 @@
-# sc_d01_post -- DRAFTED 2026-11-18 (vertical slice). Hedron's offer is the drafted story job for this chapter.
-> The tally house is held. Half the count is still missing.
-Hedron: Two hundred and ten sacks. I could have told you that for nothing.
-Avatar: And you are?
-Hedron: Someone whose manifest says four hundred, same as your ledger. The difference left on a boat at sundown.
-Avatar: Then the count is short, and the city eats less.
-Hedron: Or the city eats on credit. A shortfall is only a debt nobody has offered to carry yet. I'm offering.
-Avatar: At what rate?
-Hedron: A fair one. That's the part people never believe.
+# sc_d01_post -- after the fight, from NICK's answers (2026-12-23, story ledger Q332 to Q341). Both spoken lines are his.
+# The narration only puts his staging in order. A TK line is a gap for Nick to write: don't fill it.
+> Dietmar has been grazed by a poisoned blade. Hedron has an antidote, and offers it freely.
+> TK: What does Hedron say as he steps out, and how does he name the poison?
+Dietmar: Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?
+Hedron: A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers either.
+> TK: What does the Avatar say to that?

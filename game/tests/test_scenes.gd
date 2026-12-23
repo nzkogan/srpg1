@@ -103,7 +103,7 @@ func _run() -> void:
 	var lines: Array = _s.script("sc_d01_pre")
 	check(lines.size() >= 5 and lines[0]["name"] == "" and lines[0]["speaker_id"] == "", "a script opens with narration (no speaker): %s" % (str(lines[0]) if not lines.is_empty() else "none"))
 	var avatar_lines: Array = lines.filter(func(l): return l["name"] == "Avatar")
-	check(not avatar_lines.is_empty() and avatar_lines[0]["speaker_id"] == "u_avatar" and avatar_lines[0]["text"].begins_with("The ledger"), "a speaker's name is matched to their id (for the portrait)")
+	check(not avatar_lines.is_empty() and avatar_lines[0]["speaker_id"] == "u_avatar" and avatar_lines[0]["text"].begins_with("Who signed off"), "a speaker's name is matched to their id (for the portrait)")
 	check(lines.all(func(l): return not l["text"].begins_with("#")), "notes are not lines")
 	check(_s.script("sc_x11_writ").is_empty() and _s.script("sc_nope").is_empty(), "no file, no script")
 	var memory: Array = _s.script("sc_f00_post")
@@ -124,9 +124,10 @@ func _run() -> void:
 	var n: int = _s.script("sc_d01_post").size()
 	check(ls._name.text == "" and ls._footer.text.contains("line 1 of %d" % n), "the first line is narration: no name (%s)" % ls._footer.text)
 	ls.advance()
-	check(ls._name.text == "Hedron" and ls._portrait.speaker_id == "u_hedron" and ls._portrait.visible, "the next is Hedron's, with Hedron's portrait")
-	for i in n - 2:
-		check(not ls.advance(), "line %d" % (i + 3))
+	ls.advance()
+	check(ls._name.text == "Dietmar" and ls._portrait.speaker_id == "u_dietmar" and ls._portrait.visible, "the third is Dietmar's, with Dietmar's portrait")
+	for i in n - 3:
+		check(not ls.advance(), "line %d" % (i + 4))
 	check(ls.advance() and _s.queue.is_empty(), "past the last line the screen is done")
 	ls.queue_free()
 	await process_frame

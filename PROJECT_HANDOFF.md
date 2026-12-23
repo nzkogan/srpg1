@@ -11,8 +11,8 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
   barracks, forges, mounts, the deputy's ledger, the trial, the epilogue roll and the patron procs. About 2,500 headless
   test checks and a map sweep run on every push.
 - **Plays in a browser:** CI exports a web build (Compatibility renderer, single-threaded).
-- **No art, no audio, little written dialogue** (as of 2026-12-23, three scenes are in Nick's words, all in *The Drowned
-  March*; the rest are placeholders). Every visual is procedural. The 29 scenes are one-line specs; the 153
+- **No art, no audio, little written dialogue** (as of 2026-12-23, three scenes in *The Drowned March* are in Nick's
+  words, and chapter 1's two partly are; the rest are placeholders). Every visual is procedural. The 29 scenes are one-line specs; the 153
   support chains are summaries.
 
 ## Decisions from the 2026-11-17 review

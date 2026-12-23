@@ -56,7 +56,8 @@ Don't build it. (Q323 to Q327)
 | Two support talks after each chapter won | `game/scripts/supports.gd`, `game/scripts/support_viewer.gd` |
 
 Planned but not built: the Kindra chapter (`docs/design/KINDRA_DESIGN.md`, with Nick's scenes for it word for word).
-Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nick is writing it now.
+Chapter 1's opening is now in Nick's words, with TK lines where he hasn't written yet: `game/dialogue/sc_d01_pre.txt` and
+`game/dialogue/sc_d01_post.txt`.
 
 ## Where graphics would help
 
@@ -75,6 +76,6 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- What does Hedron answer when Dietmar asks who he is? (Q341)
+- What does the Avatar say back to Hedron? (Q342)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
