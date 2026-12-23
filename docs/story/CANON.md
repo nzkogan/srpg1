@@ -164,7 +164,11 @@ would have this poison”, and that “his city state prefers strong trading rel
 (Q348).
 Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
-maneuvering was impacting government, generic stuff” (Q338). In *The weighbridge* the army takes food from a house that can't
+maneuvering was impacting government, generic stuff” (Q338). 
+
+They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
+cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
+allies” (Q349). In *The weighbridge* the army takes food from a house that can't
 refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
@@ -408,7 +412,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q349.** After that drink, what makes the Avatar, Sigrun, Dietmar and Hedron stick together?
+- **Q350.** When the company reaches the weighbridge, what do they walk in on?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

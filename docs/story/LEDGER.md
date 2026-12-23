@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 350. Move a question to "Answers" when Nick answers it.
+Next number: 351. Move a question to "Answers" when Nick answers it.
 
-- **Q349.** After that drink, what makes the Avatar, Sigrun, Dietmar and Hedron stick together?
+- **Q350.** When the company reaches the weighbridge, what do they walk in on?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1341,3 +1341,10 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 
 > He doesn't know why these people would have this poison, his city state prefers strong trading relationships and
 > doesn't want to be implicated
+
+### Q349: why the four stick together (2026-12-23)
+
+*Q349: After that drink, what makes the Avatar, Sigrun, Dietmar and Hedron stick together?*
+
+> The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the cash; Hedron is traveling that way
+> anyway to try and figure out what's going on with grain supplies with his trading allies
