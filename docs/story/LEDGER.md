@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 347. Move a question to "Answers" when Nick answers it.
+Next number: 348. Move a question to "Answers" when Nick answers it.
 
-- **Q346.** Over the drink, what does Hedron say about the poison, in his own words?
+- **Q347.** Where does hemsap come from?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1316,3 +1316,13 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 > Hedron tells them over the drink
 
 *Note:* his words are still open (Q346).
+
+### Q346: what Hedron says about the poison (2026-12-23)
+
+*Q346: Over the drink, what does Hedron say about the poison, in his own words?*
+
+> Hedron says 'Hard to say anyone that's been poisoned is lucky, but Dietmar this was your day. This blade was coated in
+> hemsap, the salve I gave you will prevent further damage but you nearly had one less arm to swing that weapon of
+> yours.'
+
+*Note:* the poison is hemsap, it costs a limb, and the antidote is a salve.

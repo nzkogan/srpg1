@@ -1,4 +1,4 @@
-# sc_d01_post -- after the fight, from NICK's answers (2026-12-23, story ledger Q332 to Q345). The spoken lines are his.
+# sc_d01_post -- after the fight, from NICK's answers (2026-12-23, story ledger Q332 to Q346). The spoken lines are his.
 # The narration only puts his staging in order. A TK line is a gap for Nick to write: don't fill it.
 > Dietmar has been grazed by a poisoned blade.
 Hedron: Step aside, I'm here to help.
@@ -6,5 +6,7 @@ Hedron: Step aside, I'm here to help.
 Dietmar: Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?
 Hedron: A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers either.
 Avatar: For better or for worse you have a sharp eye. Can we buy you a drink?
-> Over the drink, Hedron tells them the poison is from the other side of the continent.
-> TK: What does he say, in his own words?
+> Later, over the drink.
+Hedron: Hard to say anyone that's been poisoned is lucky, but Dietmar this was your day. This blade was coated in hemsap, the salve I gave you will prevent further damage but you nearly had one less arm to swing that weapon of yours.
+> He tells them hemsap comes from the other side of the continent.
+> TK: Where exactly, and how does he say it?
