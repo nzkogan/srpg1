@@ -52,9 +52,9 @@ vote. The council is a big circle of folks sitting down around a fire" (Q305). "
 the truth, including what she stands to gain" (Q306). "Bijou speaks first, they ask
 where the town will go" (Q307). "The Avatar answers, they tell them the monks took
 them in" (Q308). The vote: "They stand up one
-by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and who rides in the wagons (Q311).
+by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and what Anjuli says about leaving (Q312).
 What they won't leave behind: "Their elderly, they have to get elaborate wagons" (Q310). The wagons can be escort cargo, as
-in Diadem 3, so this needs no new rules.
+in Diadem 3, so this needs no new rules. In the first wagon: "Bijou's grandmother Anjuli", the oldest person in Kindra (Q311).
 
 ## What the game already has
 

@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 312. Move a question to "Answers" when Nick answers it.
+Next number: 313. Move a question to "Answers" when Nick answers it.
 
-- **Q311.** Who is the oldest person in Kindra, riding in the first wagon?
+- **Q312.** Bijou comes to help Anjuli into the wagon. What does Anjuli say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1059,3 +1059,9 @@ Read as: the monks took the Avatar in, as a child (Q285).
 *Q310: The town has to pack before the dam breaks. What won't they leave behind?*
 
 > Their elderly, they have to get elaborate wagons
+
+### Q311: the oldest person in Kindra (2026-12-23)
+
+*Q311: Who is the oldest person in Kindra, riding in the first wagon?*
+
+> Bijou's grandmother Anjuli
