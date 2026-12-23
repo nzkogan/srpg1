@@ -11,10 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 321. Move a question to "Answers" when Nick answers it.
+Next number: 322. Move a question to "Answers" when Nick answers it.
 
-- **Q320.** The talk between the Avatar and the old monk, from “why did you never tell me?” to the forgiveness, in Nick's
-  words. Q287, Q288 and Q318 say what happens in it.
+- **Q321.** The old monk says “I wanted you to live, and that is not living.” What does the Avatar say or do?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1125,3 +1124,20 @@ This confirms that the winged bull in the vision (Q317) is Haagenti.
 *Q319: The Avatar comes out of the vision and finds the old monk. What's the first thing they say to him?*
 
 > The Avatar asks him why he never told them
+
+### Q320: the Avatar and the old monk talk (2026-12-23)
+
+*Q320: The conversation, from "why did you never tell me?" to the forgiveness.* The forgiveness itself is still to come
+(Q321).
+
+> The Avatar- I'm not sure I can believe what I just saw. Old monk- what's the child? The Avatar- a village
+> ablaze...rune glazed villains...bells and an impossible figure, that somehow... I feel ...is you. Old monk- I've
+> always thought I cut a fine figure, but I don't know that I'd call it impossible. The Avatar- was that you? That
+> bull? Old monk- not in so many words, we'll call it a mutual benefactor. It's hard to tell anymore. The Avatar-
+> why didn't you tell me any of this? Old Monk- can't say you've ever asked me if I made any pacts with the Old
+> Ones as far as I remember. Could be wrong. Avatar- you know what I mean! With how I've struggled with direction,
+> who I should be... Old Monk- to what end? Dedicate your life to revenge against shadowy figures you've never
+> seen, likely as old as me? I've known those on that path. I wanted you to live, and that is not living.
+
+Notes: "what's the child?" is probably "what's that, child?" "The Old Ones" is a new name for the 72 demons, in the old
+monk's mouth.

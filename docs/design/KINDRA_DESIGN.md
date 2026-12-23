@@ -24,6 +24,22 @@ is his is quoted; the rest is a proposal.
 >
 > The gargoyle: perhaps we are both ready for our sunset
 
+## Nick's scene: the talk after the vision (Q320)
+
+Verbatim. The Avatar's answer, the forgiveness, is still to come (Q321).
+
+> The Avatar- I'm not sure I can believe what I just saw. Old monk- what's the child? The Avatar- a village
+> ablaze...rune glazed villains...bells and an impossible figure, that somehow... I feel ...is you. Old monk- I've
+> always thought I cut a fine figure, but I don't know that I'd call it impossible. The Avatar- was that you? That
+> bull? Old monk- not in so many words, we'll call it a mutual benefactor. It's hard to tell anymore. The Avatar-
+> why didn't you tell me any of this? Old Monk- can't say you've ever asked me if I made any pacts with the Old
+> Ones as far as I remember. Could be wrong. Avatar- you know what I mean! With how I've struggled with direction,
+> who I should be... Old Monk- to what end? Dedicate your life to revenge against shadowy figures you've never
+> seen, likely as old as me? I've known those on that path. I wanted you to live, and that is not living.
+
+Notes: "what's the child?" is probably "what's that, child?" "The Old Ones" is a new name for the 72 demons, in the old
+monk's mouth.
+
 ## Nick's scene: the last lesson (Q293)
 
 At the monastery, after the Avatar has forgiven him. Verbatim. Nick will revise some of it (Q294).
@@ -52,8 +68,8 @@ vote. The council is a big circle of folks sitting down around a fire" (Q305). "
 the truth, including what she stands to gain" (Q306). "Bijou speaks first, they ask
 where the town will go" (Q307). "The Avatar answers, they tell them the monks took
 them in" (Q308). The vote: "They stand up one
-by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and the talk with the old monk, from
-"why he never told them" (Q319) to the forgiveness (Q320).
+by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and the forgiveness (Q321).
+The talk with the old monk is written up to there (Q319, Q320, word for word in the ledger).
 The vision itself is written (Q317, in the ledger): Haagenti came because "the old monk called him to save the village" (Q318).
 What they won't leave behind: "Their elderly, they have to get elaborate wagons" (Q310). The wagons can be escort cargo, as
 in Diadem 3, so this needs no new rules. In the first wagon: "Bijou's grandmother Anjuli", the oldest person in Kindra (Q311). "She was in favor of
