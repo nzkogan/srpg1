@@ -153,7 +153,7 @@ askin'?' And start to fight” (Q331). The Avatar “uses his training from the 
 and Sigrun and Dietmar run in to help. “Sigrun asks what's going on” (Q343). The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
 first sign is that “Their weapons are dipped in poison from the other side of the continent” (Q332). The one who
 recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He steps out of
-hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339).
+hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339). He says it “brusquely, 'Step aside, I'm here to help'” (Q344).
 Dietmar asks: “Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?” (Q340)
 Hedron answers: “A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers either.” (Q341)
 Hedron is there because “He's a spy”

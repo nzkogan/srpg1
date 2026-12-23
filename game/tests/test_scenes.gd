@@ -124,10 +124,9 @@ func _run() -> void:
 	var n: int = _s.script("sc_d01_post").size()
 	check(ls._name.text == "" and ls._footer.text.contains("line 1 of %d" % n), "the first line is narration: no name (%s)" % ls._footer.text)
 	ls.advance()
-	ls.advance()
-	check(ls._name.text == "Dietmar" and ls._portrait.speaker_id == "u_dietmar" and ls._portrait.visible, "the third is Dietmar's, with Dietmar's portrait")
-	for i in n - 3:
-		check(not ls.advance(), "line %d" % (i + 4))
+	check(ls._name.text == "Hedron" and ls._portrait.speaker_id == "u_hedron" and ls._portrait.visible, "the next is Hedron's, with Hedron's portrait")
+	for i in n - 2:
+		check(not ls.advance(), "line %d" % (i + 3))
 	check(ls.advance() and _s.queue.is_empty(), "past the last line the screen is done")
 	ls.queue_free()
 	await process_frame

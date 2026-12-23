@@ -76,6 +76,6 @@ Chapter 1's opening is now in Nick's words, with TK lines where he hasn't writte
 
 ## Open for Nick
 
-- What does the Avatar say back to Hedron? (Q342)
+- How does Hedron say where the poison is from? (Q345) What does the Avatar say back to him? (Q342)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

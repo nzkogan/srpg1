@@ -11,8 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 344. Move a question to "Answers" when Nick answers it.
+Next number: 346. Move a question to "Answers" when Nick answers it.
 
+- **Q345.** How does Hedron tell them the poison is from the other side of the continent?
 - **Q342.** What does the Avatar say to Hedron's "none of you lot strike me as day laborers either"?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -1296,3 +1297,9 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 
 > Some guy named Rickard tells them that shipments are passed due at the granary, but he can't be be arsed to see why
 > this late in the day. Sigrun asks what's going on.
+
+### Q344: what Hedron says as he steps out (2026-12-23)
+
+*Q344: What does Hedron say as he steps out?*
+
+> Hedron tells the group brusquely, 'Step aside, I'm here to help'
