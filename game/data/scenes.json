@@ -416,5 +416,38 @@
     "summary": "The ash field and the clearing in it, full of doves, and the Karkadann standing over them. Nothing about it is a riddle: it guards what it has decided to guard.",
     "status": "drafted",
     "word_count": "127"
+  },
+  {
+    "scene_id": "sc_m21_pre",
+    "chapter_id": "ch_m21",
+    "type": "pre-battle",
+    "speaker_ids": "u_brandt|npc_tyra",
+    "depends_on_flags": null,
+    "depends_on_units": "u_brandt",
+    "summary": "Brandt reaches Tyra and Orion before the company can.",
+    "status": "drafted",
+    "word_count": "20"
+  },
+  {
+    "scene_id": "sc_m21_reunion",
+    "chapter_id": "ch_m21",
+    "type": "post-battle",
+    "speaker_ids": "u_avatar|u_brandt|npc_tyra|npc_orion",
+    "depends_on_flags": null,
+    "depends_on_units": "u_brandt",
+    "summary": "At the refugee camp, Orion learns that the man who saved him is his father.",
+    "status": "drafted",
+    "word_count": "173"
+  },
+  {
+    "scene_id": "sc_m21_goodbye",
+    "chapter_id": "ch_m21",
+    "type": "post-battle",
+    "speaker_ids": "u_brandt|npc_tyra|npc_orion",
+    "depends_on_flags": null,
+    "depends_on_units": "u_brandt",
+    "summary": "The next morning, before the company rides. Tyra gives Brandt the amulet.",
+    "status": "drafted",
+    "word_count": "109"
   }
 ]

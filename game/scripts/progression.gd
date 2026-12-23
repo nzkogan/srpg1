@@ -331,7 +331,15 @@ func promotion_options(unit_id: String) -> Array:
 	if cur.is_empty():
 		return out
 	if cur["tier"] == "personal":
-		out.append(_option(cur))
+		# a personal class certifies into what canon's certifies_into lists (the Vitez: the Swordmaster), else it
+		# keeps its own level-15 milestone
+		var targets := str(cur.get("certifies_into", "") if cur.get("certifies_into") != null else "")
+		for t in targets.split("|", false):
+			var cls = Canon.find_by("classes", "class_id", t.strip_edges())
+			if cls != null:
+				out.append(_option(cls))
+		if out.is_empty():
+			out.append(_option(cur))
 		return out
 	for cls in Canon.get_table("classes"):
 		if cls.get("promotes_from") != cur["class_id"]:
@@ -556,6 +564,20 @@ func ability_effects(unit_id: String) -> Array:
 	for id in chosen(unit_id):
 		var row := ability_row(id)
 		if not row.is_empty():
+			out.append(row)
+	out.append_array(gifts(unit_id))
+	return out
+
+## Ability rows given to one unit by winning one map (pool "gift:<map_id>:<unit_id>"), e.g. Tyra's amulet for Brandt.
+## They always apply, take no slot and are in nobody's pool. With a map_id: what winning that map gives them.
+func gifts(unit_id: String, map_id := "") -> Array:
+	_index()
+	var out: Array = []
+	for row in _abilities:
+		var parts := String(row["pool"]).split(":")
+		if parts[0] != "gift" or parts[2] != unit_id:
+			continue
+		if parts[1] == map_id or (map_id == "" and GameState.won_maps.has(parts[1])):
 			out.append(row)
 	return out
 

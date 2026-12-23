@@ -564,6 +564,60 @@
     "notes": "Mounts: HP the Simurgh restores at the start of each of your turns to its rider and every ally beside them (canon: 5 flat)."
   },
   {
+    "param_id": "prm_heal_base",
+    "value": 10,
+    "text": null,
+    "notes": "Heal (any unit whose class has the faith art, [H] on the battle map): HP restored to an adjacent wounded ally is heal_base + the healer's MAG, never past max HP. Nick, 2026-12-19 (story ledger)."
+  },
+  {
+    "param_id": "prm_heal_exp",
+    "value": 10,
+    "text": null,
+    "notes": "Heal: EXP the healer earns per heal, before multipliers (a fight with an equal-level enemy pays exp_base = 10)."
+  },
+  {
+    "param_id": "prm_far_heal_level",
+    "value": 10,
+    "text": null,
+    "notes": "Far heal: the level at which a roster unit who can heal may heal an ally who isn't beside them. Nick, 2026-12-22 (story ledger, Q287): a white magic equivalent of Physic. DRAFTED level."
+  },
+  {
+    "param_id": "prm_far_heal_range",
+    "value": 6,
+    "text": null,
+    "notes": "Far heal: how many tiles away the ally may be. DRAFTED."
+  },
+  {
+    "param_id": "prm_far_heal_uses",
+    "value": 3,
+    "text": null,
+    "notes": "Far heal: times per battle, for each healer. A heal beside the healer is never limited. DRAFTED."
+  },
+  {
+    "param_id": "prm_far_heal_base",
+    "value": 5,
+    "text": null,
+    "notes": "Far heal: HP restored is far_heal_base + the healer's MAG (a heal beside the healer is heal_base + MAG). DRAFTED."
+  },
+  {
+    "param_id": "prm_riposte_take_pct",
+    "value": 10,
+    "text": null,
+    "notes": "Chi Riposte (the Avatar, [K] on the battle map): percent more damage taken from each blow while in the stance, until your next turn. Nick, 2026-12-22 (story ledger, Q294)."
+  },
+  {
+    "param_id": "prm_riposte_deal_pct",
+    "value": 20,
+    "text": null,
+    "notes": "Chi Riposte: percent more damage the Avatar deals when answering an attack in the stance. Nick, 2026-12-22 (story ledger, Q294)."
+  },
+  {
+    "param_id": "prm_enemy_heal_below_pct",
+    "value": 60,
+    "text": null,
+    "notes": "Heal: an enemy faith unit spends its turn healing an ally it can reach that is below this percent of max HP (the most hurt first) instead of attacking. DRAFTED threshold."
+  },
+  {
     "param_id": "prm_charge_distance",
     "value": 3,
     "text": null,

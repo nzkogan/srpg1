@@ -21,9 +21,8 @@ stats and growths.
 
 ### Diadem
 - [Jost](u_jost.md) · Trained (axe) · *Look not filled in*
-- [Ricberta](u_ricberta.md) · Trained (lance) · *Look not filled in*
 - [Emmerich](u_emmerich.md) · Trained (reason) · *Look not filled in*
-- [Sigrun](u_sigrun.md) · Trained (sword) · *Look not filled in*
+- [Sigrun](u_sigrun.md) · Vitez · *Look not filled in*
 - [Waldrada](u_waldrada.md) · Trained (lance) · *Look not filled in*
 - [Tancred](u_tancred.md) · Trained (bow) · *Look not filled in*
 - [Kest](u_kest.md) · Footpad · *Look not filled in*
@@ -38,6 +37,7 @@ stats and growths.
 
 ### Both routes
 - [Avatar](u_avatar.md) · Strategist · *Look not filled in*
+- [Ricberta](u_ricberta.md) · Trained (lance) · *Look not filled in*
 - [Kheldar](u_kheldar.md) · Factor · *Look not filled in*
 - [Rinsa](u_rinsa.md) · Sapper · *Look not filled in*
 

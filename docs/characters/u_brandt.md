@@ -25,7 +25,7 @@ or blank them to leave them out of the prompt.
 
 <!-- look:start -->
 - Presents as:
-- Age:
+- Age: 29
 - Build: heavy-set, slow, planted (DRAFTED from the growth profile)
 - Face and hair:
 - Clothes:
@@ -47,5 +47,5 @@ Yours: comments from the flipbook and image-model rounds. Kept when the sheets a
 Some of Look is still drafted or blank (who they present as and their age matter most), so this prompt is a draft. Attach one of Erin's paintings as the style reference, then paste:
 
 ```text
-Use the attached painting only as a style reference: its brushwork, its flat planes of colour and its muted, warm palette, in the manner of a Cézanne-influenced acrylic painter. Do not copy its subject or composition. Paint Brandt, a lance-bearer. Build: heavy-set, slow, planted. Holding an iron lance. Colours: an ochre and olive accent. Half-length portrait, three-quarter view, eyes toward the viewer, against a plain painted background. Grounded, practical clothing that has been worn and repaired; no fantasy armour flourishes, no anime or comic styling, no glossy rendering. No text, no border, no signature. Portrait orientation, 4:5.
+Use the attached painting only as a style reference: its brushwork, its flat planes of colour and its muted, warm palette, in the manner of a Cézanne-influenced acrylic painter. Do not copy its subject or composition. Paint Brandt, 29, a lance-bearer. Build: heavy-set, slow, planted. Holding an iron lance. Colours: an ochre and olive accent. Half-length portrait, three-quarter view, eyes toward the viewer, against a plain painted background. Grounded, practical clothing that has been worn and repaired; no fantasy armour flourishes, no anime or comic styling, no glossy rendering. No text, no border, no signature. Portrait orientation, 4:5.
 ```

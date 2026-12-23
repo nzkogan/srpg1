@@ -1,0 +1,22 @@
+# sc_m21_reunion -- NICK's own scene (2026-12-22, story ledger Q300, with Orion's new line from Q303). Don't rewrite it.
+# Only capitals and three slips of the pen were touched: "going with you", "need find", "longtime".
+# Nick cut "And deserve to see a better version of me now" (Q304). The goodbye is sc_m21_goodbye.
+Avatar: Is everyone ok? And what's going on with you Brandt? I'm surprised you made it through that battle.
+Brandt: I...I have someone, no, some people I need to find.
+Avatar: We ride tomorrow, do what you must.
+> The refugee camp.
+Brandt: ...Tyra...I don't know what to say.
+Tyra: Been a long time since you had anything useful to say, that's for sure.
+Brandt: And Orion...look at that, you've got your mother's eyes.
+Orion: Mom, why are you talking to the man like that? He just saved us.
+Tyra: Orion, sometimes-
+Brandt: Aye lad you deserved better than only seeing me now. As does your mother.
+Orion: Wait...Mom, is this my dad?
+Tyra: Sweetheart, I never wanted you to find out this way...yes, this man is your father.
+Orion: But how? And how could you?
+> Orion faces Brandt.
+Orion: And why would you leave me? Was I not worth it?
+Brandt: Never that Orion...
+Orion: How could you? How could you?
+> Orion sobs, beating Brandt's chest. Brandt hugs Orion, locking eyes with Tyra.
+Brandt: I can't give you ten years back, but I can give you everything I have.

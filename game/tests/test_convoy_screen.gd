@@ -38,8 +38,8 @@ func _initialize() -> void:
 	check(s.unit_ids.size() == 18 and s._units_list.item_count == 18, "18 units listed")
 	check(s._convoy_list.item_count == 7, "the convoy shows its 7 starting weapons")
 	check(s.selected_unit() == s.unit_ids[0] and s._inv_list.item_count == 1, "the first unit and their starting weapon show")
-	check(s._inv_list.get_item_text(0) == "* Iron Sword (45)", "the equipped weapon is starred: '%s'" % s._inv_list.get_item_text(0))
-	check(s._units_list.get_item_text(0).contains("Iron Sword (45)"), "roster rows show what each unit has equipped")
+	check(s._inv_list.get_item_text(0) == "* Iron Gauntlet (45)", "the equipped weapon is starred: '%s'" % s._inv_list.get_item_text(0))
+	check(s._units_list.get_item_text(0).contains("Iron Gauntlet (45)"), "roster rows show what each unit has equipped")
 	var edda_i: int = s.unit_ids.find("u_edda")
 	check(s._units_list.get_item_text(edda_i).ends_with("--"), "an unarmed unit shows '--'")
 

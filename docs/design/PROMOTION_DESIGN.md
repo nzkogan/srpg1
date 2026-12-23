@@ -49,6 +49,11 @@ level after.** Because levels never reset and nothing is capped, the *only* thin
 The menu is which class, never when: the four order classes of the unit's art (one per movement type), plus any
 hybrid sibling whose unlock map you've won. Personal-class units (Avatar, Gunnar, Edda, Kheldar) have a
 *milestone* at 15 -- same cost, jump, growth and slot, no class change. Kest advances Footpad -> Thief.
+A personal class can instead name where it certifies, in canon's `classes.certifies_into` (pipe-separated; the
+validator checks the targets exist and are order, hybrid or personal). Sigrun's Vitez (sword + faith, her junior
+holy-warrior class) certifies into the Swordmaster, which is sword only, so she stops healing when she certifies.
+Nick, 2026-12-21: "exarch should be a senior version on the sanctification route, vitez will be the junior version"
+and "Will just be a swordmaster if no Sanctification".
 Dietmar and Torvald are already order tier and have nothing to certify.
 
 **Recertification.** A certified order-class unit may switch to another order class *of the same art* for half the
@@ -58,7 +63,9 @@ ability picks the new class can't offer are dropped. Hybrids are not a recertifi
 **Hybrid unlocks** (`classes.unlock_map_id`, drafted, thematic): Billman = Throat Pass (map_tp19, where the
 halberd-bearers stand), Ferryman = the Drowned March's lake (map_p_poemen), Pardoner = the mercy chapter
 (map_h33_mercy), Ash Ascetic = the Stepped Coast's lake (map_p_pambo), Miasma Warden = the Dove Colony
-(map_p_karkadann). Until then they show red and locked, with the map to win.
+(map_p_karkadann). Until then they show red and locked, with the map to win. The **Templar** (lance + faith, from
+Trained (lance); added 2026-12-19 at Nick's word, story ledger Q239) has no unlock map yet and is offered at level 15
+like an order class. Where it opens waits on which faith's knights they are (Q239).
 
 **Late joiners.** The first time a unit is fielded (not merely looked at), if it is more than 3 levels under the
 squad median it is raised to **median - 3** by its own expected growth (no dice, so it is repeatable). Units
@@ -215,7 +222,15 @@ barracks lists them under "Other deeds" with progress.
   - A main unit that is alive and **within 2 tiles of the goal** (`delivery_radius`) when a wagon is delivered has
     escorted it and earns the deed (one delivery is enough). **W** selects the next cargo unit (the number keys only
     reach the first nine units).
-  - Maps with the older "escort" shape and no cargo (x11, m21) are unchanged.
+  - Maps with the older "escort" shape and no cargo (x11) are unchanged.
+  - **The Drowned March (m21) escorts people** (Nick, 2026-12-22, ledger Q265 and Q266): Orion and five civilians,
+    `cargo_units.person = yes`, so the screen says civilians. Orion is `must_survive`: if he dies the map is lost. It is
+    won when he is across and nobody is left on the causeway. DRAFTED: their hit points and start tiles, that the other
+    five may die without ending the game, and Brandt taking Kheldar's place in the default squad.
+    Since 2026-12-23 (ledger Q301) Tyra is there too and must also live. The three of them start cut off, halfway up the
+    causeway (`maps.start_tiles`), with two privateers coming up behind (all drafted). Seven people to escort now.
+    Brandt's death there also loses the map (`maps.must_live_ids`, ledger Q264). Winning gives him Tyra's amulet, an
+    ability with the pool `gift:<map>:<unit>`: always on, no slot, nobody can pick it. The +10 hit is DRAFTED.
   - Not modelled: civilians chasing the cart and looters killing them (a01's own note), the wagons' defence and the
     cart's HP (first-pass numbers), and who stayed *with* the cargo along the way -- only who is near at the end.
 
@@ -342,6 +357,14 @@ the +5 growth and the silver weapons immediately, and nobody has to optimise a l
 - First-pass numbers: the fee curve, the +25 jump, the +5 growth, the EXP formula and the ability values are all
   rows in `promotion_rules` / `abilities` and want playtesting.
 - The unlock maps are my thematic guesses; canon doesn't say when hybrids open.
+- The Templar's details are guesses: hybrid tier, infantry movement, no signature skill or class ability, no unlock
+  map. Since the heal action (HEAL_DESIGN.md) it heals, as every faith class does.
+- The Exarch (cls_exarch, Sigrun's senior form on the Sanctification route) is in canon but never offered. No signal
+  says a run is on the Sanctification route before its last map (`ascension_signals` isn't built), so there is
+  nothing to gate it on yet. Nick (ledger Q241): she is blessed by the Enlightened One after heroic deeds, in a
+  chapter set at the time final (paragon) classes open. His road is now six chapters (e31, four shared chapters
+  e32-e35, then Sanctification or The Idol at 36), and the blessing goes in one of e32-e35, chosen when they have
+  maps and the squad's level there can be measured.
 - Support partners don't share EXP (an easy, thematic addition).
 
 ## Where it lives

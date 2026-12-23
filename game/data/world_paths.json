@@ -340,5 +340,14 @@
     "kind": "trail",
     "waypoints": null,
     "notes": null
+  },
+  {
+    "path_id": "path_still_town_kindra",
+    "from_location_id": "loc_still_town",
+    "to_location_id": "loc_kindra",
+    "route": "both",
+    "kind": "trail",
+    "waypoints": null,
+    "notes": null
   }
 ]

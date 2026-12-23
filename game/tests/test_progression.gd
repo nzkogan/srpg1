@@ -256,6 +256,17 @@ func _certification() -> void:
 	check(r["ok"] and _eq.unit_arts("u_jost") == ["axe", "lance"], "Jost certifies as a Billman and now knows axe AND lance")
 	check(_eq.can_wield("u_jost", "wpn_halberd"), "...so he can wield the halberd")
 	check(_p.stats_for("u_jost")["spd"] == 8 + int(_p.param("jump_spd")), "hybrids (infantry) carry no shape overlay")
+	# the Templar (Nick, story ledger Q239): lance + faith, open at level 15 to any lance unit
+	_reset(); _gs.gold = 5000
+	_p.state("u_ricberta"); _gs.progression["u_ricberta"]["level"] = 15
+	var tem_opt := {}
+	for o in _p.promotion_options("u_ricberta"):
+		if o["class_id"] == "cls_templar": tem_opt = o
+	check(not tem_opt.is_empty() and not tem_opt["locked"], "a lance unit is offered the Templar, unlocked")
+	check(not _eq.can_wield("u_ricberta", "wpn_faith_basic"), "before certifying, Ricberta can't wield a rite")
+	r = _p.promote("u_ricberta", "cls_templar")
+	check(r["ok"] and _eq.unit_arts("u_ricberta") == ["lance", "faith"], "Ricberta certifies as a Templar and knows lance AND faith")
+	check(_eq.can_wield("u_ricberta", "wpn_faith_basic") and _eq.can_wield("u_ricberta", "wpn_lance_mid"), "...so she wields rites and lances")
 	# the personal milestone and the shadow line
 	_reset(); _gs.gold = 5000
 	_p.state("u_avatar"); _gs.progression["u_avatar"]["level"] = 15
@@ -265,6 +276,16 @@ func _certification() -> void:
 	_p.state("u_kest"); _gs.progression["u_kest"]["level"] = 15
 	var kest_opts: Array = _p.promotion_options("u_kest")
 	check(kest_opts.size() == 1 and kest_opts[0]["class_id"] == "cls_thief", "Kest's line: Footpad -> Thief")
+	# the Vitez (Nick: "Will just be a swordmaster if no Sanctification"): Sigrun certifies into the Swordmaster,
+	# never into the Exarch (the Sanctification route's senior form, not gated yet) and not into her own milestone
+	_reset(); _gs.gold = 5000
+	_p.state("u_sigrun"); _gs.progression["u_sigrun"]["level"] = 15
+	check(_p.class_id_of("u_sigrun") == "cls_vitez" and _eq.unit_arts("u_sigrun") == ["sword", "faith"], "Sigrun starts a Vitez: sword AND faith")
+	var sig_opts: Array = _p.promotion_options("u_sigrun")
+	check(sig_opts.size() == 1 and sig_opts[0]["class_id"] == "cls_swordmaster" and not sig_opts[0]["locked"], "the Vitez is offered the Swordmaster, and only that")
+	check(not _p.promote("u_sigrun", "cls_exarch")["ok"] and not _p.promote("u_sigrun", "cls_vitez")["ok"], "neither the Exarch nor a Vitez milestone")
+	r = _p.promote("u_sigrun", "cls_swordmaster")
+	check(r["ok"] and _p.class_id_of("u_sigrun") == "cls_swordmaster" and _eq.unit_arts("u_sigrun") == ["sword"], "she certifies as a Swordmaster and the faith goes")
 	# natives are already promoted
 	check(_p.promotion_options("u_dietmar").is_empty() and not _p.promote("u_dietmar", "cls_paladin")["ok"], "Dietmar has nothing to certify")
 
@@ -335,7 +356,8 @@ func _abilities() -> void:
 	check(dpool.has("ab_charge") and dpool.has("ab_focus_lance") and not dpool.has("ab_skirmisher"), "Dietmar (Paladin): lance focus and Charge (riding), no infantry skill")
 	var apool: Array = []
 	for row in _p.pool("u_avatar"): apool.append(row["ability_id"])
-	check(apool[0] == "ab_orders" and apool.has("ab_improvise"), "the avatar's own skills come first")
+	check(apool[0] == "ab_monk_training" and _p.ability_row("ab_monk_training")["avoid"] > 0, "the Avatar's first pick is the monks' training: harder to hit (ledger Q249)")
+	check(apool.slice(0, 3) == ["ab_monk_training", "ab_orders", "ab_improvise"], "the avatar's own skills come first")
 	var gpool: Array = []
 	for row in _p.pool("u_gunnar"): gpool.append(row["ability_id"])
 	check(gpool.has("ab_deadshot"), "Gunnar has Deadshot")

@@ -1,0 +1,1216 @@
+# Story ledger
+
+Nick's answers, in his words, with the question each one answers. Below them, the questions still open.
+
+- Quotes are verbatim, typos included. A later answer beats an earlier one; a *Note* says where that happened.
+- `docs/story/CANON.md` is the readable version, and quotes from here.
+- The research, editor's notes and every question ever asked are in `LEDGER_ARCHIVE.md`, frozen on 2026-12-21. Don't
+  add to it, and don't read it whole: search it for a question number.
+- New answers go at the end of "Answers": a heading with the question number and date, the question, the quote. Keep
+  commentary to one line. Editor's notes belong in the conversation.
+
+## Open questions
+
+Next number: 332. Move a question to "Answers" when Nick answers it.
+
+- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
+- **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
+- **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
+- **Q245.** On The Idol, how does the party find out the ascension was a scam?
+- **Q109.** What sends a playthrough down the Enlightened One's road instead of the Hierophant's?
+- **Q239.** Which order does Ricberta take her vows in, and what does it ask of a knight? (Half answered: a celibate
+  knight in the faith of the Venerated.)
+- **Q97.** Who wears Samigina's seal in the present?
+- **Q107.** Are the runes at the end of part 1 the Enlightened One's ascension? What do they do there?
+- **Q223.** What is the pact ending called?
+- **Q180.** Should The chapterhouse be eased, or is the Assembly route meant to be this hard?
+
+The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
+
+### Where the workbook still disagrees with Nick
+
+Each needs his go-ahead before the workbook changes.
+
+- It calls Sanctification the good branch and The Idol the bad one. He has it the other way round, scare quotes
+  included (Q218, Q222), and the hidden signals follow the workbook.
+- It has no row for the pact ending (Q217, Q219).
+- It has no chapter for the Hierophant's soul trial (Q181).
+- The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) isn't built.
+
+## Answers
+
+### Q1. What the game is about (2026-12-18)
+
+*Q1: In a sentence or two, what is this game about: not the plot, but what a player should feel or believe differently
+by the end?*
+
+> This game is about how people's beliefs shape the arcs of civilizations, and how many of these beliefs are
+> arbitrary. Demons and gods are real because people believe they are, and these believes cause real damage to
+> people. The story is humanist in both the positive and negative light; humans do justice and injustice to each
+> other, and religion appears necessary, much to humanity's detriment. The player playing the game should be excited
+> about tactical decisions on the battlefield, they should feel clever about how they structure their army, they
+> should feel spiritually enriched and soothed by the setting, and they should feel awe about how their decisions
+> cascaded in to the narrative and the world we provide.
+
+### Q24 to Q28 (2026-12-18)
+
+*Q24: Name one belief in this world that is arbitrary and does real damage. Is the calendar schism (the sects fighting
+over the Venerated's birth date) the kind of arbitrary you mean?*
+
+*Q25: "Religion appears necessary." Necessary to whom, and for what? Does the game ever show people living without
+it?*
+
+*Q26: Is there anything in this world the game treats as simply true, not believed (the grain, the debts, death)?*
+
+*Q27: If gods are real because they are believed, what happens to a god whose name nobody can read any more?*
+
+*Q28: Can the player change what people believe, or only choose how to live with it?*
+
+> 24. The birth date schism is an excellent example, and very analogous to our world; we celebrate Xmas, a largely
+> pagan winter solstice festival, in the name of a messiah, and many scholars peg Jesus's birthday in April, as a
+> bunch of Jews at the time were obsessed with the Zodiac and were calling him 'the lamb of god.' Jesus as a
+> capricorn is very different than Jesus as an Aries :) .
+>
+> 25. Religion is necessary for humans because they cannot face Sarte's existential truths about the necessity of
+> death and how we have to try and find some 'deeper meaning', a final realized truth. The real truth is to love one
+> another and do your best to prioritize those you love most. We don't get a box score handed to us at pearly gates,
+> we most likely cease to be.
+>
+> 26. Simply true aside from physics? It's a fantasy setting, so we have cool unique animals that we don't need
+> Darwinian levels of explanation to reach how they're here. 'Magic' is real, in that people can manipulate the
+> elements with words and gestures, and that this manipulation can be enhanced through physical objects imbued with
+> power from the actions of gods, demons, and humans. The 'Magic' itself can also be enhanced via gods and demons, as
+> their manifestation from belief gives them superhuman capabilities. Death, taxes, guilt, and shame are all real as
+> well.
+>
+> 27. A god becomes something of a shell; a god is never truly killed as belief can be rekindled, but they do lie
+> dormant, and if you invoked them, any power you receive would be smaller. It's sort of like a fraction, if a
+> million people believe in a god and a thousand are invoking it's power, you're getting a thousand expected god
+> units. People are incentivized to grow belief in a god, but hoard the power of invocation. This is likely a
+> compelling difference between monotheism and polytheism.
+>
+> 28. The player can't really change how any one person believes directly through some sort of mechanic; characters
+> may change beliefs as a secondary effects of player choices, but this is not a large emphasis.
+
+### Q39. The afterlife (2026-12-18)
+
+*Q39: If belief makes gods real, can belief make an afterlife real? Do the dead in this world cease to be, even though
+a sect believes they go on to a post?*
+
+> noting the strain, an afterlife may exist, but it becomes torturous; every version of heaven if left uncheck for
+> ever would run out of novelty and eventually all would cease to be; in our world lack of faith will let your soul
+> rejoin the cycle of reincarnation. We'll keep it tidier than oblivion.
+
+### Q55 to Q59 (2026-12-18)
+
+*Q55: By "our world", did you mean the game's world? (A yes or no will do.)*
+
+*Q56: Do the dead in a heaven know it is going stale? Can they get out, say by losing their faith after death?*
+
+*Q57: When a religion dies out among the living, what happens to its heaven and the souls still in it?*
+
+*Q58: The Continuing Word rebaptises the dead by name off the parish lists. Under your rule, what does that do to a
+soul that was on its way back to the cycle?*
+
+*Q59: Is writing a name down an act of binding in this world? Think of Sargath's register, the enrolled plague dead,
+and the game's own fallen roll.*
+
+> yes, the game's world; the dead in a heaven do know it's going stale, and they have to go through a spiritual trial
+> to return to the reincarnation soul cycle; as a religion fades that heaven gradually fades and the souls therein
+> are forced in to the trial; a rebaptism is something of a curse, the later attempt to rejoin the cycle will have a
+> more difficult trial; only those with an authoritative power may bind, as defined by conviction- this words
+> atheists over agnostics, for the non-believing set; remind me of our current canon on the venerated
+
+### Q69 to Q71 (2026-12-19)
+
+*Q69: When conviction "works atheists over agnostics": does an atheist's conviction let them bind, protect them from
+being bound (by a rebaptism, say), or both?*
+
+*Q70: What is the spiritual trial like? Is it the same for every soul, or shaped by what the soul believed?*
+
+*Q71: Act 3 already has a worldly trial, the Hierophant's at Kaisareia. Should it echo the soul's trial?*
+
+> I think the atheist can bind and resists binding, nice counterbalance to the lack of divine magic and prejudice.
+> Spiritual trials are shaped by their own behavior, the trials are visible via temporary portals to the various
+> underworlds. The Hierophant's trial should mirror the soul trial of a key acolyte of a demon, we should research
+> the one best suited based on the lesser keys of Solomon.
+
+### Q83. The Hierophant's mirror (2026-12-19)
+
+*Q83: Which spirit's acolyte does the Hierophant's trial mirror, and why that one?*
+
+> The characters begin to think it references Belial and it is a red herring, it is Gamigin.
+
+Note: Gamigin became Samigina in Q94 to Q97.
+
+### Q91 to Q93 (2026-12-19)
+
+*Q91: Does the Belial herring reach back to Ur-Nashet (the world map already shows Belial's seal there), or is it only
+about the trial?*
+
+*Q92: What clue makes the characters suspect Belial?*
+
+*Q93: Who first works out that it is Gamigin, and how?*
+
+> Belial is just about the trial. They suspect Belial because they believe the power lies in the 'truth' they
+> pursue: the real answer is in how lives were lived. The fact that is Gamigin is revealed in part 2; the characters
+> find an ancient tome translating runes shown in the ceremony at the end of part 1
+
+### Q94 to Q97, and a question back (2026-12-19)
+
+*Q94: Gamigin keeps the account of sinners' souls. Is Gamigin the setting's clerk of souls, and does that mirror your
+clerk hero?*
+
+*Q95: Canon spells the spirit Samigina; the manuscript says Gamigin. Which name does the game use?*
+
+*Q96: Belial is the spirit that lies unless constrained. Does it matter to you that the decoy is the liar?*
+
+*Q97: Gamigin's seal "is to be worne by the Magician when he Invocateth". Who wears it in the present?*
+
+> Do we not have an ascendancy to godhood moment or something akin? I mean imagined runes being involved. It appears
+> my understanding was of the timeline is bad. Well tread lightly. Yes Gamigin mirrors the hero. Well switch Gamigin
+> to Samigina. It is perfect to me that the decoy is a liar. For 97, the candidates are the main character, the mage
+> closest to the main character, a potential double crossing enemy, or some lowkey monk-ish figure.
+
+### Q84 to Q86, and the shape of the trial (2026-12-19)
+
+*Q84: Who was the acolyte: someone from history (the Hundred Cities, the Long Reign) or someone the player meets?*
+
+*Q85: What did the acolyte do in life that shapes their trial?*
+
+*Q86: Does the Hierophant know about the acolyte, or is the mirror only for the player?*
+
+> The hierophant knows about the acolyte. The acolyte was someone whose mission was to resurrect belief in an old
+> demon. The hierophant's trial is a sermon on the Mount. The hierophant is breadcrumbed hints about the acolyte
+> throughout the act.
+
+### Q114 (2026-12-19)
+
+*Q114: "The hierophant is breadcrumbed hints": does someone leave the Hierophant clues, or is the Hierophant the trail
+the player follows? Which act?*
+
+> We show separate narrative scenes showing key events that occur with the hierophant. When do we have the trial?
+> Whats the context?
+
+### Q115 (2026-12-19)
+
+*Q115: Who preaches at the trial, and who are they preaching to?*
+
+> The hierophant preaches to the crowd after the party's docket. After the sermon sentencing is carried out
+
+### Q123 to Q124: the sermon (2026-12-19)
+
+*Q123: In two to five sentences, what does the Hierophant tell the crowd?*
+
+*Q124: Does the sermon answer the party's docket it has just heard, or does it ignore the party completely?*
+
+> The hierophant details how belief in him is there ticket to blessings in the current world and the afterlife, with
+> belief in him signaling their strength of character (as opposed to their actual deeds). Mercy on the hierophant is
+> mercy to everyone. He then pours salt on the earth and summons a beam of light from the heavens to the point. He
+> lights a torch from the beam with a stick, declares that the fire burning forever is the truth in his words.
+
+### Q135 (2026-12-19)
+
+*Q135: Who in the crowd needs his sermon to be true, and why?*
+
+> The starving poor who stole grain during the siege
+
+### Q139 (2026-12-19)
+
+*Q139: Under your law that behavior shapes the soul's trial, how does a soul trial weigh stealing grain to feed your
+children?*
+
+> Stealing grain wouldn't be a defining characteristic for a trial. The hierophant is at odds with the philosophical
+> thesis of the game; you can deify him and directly fight my philosophy if you like
+
+### Q146 (2026-12-19)
+
+*Q146: "You can deify him": did you mean that I should argue his side, or that the player can make him a god?*
+
+> These conflicts are fine, the player will have choices of how prosecution goes and whether the hierophant is
+> deified. We should answer other questions.
+
+Note: Q179 settles it: the bid can be backed, but it always fails.
+
+### Q6 and Q5: the hero (2026-12-19)
+
+*Q6: What does the Avatar want in chapter 1? What do they want in the last chapter?*
+
+*Q5: Feist gave us a kitchen boy and Eddings a farm boy. You made the hero a clerk counting grain that isn't there.
+Why a clerk?*
+
+> The avatar reflects secular neoliberal humanism; the avatar wants peace and for people to have the opportunity to
+> succeed on their own terms. The hero is a clerk because any decent Bildungsroman starts small, and we need
+> something that is reflective of a life of the mind, but not in an elitist fashion.
+
+### Q147 (2026-12-19)
+
+*Q147: A Bildungsroman ends with someone changed. What does the Avatar understand in the last chapter that they didn't
+in the first?*
+
+> I think if we want a twist on the Campbellian, he achieves a long held personal goal and finds reaching the
+> metaphorical summit mattered little; the journey and the people involved are what he cared about; his goals
+> organized his life but were somewhat meaningless.
+
+### Q154, Q155, Q153, Q159: who the Avatar is (2026-12-19)
+
+*Q154: What is the Avatar's long-held personal goal?*
+
+*Q155: When did he set it, and what was happening in his life at the time?*
+
+*Q153: Who taught the Avatar to read, and who gave them the post at the tally house?*
+
+*Q159: You wrote "he" for the Avatar. Is the Avatar always a man, or does the player choose?*
+
+> The avatar's family was killed by zealous bandits. She/He (player choice) was taken in by monks, taught to read,
+> and sent to the city at 16 when monastery life didn't suit them. He values their patience and wisdom, though he
+> could never align with their beliefs. The avatar wanted to know about themself and subconsciously find a family.
+> The journey of course provides the found family. A little hacky and sentimental, but BIG TRUTHS frequently are.
+
+### Q161 (2026-12-19)
+
+*Q161: What does the Avatar find out about their origins, and is it grand or ordinary?*
+
+> The avatar finds out their origins, and they are ordinary (though lowkey I am tempted to do otherwise on a
+> narcissistic angle; the Kohanim may be descended from Moses, technically)
+
+Note: Superseded by Q168: a descendant of Sargath.
+
+### Q168 and Q169: the Avatar descends from Sargath (2026-12-19)
+
+*Q168: If the Avatar learned they came from someone great and it *still* mattered little, would that make the summit
+hollower than an ordinary answer, or less hollow?*
+
+*Q169: The prologue says Sargath is the ancestor of "the Strategist line" and Nashar of "the whole clerk thread". Are
+those lineages of craft or of blood?*
+
+> I guess I do like them being descendants of someone great and it not mattering. He doesn't have special powers;
+> honestly in gameplay it should make him have higher susceptibility to divine magic attacks (low resistance). So
+> yeah, descendant of Sargath, but no powers, just his family targeted.
+
+### Q172 (2026-12-19)
+
+*Q172: Should the Avatar have low resistance to all magic (a workbook change), or to divine magic alone (a new rule,
+which the freeze rules out)?*
+
+> Lower resistance to all magic, then run autoplay
+
+### Q177 (2026-12-19)
+
+*Q177: Today the Avatar can die permanently and the campaign continues. Should the Avatar's death end the game, as in
+Fire Emblem, or is the company meant to go on without them?*
+
+> Avatar's death is game over, aside from the end game route where you support the new god; in that case it's game
+> over if the new god dies
+
+### Q179 (2026-12-19)
+
+*Q179: "The end game route where you support the new god": is that the Enlightened One's Sanctification, or a route
+where the player makes the Hierophant a god?*
+
+> New god is Enlightened One's Sanctification; the Hierophant's bid for godhood fails regardless, mostly for
+> narrative structure reasons
+
+### Q181: how the Hierophant falls (2026-12-19)
+
+*Q181: When the player has backed the Hierophant's bid, what does its failure look like on screen?*
+
+> We see the hierophant buried alive by what appears to be an avalanche from the mountain; the fire still burns- a
+> later sidequest returns to the site, touching the flame transports you to the underworld where the soul trial of
+> the hierophant takes place, you defeat all of his allies to be able to damage him, then he falls relatively
+> easily. The reward is an eternal flame tome
+
+### Q186 and the eternal flame tome (2026-12-19)
+
+*Q186: Who are the allies in his soul trial: his believers, the acolyte, the starving thieves of the siege, someone
+else?*
+
+> The fight is against the thieves, but their belief makes them more powerful than they envisioned; eternal flame
+> causes continuous burn damage to those on the square it was cast, with a maximum of three casts per map
+
+### Q191 (2026-12-19)
+
+*Q191: When the company defeats them, what happens to them: released to the cycle, or something else?*
+
+> They're released to the cycle once defeated
+
+### Q81, in progress (2026-12-19)
+
+*Q81: In one sentence, what did the Venerated actually teach before anyone argued about it?*
+
+> For 81, the only real choices appear to be Christian original sin, Muslim innate purity, or some kind of John Locke
+> hybrid of tabula rasa or its invert, I'm having a hard time deciding. Would like a mildly earthly, Mormon spin if
+> possible
+
+Note: Settled in the next entry.
+
+### Q81 (2026-12-19)
+
+*Q81: In one sentence, what did the Venerated actually teach before anyone argued about it?*
+
+> I think that the Venerated preaches that everyone has a divine purpose and that free will in any form is the
+> execution of that purpose.
+
+### Q197 (2026-12-19)
+
+*Q197: If every free act fulfills a divine purpose, what is the soul trial judging?*
+
+> The trial judges virtu and ethos
+
+### Q202 (2026-12-19)
+
+*Q202: Machiavelli's virtù (the skill and nerve to act, morality aside) or virtue in the older sense (excellence of
+character)?*
+
+> Aristotle
+
+### Q210 (2026-12-19)
+
+*Q210: Your saint and your trials are Aristotle's; your hero is closer to Sartre's. In this world, who is right?*
+
+> 'Right' is meaningless in a world of infinite combinatorial context
+
+### Q211 (2026-12-19)
+
+*Q211: The soul trial gives a verdict on every soul. If "right" is meaningless, what is the trial: one more
+perspective, or the one fixed point in the world?*
+
+> I should say 'right' mostly means the willingness to improve oneself and be better; all living entities endeavor
+> at many things impacting people in ways we can never know, all we can hope to do is embrace improving knowledge of
+> the self and others and leverage that in to greater kindness, a pro-social pact.
+
+### Q213 (2026-12-19)
+
+*Q213: The world runs on pacts nobody alive negotiated. Is the pro-social pact the one the living make with each other
+instead, and does the Avatar, Sargath's heir, make it?*
+
+> The pact is among the living, and in the 'good' ending Sargath makes (and embodies) it
+
+Note: Q217 changes who makes it: the Avatar.
+
+### Q217 (2026-12-19)
+
+*Q217: In the good ending, is it the Avatar who makes the pact (Sargath's heir), or Sargath himself, returned?*
+
+> The Avatar makes it, as Sargath's heir
+
+### Q218 (2026-12-19)
+
+*Q218: Which ending is the "good" one: Sanctification, or one canon doesn't have yet?*
+
+> New god is the 'bad' ending, though for a certain type of player they may like it
+
+### Q219 (2026-12-19)
+
+*Q219: Where does the pact ending sit: after the Idol is defeated, on the Hierophant branch, or on a route of its
+own?*
+
+> Idol is defeated
+
+### Q222 (2026-12-19)
+
+*Q222: Canon's telemetry makes the god genuine when the player has been kind and honest, which is now the bad ending.
+So the kindest player gets the bad ending. Is that the twist you want, or should the signals be re-read?*
+
+> I put the scare quotes on 'bad' for a reason, we're walking that Three Houses line of multiple valid endings, not a
+> strict Chrono Cross 'true' ending. If someone feels the perspective is most validated by benevolent monotheism
+> where they don't have to confront deeper truths god bless'em (pun not intended)
+
+### Q224 (2026-12-19)
+
+*Q224: In *Three Houses* each route validates its lord's view. Whose perspective does each of your four endings
+validate: Sanctification, the pact, Subterfuge (mercy) and the War (execution)?*
+
+> Sanctification validates the Venerated, who might need to be a net new character looking at our list so far; the
+> pact validates the Avatar; subterfuge validates Kheldar; War validates Ricberta
+
+### Q225 and Q228 (2026-12-19)
+
+*Q225: Should the Venerated appear on screen, and as what? Canon already has "the small odd traveler", a hidden god in
+the Emmaus register who is never confirmed.*
+
+*Q228: Ricberta joins only on the Diadem route. What does the War mean on an Assembly run, where she's never met?*
+
+> The Venerated will appear on screen as an NPC, though only a chapter or two before sanctification. We'll just make
+> Ricberta join earlier
+
+### Q231 and Q230 (2026-12-19)
+
+*Q231: Where should Ricberta join: an Assembly chapter as well as the Diadem one, or one chapter both routes pass
+through?*
+
+*Q230: When the Venerated appears, what are they: alive and old, a soul, or something else? (TRUTH.md #2)*
+
+> She should join similarly early on Assembly runs. The Venerated is alive.
+
+### Q232 (2026-12-19)
+
+*Q232: a03, a07, a09 and a10 are already full. Give those maps one more deploy slot for Ricberta, or have her take
+someone's place?*
+
+> Add a slot for her on those maps
+
+### Q233 (2026-12-19)
+
+*Q233: Why is a Diadem levy sergeant with the Assembly's company on an Assembly run?*
+
+> Solemn belief in the worthiness of the cause, and the mounting negative outcomes to her closest companions
+
+### Q234 (2026-12-19)
+
+*Q234: What has been happening to the people closest to Ricberta, and at whose hands?*
+
+> Ricberta saw comrades in arms forced to do war crimes, and her family was pushed by taxes to live in poverty, and
+> her father died
+
+### Q235 (2026-12-19)
+
+*Q235: On a Diadem run Ricberta has the same comrades, the same family and the same dead father, and she stays a
+Diadem sergeant. What keeps her there?*
+
+> She stays there because we auto-boost her support with her romantic love supports; love trumps awful politics
+
+### Q236 (2026-12-19)
+
+*Q236: When the game begins, are Ricberta and the one she loves already together, or does the player watch it happen?*
+
+> We watch it happen with Sigrun, but a seed was already there offscreen
+
+### Q237 (2026-12-19)
+
+*Q237: What was the seed between Ricberta and Sigrun before the game begins?*
+
+> The dispatch schedule will be their C support, their relationship is human chemistry, not an overwrought Jane
+> Austen deal; sometimes people vibe
+
+### The head start: a yes to the freeze exception (2026-12-19)
+
+> Yes, most folks only have one romantic pairing so far, this is not a big deal
+
+### Answer to Round 2q: a new support system, and the two of them (2026-12-19)
+
+> We're going to give a post chapter menu option to let finite character interactions happen if people want to
+> enhance supports, the being near each other in battle maps bit was always a little arbitrary. Ricberta is a little
+> rigid in pure of heart Sigrun has similar values but playfully nudges her to open up
+
+### Q238 (2026-12-19)
+
+*Q238: On an Assembly run Ricberta crosses over, and Sigrun, who is Diadem-only, stays behind on the other side. What
+becomes of the seed between them?*
+
+> The placeholders there will be re-written. If they are apart their destinies are separated, but both feel a
+> hollow place where the relationship should be while they focus on their duties. Ricberta becomes a Templar/holy
+> knight without Sigrun
+
+### Q239 (2026-12-19)
+
+*Q239: Which faith does Ricberta take her vows in, and what does that order ask of a knight?*
+
+> Create Templar for lance + faith, lots of faith users is fine, players need to heal somehow. Ricberta will be a
+> celibate knight in the faith of the venerated right? It can be a long arch
+
+### The heal action (2026-12-19)
+
+> Yes, design a heal action for faith classes
+
+### An early Diadem healer (2026-12-21)
+
+> Diadem needs a healer early, Sigrun could be one
+> We need a healer before that
+
+### Sigrun's class (2026-12-21)
+
+> Exarch
+
+Note: The next answer makes this the senior form; the junior is the Vitez.
+
+### Vitez and Exarch (2026-12-21)
+
+> Well, exarch should be a senior version on the sanctification route, vitez will be the junior version
+> Will just be a swordmaster if no Sanctification
+
+### Q241 (2026-12-21)
+
+*Q241: On the Sanctification route, Sigrun stops being a Vitez and becomes an Exarch. What happens to her, in the
+story, that makes her one?*
+
+> She is blessed by the enlightened one following heroic deeds in a chapter calibrated to when it's time to unlock final classes
+
+### Q242: the road gets longer (2026-12-21)
+
+*Q242: His road lasts only the last two chapters, and his seat (r16, the Toll League) comes in Act 2 on every run.
+Where and when does Sigrun do the heroic deed that earns his blessing?*
+
+> We should just make more chapters, the sanctification plot arc should be six chapters
+
+### Q243 (2026-12-21)
+
+*Q243: Between The Ledger Comes Due and the split, the Enlightened One's road now has four chapters with nothing in
+them. What happens on them?*
+
+> A faction of the old guard religions merges to confront and kill the enlightened one, culminating in a battle
+> where you must protect him for a long time as he 'ascends' and leaves this mortal plane in a manner that is
+> massively broadcast to the people; this 'locks in' his holiness to the populace writ large
+
+### Q244 (2026-12-21)
+
+*Q244: On a run that ends in The Idol, does this ascension still happen, and if it does, what do the people see?*
+
+> On the idol it's a scam
+
+### The ascension battle goes at e35 (2026-12-21)
+
+> Put battle at e35
+
+### Q246: what keeps the Avatar awake (2026-12-21)
+
+*Q246: When the Avatar lies awake, before any of this is about the fate of the world, what are they thinking about?*
+
+> The Avatar thinks about complexity and scope and being fair and just; secondarily wondering if he sacrifices too
+> much of themselves and what is the right balance
+
+### Q247: the inheritance (2026-12-21)
+
+*Q247: What has the Avatar already given up, before chapter 1, because it was the fair thing to do?*
+
+> The avatar learned of an inheritance due someone else he could access easily but decided to notify the children
+> impacted first
+
+### Q248: the edge of poverty, and the Avatar's arc (2026-12-21)
+
+*Q248: What would that inheritance have changed for the Avatar, if they had kept it?*
+
+> As an orphan in a large city he spent all his savings finding work, he's on the edge of poverty, the arc of the
+> story is him gaining authority, influence, and ability and trying to use that fairly as a tactician under difficult
+> circumstances
+
+### Q249: how the first fight starts (2026-12-21)
+
+*Q249: On the night of chapter 1, why does anyone follow the Avatar's orders?*
+
+> The Avatar uses his training from the monks to fend off several attackers, Sigrun and Dietmar join to help asking
+> 'what's going on?' essentially. From the training the Avatar should have a personal skill increasing Avoid. I've
+> always had a soft spot for dodge tanks. Maybe we switch the avatar's weapon to gauntlets instead of sword.
+
+Built: the skill (`ab_monk_training`, +15 avoid; he named it Drunken Monkey on 2026-12-22). The gauntlets are settled in Q250.
+
+### Q250: the monks' stash, and the gauntlets (2026-12-22)
+
+*Q250: Why do these monks teach fighting?*
+
+> The monks make a version of St. Germain/Chartreuse, they learned martial arts to protect their stash. The avatar
+> switches to Gauntlets
+
+Built: the Strategist fights with gauntlets.
+
+### The Avatar's fighting style (2026-12-22)
+
+> His style is akin to drunken monkey, fuck it
+
+### Q251: the raid, and the secret bargain (2026-12-22)
+
+*Q251: Who has tried to steal the monks' liqueur, and what happened?*
+
+> A Viking style war band from the north did it initially, and the monks didn't replenish their stocks for three
+> years; one of their leaders sought the blessing of one of the 72 demons in secret for the knowledge and power,
+> perhaps one most akin to Bacchus
+
+### Q251, settled: whose leader, where from, which demon (2026-12-22)
+
+> Leader of the monks; drowned march is perfect locale for Viking style folks; demon is Haagenti
+
+### Q252: the old monk, and the village (2026-12-22)
+
+*Q252: When the Avatar was brought to the monastery as a child, what did the leader who made the bargain know about
+them?*
+
+> The leader of the monks made the pact with the demon before the first knowledge of the venerated about 40 years
+> ago, he's old now; the monks thought the zealous bandits were the drowned men and proactively reached the avatar's
+> village and saw his parents slain
+
+### The raiders' name (2026-12-22)
+
+> Yes, call the raiders the drowned men
+
+### Q253: the old monk's lie, and the tome (2026-12-22)
+
+*Q253: What has the old monk told the Avatar about the night their parents died, and what has he left out?*
+
+> The old monk told the avatar the raiders wanted to steal their chartreuse, but they were actually trying to find an
+> old tome showing the rites necessary to revive the dead.
+
+### After Q253: the tome, the rite, and the drink's name (2026-12-22)
+
+> They suspected Sargath's heirs, as the family were the last to be known in possession of it; they gave it away long
+> ago. Same tome. The rite works, though it has awful side effects, not to be used on party members, closer to
+> necromancy. We'll call the chartreuse jardineur from now on.
+
+Note: "same tome" is the one in Q91 to Q93 that translates the runes and reveals Samigina.
+
+### Q254: who the killers wanted to revive (2026-12-22)
+
+*Q254: Who did the killers want to bring back from the dead?*
+
+> The killers were an extremist band seeking to revive the venerated.
+
+### Q256: the killers' faith (2026-12-22)
+
+*Q256: Which faith did the killers come from, and does that faith know what they did?*
+
+> The Continuing Word, and they don't know
+
+### Q257: after the killing (2026-12-22)
+
+*Q257: What became of the killers after that night?*
+
+> They split; half returned and reintegrated into society, the other half traveled east and continued their pursuit
+> of the tomb.
+
+### Q257, settled: the tome, and the tomb (2026-12-22)
+
+> Tome, but I do like the making a trip to the tomb regularly as their Mecca.
+
+### Q259: Brandt, from the drowned country (2026-12-22)
+
+*Q259: Who in the company grew up beside the drowned lake, and what do they miss about it?*
+
+> Brandt, very nostalgic for fishing, sailing and drinking. He's a good time.
+
+### Q260: why Brandt left (2026-12-22)
+
+*Q260: Why did Brandt leave the water?*
+
+> Brandt is an alcoholic womanizer with a child out of a wedlock, he was pressured to leave
+
+### Q261: Brandt and his child (2026-12-22)
+
+*Q261: The company reaches the drowned country in Act 2. What happens when Brandt sees his child again?*
+
+> When Brandt sees his child he breaks down and sobs with regret
+
+### Q262: the child (2026-12-22)
+
+*Q262: What does Brandt's child do while he's sobbing? (Asked with: how old are they?)*
+
+> The child is ten and doesn't recognize him
+
+### Q263: the mother, and what the son knows (2026-12-22)
+
+*Q263: Who raised Brandt's child, and what did they say about the father?*
+
+> Brandt is 29, a barmaid is the mother, the son knows who his father is and knows he's been a bum
+
+### After Q263: Tyra (2026-12-22)
+
+> We need to figure out when the party is in that part of the continent. The barmaid's name is Tyra.
+
+### Q265: the reunion comes first (2026-12-22)
+
+*Q265: Does he meet his son before the fighting in The Drowned March, or after it?*
+
+> He meets his son before; if the son dies it's a game over
+
+### Q266: Orion (2026-12-22)
+
+*Q266: What is the son's name, and who chose it?*
+
+> Put him on the drowned march map now along with another five civilians; his name is Orion
+
+### Q267: who named Orion (2026-12-22)
+
+*Q267: Who chose the name Orion, and why? (Asked with the Greek myth: a giant hunter, drunk, who forces himself on a king's daughter and is blinded and thrown out.)*
+
+> Tyra chose it, knowing exactly what it said about Brandt
+
+### Q268: Brandt and Tyra (2026-12-22)
+
+*Q268: What did Brandt do to Tyra? (In the myth, Orion is drunk and forces himself on a woman. How much of that does the name accuse him of?)*
+
+> Brandt had a crush on her as a youth, nothing came of it until that one night stand, no rape just a somewhat cowardly
+> man and a hurt woman
+
+### Q264: after the battle (2026-12-22)
+
+*Q264: When does Orion realize the sobbing man is his father, and what does he say?*
+
+> Orion learns after Brandt tells them after the battle; Brandt also can't die in the fight if he makes it there or it's
+> Game Over; Brandt promises to give half his salary to Tyra and asks for a chance at a family once the journey is
+> complete. Tyra partially forgives him and gives him an amulet that gives a boon to his hit%.
+
+### Q269: the amulet (2026-12-22)
+
+*Q269: How did Tyra get the amulet, and why does she still have it?*
+
+> It was her mother's, she kept it for Orion
+
+### Q270: Orion, Tyra's goodbye, and Solveig (2026-12-22)
+
+*Q270: What does Orion do when he learns who Brandt is, and when he sees the amulet go to him?*
+
+> Solveig should get secondary romance options; Orion is still upset; Tyra tells him 'Don't die, you dunce'
+
+### Q271: who Solveig could love (2026-12-22)
+
+*Q271: Besides Brandt, who could Solveig fall for, and why them?*
+
+> Gunnar and the Avatar; preferred ending with Gunnar, who teaches her that no prophecy should dictate the way life is
+> lived
+
+### Q272: Solveig's prophecy (2026-12-22)
+
+*Q272: What does the prophecy about Solveig actually say?*
+
+> Gunnar is 45 Solveig is 36; Solveig's prophecy is that she will haunt whoever she falls in love with provided the 'sun
+> still shines'; she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue
+
+### Q273: who has the sunstone (2026-12-22)
+
+*Q273: Who has the sunstone now, and what do they lose if it's destroyed?*
+
+> the sunstone is protected by a mythical beast
+
+### Q274: the beast and the sunstone (2026-12-22)
+
+*Q274: What is the beast that guards the sunstone, and why does it guard it?*
+
+> we'll make the sunstone embedded in the chest of the beast. The sunstone extended his life indefinitely, a reward for a
+> service done 500 years ago, carrying boulders to dam a river that flooded a town.
+
+### Q275: the beast is tired (2026-12-22)
+
+*Q275: After 500 years, does the beast still want to live?*
+
+> No, he's tired and ready to die
+
+### Q276: why the beast is still alive (2026-12-22)
+
+*Q276: If the beast is ready to die, what has kept him alive until now?*
+
+> The dam still needs him, the town would flood; the beast is a gargoyle
+
+### Q277: the dam and the town (2026-12-22)
+
+*Q277: When the gargoyle dies, what happens to the dam and the town?*
+
+> The party evacuates the town before the dam breaks, the paralogue has logistics about evacuating the town downstream
+
+### Q278: where the town is (2026-12-22)
+
+*Q278: What is the town below the gargoyle's dam called, and where is it?* Asked again with the painted map
+(`world_map_with_forges.png`) in front of him. The name is still open (Q279).
+
+> western portion of the high plateau
+
+### Q279: the gargoyle's town (2026-12-22)
+
+*Q279: What is the gargoyle's town called, and what do the people there love about it?*
+
+> it's called Nyingma, and the water at high elevation provides the opportunity to grow rare herbs that get people high
+
+### Q280: a new name for the town (2026-12-22)
+
+*Q280: Does the town keep the name Nyingma? It is the name of a living school of Tibetan Buddhism, the oldest.*
+
+> we can do a new name
+
+### Q281: Kindra (2026-12-22)
+
+*Q281: What do the people who live there call their town?*
+
+> the town is called Kindra, and the herb LSD-ish, providing empathy, abstract reasoning, and visual impact
+
+### Q282: what Kindra knows (2026-12-22)
+
+*Q282: What have the people of Kindra seen or felt, with the herb, about the gargoyle in their dam?*
+
+> they feel his exhaustion and know he's ready to die
+
+Voice note: the people of Kindra don't talk like hippies.
+
+### Q283: why Kindra hasn't let him go (2026-12-22)
+
+*Q283: They know he's ready to die. Why haven't they let him go?*
+
+> they have nowhere else to go and they're ashamed of it; their use of the herb makes them social outcasts elsewhere,
+> they're kind of treated like gypsies
+
+Editor's note: the comparison is to how the Roma have been treated. It is a reference for the prejudice, not a word for
+the game's text or a model for the people of Kindra.
+
+### Q284: who takes Kindra in (2026-12-22)
+
+*Q284: When the dam breaks and Kindra is gone, who takes them in?* He also answers the note asking for the outsiders' word
+for them.
+
+> the monks take them in; people call them invert
+
+Editor's note: "invert" was also a real late-19th-century term for gay people. Raised with Nick; his to keep or change.
+
+### Q285: why the monks say yes (2026-12-22)
+
+*Q285: Why do the monks open their doors to Kindra when nobody else will?*
+
+> they took in the avatar, they don't turn people away
+
+### Q286: Solveig and the gargoyle, and the old monk's lie (2026-12-22)
+
+*Q286: How does the Avatar find out that the old monk lied?* He also wrote the scene at the dam. The plan is in
+`docs/design/KINDRA_DESIGN.md`.
+
+> Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the gargoyle loses
+> its sense of self and fights back. The party needs to have long range healing options by this point. Solveig tells the
+> gargoyle "Your memory will stay with us forever, you may now rest". The gargoyle replies "Protect those below and you
+> may have your wish. Know that this stone binds my nature, you may be in danger." Solveig replies "We must accept risk
+> if we are to put fate in our own hands." The gargoyle replies then "perhaps we are both ready for our sunset". The
+> avatar finds out the old monk lies by doing the Kindred drug at the monastery and is attuned to a vision of the past.
+
+### Q287: the Avatar and the old monk (2026-12-22)
+
+*Q287: What does the Avatar do when they come out of the vision and the old monk is there?* He also names the herb, asks
+for healing at a distance, and settles that lore can belong to one route.
+
+> yes, the herb is called Kindred; the Avatar confronts the monk; the monk doesn't deny it, the Avatar forgives. We need
+> a white magic equivalent of physic before this. And it's ok if some lore is route exclusive, that what replayability
+> is, baby
+
+### Q288: what the old monk says (2026-12-22)
+
+*Q288: The old monk doesn't deny it. What does he say?*
+
+> he says he wanted to protect the avatar and that he succeeded; the avatar sensed the demon part via kindred and was
+> shocked, the monk volunteered the rest. The avatar receives a boon following the revelation; not sure if it should open
+> up a class or just improve might or add a combat skill
+
+### The boon, and guilt and shame (2026-12-22)
+
+*Asked whether the Avatar's boon should be a combat skill. He also sets a theme for the whole story. Q289 (where the boon
+comes from) is still open.*
+
+> I think it's a combat skill that uses HP to increase damage. As a subtle sidenote I do want to emphasize the
+> differences in guilt based cultures and shame based ones. The monks emphasize guilt, the venerated and hierophant are
+> more on the shame side.
+
+### Q289: the last lesson (2026-12-22)
+
+*Q289: Where does the Avatar's boon come from: who or what gives it to them?*
+
+> the old monk teaches it to them, his last lesson
+
+### Q290: why it is his last lesson (2026-12-22)
+
+*Q290: Why is it the old monk's last lesson?*
+
+> he's dying, the demon's pact is coming due
+
+### Q291: what Haagenti collects (2026-12-22)
+
+*Q291: What does Haagenti collect when the old monk's pact comes due?*
+
+> his soul, and all the wisdom he gained with it
+
+### Q292: what he taught (2026-12-22)
+
+*Q292: Haagenti takes back the wisdom. What happens to what the old monk already taught other people?*
+
+> they keep it, what he taught can't be taken back
+
+### Q293: the last lesson (2026-12-22)
+
+*Q293: The last lesson, in the monastery yard: what do the old monk and the Avatar say, and what is it called?* The skill
+is Soul Induction.
+
+> Old Monk- (smiling) what a blessing it is to see you shining on this day where I might teach you one final
+> lesson. Avatar- As long as you aren't worried about throwing out your back master, I am happy to learn. Old Monk:
+> This lesson is built on one I taught you long ago. Do you recall the chi riposte? Avatar- Of course, I use a
+> defensive stance to absorb my target's force and reverse it. Old Monk - good, then you are ready. Sense the power
+> that you have used in response, concentrate it within yourself, This rhythm will let you extract it in Soul
+> Induction like so, assume your stance." The old monk performs the routine, extracts the power from himself,
+> delivers a version of the blow. The avatar dutifully copies it. Old Monk - you learn far faster now than as a
+> stubborn child. I'm glad that I could see you in this state before the bill came due. Avatar - bill came do? What
+> do you mean? Aren't you done hiding things from me at this point? Old monk - I will after today young one. My
+> toughest choices are behind me, and I hope I have lent you the strength to make yours. I will see you on the
+> other side some day, don't judge me or our patron too harshly, we have all played our part. The monk steps back-
+> "As drink to my lips, my blood is bound, Haagenti I am yours, as then as is now". Haagenti materializes from
+> behind the monk, gives him a dark embrace and the old monk vanishes in to a portal to that heaven.
+
+### Q294: Haagenti is the monastery's patron (2026-12-22)
+
+*Q294: The old monk calls Haagenti "our patron". Whose patron is he?* He also plans to revise the last lesson's dialogue,
+and gives the rules for Chi Riposte.
+
+> the whole monastery's, the other monks just don't know it; I do need to fix some of that dialogue, we'll do it later.
+> Chi Riposte is another combat skill for the avatar, let's them take a defensive stance where they take 10% more damage
+> in order to deliver 20% more damage in response
+
+### Q295: after the old monk (2026-12-22)
+
+*Q295: With the old monk gone, what happens between Haagenti and the monastery?*
+
+> The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on
+
+### Q296: who meets the company at Kindra (2026-12-22)
+
+*Kindra has no people in it yet. (An editor's note, not a numbered question at the time.)*
+
+> Bijou greets the party at the entrance of Kindra; they operate as a pure Marxist democracy.
+
+"They" is read as the town, not Bijou.
+
+### Q297: Brandt's first words to Orion (2026-12-22)
+
+*Q297: After the battle, what's the first thing Brandt says to Orion?*
+
+> The first thing Brandt says to Orion is 'You deserved better, lad'
+
+### Q298: Orion's answer (2026-12-22)
+
+*Q298: After the battle, Brandt tells Orion "You deserved better, lad". What does Orion say back?*
+
+> Orion beats on Brandt's chest asking why he wasn't worth it, lotta rage, lotta baggage, hard for a youth to channel
+
+### Q299: what Brandt does (2026-12-22)
+
+*Q299: Orion is beating on Brandt's chest, asking why he wasn't worth it. What does Brandt do?*
+
+> he takes it, then pulls him in and holds him
+
+### Q300: the reunion (2026-12-22)
+
+*Q300: The reunion scene, start to finish. Does Brandt ever tell him why?* After *The Drowned March*. Still to come in the
+scene: the salary, the amulet and Tyra's goodbye (Q264, Q269, Q270).
+
+> Avatar- is everyone ok? And what's going with you Brandt? I'm surprised you made it through that battle. Brandt-
+> I...I have someone, no, some people I need find. Avatar-we ride tomorrow, do what you must. Enters scene at
+> refuge camp. Brandt-...Tyra...I don't know what to say. Tyra- Been a longtime since you had anything useful to
+> say, that's for sure. Brandt- And Orion...look at that, you've got your mother's eyes. Orion- why are you talking
+> to this man like that Mom? We've never seen him before. Tyra- Orion, sometimes- Brandt- aye lad you deserved
+> better than only seeing me now. As does your mother. And deserve to see a better version of me now.
+> Orion-wait...Mom, is this my dad? Tyra- sweetheart, I never wanted you to find out this way...yes, this man is
+> your father. Orion- but how? And how could you? (Facing Brandt) And why would you leave me? Was I not worth it?
+> Brandt- never that Orion... Orion-how could you? How could you? (Sobs while beating Brandt's chest). Brandt hugs
+> Orion while locking eye contact with Tyra: I can't give you ten years back, but I can give you everything I have.
+
+### Q301: what Orion sees of Brandt first (2026-12-22)
+
+*Q301: What does Orion see of Brandt before the scene at the camp?* On the map: Brandt, Orion and Tyra start together, cut
+off from the company.
+
+> He sees Brandt heroically go the extra mile to save him; this should be reflected on the battle map, Brandt is next to
+> him and Tyra
+
+### Q302: whether Tyra knows him (2026-12-22)
+
+*Q302: When Brandt reaches them on the causeway, does Tyra know him, and what passes between them?*
+
+> She knows it's him and that why she is a bit less confrontational than Orion, she's a mixture of exhausted and grateful
+
+### Q303: Brandt's line in the battle, and Orion's new line (2026-12-22)
+
+*Q303: At the camp, Orion now knows Brandt as the man who saved him. What does he say in place of "We've never seen him
+before"?*
+
+> In battle Brandt tells Tyra 'stay behind me, and keep him close'; Orion switches his style up at first post-battle,
+> saying 'Mom, why are you talking to the man like that? He just saved us'
+
+### Q304: Tyra's goodbye (2026-12-22)
+
+*Q304: The morning after: the goodbye, ending on "Don't die, you dunce".* The first clause is a cut to the reunion (Q300).
+
+> Cut the better version of me; Brandt- Tyra, I know the way back into your life isn't on horseback on my way out
+> of town. But I promise-. Tyra- I don't need your words now, he does (gesturing at Orion). Brandt presses a pouch
+> of gold into Tyra's hand ("take this"), bends down on one knee and looks at Orion. Brandt: Orion, you've got the
+> heart of a lion from your mother. Be brave and stand tall, I'll be back and I want you to tell me everything. And
+> Tyra-. Tyra- you can tell me when you're back, take this and Brandt? Brandt: yes Tyra? Tyra: Don't die you dunce.
+
+### Q305: how Kindra decides (2026-12-22)
+
+*Q305: How does the town decide to let the dam go?*
+
+> Solveig presents to the town council, then they vote. The council is a big circle of folks sitting down around a fire
+
+### Q306: what Solveig tells Kindra (2026-12-22)
+
+*Q306: What does Solveig say to the circle at Kindra?*
+
+> She tells them the truth, including what she stands to gain
+
+### Q307: the first voice in the circle (2026-12-22)
+
+*Q307: When Solveig finishes, who in the circle speaks first, and what do they say?*
+
+> Bijou speaks first, they ask where the town will go
+
+### Q308: who answers Bijou (2026-12-22)
+
+*Q308: Bijou asks where the town will go. Who answers, and what do they say?*
+
+> The Avatar answers, they tell them the monks took them in
+
+Read as: the monks took the Avatar in, as a child (Q285).
+
+### Q309: the vote (2026-12-22)
+
+*Q309: When the circle votes, what does the player see?*
+
+> They stand up one by one, Bijou stands last
+
+### Q310: what Kindra won't leave behind (2026-12-23)
+
+*Q310: The town has to pack before the dam breaks. What won't they leave behind?*
+
+> Their elderly, they have to get elaborate wagons
+
+### Q311: the oldest person in Kindra (2026-12-23)
+
+*Q311: Who is the oldest person in Kindra, riding in the first wagon?*
+
+> Bijou's grandmother Anjuli
+
+### Q312: Anjuli's good boots (2026-12-23)
+
+*Q312: Bijou comes to help Anjuli into the wagon. What does Anjuli say?*
+
+> She was in favor of leaving; she tells Bijou to fetch her good boots
+
+### Q313: the monastery door (2026-12-23)
+
+*Q313: Kindra reaches the monastery. Who opens the door, and what's the first thing they say?*
+
+> The old monk opens it, he says 'come in'
+
+### Q314: how the Avatar comes to take Kindred (2026-12-23)
+
+*Q314: At the monastery, how does the Avatar come to take Kindred?* This gives the time and the reason they stay; who
+offers it is Q315.
+
+> The weather is bad and they can't travel for a few days
+
+### Q315: who suggests Kindred (2026-12-23)
+
+*Q315: Who offers the Avatar Kindred, and what do they say?*
+
+> The old monk suggests it, thinks he would benefit
+
+"He" is read as the Avatar.
+
+### Q316: what the old monk suspects (2026-12-23)
+
+*Q316: When the old monk suggests Kindred, does he know what the Avatar will see?*
+
+> He suspects enough and he's at peace with it
+
+### Q317: the vision (2026-12-23)
+
+*Q317: The Avatar takes Kindred and sees the past. What's the first thing they see?*
+
+> The Avatar sees the warpainted face of the zealots with strange runic markings. A loud bell is ringing. People
+> are fleeing, he sees his parents' hands clasped, then gradually pull away from each other. He then sees a bull
+> with wings fly into the village, the zealots flee. A toddler walks up to the bull and holds a flower up to its
+> face. Then the avatar flashes back to current times.
+
+Read as: the winged bull is Haagenti (in the old demon books he appears as a bull with a griffin's wings), and the toddler
+is the Avatar. Both readings put to Nick. The monks who "saw his parents slain" (Q252) aren't in the vision.
+
+### Q318: why Haagenti came (2026-12-23)
+
+*Q318: Why did Haagenti come to the village that night?*
+
+> The old monk called him to save the village
+
+This confirms that the winged bull in the vision (Q317) is Haagenti.
+
+### Q319: the Avatar's first question (2026-12-23)
+
+*Q319: The Avatar comes out of the vision and finds the old monk. What's the first thing they say to him?*
+
+> The Avatar asks him why he never told them
+
+### Q320: the Avatar and the old monk talk (2026-12-23)
+
+*Q320: The conversation, from "why did you never tell me?" to the forgiveness.* The forgiveness itself is still to come
+(Q321).
+
+> The Avatar- I'm not sure I can believe what I just saw. Old monk- what's the child? The Avatar- a village
+> ablaze...rune glazed villains...bells and an impossible figure, that somehow... I feel ...is you. Old monk- I've
+> always thought I cut a fine figure, but I don't know that I'd call it impossible. The Avatar- was that you? That
+> bull? Old monk- not in so many words, we'll call it a mutual benefactor. It's hard to tell anymore. The Avatar-
+> why didn't you tell me any of this? Old Monk- can't say you've ever asked me if I made any pacts with the Old
+> Ones as far as I remember. Could be wrong. Avatar- you know what I mean! With how I've struggled with direction,
+> who I should be... Old Monk- to what end? Dedicate your life to revenge against shadowy figures you've never
+> seen, likely as old as me? I've known those on that path. I wanted you to live, and that is not living.
+
+Notes: "what's the child?" is probably "what's that, child?" "The Old Ones" is a new name for the 72 demons, in the old
+monk's mouth.
+
+### Q321: the forgiveness, and three changes to the talk (2026-12-23)
+
+*Q321: The old monk says "I wanted you to live, and that is not living." What does the Avatar say or do?* The changes are
+made in the copy in `docs/design/KINDRA_DESIGN.md`.
+
+> Cut 'could be wrong.' Switch ' rune-glazed' to 'men covered in...runes?' It was indeed 'what's that, child.' The
+> Avatar says he understands and embraces him.
+
+### Q322: the old monk on calling Haagenti (2026-12-23)
+
+*Q322: In the talk (Q320), what does the old monk say about the night he called Haagenti?* It goes right before "to what
+end?"
+
+> The old monk- a scout let me know they were on the move and I knew we couldn't reach you in time. But I knew
+> someone who could, someone who has watched you longer than I, I suppose. Some of what you have heard of the Old
+> Ones is true, some is not. Haagenti saved you on my behalf.
+
+### Q323: why Haagenti was watching (2026-12-23)
+
+*Q323: Haagenti had watched the Avatar longer than the old monk had. Why was he watching a small child?*
+
+> Haagenti was one of the gods Sargath bound
+
+The Avatar is Sargath's heir (Q168).
+
+### Q324: what Haagenti wants (2026-12-23)
+
+*Q324: Sargath bound Haagenti, and the Avatar is Sargath's heir. What does Haagenti want from them?*
+
+> He wants to be freed from the book
+
+### Q325: where Sargath's book is (2026-12-23)
+
+*Q325: Where is Sargath's book now?*
+
+> The book is in the library of the capital city
+
+Read as the great library at Kaisareia, the Diadem's capital. So it isn't the tome the zealots wanted, which the family
+gave away and nobody has found (Q253, Q255). Both readings put to Nick.
+
+### Q326: how to free Haagenti (2026-12-23)
+
+*Q326: What has to happen to Sargath's book for Haagenti to go free?*
+
+> Sargath's heir has to strike his name out
+
+### Q327: parked: Haagenti's freedom (2026-12-23)
+
+*Q327: The Avatar strikes out Haagenti's name. What does he do with his freedom?* Parked. Don't ask again until the endings
+are being written.
+
+> Whoa whoa that's gotta be one of the endings/sequel material too big a jump
+
+### Q328: how chapter 1 starts (2026-12-23)
+
+*Q328: Write the first meeting between the Avatar, Sigrun and Dietmar.* He starts earlier than the meeting. The meeting's
+lines are still to come, and `sc_d01_pre` stays a placeholder until then.
+
+> The chapter starts with the Avatar about to clock out. His boss has already left, and someone tells him there are
+> issues at the grainary, but they can't be arsed to go. By the time the Avatar gets there night is falling.
+
+### Q329: what the Avatar walks in on (2026-12-23)
+
+*Q329: Night is falling when the Avatar reaches the granary. What do they walk in on?*
+
+> Several men loading grain sacks onto a cart
+
+### Q330: the Avatar's first words to an enemy (2026-12-23)
+
+*Q330: What's the first thing the Avatar says to the men at the granary?*
+
+> The Avatar asks them who signed off on this

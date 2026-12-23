@@ -77,6 +77,9 @@ func _arm(uid: String, weapon_id: String, class_id: String) -> void:
 	_gs.progression[uid]["level"] = 15
 	_gs.gold = 100000
 	_p.promote(uid, class_id)
+	if _p.class_id_of(uid) != class_id:   # a personal-class unit (Sigrun, since 2026-12-21) can't certify out: set the class
+		_gs.progression[uid]["class_id"] = class_id
+		_gs.progression[uid]["promoted"] = true
 	_gs.gold = 0
 	_eq.ensure_ready()
 	_gs.inventories[uid] = [{"weapon_id": weapon_id, "uses": 30}]

@@ -11,7 +11,8 @@
     "provenance": "base",
     "notes": null,
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_sword",
@@ -25,7 +26,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_lance",
@@ -39,7 +41,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_axe",
@@ -53,7 +56,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_bow",
@@ -67,7 +71,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_brawl",
@@ -81,7 +86,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_reason",
@@ -95,7 +101,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tr_faith",
@@ -109,7 +116,8 @@
     "provenance": "base",
     "notes": "single aptitude, lv5+",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_swordmaster",
@@ -123,7 +131,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_sentinel",
@@ -137,7 +146,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_cavalier",
@@ -151,7 +161,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_dragoon",
@@ -165,7 +176,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_halberdier",
@@ -179,7 +191,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_general",
@@ -193,7 +206,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_paladin",
@@ -207,7 +221,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_falcon_knight",
@@ -221,7 +236,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_warrior",
@@ -235,7 +251,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_housecarl",
@@ -249,7 +266,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": "smite"
+    "map_actions": "smite",
+    "certifies_into": null
   },
   {
     "class_id": "cls_axe_knight",
@@ -263,7 +281,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_wyvern_lord",
@@ -277,7 +296,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_sniper",
@@ -291,7 +311,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_pavisier",
@@ -305,7 +326,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_bow_knight",
@@ -319,7 +341,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_sky_archer",
@@ -333,7 +356,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_grappler",
@@ -347,7 +371,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_war_monk",
@@ -361,7 +386,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_warlock",
@@ -375,7 +401,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_baron",
@@ -389,7 +416,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_mage_knight",
@@ -403,7 +431,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_bishop",
@@ -417,7 +446,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_great_shield",
@@ -431,7 +461,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_valkyrie",
@@ -445,7 +476,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_seraph_knight",
@@ -459,7 +491,8 @@
     "provenance": "state certification",
     "notes": "lv15+, pair-certified",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_ferryman",
@@ -473,7 +506,8 @@
     "provenance": "setting-new",
     "notes": "carry",
     "unlock_map_id": "map_p_poemen",
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_pardoner",
@@ -487,7 +521,8 @@
     "provenance": "setting-new",
     "notes": "seal not kill",
     "unlock_map_id": "map_h33_mercy",
-    "map_actions": "capture"
+    "map_actions": "capture",
+    "certifies_into": null
   },
   {
     "class_id": "cls_ash_ascetic",
@@ -501,7 +536,8 @@
     "provenance": "setting-new",
     "notes": "the Stepped Coast",
     "unlock_map_id": "map_p_pambo",
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_miasma_warden",
@@ -515,7 +551,8 @@
     "provenance": "setting-new",
     "notes": "born of the plague; Maren's destination",
     "unlock_map_id": "map_p_karkadann",
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_footpad",
@@ -529,7 +566,8 @@
     "provenance": "uncertified",
     "notes": "off-matrix by definition",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_thief",
@@ -543,7 +581,8 @@
     "provenance": "uncertified",
     "notes": "off-matrix by definition",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_assassin",
@@ -557,7 +596,8 @@
     "provenance": "uncertified",
     "notes": "off-matrix by definition",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_trickster",
@@ -571,13 +611,14 @@
     "provenance": "uncertified",
     "notes": "off-matrix by definition",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_strategist",
     "name": "Strategist",
     "tier": "personal",
-    "art_primary": "sword",
+    "art_primary": "brawl",
     "art_secondary": "authority",
     "movement": "infantry",
     "promotes_from": null,
@@ -585,7 +626,8 @@
     "provenance": "no paperwork exists",
     "notes": "avatar; orders not swords",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_factor",
@@ -599,7 +641,8 @@
     "provenance": "no paperwork exists",
     "notes": "Kheldar; end-map income, bribe one enemy to neutral",
     "unlock_map_id": null,
-    "map_actions": "bribe"
+    "map_actions": "bribe",
+    "certifies_into": null
   },
   {
     "class_id": "cls_bounty_hunter",
@@ -613,7 +656,8 @@
     "provenance": "no paperwork exists",
     "notes": "Gunnar; Capture + Shove mercy kit",
     "unlock_map_id": null,
-    "map_actions": "capture|shove"
+    "map_actions": "capture|shove",
+    "certifies_into": null
   },
   {
     "class_id": "cls_quartermaster",
@@ -627,7 +671,8 @@
     "provenance": "no paperwork exists",
     "notes": "Merlinus revival; one per column. BUILT 2026-10-25 as two GUESTS (Wolfram for the main column, Hildegund for Column B), not as roster units: a non-combatant who keeps the convoy. Supply hands an adjacent ally the best weapon in the convoy it can wield, and takes its old one back.",
     "unlock_map_id": null,
-    "map_actions": "supply"
+    "map_actions": "supply",
+    "certifies_into": null
   },
   {
     "class_id": "cls_martyr",
@@ -641,7 +686,8 @@
     "provenance": "no paperwork exists",
     "notes": "Provoke + Miracle + Resolve. PLACED 2026-10-25 on Anselm (MARTYR_QUARTERMASTER_DESIGN.md). Provoke: for one enemy phase every enemy that can reach the Martyr must attack the Martyr. Miracle: once a map, a blow that would kill the Martyr leaves them at 1 HP. Resolve: stands firmer when hurt (the ability row).",
     "unlock_map_id": null,
-    "map_actions": "provoke"
+    "map_actions": "provoke",
+    "certifies_into": null
   },
   {
     "class_id": "cls_skald",
@@ -655,7 +701,8 @@
     "provenance": "no paperwork exists",
     "notes": "Edda; Refresh + Steal + epithet aura. BUILT 2026-10-24 (SKALD_DESIGN.md): Refresh gives an adjacent ally who has acted another turn; Steal lifts an adjacent enemy's weapon (never a boss's) and leaves it unarmed; the Epithet Aura gives every ally near her a little hit and avoid for each deed they have earned.",
     "unlock_map_id": null,
-    "map_actions": "refresh|steal"
+    "map_actions": "refresh|steal",
+    "certifies_into": null
   },
   {
     "class_id": "cls_sapper",
@@ -669,7 +716,38 @@
     "provenance": "no paperwork exists",
     "notes": "Rinsa (PLACED 2026-10-21: the descender who leads people down into the dark, so she knows how to get under a thing). Brawl, so she still fights; Breach (bring a wall down into a way through) and Mine (a charge laid on a tile for the first enemy to step on), three charges a map between them.",
     "unlock_map_id": null,
-    "map_actions": "breach|mine"
+    "map_actions": "breach|mine",
+    "certifies_into": null
+  },
+  {
+    "class_id": "cls_vitez",
+    "name": "Vitez",
+    "tier": "personal",
+    "art_primary": "sword",
+    "art_secondary": "faith",
+    "movement": "infantry",
+    "promotes_from": null,
+    "signature_skill": null,
+    "provenance": "no paperwork exists",
+    "notes": "Sigrun. ADDED 2026-12-21 (Nick, story ledger: 'Diadem needs a healer early, Sigrun could be one'): sword + faith, so the courier keeps her blade and heals from d01, the Diadem route's first map. Her stats are unchanged (Nick). Named by Nick: 'vitez will be the junior version'; the Exarch is its senior form on the Sanctification route.",
+    "unlock_map_id": null,
+    "map_actions": null,
+    "certifies_into": "cls_swordmaster"
+  },
+  {
+    "class_id": "cls_exarch",
+    "name": "Exarch",
+    "tier": "personal",
+    "art_primary": "sword",
+    "art_secondary": "faith",
+    "movement": "infantry",
+    "promotes_from": "cls_vitez",
+    "signature_skill": null,
+    "provenance": "no paperwork exists",
+    "notes": "Sigrun's senior form. Nick, 2026-12-21: 'exarch should be a senior version on the sanctification route'. DRAFTED, to confirm: personal tier, sword + faith, on foot like the Vitez. TK: when on that route she becomes one. The Sanctification route isn't decided in play yet (ascension_signals is unbuilt), so nothing offers this class.",
+    "unlock_map_id": null,
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_bogatyr",
@@ -683,7 +761,8 @@
     "provenance": "Slavic",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_fianna",
@@ -697,7 +776,8 @@
     "provenance": "Celtic",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_donso",
@@ -711,7 +791,8 @@
     "provenance": "Mande",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_toa",
@@ -725,7 +806,8 @@
     "provenance": "Polynesian",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_jaguar_knight",
@@ -739,7 +821,8 @@
     "provenance": "Aztec",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_eagle_knight",
@@ -753,7 +836,8 @@
     "provenance": "Aztec",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_tzitzimitl",
@@ -767,7 +851,8 @@
     "provenance": "founded in-game",
     "notes": "lv30+, deed-gated",
     "unlock_map_id": "map_p_simurgh",
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_krivis",
@@ -781,7 +866,8 @@
     "provenance": "Baltic",
     "notes": "lv30+, deed-gated. ADDED 2026-10-14 to fill the faith gap: canon's paragon list (Bogatyr, Fianna, Donso, Toa, Jaguar knight, Eagle knight, Tzitzimitl) had no faith class, so no faith unit could take the paragon tier. The Krivis is the Baltic high priest, a judge as much as a priest -- the paragon of a faith that rules on the dead and the living, set against the hermits' refusal to adjudicate. Name, culture, infantry movement and the signature skill are all drafted; none is setting canon.",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_immortal",
@@ -795,7 +881,8 @@
     "provenance": "Persian",
     "notes": "lv30+, deed-gated. ADDED 2026-10-16 to fill the armor gap: every paragon class moved on foot, on a horse or in the air, so the armor movement type (the General, the Housecarl, the Pavisier, the War monk, the Great shield...) had no second tier. The Immortal is the Persian heavy spearman-archer, the standing corps whose ranks were refilled the moment a man fell, so there were always ten thousand. A second lance paragon beside the Bogatyr (which rides), and it carries a bow like the Fianna. Name, culture, art pair, movement and the signature skill are all drafted; none is setting canon.",
     "unlock_map_id": null,
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
   },
   {
     "class_id": "cls_billman",
@@ -809,6 +896,22 @@
     "provenance": "setting-new",
     "notes": "DRAFTED, not placed on any unit. The axe+lance pair the halberd needs (weapons.wpn_halberd req_arts) -- no existing class has it. Added 2026-10-02 so the overlap-weapon proficiency rule has a wielder; the first user is the enemy archetype ea_billman.",
     "unlock_map_id": "map_tp19",
-    "map_actions": null
+    "map_actions": null,
+    "certifies_into": null
+  },
+  {
+    "class_id": "cls_templar",
+    "name": "Templar",
+    "tier": "hybrid",
+    "art_primary": "lance",
+    "art_secondary": "faith",
+    "movement": "infantry",
+    "promotes_from": "cls_tr_lance",
+    "signature_skill": null,
+    "provenance": "setting-new",
+    "notes": "ADDED 2026-12-19 (Nick, story ledger Q239: 'Create Templar for lance + faith, lots of faith users is fine, players need to heal somehow'). The holy knight: on an Assembly run Ricberta becomes one, a celibate knight (Q238, Q239). DRAFTED, to confirm: hybrid tier, infantry movement, no signature skill, no unlock map (open at lv15 like an order class). TK: which faith's knights, and where the class opens (Q239). Does not heal: the game has no heal action; faith is an attack art.",
+    "unlock_map_id": null,
+    "map_actions": null,
+    "certifies_into": null
   }
 ]

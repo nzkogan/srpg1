@@ -79,7 +79,7 @@ func _run() -> void:
 		if names.size() != 2 or names[0] == "" or names[1] == "":
 			signs_ok = false
 	check(text_ok, "every chain has non-trivial C, B and A text")
-	check(romance == 10, "10 romance-eligible chains (got %d)" % romance)
+	check(romance == 12, "12 romance-eligible chains (got %d)" % romance)
 	check(s_rule_ok, "S text exists exactly on romance-eligible chains")
 	check(max_ok, "max_rank is S for romance chains and A for the rest")
 	check(signs_ok, "every chain resolves two sign names")
@@ -138,5 +138,14 @@ func _run() -> void:
 		"excluding every ranked partner reads as unpaired")
 	check(_sup.support_status("u_rinsa")["partner"] == "u_kest",
 		"the bond is visible from both sides")
+
+	# --- more than one romance at S: the preferred one is the ending
+	_gs.support_ranks.clear()
+	_gs.support_ranks["sup_avatar_solveig"] = "S"
+	check(_sup.support_status("u_solveig")["partner"] == "u_avatar", "Solveig can end with the Avatar")
+	_gs.support_ranks["sup_solveig_gunnar"] = "A"
+	check(_sup.support_status("u_solveig")["partner"] == "u_avatar", "preferred does not lift a lower rank over an S")
+	_gs.support_ranks["sup_solveig_gunnar"] = "S"
+	check(_sup.support_status("u_solveig")["partner"] == "u_gunnar", "with both at S, Gunnar is the preferred ending")
 
 	_gs.support_ranks.clear()

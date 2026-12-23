@@ -9,7 +9,9 @@
     "res": 0,
     "spawn_row": 13,
     "spawn_col": 3,
-    "notes": "map_d03: escort 2 of 3 wagons, move 4 -- armor movement, so a wagon cannot take the foot-only ford"
+    "notes": "map_d03: escort 2 of 3 wagons, move 4 -- armor movement, so a wagon cannot take the foot-only ford",
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_d03_wagon2",
@@ -21,7 +23,9 @@
     "res": 0,
     "spawn_row": 13,
     "spawn_col": 9,
-    "notes": null
+    "notes": null,
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_d03_wagon3",
@@ -33,7 +37,9 @@
     "res": 0,
     "spawn_row": 13,
     "spawn_col": 15,
-    "notes": null
+    "notes": null,
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_a01_cart",
@@ -45,7 +51,9 @@
     "res": 0,
     "spawn_row": 11,
     "spawn_col": 8,
-    "notes": "map_a01: the winter dole's cart; civilians chasing it aren't modelled"
+    "notes": "map_a01: the winter dole's cart; civilians chasing it aren't modelled",
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_f01_copyist1",
@@ -57,7 +65,9 @@
     "res": 0,
     "spawn_row": 4,
     "spawn_col": 5,
-    "notes": "map_f01: a copyist at a desk (cargo_needed 3 of 4 must live to the eighth turn)"
+    "notes": "map_f01: a copyist at a desk (cargo_needed 3 of 4 must live to the eighth turn)",
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_f01_copyist2",
@@ -69,7 +79,9 @@
     "res": 0,
     "spawn_row": 4,
     "spawn_col": 7,
-    "notes": null
+    "notes": null,
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_f01_copyist3",
@@ -81,7 +93,9 @@
     "res": 0,
     "spawn_row": 4,
     "spawn_col": 9,
-    "notes": null
+    "notes": null,
+    "must_survive": null,
+    "person": null
   },
   {
     "cargo_id": "cargo_f01_copyist4",
@@ -93,6 +107,106 @@
     "res": 0,
     "spawn_row": 4,
     "spawn_col": 11,
-    "notes": null
+    "notes": null,
+    "must_survive": null,
+    "person": null
+  },
+  {
+    "cargo_id": "cargo_m21_orion",
+    "map_id": "map_m21",
+    "name": "Orion",
+    "movement": "infantry",
+    "hp": 10,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 3,
+    "notes": "map_m21: Brandt's son, ten (NICK, ledger Q262 to Q266). Hit points DRAFTED",
+    "must_survive": "yes",
+    "person": "yes"
+  },
+  {
+    "cargo_id": "cargo_m21_tyra",
+    "map_id": "map_m21",
+    "name": "Tyra",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 17,
+    "notes": "map_m21: Orion's mother (NICK, ledger Q264, Q301). Hit points and must_survive DRAFTED",
+    "must_survive": "yes",
+    "person": "yes"
+  },
+  {
+    "cargo_id": "cargo_m21_civilian1",
+    "map_id": "map_m21",
+    "name": "Civilian (first)",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 5,
+    "notes": null,
+    "must_survive": null,
+    "person": "yes"
+  },
+  {
+    "cargo_id": "cargo_m21_civilian2",
+    "map_id": "map_m21",
+    "name": "Civilian (second)",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 7,
+    "notes": null,
+    "must_survive": null,
+    "person": "yes"
+  },
+  {
+    "cargo_id": "cargo_m21_civilian3",
+    "map_id": "map_m21",
+    "name": "Civilian (third)",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 11,
+    "notes": null,
+    "must_survive": null,
+    "person": "yes"
+  },
+  {
+    "cargo_id": "cargo_m21_civilian4",
+    "map_id": "map_m21",
+    "name": "Civilian (fourth)",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 13,
+    "notes": null,
+    "must_survive": null,
+    "person": "yes"
+  },
+  {
+    "cargo_id": "cargo_m21_civilian5",
+    "map_id": "map_m21",
+    "name": "Civilian (fifth)",
+    "movement": "infantry",
+    "hp": 14,
+    "def": 0,
+    "res": 0,
+    "spawn_row": 13,
+    "spawn_col": 15,
+    "notes": null,
+    "must_survive": null,
+    "person": "yes"
   }
 ]

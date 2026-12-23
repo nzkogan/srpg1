@@ -6,8 +6,8 @@
 position = Vector2(48, 48)
 script = ExtResource("1")
 map_id = "map_a10"
-deploy_unit_ids = Array[String](["u_avatar", "u_torvald", "u_maren", "u_brandt", "u_solveig", "u_gunnar"])
+deploy_unit_ids = Array[String](["u_avatar", "u_torvald", "u_maren", "u_brandt", "u_solveig", "u_gunnar", "u_ricberta"])
 deploy_row = 8
-deploy_col_start = 1
+deploy_col_start = 0
 deploy_col_step = 2
 wet = false

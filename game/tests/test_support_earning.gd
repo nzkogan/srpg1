@@ -27,6 +27,10 @@ func _initialize() -> void:
 	_reset()
 	_settle_tests()
 	_reset()
+	_head_start_tests()
+	_reset()
+	_talk_tests()
+	_reset()
 	await _map_integration_test()
 	_reset()
 	print("%d checks, %d failed" % [_checks, _failures])
@@ -38,6 +42,8 @@ func _reset() -> void:
 	_gs.support_ranks.clear()
 	_gs.support_points.clear()
 	_gs.support_settled_maps.clear()
+	_gs.support_talks = 0
+	_gs.epilogue = {}
 	_sup.begin_map()
 
 func _rule_tests() -> void:
@@ -264,3 +270,56 @@ func _map_integration_test() -> void:
 	if is_instance_valid(again):
 		again.queue_free()
 	await process_frame
+
+## Canon's head start (supports.head_start_points; Ricberta and Sigrun have 3, story ledger Q235-Q237): it counts
+## toward ranks but is never banked, and it can't open a conversation before the pair has earned on a map.
+func _head_start_tests() -> void:
+	var rs := "sup_ricberta_sigrun"
+	var jr := "sup_jost_ricberta"
+	check(_sup.head_start(rs) == 3 and _sup.head_start(jr) == 0, "canon gives Ricberta and Sigrun a head start of 3, Jost and Ricberta none")
+	check(_sup.points(rs) == 3 and _sup.points_to_next(rs) == 0, "the head start counts before anything is banked")
+	check(_sup.settle_map("map_hs_apart").is_empty() and _sup.current_rank(rs) == "",
+		"a map where they earned nothing together opens nothing")
+	_sup.begin_map()
+	_sup.record_turn_end({"u_ricberta": Vector2i(0, 0), "u_sigrun": Vector2i(1, 0), "u_jost": Vector2i(0, 1)}, "diadem")
+	var ups: Array = _sup.settle_map("map_hs_together")
+	check(_sup.current_rank(rs) == "C", "one turn side by side opens their C (head start 3 + 1)")
+	check(_sup.current_rank(jr) == "", "the same single point leaves a pair with no head start short of C")
+	check(int(_gs.support_points.get(rs, 0)) == 1 and _sup.points(rs) == 4, "only the earned point is banked; the head start is never saved")
+	check(ups.size() == 1 and ups[0]["chain_id"] == rs, "the rank-up is reported once")
+
+## Post-chapter talks (Supports.talk): a campaign win refills them, they don't carry over, each banks 2 points and
+## can open one rank, and only a living pair that has fought side by side may talk.
+func _talk_tests() -> void:
+	var jr := "sup_jost_ricberta"
+	check(_sup.TALKS_PER_CHAPTER == 2 and _sup.TALK_POINTS == 2, "two talks a chapter, two points a talk")
+	check(not _sup.can_talk(jr)["ok"] and _sup.can_talk(jr)["reason"].begins_with("No talks left"), "no talks before a win")
+	_sup.settle_map("map_t1")
+	check(_sup.talks_left() == 2, "a win gives two talks")
+	_gs.support_talks = 1
+	_sup.settle_map("map_t2")
+	check(_sup.talks_left() == 2, "unspent talks don't carry over: the next win sets two, not three")
+	_gs.support_talks = 1
+	_sup.settle_map("map_t2")
+	check(_sup.talks_left() == 1, "replaying a won map gives no talks")
+	_sup.settle_map("map_flash", false)
+	check(_sup.talks_left() == 1, "a flashback win gives no talks")
+	_gs.support_talks = 2
+	check(_sup.can_talk(jr)["reason"] == "These two haven't fought side by side yet.", "a pair that has never earned can't talk")
+	check(_sup.talks_left() == 2, "a refused talk costs nothing")
+	_gs.support_points[jr] = 1
+	var r: Dictionary = _sup.talk(jr)
+	check(r["ok"] and r["rank"] == "C" and _sup.points(jr) == 3 and _gs.support_recent.get(jr, "") == "C",
+		"a talk banks 2 points and opens C at 3")
+	r = _sup.talk(jr)
+	check(r["ok"] and r["rank"] == "" and _sup.points(jr) == 5 and _sup.current_rank(jr) == "C", "the next talk banks without a rank")
+	check(_sup.talks_left() == 0 and not _sup.talk(jr)["ok"], "two talks and the chapter's are spent")
+	_gs.support_talks = 2
+	_gs.support_ranks["sup_dietmar_torvald"] = "A"
+	check(_sup.can_talk("sup_dietmar_torvald")["reason"] == "This bond is as deep as it goes.", "a maxed chain can't talk")
+	_gs.epilogue = {"deaths": {"u_jost": {}}}
+	check(_sup.can_talk(jr)["reason"] == "Jost has fallen.", "a pair with a fallen unit can't talk")
+	_gs.epilogue = {}
+	_gs.support_points["sup_ricberta_sigrun"] = 0
+	r = _sup.talk("sup_ricberta_sigrun")
+	check(r["rank"] == "C", "with the head start, one talk opens Ricberta and Sigrun's C")

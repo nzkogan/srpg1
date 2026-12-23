@@ -530,5 +530,19 @@
     "patron_id": "pat_32",
     "patron_side": "balanced",
     "patron_note": "the church that stopped being believed: the king who teaches the sciences"
+  },
+  {
+    "location_id": "loc_kindra",
+    "name": "Kindra",
+    "region_id": "rgn_drowned_march",
+    "route": "both",
+    "chapters": "P",
+    "acts": "paralogue",
+    "what_the_ground_is_for": "a town below an old dam, where rare herbs grow",
+    "map_x": 430,
+    "map_y": 215,
+    "patron_id": "pat_49",
+    "patron_side": "balanced",
+    "patron_note": "the town below the dam: the voice of rushing waters"
   }
 ]

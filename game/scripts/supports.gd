@@ -185,7 +185,7 @@ func raise_rank(chain_id: String) -> String:
 ## What the epilogue's support clause needs (canon epilogue_generation D9:
 ## "paired_with unit_id + tier, OR unpaired"). Considers every chain the unit
 ## has reached at least rank C in this playthrough and picks the closest
-## bond: the highest rank, ties broken by chain_id order so the result is
+## bond: the highest rank (at S, a chain marked preferred first), ties broken by chain_id order so the result is
 ## deterministic. Pass ids of units who should not count as partners (e.g.
 ## ones who are also dead) in exclude_partners.
 ##
@@ -205,7 +205,9 @@ func support_status(unit_id: String, exclude_partners: Array = []) -> Dictionary
 		var rank := current_rank(chain_id)
 		if rank == "":
 			continue
-		var score := RANKS.find(rank)
+		var score := RANKS.find(rank) * 2
+		if rank == "S" and str(_by_id[chain_id].get("preferred")) == "yes":
+			score += 1            # Nick's preferred ending beats another romance at S (supports.preferred)
 		if score > best_score or (score == best_score and chain_id < best_chain):
 			best_score = score
 			best_chain = chain_id
@@ -304,9 +306,18 @@ func record_turn_end(positions: Dictionary, chapter_route: String) -> int:
 func map_points(chain_id: String) -> int:
 	return _map_points.get(chain_id, 0)
 
-## Banked points for a chain this playthrough.
+## Points a chain counts toward its ranks this playthrough: what has been banked, plus canon's head start
+## (supports.head_start_points, for a pair with a seed offscreen; Nick, story ledger Q235-Q237).
 func points(chain_id: String) -> int:
-	return GameState.support_points.get(chain_id, 0)
+	return int(GameState.support_points.get(chain_id, 0)) + head_start(chain_id)
+
+## Canon's head start for a chain: points it counts as already banked, 0 for most. It never ranks a chain up
+## by itself: settle_map() only ranks chains that have earned points on a map, so a pair still has to fight
+## side by side before their first conversation opens.
+func head_start(chain_id: String) -> int:
+	var row: Dictionary = _by_id.get(chain_id, {})
+	var v = row.get("head_start_points")
+	return 0 if v == null or str(v) == "" else int(str(v))
 
 ## Points still needed for the next rank, or -1 if there is none.
 func points_to_next(chain_id: String) -> int:
@@ -320,14 +331,17 @@ func points_to_next(chain_id: String) -> int:
 ## its next threshold -- at most one rank per chain. Returns one entry per
 ## rank-up: {"chain_id", "rank", "unit_a", "unit_b"}. Returns [] if this map
 ## was already settled.
-func settle_map(map_id: String) -> Array:
+## grants_talks: whether this win refills the post-chapter talks (false for flashback maps).
+func settle_map(map_id: String, grants_talks: bool = true) -> Array:
 	var results: Array = []
 	if GameState.support_settled_maps.has(map_id):
 		_map_points.clear()
 		return results
 	GameState.support_settled_maps[map_id] = true
+	if grants_talks:
+		GameState.support_talks = TALKS_PER_CHAPTER
 	for chain_id in _map_points:
-		GameState.support_points[chain_id] = points(chain_id) + _map_points[chain_id]
+		GameState.support_points[chain_id] = int(GameState.support_points.get(chain_id, 0)) + _map_points[chain_id]
 	_map_points.clear()
 	var chain_ids: Array = GameState.support_points.keys()
 	chain_ids.sort()
@@ -348,6 +362,56 @@ func settle_map(map_id: String) -> Array:
 	for entry in results:
 		GameState.support_recent[entry["chain_id"]] = entry["rank"]
 	return results
+
+# ------------------------------------------------------------ post-chapter talks
+## Between chapters the player can spend a few talks on pairs to grow their supports, alongside the battle rule
+## above (Nick, 2026-12-19, story ledger: "a post chapter menu option to let finite character interactions
+## happen"). Each campaign map won refills the talks; they don't carry over. A talk banks TALK_POINTS on the
+## chain and can raise one rank. Only a pair that has already fought side by side (a rank, or banked points)
+## can talk, which keeps the route rules and late joiners right without a roster check.
+
+## Talks the player gets after each campaign map won.
+const TALKS_PER_CHAPTER := 2
+
+## Points one talk banks on a chain.
+const TALK_POINTS := 2
+
+func talks_left() -> int:
+	return GameState.support_talks
+
+## {"ok": bool, "reason": String} -- whether this chain can be given a talk now, and if not, why (player-facing).
+func can_talk(chain_id: String) -> Dictionary:
+	var row: Dictionary = _by_id.get(chain_id, {})
+	if row.is_empty():
+		return {"ok": false, "reason": "No such pair."}
+	if talks_left() <= 0:
+		return {"ok": false, "reason": "No talks left. Win the next chapter for more."}
+	if not chain_can_earn(chain_id):
+		return {"ok": false, "reason": "This bond is as deep as it goes."}
+	for u in [row["unit_a_id"], row["unit_b_id"]]:
+		if Epilogue.is_dead(u):
+			return {"ok": false, "reason": "%s has fallen." % _unit_name(u)}
+	if current_rank(chain_id) == "" and not GameState.support_points.has(chain_id):
+		return {"ok": false, "reason": "These two haven't fought side by side yet."}
+	return {"ok": true, "reason": ""}
+
+## Spends one talk on a chain. Returns {"ok", "reason", "rank"}: rank is the rank just reached, or "" if none.
+func talk(chain_id: String) -> Dictionary:
+	var gate := can_talk(chain_id)
+	if not gate["ok"]:
+		return {"ok": false, "reason": gate["reason"], "rank": ""}
+	GameState.support_talks -= 1
+	GameState.support_points[chain_id] = int(GameState.support_points.get(chain_id, 0)) + TALK_POINTS
+	var nxt := next_rank(chain_id)
+	var rank := ""
+	if nxt != "" and points(chain_id) >= POINTS_FOR_RANK[nxt]:
+		rank = raise_rank(chain_id)
+		GameState.support_recent[chain_id] = rank
+	return {"ok": true, "reason": "", "rank": rank}
+
+func _unit_name(unit_id: String) -> String:
+	var row = Canon.find_by("units", "unit_id", unit_id)
+	return str(row.get("name", unit_id)) if row != null else unit_id
 
 ## One line of player-facing text for a settle_map() entry.
 func describe_raise(entry: Dictionary) -> String:

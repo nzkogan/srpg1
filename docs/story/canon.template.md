@@ -1,0 +1,335 @@
+# The story so far
+
+{{stamp}}
+
+Text in “curly quotes” is Nick's own words, with the number of the question it answers. Anything marked *open* has no
+answer yet. Everything else retells the workbook, much of which is still a draft for Nick to confirm or replace.
+
+## What it's about
+
+“This game is about how people's beliefs shape the arcs of civilizations, and how many of these beliefs are
+arbitrary.” (Q1) Gods and demons are real because people believe in them. The harm done in their names is real too, and
+so is the kindness.
+
+Under that is something plainer: “The real truth is to love one another and do your best to prioritize those you love
+most.” (Q25)
+
+## How the world works
+
+**Gods** live on belief. A forgotten god doesn't die, it sleeps, and it can be woken. The more people believe and the
+fewer call on the god, the stronger each call is, so those in power “are incentivized to grow belief in a god, but
+hoard the power of invocation.” (Q27)
+
+**Magic** is words and gestures moving the elements. It's stronger through objects that gods, demons or people have
+marked by what they did.
+
+**The dead** go to the heaven they believed in, and every heaven goes stale. The souls there know it. To leave, a soul
+faces a trial shaped by how it lived, and then it returns to the cycle of rebirth. Someone with no faith goes straight
+back. Being rebaptised after death is “something of a curse” (Q58): it makes the trial harder.
+
+**Conviction** is what lets a person bind a god or a soul. A convinced atheist has it as surely as a saint does.
+
+## Before the game
+
+**Eight hundred years ago**, every valley had its own city, and every city its own god. Then Sargath of Ur-Nashet made
+the first empire. He didn't kill the other cities' gods. He wrote their names in a book and bound them to its terms, and
+the world still lives with what he did.
+
+The player takes part in it. In {{ch_f00}}, you lead Sargath's warband into the city on the night it falls. One gifted
+mage can bring down the river wall in a single spell. The god's statue takes everyone, hitting it together, turn after
+turn. When it's done, the scribe writes down the god's name with a hand across the page, and you never see it.
+
+**For seven centuries after that** there was one realm and one church. The church held everything together, and it was
+lying. *Open: about what.*
+
+**Ninety years ago** came the Venerated, who taught “that everyone has a divine purpose and that free will in any form
+is the execution of that purpose.” (Q81) Then the Venerated was gone. Did they die? Where is the tomb? When were they
+even born? People have been fighting over it ever since. The truth, which the game keeps back until late, is that “The
+Venerated is alive.” (Q230) *Open: what they did.*
+
+**Forty years ago** the realm split over who should rule. The war ended last year because everyone was exhausted.
+
+## The world you walk into
+
+**The Diadem** has the crown, the old capital at Kaisareia, a great library and a fleet. It doesn't have enough to eat.
+
+**The Assembly** is ruled by great houses that elect their leader, from Vetch, on the edge of a drowned country. The
+plague hit it hard, and it may no longer have enough living members to rule.
+
+Five faiths have five answers to the Venerated:
+
+- **The Unstained**, in Vashti, on rich volcanic ground with bad air. The lords who hosted the experiments there
+  still hold office. They'll take no sacrament from guilty hands.
+- **The Continuing Word**, in the Drowned March, where a bell tower breaks the surface in dry years. They say everything
+  lost has been given back, whole, to a person nobody had heard of.
+- **The Company of the Road**, in the caravan cities. A stranger's generosity once kept them from starving, and they
+  think that's what grace is.
+- **The King's Chapel**, in the two capitals. Obedience belongs to the throne.
+- **The silent**, on a coast of ruined harbours left high above the sea. They won't give themselves a name or settle
+  anyone's argument. They may be the closest to the truth.
+
+## The hero
+
+The Avatar is young, bookish and argumentative. The player chooses whether they are a man or a woman.
+
+“The avatar's family was killed by zealous bandits.” (Q154) Some monks took the attackers for the drowned men, the
+raiders they knew, and went out to meet them. They reached the village and “saw his parents slain” (Q252). They took
+the child in, taught them to read and to fight, and sent them to the city at sixteen “when monastery life didn't suit
+them.” (Q154) They still love the monks' patience and wisdom, and never could share their faith.
+
+The monks make jardineur, a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect
+their stash.” (Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer). “A
+Viking style war band from the north” (Q251) robbed them first. These were the drowned men, out of the Drowned March,
+and it took three years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72
+demons in secret for the knowledge and power” (Q251). The demon is Haagenti, who turns water into wine. That was about
+forty years ago. The monk is still alive, and old.
+
+The old monk has lied about the night the parents died. He told the Avatar the raiders came for the jardineur, “but
+they were actually trying to find an old tome showing the rites necessary to revive the dead.” (Q253) Sargath's heirs
+“were the last to be known in possession of it”, but “they gave it away long ago.” (after Q253) The rite works, with
+“awful side effects” (after Q253). The killers were “an extremist band seeking to revive the venerated” (Q254), who
+was never dead. They came from the Continuing Word, which still doesn't know what was done in its name. Afterwards
+they split: “half returned and reintegrated into society” (Q257), and the other half went east, still hunting the
+tome. The Venerated's tomb is a place of regular pilgrimage for them, “their Mecca” (Q257), though it can't hold the
+Venerated. *Open: who has the tome.*
+
+The Avatar finds out the old monk lied by taking Kindra's herb at the monastery, “attuned to a vision of the past”
+(Q286). They see “the warpainted face of the zealots with strange runic markings” (Q317), and a loud bell is ringing.
+Their “parents' hands clasped, then gradually pull away from each other” (Q317). Then “a bull with wings” flies into
+the village and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a flower up to its face” (Q317),
+and the vision ends.
+
+The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318). A scout had
+warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time. Haagenti, he
+says, “has watched you longer than I” (Q322). “Haagenti was one of the gods Sargath bound” (Q323), and the Avatar is
+Sargath's heir. “He wants to be freed from the book” (Q324). Sargath's book is “in the library of the capital city”
+(Q325): the great library at Kaisareia. To free him, “Sargath's heir has to strike his name out” (Q326). That is kept
+for one of the endings, or a sequel (Q327).
+
+They confront the old monk: “The Avatar asks him why he never told them” (Q319). He answers: “I wanted you to live,
+and that is not living” (Q320). And “the monk doesn't deny it, the Avatar forgives” (Q287): “The Avatar says he
+understands and embraces him” (Q321). He says “he wanted to protect the avatar and that he succeeded” (Q288). The
+Avatar “sensed the demon part via kindred and was shocked, the monk volunteered the rest” (Q288). Afterwards the
+Avatar receives a boon, “a combat skill that uses HP to increase damage” (the boon answer): “the old monk teaches it
+to them, his last lesson” (Q289). And “he's dying, the demon's pact is coming due” (Q290). It costs him “his soul, and
+all the wisdom he gained with it” (Q291). But “what he taught can't be taken back” (Q292).
+
+The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
+blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
+and the old monk vanishes in to a portal to that heaven.” (Q293) Haagenti was “the whole monastery's” patron, and “the other monks just don't know
+it” (Q294). “The Avatar keeps the secret, the monk's knowledge remains, people mourn but life moves on” (Q295).
+
+Under all of this runs a quiet difference between guilt and shame: “The monks emphasize guilt, the venerated and
+hierophant are more on the shame side.” (the boon answer)
+
+They “wanted to know about themself and subconsciously find a family.” (Q154) They get both. Their family was killed
+for being Sargath's heirs, over a book they no longer had. It gives the Avatar no powers, only a weakness to magic,
+and in the end it doesn't matter much: “the journey and the people involved are what he cared about”. (Q147)
+
+What keeps them awake is “complexity and scope and being fair and just” (Q246), and after that, whether they give up too
+much of themselves, and “what is the right balance” (Q246).
+
+Before the game begins they had the chance to take something. They learned of “an inheritance due someone else he could
+access easily but decided to notify the children impacted first” (Q247). They needed the money: they had “spent all his savings finding work” and were “on the edge of
+poverty” (Q248).
+
+From there the story is about “gaining authority, influence, and ability and trying to use that fairly as a tactician
+under difficult circumstances” (Q248).
+
+The Avatar starts as a clerk because “any decent Bildungsroman starts small” (Q5), and because the story wants “a life
+of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where they begin. It isn't who they are.
+
+## Act 1: feeding people
+
+You start on one side of the old war or the other. Both routes begin with hungry or sick people and not enough to give
+them.
+
+**With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. The Avatar is
+“about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
+“By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
+cart” (Q329). “The Avatar asks them who signed off on this” (Q330), and then “uses his training from the monks to fend
+off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named Kheldar slips away, and later
+joins you. In {{ch_d02}} the army takes food from a house that can't refuse, and a thief named Kest, caught in the
+act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
+{{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living
+in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
+
+**With the Assembly**, it starts at a city gate in {{ch_a01}}, with a medicine cart, a crowd and looters. In {{ch_a02}} a
+preacher is winning over a half-emptied town one person at a time. {{ch_a03}} is a ruin, an escape and a holy relic
+you can take or give back. {{ch_a07}} is a cliff to hold, above the drowned country. At {{ch_a09}} new scripture is still
+arriving. The act ends at {{ch_a10}}, with the church of your own capital shutting its gate on you.
+
+Afterwards both routes share a memory, {{ch_f01}}. Sargath's book is being copied, a page is lost, and nobody notices.
+*Open: whose name was on it.*
+
+## Act 2: the company comes apart
+
+{{ch_x11}} is the triumph: the whole army on one field. Then the crown splits it in two and names a second-in-command.
+
+On the Diadem side, {{ch_v21}} and {{ch_v22}} make you the occupier. Waldrada, who came to you from the Assembly's
+side, won't carry the orders any longer. She changes sides for good. On the Assembly side, {{ch_m21}} and {{ch_m22}} go down among the prophets
+of the drowned town, who are baptising the dead.
+
+At {{ch_c21}} the crown declares that faith means obeying the throne. Anselm, the monk who has been asking the hard
+question all along, leaves, and doesn't come back. In {{ch_b15}} you meet Rinsa, who takes grieving people down to the
+oracle of the dead and brings them up again, and won't say whether it's real. {{ch_r16}} is the country of the
+Company of the Road, warm and generous, and the Enlightened One comes from there.
+
+The two columns take different roads, {{ch_ct19}} and {{ch_tp19}}. Maren the healer walks out if you abandon the sick of
+the Ashland, and you can win her back. Then {{ch_rf20}}: two camps in sight of each other, and everyone looking to see
+who's still there.
+
+A second memory follows, {{ch_f02}}. You defend the old church on the day people stop believing in it, and you can't win.
+
+## Act 3: two men who would be god
+
+In {{ch_k21}} and {{ch_k22}} the capital turns on itself. The food meant for its people has been feeding a colossus. After
+that the road divides. *Open: what decides which way.*
+
+### The Hierophant
+
+He comes out of the Continuing Word, and he wants one answer for everyone, by conquest if need be. Methodios, his prophet,
+believes in him completely. You take him alive in {{ch_h31}}.
+
+In {{ch_h32}} your own record is read out first, the mercies and the killings. Then he preaches. Believe in him, he
+says, and be blessed in this world and the next; it's belief that shows “their strength of character (as opposed to
+their actual deeds).” (Q123) He pours salt on the ground, calls down a beam of light, lights a torch from it and says the
+fire will burn forever. In the crowd are “The starving poor who stole grain during the siege” (Q135), and they need it to
+be true.
+
+You recommend mercy or death.
+
+- **Mercy** leads to {{ch_h33_mercy}}. His followers go underground and come back for another fight.
+- **Death** leads to war, in three battles, against people who were your friends an act ago.
+
+His bid to become a god fails either way. He is “buried alive by what appears to be an avalanche from the mountain; the
+fire still burns” (Q181). Go back later and touch the flame, and you find his soul on trial in the underworld, guarded by
+the thieves who believed him. Beating them sets them free.
+
+Hints run through the whole act about someone he knows of, “whose mission was to resurrect belief in an old demon.”
+(Q84) Everyone suspects the demon is Belial. That's a false trail: it is Samigina. The proof is in an old tome, the
+same one the Avatar's parents died for.
+
+### The Enlightened One
+
+He comes out of the Company of the Road, and he is kind. He gives freely, on fair terms, to people who have nothing. The
+frightening thing about him is how good he is at it.
+
+His road runs six chapters. {{ch_e31}} looks back at what your choices have cost. Then “A faction of the old guard
+religions merges to confront and kill the enlightened one” (Q243). *Open: who joins, and what the next three chapters
+are.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
+
+In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
+manner that is massively broadcast to the people” (Q243). A chapter or two before the end, the Venerated walks on screen.
+
+Then it goes one of two ways.
+
+- **{{ch_e32_sanctified}}.** It was real. The old gods of the Hundred Cities rise against being swallowed into one, and
+  you fight them.
+- **{{ch_e32_perverse}}.** “On the idol it's a scam” (Q244). You fight him. *Open: how you find out.*
+
+## The endings
+
+There's no single true ending. “we're walking that Three Houses line of multiple valid endings” (Q222), and each one
+proves somebody right.
+
+- **Sanctification** proves the Venerated right. There is one good god, and the many are gone. It's “the 'bad' ending,
+  though for a certain type of player they may like it” (Q218).
+- **The pact** proves the Avatar right. It comes after the Idol falls. “The Avatar makes it, as Sargath's heir” (Q217):
+  a promise among the living to know themselves and each other better, and to turn that “in to greater kindness” (Q211).
+- **Subterfuge** proves Kheldar right.
+- **The War** proves Ricberta right.
+
+## The company
+
+- **{{u_ricberta}}** is a levy sergeant who can read and hides it. She saw “comrades in arms forced to do war crimes, and
+  her family was pushed by taxes to live in poverty, and her father died.” (Q234) She's “a little rigid” and, on the likeliest reading of
+  the sentence, “pure of heart” (the support answer).
+- **{{u_sigrun}}** is a courier who shares Ricberta's values and “playfully nudges her to open up” (the support answer).
+  They fall for each other, and it's easy: “sometimes people vibe” (Q237). If the war puts them on different sides, “both
+  feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows.
+- **{{u_kest}}** is a thief from a shrunken city who argues with herself aloud. The other voice used to be her twin
+  brother's. The worthless thing she stole carries his birth sign, and it will matter. *Open: what it proves.*
+- **{{u_kheldar}}** is a smuggler who says everyone owes him and hardly ever collects.
+- **{{u_rinsa}}** has taken hundreds of strangers down to the dead, and belongs to none of them.
+- **{{u_waldrada}}** is an Assembly flier in Diadem service, until she can't bear it.
+- **{{u_jost}}** is a bandit who sleeps through anything unless somebody is in danger.
+- **{{u_tancred}}** is a village recruit on the way to joining an order that forgives.
+- **{{u_emmerich}}** is an anxious young official with one thing they know they're good at.
+- **{{u_dietmar}}** is an old paladin wondering whether the last brave thing is strategy or vanity.
+- **{{u_maren}}** is a healer born in the plague, who is tired of speeches.
+- **{{u_brandt}}** guards the city gate at Vetch. He grew up beside the drowned lake. He's “very nostalgic for
+  fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
+  child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
+  “he breaks down and sobs with regret” (Q261). “The child is ten and doesn't recognize him” (Q262).
+  Brandt is 29. The mother is Tyra, a barmaid, and the son, Orion, “knows who his father is and knows he's been a bum” (Q263); he
+  just doesn't know the face. They meet before the battle in *The Drowned March*, and “if
+  the son dies it's a game over” (Q265). The boy doesn't know who he is yet, but
+  “sees Brandt heroically go the extra mile to save him” (Q301). Tyra does know, and she's “a mixture of
+  exhausted and grateful” (Q302). Brandt tells her: “stay behind me, and keep him close” (Q303). “Tyra chose” the name Orion,
+  “knowing exactly what it said about Brandt” (Q267). He'd had “a crush on her as a youth”, and
+  “nothing came of it until that one night stand”. There was “no rape just a somewhat cowardly man and a hurt woman”
+  (Q268). After the battle he finds them at the refugee
+  camp. Tyra says it's “Been a longtime since you had anything useful to say, that's for sure” (Q300). Brandt tells his son
+  “you deserved better than only seeing me now” (Q300), and Orion works out who he is. “Was I not worth it?” (Q300) The boy
+  beats on his chest. Brandt “takes it, then pulls him in and holds him” (Q299), looking at Tyra: “I can't give you ten
+  years back, but I can give you everything I have” (Q300). He “promises to give half his salary to Tyra and asks for a
+  chance at a family once the journey is complete” (Q264). She “partially forgives him” (Q264) and gives him an amulet:
+  “It was her mother's, she kept it for Orion” (Q269). “Orion is still upset” (Q270). In the morning he
+  presses “a pouch of gold into Tyra's hand” (Q304), kneels, and tells his son: “Be brave and stand tall, I'll be back and I
+  want you to tell me everything” (Q304). Tyra's goodbye: “Don't die, you dunce” (Q270).
+- **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
+  And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
+  That story is under Kindra, below.
+  She can fall for Brandt, the Avatar or Gunnar. Nick's preferred ending is Gunnar, “who teaches her that no prophecy
+  should dictate the way life is lived” (Q271).
+- **{{u_gunnar}}** is a huntsman of 45 who says it's the ground that disagrees with the plan.
+- **{{u_edda}}** carries the village's stories by heart and has never written one down.
+- **{{u_anselm}}** is a monk adrift, who can argue every side of the question.
+- **{{u_torvald}}** is the last of an order the plague killed, still keeping its watch.
+- **{{u_avatar}}** is in the middle of them, with no family at the start and this one by the end.
+
+## Off the road
+
+Eight optional chapters follow hermits who won't tell you what to believe, and old creatures that keep their own terms:
+
+{{paralogues}}
+
+## Kindra
+
+Kindra (Q281) is a town in the “western portion of the high plateau” (Q278), below a dam. There, “the water at high
+elevation provides the opportunity to grow rare herbs that get people high” (Q279). The herb is Kindred (Q287),
+“LSD-ish, providing empathy, abstract reasoning, and visual impact” (Q281). The people who live there “have nowhere else
+to go and they're ashamed of it; their use of the herb makes them social outcasts elsewhere” (Q283). Outsiders “call them
+invert” (Q284). They “operate as a pure Marxist democracy” (Q296), and it's Bijou who “greets the party at the entrance”
+(Q296).
+
+A gargoyle (Q276) keeps the dam standing. The sunstone in Solveig's prophecy is “embedded in the chest of the beast”
+(Q274). It “extended his life indefinitely, a reward for a service done 500 years ago, carrying boulders to dam a river
+that flooded a town” (Q274). Now “he's tired and ready to die” (Q275), but the “dam still needs him, the town would flood”
+(Q276). With Kindred, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282). They haven't let him
+go, because they have nowhere else to live.
+
+In an optional chapter, planned but not built yet, “Solveig presents to the town council, then they vote” (Q305). The
+council is “a big circle of folks sitting down around a fire” (Q305). She “tells them the truth, including what she
+stands to gain” (Q306). “Bijou speaks first, they ask where the town will go” (Q307). “The Avatar answers, they tell
+them the monks took them in” (Q308). The town votes: “They stand up one by one, Bijou stands last” (Q309). Then the
+“party evacuates the town before the dam breaks” (Q277). What they won't leave behind is “Their elderly, they have to
+get elaborate wagons” (Q310). In the first one rides the oldest person in Kindra, “Bijou's grandmother Anjuli” (Q311),
+who “was in favor of leaving; she tells Bijou to fetch her good boots” (Q312). To break the stone, “Solveig must reach
+the gargoyle and place her hand upon its chest three times. After the first time the gargoyle loses its sense of self
+and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for our sunset” (Q286).
+
+When Kindra floods, “the monks take them in” (Q284): “they took in the avatar, they don't turn people away” (Q285).
+The door: “The old monk opens it, he says 'come in'” (Q313). Then “The weather is bad and they can't travel for a few
+days” (Q314). “The old monk suggests” that the Avatar try Kindred (Q315). About what it might show, “He suspects
+enough and he's at peace with it” (Q316). The herb is how the Avatar learns the old monk lied.
+
+## Every chapter, in order
+
+{{chapters}}
+
+## What Nick still has to decide
+
+{{open}}

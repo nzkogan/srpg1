@@ -133,6 +133,7 @@ var morphs: Dictionary = {}              # pid -> {"side": "angel"/"demon", "lef
 var morph_tried: Dictionary = {}         # pid -> true once they have gambled this battle
 var charge_stuck: Dictionary = {}    # pid -> the turn on which a charging Karkadann rider cannot move
 var horses_captured := 0             # Warhorses this map's captures have brought in (mount_capture_per_map)
+var _heal_mode := false        # [H] pressed: the next arrow key / click picks the ally to heal
 var _supply_mode := false      # [Q] pressed: the next arrow key / click picks the ally the quartermaster supplies
 var provoked_by := ""          # a Martyr who used Provoke this turn: the coming enemy phase must go for them
 var _active_provoker := ""     # (the same, while that enemy phase runs)
@@ -167,6 +168,8 @@ var wall_destroyed := false
 var statue_hp := 0
 var statue_max_hp := 0
 var statue_destroyed := false
+var riposte_stance: Dictionary = {}     # punit_id -> true, in the Chi Riposte stance until the next player turn
+var far_heals_used: Dictionary = {}     # punit_id -> far heals cast this battle (see far_heals_left)
 var attacked_this_turn: Dictionary = {} # punit_id -> true, reset every turn
 var moved_this_turn: Dictionary = {} # punit_id -> true, reset every turn
 ## Setter rather than a call at each of the four places a map can be won
@@ -393,7 +396,26 @@ func _build_units() -> Array:
 		result.append(base)
 	result.append_array(_guest_rows(roster_ids.size()))
 	result.append_array(_cargo_rows())
+	_apply_start_tiles(result)
 	return result
+
+## maps.start_tiles ("id:row,col|..."): people who start away from the deploy row, e.g. Brandt beside his son on The
+## Drowned March (Nick, 2026-12-22, ledger Q301). Only if the first one named is on the map.
+func _apply_start_tiles(rows: Array) -> void:
+	var text = map_row.get("start_tiles")
+	if text == null or str(text) == "":
+		return
+	var tiles := {}
+	for part in str(text).split("|", false):
+		var at := part.get_slice(":", 1).split(",")
+		tiles[part.get_slice(":", 0)] = Vector2i(int(at[1]), int(at[0]))
+	var lead: String = tiles.keys()[0]
+	if not rows.any(func(u): return str(u["punit_id"]) == lead):
+		return
+	for u in rows:
+		if tiles.has(str(u["punit_id"])):
+			u["deploy_row"] = tiles[str(u["punit_id"])].y
+			u["deploy_col"] = tiles[str(u["punit_id"])].x
 
 ## The guests with the company right now (Alexia), as roster rows deployed after the squad.
 ## A guest fights with her class's basic art, earns nothing and has no supports.
@@ -435,9 +457,10 @@ func _cargo_rows() -> Array:
 		var movement := str(cu.get("movement", "armor"))
 		rows.append({
 			"punit_id": cu["cargo_id"], "name": cu["name"], "cargo": true, "level": 1,
+			"person": cu.get("person") == "yes", "must_survive": cu.get("must_survive") == "yes",
 			"hp": int(cu["hp"]), "str": 0, "mag": 0, "dex": 0, "spd": 0, "lck": 0, "def": int(cu["def"]), "res": int(cu["res"]),
 			"movement_type": movement, "move": MOVEMENT_TYPE_DEFAULT_MOVE.get(movement, 4),
-			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "cargo -- cannot fight",
+			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "a civilian: cannot fight" if cu.get("person") == "yes" else "cargo -- cannot fight",
 			"deploy_row": int(cu["spawn_row"]), "deploy_col": int(cu["spawn_col"]),
 		})
 	return rows
@@ -613,7 +636,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			view.close_menu()
 		return              # a click on an entry is the button's own; anything else waits for the menu to close
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT \
-			and not (_talk_mode or _bribe_mode or _shove_mode or _supply_mode or _sapper_mode != "" or _skald_mode != ""):
+			and not (_talk_mode or _bribe_mode or _shove_mode or _supply_mode or _heal_mode or _sapper_mode != "" or _skald_mode != ""):
 		open_action_menu(true)
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and view != null:
@@ -630,6 +653,8 @@ func _unhandled_input(event: InputEvent) -> void:
 			_skald_click(tile)
 		elif _supply_mode:
 			_supply_click(tile)
+		elif _heal_mode:
+			_heal_click(tile)
 		elif tile.y >= 0 and tile.y < grid.size() and tile.x >= 0 and tile.x < grid[0].length():
 			if not _try_target_click(tile):
 				_try_move_to(tile)
@@ -653,6 +678,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		if _supply_mode:
 			_supply_key(key_event.keycode)
 			return
+		if _heal_mode:
+			_heal_key(key_event.keycode)
+			return
 		if key_event.keycode == KEY_SPACE:
 			open_action_menu()
 		elif key_event.keycode == KEY_P:
@@ -671,6 +699,10 @@ func _unhandled_input(event: InputEvent) -> void:
 			_provoke()
 		elif key_event.keycode == KEY_Q:
 			_begin_supply()
+		elif key_event.keycode == KEY_H:
+			_begin_heal()
+		elif key_event.keycode == KEY_K:
+			take_riposte()
 		elif key_event.keycode == KEY_G:
 			_morph()
 		elif key_event.keycode == KEY_R:
@@ -717,6 +749,10 @@ func action_entries() -> Array:
 		out.append({"label": "Strike the statue", "key": KEY_A})
 	if not acted and unit.get("weapon_art") != null:
 		out.append({"label": "Attack", "key": KEY_F})
+	if not acted and can_heal(unit):
+		out.append({"label": "Heal", "key": KEY_H})
+	if not acted and can_riposte(unit):
+		out.append({"label": "Chi Riposte", "key": KEY_K})
 	if roster and not acted:
 		if Progression.can_capture(pid):
 			out.append({"label": "Capture", "key": KEY_C})
@@ -744,7 +780,7 @@ func action_entries() -> Array:
 	if roster:
 		out.append({"label": "Switch weapon", "key": KEY_E})
 	if _cargo_needed() > 0:
-		out.append({"label": "Select cargo", "key": KEY_W})
+		out.append({"label": "Select civilian" if _cargo_is_people() else "Select cargo", "key": KEY_W})
 	out.append({"label": "End turn", "key": KEY_N})
 	if not _is_flashback():
 		out.append({"label": "Suspend", "key": KEY_P})
@@ -958,6 +994,7 @@ func _next_turn() -> void:
 		if map_lost:
 			return
 	turn += 1
+	riposte_stance.clear()
 	attacked_this_turn.clear()
 	moved_this_turn.clear()
 	move_cost.clear()
@@ -1006,6 +1043,10 @@ func _on_map_won() -> void:
 	var held := _settle_morphs()
 	if not held.is_empty():
 		_reward_text = (_reward_text + " " + " ".join(held)).strip_edges()
+	if newly and not _is_flashback():
+		for u in units:
+			for gift in Progression.gifts(str(u.get("punit_id", "")), map_id):
+				_reward_text = (_reward_text + " %s receives %s (%s)." % [u["name"], gift["name"], Progression.describe_ability(gift)]).strip_edges()
 	if map_id == "map_x11":
 		Deputy.ensure_decided()       # the Second Writ is won: the crown's pick stands if it was never contested
 	var forged: Array[String] = []
@@ -1017,7 +1058,7 @@ func _on_map_won() -> void:
 		_reward_text = (_reward_text + " " + " ".join(forged)).strip_edges()
 	if _reward_text != "":
 		call_deferred("_show_rewards")
-	_support_entries = Supports.settle_map(map_id)
+	_support_entries = Supports.settle_map(map_id, not _is_flashback())
 	if not _is_flashback():
 		var left := Mounts.check_departures(map_id, newly)
 		if not left.is_empty():
@@ -1851,6 +1892,205 @@ func _supply_toward(dir: Vector2i) -> void:
 	_update_status_label()
 	_update_forecast()
 
+# ------------------------------------------------------------------- Chi Riposte
+#
+# [K] (Nick, 2026-12-22, story ledger Q294): the Avatar takes a defensive stance instead of acting. Until the next player
+# turn, blows that land on them do riposte_take_pct more damage, and their answers do riposte_deal_pct more.
+
+func can_riposte(unit: Dictionary) -> bool:
+	return str(unit.get("punit_id", "")) == AVATAR_ID and _is_roster_unit(unit)
+
+func take_riposte() -> bool:
+	if units.is_empty() or map_won or map_lost:
+		return false
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	if not can_riposte(unit):
+		info_text = "Only the Avatar knows Chi Riposte."
+		return false
+	if not unit_positions.has(pid):
+		return false
+	if attacked_this_turn.has(pid):
+		info_text = "%s has already acted this turn." % unit.get("name")
+		return false
+	if _weapon_for_unit(unit).is_empty():
+		info_text = "%s has nothing to answer a blow with." % unit.get("name")
+		return false
+	riposte_stance[pid] = true
+	attacked_this_turn[pid] = true
+	info_text = "%s takes the Chi Riposte stance until your next turn: +%d%% damage taken, +%d%% damage in answer." % [
+		unit.get("name"), int(Progression.param("riposte_take_pct")), int(Progression.param("riposte_deal_pct"))]
+	_update_status_label()
+	_update_forecast()
+	return true
+
+# ------------------------------------------------------------------------ Heal
+#
+# [H] (Nick, 2026-12-19, story ledger: "design a heal action for faith classes"). Any unit whose class has the faith
+# art restores heal_base + its MAG to an adjacent wounded ally, never past max HP. It takes the healer's action and
+# earns heal_exp. Enemy faith units heal too, on their phase (_enemy_try_heal). The numbers are canon's
+# promotion_rules rows (heal_base, heal_exp, enemy_heal_below_pct).
+# Far heal (Nick, 2026-12-22, ledger Q287: "a white magic equivalent of physic"): from far_heal_level, a roster healer
+# may also pick a wounded ally up to far_heal_range tiles away, far_heal_uses times a battle, for far_heal_base + MAG.
+
+## Whether a player unit can heal: its class has the faith art (roster units, by their current class), or, for a unit
+## canon's units table doesn't hold (the prologue's roster, guests), its weapon art is faith. Cargo never heals.
+func can_heal(unit: Dictionary) -> bool:
+	var pid := str(unit.get("punit_id", ""))
+	if pid == "" or _is_cargo(pid):
+		return false
+	if Canon.find_by("units", "unit_id", pid) != null:
+		return Equipment.unit_arts(pid).has("faith")
+	return str(unit.get("weapon_art", "")) == "faith"
+
+## HP one heal restores, before the max-HP cap.
+func heal_amount(mag: int) -> int:
+	return int(Progression.param("heal_base")) + mag
+
+## How many far heals this unit can still cast this battle: 0 below far_heal_level, and for anyone who can't heal.
+func far_heals_left(unit: Dictionary) -> int:
+	var pid := str(unit.get("punit_id", ""))
+	if not can_heal(unit) or not _is_roster_unit(unit) or Progression.level(pid) < int(Progression.param("far_heal_level")):
+		return 0
+	return maxi(0, int(Progression.param("far_heal_uses")) - int(far_heals_used.get(pid, 0)))
+
+func _begin_heal() -> void:
+	if units.is_empty() or map_won or map_lost:
+		return
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	if not can_heal(unit):
+		info_text = "%s has no faith to heal with." % unit.get("name")
+		return
+	if attacked_this_turn.has(pid):
+		info_text = "%s has already acted this turn." % unit.get("name")
+		return
+	_heal_mode = true
+	info_text = "Heal: which ally? Arrow key or click an adjacent unit (any other key cancels)."
+	var far := far_heals_left(unit)
+	if far > 0:
+		info_text += " Or click an ally up to %d tiles away (%d left this battle)." % [int(Progression.param("far_heal_range")), far]
+
+func _heal_key(keycode: int) -> void:
+	if ARROW_DIRS.has(keycode):
+		heal_toward(ARROW_DIRS[keycode])
+	else:
+		_heal_mode = false
+		info_text = "Heal cancelled."
+
+func _heal_click(tile: Vector2i) -> void:
+	var pos: Vector2i = unit_positions.get(units[selected_unit_index].get("punit_id", ""), Vector2i(-1, -1)) if not units.is_empty() else Vector2i(-1, -1)
+	if _distance(pos, tile) == 1 or (_occupant(tile).has("ally") and tile != pos):
+		heal_at(tile)
+	else:
+		_heal_mode = false
+		info_text = "Heal cancelled."
+
+## The selected unit heals the ally one step in `dir`. Public so the auto-player and tests can call it.
+func heal_toward(dir: Vector2i) -> bool:
+	if units.is_empty():
+		_heal_mode = false
+		return false
+	return heal_at(unit_positions.get(units[selected_unit_index].get("punit_id", ""), Vector2i(-1, -1)) + dir)
+
+## The selected unit heals the ally on `tile`: beside it, or further off with a far heal.
+func heal_at(tile: Vector2i) -> bool:
+	_heal_mode = false
+	if units.is_empty() or map_won or map_lost:
+		return false
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	var pos: Vector2i = unit_positions.get(pid, Vector2i(-1, -1))
+	if pos == Vector2i(-1, -1) or attacked_this_turn.has(pid) or not can_heal(unit):
+		return false
+	var who := _occupant(tile)
+	var far := _distance(pos, tile) > 1
+	if not who.has("ally") or tile == pos:
+		info_text = "There is no one %s to heal." % ("there" if far else "beside %s" % unit.get("name"))
+		return false
+	if far:
+		if far_heals_left(unit) <= 0:
+			info_text = "%s can only heal an ally close by%s." % [unit.get("name"), " now: no far heals are left this battle" if far_heals_used.has(pid) else ""]
+			return false
+		if _distance(pos, tile) > int(Progression.param("far_heal_range")):
+			info_text = "That is too far to heal: %d tiles at most." % int(Progression.param("far_heal_range"))
+			return false
+	var ally: String = who["ally"]
+	var label := _occupant_label(who)
+	var max_hp := int(defender_row_for(ally).get("hp", 0))
+	var now := int(unit_hp.get(ally, 0))
+	if now <= 0 or now >= max_hp:
+		info_text = "%s is not hurt." % _cap(label)
+		return false
+	var mag := int(unit.get("mag", 0))
+	var gained := mini(max_hp, now + (int(Progression.param("far_heal_base")) + mag if far else heal_amount(mag))) - now
+	unit_hp[ally] = now + gained
+	if far:
+		far_heals_used[pid] = int(far_heals_used.get(pid, 0)) + 1
+	attacked_this_turn[pid] = true
+	var lines: Array[String] = ["%s heals %s for %d HP%s." % [unit.get("name"), label, gained, " from afar (%d left)" % far_heals_left(unit) if far else ""]]
+	lines.append_array(_award_heal_exp(unit, pid))
+	info_text = " ".join(lines)
+	_update_status_label()
+	_update_forecast()
+	return true
+
+## A heal's EXP (heal_exp, with the unit's multipliers), and any level-ups. Roster units only, as with fights.
+func _award_heal_exp(unit: Dictionary, pid: String) -> Array[String]:
+	var lines: Array[String] = []
+	if not _is_roster_unit(unit) or not Progression.is_known_unit(pid):
+		return lines
+	var rng := rng_override
+	if rng == null:
+		rng = RandomNumberGenerator.new()
+		rng.randomize()
+	var amount := int(round(Progression.param("heal_exp") * Progression.exp_multiplier(pid)))
+	var ups: Array = Progression.grant_exp(pid, amount, rng)
+	lines.append("%s gains %d EXP." % [unit.get("name"), amount])
+	for up in ups:
+		lines.append(Progression.describe_levelup(unit.get("name"), up))
+	if not ups.is_empty():
+		var hp_gain := _apply_progression(unit, pid)
+		unit_hp[pid] = int(unit_hp.get(pid, 0)) + maxi(0, hp_gain)
+	return lines
+
+## An enemy faith unit's turn spent healing: the most hurt ally it can stand beside, if one is below
+## enemy_heal_below_pct of its max HP. Returns whether it healed (then it doesn't attack).
+func _enemy_try_heal(inst: Dictionary, reach: Dictionary, occupied: Dictionary) -> bool:
+	if str(inst.archetype.get("weapon_art", "")) != "faith":
+		return false
+	var below := float(Progression.param("enemy_heal_below_pct"))
+	var target = null
+	var target_pct := INF
+	var target_dest: Vector2i = inst.pos
+	for other in enemies:
+		if other == inst or other.defeated or other.get("neutral", false) or int(other.hp) <= 0:
+			continue
+		var pct := 100.0 * int(other.hp) / maxi(1, int(other.max_hp))
+		if pct >= below or pct >= target_pct:
+			continue
+		var dest := Vector2i(-1, -1)
+		var cost := INF
+		for t in reach:
+			if (t != inst.pos and occupied.has(t)) or _distance(t, other.pos) != 1:
+				continue
+			if float(reach[t]) < cost:
+				cost = float(reach[t])
+				dest = t
+		if dest == Vector2i(-1, -1):
+			continue
+		target = other
+		target_pct = pct
+		target_dest = dest
+	if target == null:
+		return false
+	if target_dest != inst.pos:
+		_enemy_move(inst, target_dest)
+	var gained := mini(int(target.max_hp), int(target.hp) + heal_amount(int(_enemy_combatant(inst).get("mag", 0)))) - int(target.hp)
+	target.hp = int(target.hp) + gained
+	enemy_log.append("The %s heals the %s for %d HP." % [inst.archetype.get("name", "enemy"), target.archetype.get("name", "enemy"), gained])
+	return true
+
 # --------------------------------------------------------------------- the Skald
 #
 # Edda's class. [R] Refresh: an adjacent ally who has already moved or acted may move and act again.
@@ -1910,6 +2150,7 @@ func _skald_toward(dir: Vector2i) -> void:
 			return
 		moved_this_turn.erase(ally)
 		attacked_this_turn.erase(ally)
+		riposte_stance.erase(ally)
 		for i in units.size():
 			_refresh_token_color(i)
 		info_text = "%s sings %s's deeds back to life: %s may move and act again." % [unit.get("name"), _occupant_label(who), _occupant_label(who)]
@@ -2297,6 +2538,9 @@ func _combatant_for_unit(pid: String) -> Dictionary:
 	c["cur_hp"] = int(unit_hp.get(pid, 0))     # for the abilities' HP conditions
 	c["max_hp"] = int(row.get("hp", 0))
 	c.merge(Supports.combat_keys(Supports.best_partner(pid, unit_positions, chapter_route).get("effect", {})))
+	if riposte_stance.has(pid):
+		c["take_pct"] = int(Progression.param("riposte_take_pct"))
+		c["deal_pct"] = int(Progression.param("riposte_deal_pct"))
 	if Mounts.effect_of(pid) == "charge":
 		c["mount_effective_vs"] = ["riding"]               # the Karkadann: strong against the mounted
 		if _charged(pid):
@@ -2709,6 +2953,8 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 	var best := {}
 	if _active_provoker != "" and unit_positions.has(_active_provoker):
 		best = _best_attack(attacker, weapon, reach, occupied, inst, [_active_provoker])   # a Provoke: the Martyr, if it can reach them
+	if best.is_empty() and _enemy_try_heal(inst, reach, occupied):
+		return                                                                              # a healer tends its own first
 	if best.is_empty():
 		var marked := _marked_pids()
 		if not marked.is_empty():
@@ -2998,7 +3244,7 @@ func capture_state() -> Dictionary:
 		"version": BATTLE_SAVE_VERSION, "map_id": map_id, "title": str(map_row.get("title", map_id)),
 		"location_id": str(chapter.get("location_id", "")) if chapter != null and chapter.get("location_id") != null else "",
 		"turn": turn, "selected": selected_unit_index, "state": state, "supports": Supports.snapshot_map_points(),
-		"positions": positions, "hp": unit_hp.duplicate(), "moved": moved_this_turn.duplicate(), "attacked": attacked_this_turn.duplicate(),
+		"positions": positions, "hp": unit_hp.duplicate(), "moved": moved_this_turn.duplicate(), "attacked": attacked_this_turn.duplicate(), "far_heals": far_heals_used.duplicate(), "riposte": riposte_stance.duplicate(),
 		"struck": struck_units.duplicate(), "fought": fought_units.duplicate(), "hold": hold,
 		"enemies": enemy_rows, "dens": den_rows, "enemy_log": enemy_log.duplicate(),
 		"bribed": bribed_count, "charge_stuck": charge_stuck.duplicate(), "move_cost": move_cost.duplicate(), "morphs": morphs.duplicate(true), "morph_tried": morph_tried.duplicate(), "horses": horses_captured, "provoked": provoked_by, "miracle": miracle_used.keys(), "sapper_used": sapper_used, "breached": breached.keys().map(func(p): return _v2a(p)),
@@ -3061,6 +3307,8 @@ func _restore_progress(snap: Dictionary) -> void:
 	turn = int(snap["turn"])
 	moved_this_turn = (snap.get("moved", {}) as Dictionary).duplicate()
 	attacked_this_turn = (snap.get("attacked", {}) as Dictionary).duplicate()
+	far_heals_used = (snap.get("far_heals", {}) as Dictionary).duplicate()
+	riposte_stance = (snap.get("riposte", {}) as Dictionary).duplicate()
 	struck_units = (snap.get("struck", {}) as Dictionary).duplicate()
 	fought_units = (snap.get("fought", {}) as Dictionary).duplicate()
 	hold_streak.clear()
@@ -3222,7 +3470,7 @@ func _place_surveyor() -> void:
 		counted += 1
 	if counted == 0:
 		return
-	surveyor_pos = Vector2i(total / counted, int(units[0].get("deploy_row", deploy_row)))
+	surveyor_pos = Vector2i(total / counted, deploy_row if deploy_row >= 0 else int(units[0].get("deploy_row", deploy_row)))
 	if Deputy.map_kind(map_id) != "writ":
 		return
 	if view != null:
@@ -3287,6 +3535,25 @@ func _is_cargo(pid: String) -> bool:
 			return bool(u.get("cargo", false))
 	return false
 
+## Whether this map's cargo is people (cargo_units.person): the screen then says civilians.
+func _cargo_is_people() -> bool:
+	return units.any(func(u): return bool(u.get("person", false)))
+
+## The cargo whose death loses the map (cargo_units.must_survive), e.g. Orion on The Drowned March (ledger Q265).
+func _must_survive() -> Array:
+	return units.filter(func(u): return bool(u.get("must_survive", false)))
+
+## Whether the escort is finished. With someone who must survive: they are across and nobody is left behind on the
+## map. Otherwise maps.cargo_needed deliveries.
+func _cargo_done() -> bool:
+	var key := _must_survive()
+	if key.is_empty():
+		return delivered.size() >= _cargo_needed()
+	return _cargo_remaining() == 0 and key.all(func(u): return delivered.has(str(u["punit_id"])))
+
+func _cargo_total() -> int:
+	return units.filter(func(u): return bool(u.get("cargo", false))).size()
+
 ## Cargo units still on the map.
 func _cargo_remaining() -> int:
 	var n := 0
@@ -3304,7 +3571,7 @@ func _select_next_cargo() -> void:
 		if _is_cargo(pid) and unit_positions.has(pid):
 			_select_unit(idx)
 			return
-	info_text = "There is no cargo left on the map."
+	info_text = "There is no one left to escort." if _cargo_is_people() else "There is no cargo left on the map."
 
 ## A cargo unit reaches the goal: it leaves the map and counts as delivered. Every main unit
 ## that is alive and within delivery_radius of the goal at that moment has ESCORTED it and
@@ -3318,7 +3585,11 @@ func _deliver(pid: String) -> void:
 		view.remove_unit_token(pid)
 	unit_positions.erase(pid)
 	delivered.append(pid)
-	var lines: Array[String] = ["%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_needed()]]
+	var lines: Array[String] = []
+	if _cargo_is_people():
+		lines.append("%s is safe (%d of %d)." % [cargo_name, delivered.size(), _cargo_total()])
+	else:
+		lines.append("%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_needed()])
 	var radius := int(Progression.param("delivery_radius"))
 	for other in unit_positions.keys():
 		if _is_cargo(other) or not Progression.is_known_unit(other) or _distance(unit_positions[other], escape_pos) > radius:
@@ -3326,19 +3597,33 @@ func _deliver(pid: String) -> void:
 		var row = Canon.find_by("units", "unit_id", other)
 		_credit_objective(other)
 		lines.append_array(_earn_deed(other, "ep_delivery", str(row["name"]) if row != null else other))
-	if delivered.size() >= _cargo_needed() and not map_won:
-		map_won = true
-		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
-		info_text = "Victory. " + " ".join(lines)
+	if _cargo_done() and not map_won:
+		_win_escort(lines)
 		return
 	info_text = " ".join(lines)
 	_update_status_label()
 
-## Cargo lost: if the cargo still on the map plus what was delivered can no longer reach
+func _win_escort(lines: Array[String]) -> void:
+	map_won = true
+	if _cargo_is_people():
+		status_text = "SAFE. %d of %d civilians reached the far side." % [delivered.size(), _cargo_total()]
+	else:
+		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
+	info_text = ("Victory. " + " ".join(lines)).strip_edges()
+
+## Cargo lost: someone who must survive is dead, or the cargo still on the map plus what was delivered can no longer reach
 ## cargo_needed, the map is lost.
 func _check_cargo_lost() -> void:
 	if _cargo_needed() <= 0 or map_won or map_lost or units.is_empty():
 		return
+	for u in _must_survive():
+		var pid := str(u["punit_id"])
+		if not unit_positions.has(pid) and not delivered.has(pid):
+			map_lost = true
+			status_text = "DEFEAT. %s has died." % u["name"]
+			info_text = "Defeat. Press Escape to leave."
+			_update_forecast()
+			return
 	if delivered.size() + _cargo_remaining() < _cargo_needed():
 		map_lost = true
 		status_text = "DEFEAT. Too much of the cargo is lost."
@@ -3354,6 +3639,34 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 		view.remove_unit_token(pid)
 	unit_positions.erase(pid)
 	_check_cargo_lost()
+	_check_avatar_fallen(pid)
+	if _is_cargo(pid) and not _must_survive().is_empty() and not map_won and not map_lost and _cargo_done():
+		_win_escort([])                      # the last one still on the map fell after Orion was across
+
+## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the one exception is the battle to
+## protect the Enlightened One's ascension, ch_e35 (ledger Q179, moved there by Q244), where his death is game
+## over instead. It waits on ch_e35 having a map with him as a unit on it; nothing is exempted yet.
+const AVATAR_ID := "u_avatar"
+
+## maps.must_live_ids: company members whose death also loses this map, e.g. Brandt beside his son on The Drowned
+## March (Nick, 2026-12-22, ledger Q264). If one isn't on the map, nothing changes.
+func _must_live_ids() -> PackedStringArray:
+	var ids = map_row.get("must_live_ids")
+	return str(ids).split("|", false) if ids != null else PackedStringArray()
+
+func _unit_name(pid: String) -> String:
+	for u in units:
+		if u.get("punit_id", "") == pid:
+			return str(u.get("name", pid))
+	return pid
+
+func _check_avatar_fallen(pid: String) -> void:
+	if map_won or map_lost or not (pid == AVATAR_ID or _must_live_ids().has(pid)):
+		return
+	map_lost = true
+	status_text = "DEFEAT. The Avatar has fallen." if pid == AVATAR_ID else "DEFEAT. %s has fallen." % _unit_name(pid)
+	info_text = "Defeat. Press Escape to leave."
+	_update_forecast()
 
 ## Who struck a unit down, for the epilogue: Epilogue.classify plus whether the unit died on its
 ## own action (a counter to its attack) and which enemy it was (for the weapon's fate).
@@ -3452,13 +3765,26 @@ func _update_status_label() -> void:
 		alive, " (+%d neutral)" % neutral if neutral > 0 else "", attacked_this_turn.size(), MAX_STATUE_ATTACKERS_PER_TURN, moved_this_turn.size(), units.size()
 	]
 	if _cargo_needed() > 0:
-		header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
+		if _cargo_is_people():
+			header += " -- Civilians: %d safe, %d to escort" % [delivered.size(), _cargo_remaining()]
+			var must: Array[String] = []
+			for u in units:
+				if u.get("must_survive", false) or _must_live_ids().has(str(u.get("punit_id", ""))):
+					must.append(str(u["name"]))
+			if not must.is_empty():
+				header += " -- %s must live" % (", ".join(must.slice(0, -1)) + " and " + must[-1] if must.size() > 1 else must[0])
+		else:
+			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
 	lines.append(header)
 	var controls := "[Space] / right-click: actions -- [F] attack -- [Tab] retarget -- [E] weapon -- [N] / Enter: next turn -- click a tile to move"
 	for u in units:
 		if _is_roster_unit(u) and Progression.can_capture(u.get("punit_id", "")):
 			controls = controls.replace("[Tab] retarget", "[C] capture -- [Tab] retarget")
 			break
+	if units.any(func(u): return can_heal(u)):
+		controls = controls.replace("[Tab] retarget", "[H] heal -- [Tab] retarget")
+	if units.any(func(u): return can_riposte(u)):
+		controls = controls.replace("[Tab] retarget", "[K] riposte -- [Tab] retarget")
 	var push_names: Array[String] = []
 	for u in units:
 		var push := Progression.push_name(u.get("punit_id", "")) if _is_roster_unit(u) else ""
@@ -3468,7 +3794,7 @@ func _update_status_label() -> void:
 		controls = controls.replace("[E] weapon", "[T] talk -- [E] weapon")
 		controls += " -- [P] suspend -- [F5] quick save"
 	if _cargo_needed() > 0:
-		controls = controls.replace("[E] weapon", "[W] cargo -- [E] weapon")
+		controls = controls.replace("[E] weapon", "[W] %s -- [E] weapon" % ("civilian" if _cargo_is_people() else "cargo"))
 	for u in units:
 		if _is_roster_unit(u) and Progression.can_bribe(u.get("punit_id", "")):
 			controls = controls.replace("[E] weapon", "[B] bribe -- [E] weapon")

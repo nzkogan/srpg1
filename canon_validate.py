@@ -315,7 +315,10 @@ def main():
             kind, _, val = tag.partition(":")
             ok = (tag == "any" or (kind == "art" and val in MATRIX_ARTS) or (kind == "move" and val in MATRIX_MOVES)
                   or (kind == "tier" and val in ("commoner", "trained", "order", "hybrid", "paragon", "shadow", "personal"))
-                  or (kind == "class" and val in class_by_id))
+                  or (kind == "class" and val in class_by_id)
+                  # gift:<map_id>:<unit_id>: the unit has it for good once the map is won, without a slot
+                  or (kind == "gift" and val.partition(":")[0] in {m["map_id"] for m in tabs["maps"]}
+                      and val.partition(":")[2] in {u["unit_id"] for u in tabs["units"]}))
             if not ok:
                 fail("c07", "blocking", f"abilities.{aid}", f"pool tag '{tag}' does not resolve")
         for col in ("hit", "avoid", "crit", "dodge", "dmg", "guard", "speed", "exp_pct"):
@@ -425,6 +428,15 @@ def main():
             fail("c07", "blocking", f"cargo_units.{cid}", f"spawn ({r}, {c}) is outside {cu['map_id']}'s {m['width']}x{m['height']} grid")
         if cu.get("movement") not in ("infantry", "armor", "riding", "flying"):
             fail("c07", "blocking", f"cargo_units.{cid}", f"movement '{cu.get('movement')}' is not a movement type")
+    people = {cu["cargo_id"] for cu in tabs["cargo_units"]} | {u["unit_id"] for u in tabs["units"]}
+    for mid, m in maps_by_id.items():
+        for part in str(m.get("start_tiles") or "").split("|"):
+            if not part:
+                continue
+            who, _, at = part.partition(":")
+            rc = at.split(",")
+            if who not in people or len(rc) != 2 or not all(x.isdigit() for x in rc) or int(rc[0]) >= m["height"] or int(rc[1]) >= m["width"]:
+                fail("c07", "blocking", f"maps.{mid}", f"start_tiles '{part}' is not a known person on a tile inside the map (id:row,col)")
     for mid, m in maps_by_id.items():
         need = m.get("cargo_needed")
         if need in (None, "", 0):
@@ -862,6 +874,17 @@ def main():
             fail("c07", "blocking", f"encounter_spawns.{sid}",
                  "kind 'den' requires a spawn_interval")
 
+    # --- c07x certifies_into: a personal class's certification targets are real classes, and promoted ones
+    for c in tabs["classes"]:
+        for target in split_multi(c.get("certifies_into")):
+            row = next((x for x in tabs["classes"] if x["class_id"] == target), None)
+            if row is None:
+                fail("c07", "blocking", f"classes.{c['class_id']}", f"certifies_into '{target}' is not a class")
+            elif c.get("tier") != "personal":
+                fail("c07", "blocking", f"classes.{c['class_id']}", "only a personal class may carry certifies_into")
+            elif row.get("tier") not in ("order", "hybrid", "personal"):
+                fail("c07", "blocking", f"classes.{c['class_id']}", f"certifies_into '{target}' is not a promoted class")
+
     # --- c08 promotion reachability ------------------------------------------
     class_ids = ids["classes"]
     promotes_into = defaultdict(list)
@@ -1006,7 +1029,36 @@ def main():
     # --- c15 pacing: calm is scheduled, not optional -------------------------
     CALM = {"warm", "wondrous"}
     HEAVY = {"grim", "desolate"}
+    # Act 3 forks into two roads (e31.. and h31.., both after ch_k22) that share a route/column and overlap in
+    # number, so each road is paced on its own: the shared chapters, then that road's.
+    by_id = {r["chapter_id"]: r for r in tabs["chapters"]}
+    def road_of(cid, seen=()):
+        r = by_id.get(cid)
+        ups = [u.strip() for u in str((r or {}).get("unlock_after") or "").split("|") if u.strip()]
+        if not ups or cid in seen:
+            return None
+        if "ch_k22" in ups:
+            return cid
+        return road_of(ups[0], seen + (cid,))
+    paced = []
     for key, chs in by_route.items():
+        roads = defaultdict(list)
+        shared = []
+        for r in chs:
+            root = road_of(r["chapter_id"])
+            (roads[root] if root else shared).append(r)
+        if not roads:
+            paced.append((key, chs))
+        for root in sorted(roads):
+            paced.append((key, shared + roads[root]))
+    # a shared chapter is paced once per road; report it once, at its worst
+    c15_found = {}
+    def fail_once(check, sev, ent, msg):
+        n = int(msg.split(" ")[0]) if msg[:1].isdigit() else 0
+        kind = msg.split(" ", 1)[1] if n else msg
+        if (ent, kind) not in c15_found or c15_found[(ent, kind)][0] < n:
+            c15_found[(ent, kind)] = (n, check, sev, ent, msg)
+    for key, chs in paced:
         chs = sorted(chs, key=lambda r: order.get(r["chapter_id"], (9, 99)))
         run = 0
         since_calm = 0
@@ -1015,16 +1067,19 @@ def main():
                 continue           # a memory sits outside the campaign's pacing
             tone = (r.get("tonal_register") or "").strip()
             if not tone:
-                fail("c15", "warning", f"chapters.{r['chapter_id']}", "no tonal_register assigned")
+                fail_once("c15", "warning", f"chapters.{r['chapter_id']}", "no tonal_register assigned")
                 continue
             run = run + 1 if tone in HEAVY else 0
             if run > 2:
-                fail("c15", "warning", f"chapters.{r['chapter_id']}",
+                fail_once("c15", "warning", f"chapters.{r['chapter_id']}",
                      f"{run} consecutive heavy chapters on route/column {key}")
             since_calm = 0 if tone in CALM else since_calm + 1
             if since_calm > 4:
-                fail("c15", "warning", f"chapters.{r['chapter_id']}",
+                fail_once("c15", "warning", f"chapters.{r['chapter_id']}",
                      f"{since_calm} chapters since the last warm or wondrous one")
+
+    for _n, check, sev, ent, msg in c15_found.values():
+        fail(check, sev, ent, msg)
 
     # --- c16 one new system per chapter, and never before its teaching -------
     taught = {}

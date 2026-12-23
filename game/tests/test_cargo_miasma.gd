@@ -103,12 +103,12 @@ func _run() -> void:
 	var by_map := {}
 	for c in cargo:
 		by_map[c["map_id"]] = int(by_map.get(c["map_id"], 0)) + 1
-	check(by_map == {"map_d03": 3, "map_a01": 1, "map_f01": 4}, "canon has three wagons on d03, the cart on a01 and four copyists in the scribes' quarter (%s)" % str(by_map))
+	check(by_map == {"map_d03": 3, "map_a01": 1, "map_f01": 4, "map_m21": 7}, "canon has three wagons on d03, the cart on a01, seven civilians on m21 and four copyists in the scribes' quarter (%s)" % str(by_map))
 	var needs := {}
 	for mrow in _canon.get_table("maps"):
 		if mrow.get("cargo_needed") != null:
 			needs[mrow["map_id"]] = int(mrow["cargo_needed"])
-	check(needs == {"map_d03": 2, "map_a01": 1, "map_f01": 3}, "d03 needs 2 of its 3 delivered, a01 needs its 1, the copyists 3 of 4 (%s)" % str(needs))
+	check(needs == {"map_d03": 2, "map_a01": 1, "map_f01": 3, "map_m21": 1}, "d03 needs 2 of its 3 delivered, a01 needs its 1, the copyists 3 of 4 (%s)" % str(needs))
 
 	# ---- miasma
 	_reset()
@@ -275,6 +275,69 @@ func _run() -> void:
 	check(m.unit_hp["cargo_a01_cart"] == cart_hp - 2, "the cart takes the miasma's damage (%d -> %d)" % [cart_hp, m.unit_hp["cargo_a01_cart"]])
 	_move(m, "cargo_a01_cart", Vector2i(8, 2), Vector2i(8, 1))
 	check(m.map_won and m.delivered == ["cargo_a01_cart"], "delivering the cart wins a01 (it needs just the one)")
+	m.queue_free()
+	await process_frame
+
+	# ---- m21: Orion and five civilians (ledger Q265, Q266). Orion must live; the others may fall
+	_reset()
+	m = await _setup("map_m21", ["u_brandt"], [Vector2i(10, 6)])
+	check(m.units.size() == 8 and m._cargo_is_people() and m._must_survive().size() == 2, "m21 has Orion, Tyra and five civilians")
+	check(m.status_label.text.contains("Civilians: 0 safe, 7 to escort -- Brandt, Orion and Tyra must live") and m.status_label.text.contains("[W] civilian"), "the status line says so (%s)" % m.status_label.text)
+	m._kill_unit("cargo_m21_orion")
+	check(m.map_lost and m.status_label.text.contains("Orion has died"), "Orion's death is defeat (%s)" % m.status_label.text)
+	m.queue_free()
+	await process_frame
+	_reset()
+	m = await _setup("map_m21", ["u_brandt"], [Vector2i(10, 6)])
+	_move(m, "cargo_m21_orion", Vector2i(9, 2), Vector2i(9, 1))
+	check(m.delivered == ["cargo_m21_orion"] and not m.map_won and m.info_label.text.contains("Orion is safe (1 of 7)"), "Orion across isn't a win while others are still on the causeway")
+	_move(m, "cargo_m21_tyra", Vector2i(9, 2), Vector2i(9, 1))
+	for i in range(1, 4):
+		m._kill_unit("cargo_m21_civilian%d" % i)
+	check(not m.map_lost and not m.map_won, "civilians falling doesn't end the battle")
+	_move(m, "cargo_m21_civilian4", Vector2i(9, 2), Vector2i(9, 1))
+	check(not m.map_won, "one is still out there")
+	m._kill_unit("cargo_m21_civilian5")
+	check(m.map_won and m.status_text.contains("3 of 7 civilians"), "once nobody is left behind, it is won (%s)" % m.status_text)
+	await process_frame
+	check(m.status_text.contains("Brandt receives Tyra's amulet (+10 hit)"), "and Tyra gives Brandt the amulet (%s)" % m.status_text)
+	var last: Dictionary = _p.ability_effects("u_brandt").back()
+	check(last["ability_id"] == "ab_tyras_amulet" and _p.ability_effects("u_brandt").size() == _p.chosen("u_brandt").size() + 1, "he has it for good, on top of his slots")
+	check(not _p.pool("u_brandt").has(last) and _p.gifts("u_jost").is_empty(), "nobody can pick it, and nobody else has it")
+	m.queue_free()
+	await process_frame
+	_reset()
+	check(_p.gifts("u_brandt").is_empty(), "before the battle he doesn't have it")
+	m = await _setup("map_m21", ["u_brandt", "u_avatar"], [Vector2i(10, 6), Vector2i(10, 7)])
+	m._kill_unit("u_brandt")
+	check(m.map_lost and m.status_label.text.contains("Brandt has fallen"), "Brandt's death there is defeat (%s)" % m.status_label.text)
+	m.queue_free()
+	await process_frame
+	_reset()
+	m = await _setup("map_d03", ["u_brandt", "u_avatar"], [Vector2i(10, 6), Vector2i(10, 7)])
+	m._kill_unit("u_brandt")
+	check(not m.map_lost, "but not on other maps")
+	m.queue_free()
+	await process_frame
+
+	# Brandt starts beside his son and Tyra, cut off from the company (ledger Q301)
+	_reset()
+	m = load("res://scenes/map_m21.tscn").instantiate()
+	root.add_child(m)
+	await process_frame
+	check(m.unit_positions["u_brandt"] == Vector2i(9, 7) and m.unit_positions["cargo_m21_orion"] == Vector2i(10, 7)
+		and m.unit_positions["cargo_m21_tyra"] == Vector2i(8, 7), "Brandt starts between Orion and Tyra")
+	check(m.unit_positions["u_avatar"].y == 13 and m.unit_positions["cargo_m21_civilian1"].y == 13, "everyone else starts at the back")
+	m._kill_unit("cargo_m21_tyra")
+	check(m.map_lost and m.status_label.text.contains("Tyra has died"), "Tyra's death is defeat too")
+	m.queue_free()
+	await process_frame
+	_reset()
+	m = load("res://scenes/map_m21.tscn").instantiate()
+	m.deploy_unit_ids.erase("u_brandt")
+	root.add_child(m)
+	await process_frame
+	check(m.unit_positions["cargo_m21_orion"] == Vector2i(3, 13) and m.unit_positions["cargo_m21_tyra"] == Vector2i(17, 13), "without Brandt they wait with the others")
 	m.queue_free()
 	await process_frame
 

@@ -35,6 +35,7 @@ func _reset() -> void:
 	_gs.support_ranks.clear()
 	_gs.support_points.clear()
 	_gs.support_settled_maps.clear()
+	_gs.support_talks = 0
 
 func _run() -> void:
 	_reset()
@@ -194,6 +195,24 @@ func _run() -> void:
 	root.add_child(v)
 	await process_frame
 	check(v.selected_unit() == v.unit_ids[0], "with no request it opens on the first unit")
+
+	# --- T spends a post-chapter talk on the selected pair
+	_reset()
+	_gs.support_talks = 2
+	_gs.support_points["sup_jost_ricberta"] = 1
+	check(v.focus_chain("sup_jost_ricberta"), "focus the Jost and Ricberta chain")
+	check(v._footer.text.contains("T talk (2 left)"), "footer offers T with the talks left")
+	v._unhandled_input(_key(KEY_T))
+	check(_sup.current_rank("sup_jost_ricberta") == "C" and _gs.support_talks == 1, "T spends a talk and opens rank C")
+	check(v._footer.text.contains("Rank C reached") and v._footer.text.contains("T talk (1 left)"),
+		"the footer reports the new rank and the talks left")
+	check(v.selected_chain() == "sup_jost_ricberta", "the talked-to pair stays selected")
+	check(v.partner_row_text("sup_jost_ricberta", "u_ricberta").contains("NEW"), "the new rank is tagged NEW")
+	_gs.support_talks = 0
+	v._unhandled_input(_key(KEY_T))
+	check(v._footer.text.contains("No talks left"), "with no talks left, T says so")
+	_reset()
+	_gs.support_talks = 0
 
 	# --- the overworld opens the viewer
 	v.queue_free()
