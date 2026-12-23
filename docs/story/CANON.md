@@ -147,10 +147,14 @@ them.
 **With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is
 “about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
 “By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
-cart” (Q329). “The Avatar asks them who signed off on this” (Q330), and then “uses his training from the monks to fend
-off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named Kheldar slips away, and later
-joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a thief named Kest, caught in the
-act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
+cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer “'who's
+askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several attackers” (Q249),
+and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
+first sign is that “Their weapons are dipped in poison from the other side of the continent” (Q332). The one who
+recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He's there because “He's a spy”
+(Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
+maneuvering was impacting government, generic stuff” (Q338). In *The weighbridge* the army takes food from a house that can't
+refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
 
@@ -237,7 +241,7 @@ proves somebody right.
   though for a certain type of player they may like it” (Q218).
 - **The pact** proves the Avatar right. It comes after the Idol falls. “The Avatar makes it, as Sargath's heir” (Q217):
   a promise among the living to know themselves and each other better, and to turn that “in to greater kindness” (Q211).
-- **Subterfuge** proves Kheldar right.
+- **Subterfuge** proves Hedron right.
 - **The War** proves Ricberta right.
 
 ## The company
@@ -250,7 +254,7 @@ proves somebody right.
   feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows.
 - **Kest** is a thief from a shrunken city who argues with herself aloud. The other voice used to be her twin
   brother's. The worthless thing she stole carries his birth sign, and it will matter. *Open: what it proves.*
-- **Kheldar** is a smuggler who says everyone owes him and hardly ever collects.
+- **Hedron** is a smuggler who says everyone owes him and hardly ever collects.
 - **Rinsa** has taken hundreds of strangers down to the dead, and belongs to none of them.
 - **Waldrada** is an Assembly flier in Diadem service, until she can't bear it.
 - **Jost** is a bandit who sleeps through anything unless somebody is in danger.
@@ -393,7 +397,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
+- **Q339.** Hedron is a spy. Why does he step out and tell the Avatar about the poison?
+- **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

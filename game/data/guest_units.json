@@ -33,7 +33,7 @@
     "depart_map_id": null,
     "joins_after_map_id": "map_d01|map_a01",
     "column": "A",
-    "stats_like_unit_id": "u_kheldar"
+    "stats_like_unit_id": "u_hedron"
   },
   {
     "guest_id": "gst_qm_b",
@@ -51,6 +51,6 @@
     "depart_map_id": null,
     "joins_after_map_id": "map_d01|map_a01",
     "column": "B",
-    "stats_like_unit_id": "u_kheldar"
+    "stats_like_unit_id": "u_hedron"
   }
 ]

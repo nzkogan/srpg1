@@ -208,8 +208,8 @@
     "history": null
   },
   {
-    "unit_id": "u_kheldar",
-    "name": "Kheldar",
+    "unit_id": "u_hedron",
+    "name": "Hedron",
     "status": "recruitable",
     "route": "both",
     "join_chapter_id": "ch_d01",

@@ -165,7 +165,7 @@ func _run() -> void:
 
 	# ---- cargo: the setup
 	_reset()
-	m = await _setup("map_d03", ["u_dietmar", "u_kheldar", "u_avatar"], [Vector2i(10, 4), Vector2i(10, 8), Vector2i(2, 12)], [{"arch": _arch("Far"), "pos": Vector2i(19, 0)}])
+	m = await _setup("map_d03", ["u_dietmar", "u_hedron", "u_avatar"], [Vector2i(10, 4), Vector2i(10, 8), Vector2i(2, 12)], [{"arch": _arch("Far"), "pos": Vector2i(19, 0)}])
 	check(m._cargo_needed() == 2 and m.units.size() == 6, "d03 has its three wagons on top of the roster")
 	var spots: Dictionary = {}
 	for u in m.units:
@@ -198,14 +198,14 @@ func _run() -> void:
 
 	# ---- delivery
 	_reset()
-	m = await _setup("map_d03", ["u_dietmar", "u_kheldar", "u_avatar"], [Vector2i(10, 4), Vector2i(10, 8), Vector2i(10, 1)])
+	m = await _setup("map_d03", ["u_dietmar", "u_hedron", "u_avatar"], [Vector2i(10, 4), Vector2i(10, 8), Vector2i(10, 1)])
 	_move(m, "cargo_d03_wagon1", Vector2i(10, 3), Vector2i(10, 2))
 	check(not m.unit_positions.has("cargo_d03_wagon1") and m.delivered == ["cargo_d03_wagon1"], "a wagon on the goal leaves the map, delivered")
 	check(not m.unit_tokens.has("cargo_d03_wagon1"), "its token goes too")
 	check(m.info_label.text.contains("Grain wagon (north) is delivered (1 of 2)."), "the map says so (%s)" % m.info_label.text)
 	check(_p.has_deed("u_dietmar", "ep_delivery") and m.info_label.text.contains("Dietmar earns a deed: delivery ('Carter')."), "a unit two tiles from the goal escorted it, and is told (%s)" % m.info_label.text)
 	check(_p.has_deed("u_avatar", "ep_delivery"), "so did one standing on the goal itself, one tile away")
-	check(not _p.has_deed("u_kheldar", "ep_delivery"), "a unit six tiles off didn't")
+	check(not _p.has_deed("u_hedron", "ep_delivery"), "a unit six tiles off didn't")
 	check(not m.map_won and m.escaped_count == 0, "one of two isn't a win")
 	m._update_status_label()
 	check(m.status_label.text.contains("Cargo: 1/2 delivered"), "the status line updates")
@@ -218,10 +218,10 @@ func _run() -> void:
 	# a unit that already earned it isn't re-announced; a far escort is not enough
 	_reset()
 	_p.record_deed("u_dietmar", "ep_delivery")
-	m = await _setup("map_d03", ["u_dietmar", "u_kheldar"], [Vector2i(10, 4), Vector2i(10, 5)])
+	m = await _setup("map_d03", ["u_dietmar", "u_hedron"], [Vector2i(10, 4), Vector2i(10, 5)])
 	_move(m, "cargo_d03_wagon1", Vector2i(10, 3), Vector2i(10, 2))
 	check(not m.info_label.text.contains("earns a deed") and _p.deed_count("u_dietmar", "ep_delivery") == 2, "a repeat escort is counted but not announced")
-	check(not _p.has_deed("u_kheldar", "ep_delivery"), "three tiles away is outside the escort radius (2)")
+	check(not _p.has_deed("u_hedron", "ep_delivery"), "three tiles away is outside the escort radius (2)")
 	m.queue_free()
 	await process_frame
 

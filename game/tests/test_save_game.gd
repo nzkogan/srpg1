@@ -203,7 +203,7 @@ func _safety() -> void:
 	_wipe(); _gs.reset(); _play()
 	_sg.save("3")
 	var good_text := FileAccess.get_file_as_string(_sg.slot_path("3"))
-	check(good_text.begins_with("{") and good_text.contains('"version": 1'), "saves are readable JSON with a version")
+	check(good_text.begins_with("{") and good_text.contains('"version": 2'), "saves are readable JSON with a version")
 
 func _validation() -> void:
 	check(_gs.validate({}) == "", "an empty state is valid (everything defaults)")
@@ -228,6 +228,8 @@ func _validation() -> void:
 	check(not _sg.load_slot("1")["ok"], "version 0 is refused")
 	_write(path, JSON.stringify({"saved_at": 1, "state": {}}))
 	check(_sg.load_slot("1")["error"].contains("no version"), "a missing version is refused")
+	_write(path, JSON.stringify({"version": 1, "saved_at": 1, "summary": {}, "state": {"gold": 7, "support_ranks": {"sup_kheldar_kest": "C"}, "epilogue": {"deaths": {"u_kheldar": {"name": "Kheldar"}}}}}))
+	check(_sg.load_slot("1")["ok"] and _gs.gold == 7 and _gs.support_ranks.has("sup_hedron_kest") and not _gs.support_ranks.has("sup_kheldar_kest") and _gs.epilogue["deaths"].has("u_hedron"), "a save from before the rename turns Kheldar into Hedron")
 	_write(path, JSON.stringify({"version": 1, "saved_at": 1}))
 	check(not _sg.load_slot("1")["ok"], "a missing state is refused")
 	_write(path, JSON.stringify({"version": 1, "saved_at": 1, "summary": {}, "state": {"gold": 42, "won_maps": {"map_d01": true}}}))

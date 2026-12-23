@@ -36,6 +36,8 @@ him. He teaches one last lesson, and Haagenti takes him. (Q251 to Q257, Q287 to 
 Don't build it. (Q323 to Q327)
 
 **Also new:**
+- Kheldar is now called Hedron (`u_hedron`), and the desert city Kesh is Esselt (`set_esselt`). Pull before editing
+  anything that uses the old ids. (Q337)
 - Ricberta and Sigrun fall for each other. If the war parts them, Ricberta becomes a holy knight. (Q234 to Q238)
 - The Enlightened One's road is now six chapters. (Q241 to Q244)
 - Several endings are valid, and none is the "true" one. (Q222)
@@ -73,6 +75,6 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- What do the men at the granary answer? (Q331)
+- Why does Hedron, a spy, tell the Avatar about the poison? (Q339)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

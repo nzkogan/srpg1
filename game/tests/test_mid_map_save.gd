@@ -288,7 +288,7 @@ func _run() -> void:
 	m2 = await _map("map_d02")
 	_gs.gold = 0
 	m2._settle_rewards()
-	check(_gs.gold == int(round((200 + 15 + 25 + 10 + 20) * 1.5)), "(with Kheldar's cut) a kill, a capture, a rout and a talk still pay their own rates after a resume (gold %d)" % _gs.gold)
+	check(_gs.gold == int(round((200 + 15 + 25 + 10 + 20) * 1.5)), "(with Hedron's cut) a kill, a capture, a rout and a talk still pay their own rates after a resume (gold %d)" % _gs.gold)
 	m2.queue_free()
 	await process_frame
 

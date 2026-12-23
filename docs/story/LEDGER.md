@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 332. Move a question to "Answers" when Nick answers it.
+Next number: 340. Move a question to "Answers" when Nick answers it.
 
-- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
+- **Q339.** Hedron is a spy. Why does he step out and tell the Avatar about the poison?
+- **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1214,3 +1215,52 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 *Q330: What's the first thing the Avatar says to the men at the granary?*
 
 > The Avatar asks them who signed off on this
+
+### Q331: what the men at the granary answer (2026-12-23)
+
+*Q331: The Avatar asks the men at the granary who signed off on this. What do they answer?*
+
+> they tell the Avatar 'who's askin'?' And start to fight. Ultimately it's a conspiracy
+
+*Note:* who is behind it is still open (Q333).
+
+### Q332: the first sign of the conspiracy (2026-12-23)
+
+*Q332: On the night of the granary fight, what's the first sign that these men aren't ordinary thieves?*
+
+> Their weapons are dipped in poison from the other side of the continent
+
+*Note:* story only. The game has no poison rule, and none is planned while systems are frozen.
+
+### Q334: who recognizes the poison (2026-12-23)
+
+*Q334: Who recognizes the poison on the men's weapons, and how do they know it?*
+
+> Kheldar, he's a worldly fellow
+
+*Note:* so he speaks to the company after the fight. The map still has him escape on turn 6 (the workbook's note on him).
+
+### Q335: what Kheldar was doing at the granary (2026-12-23)
+
+*Q335: What was Kheldar doing at the granary that night?*
+
+> He's a spy, the character is an Eddings homage anyway
+
+*Note:* Kheldar is he. The name is still open (Q337).
+
+### Q336 and Q337: who Kheldar spies for, and his new name (2026-12-23)
+
+*Q336: Who is Kheldar spying for that night?*
+
+*Q337: What is Kheldar's own name? (Kheldar is the real name of Silk, the spy in Eddings' Belgariad.)*
+
+> we'll rename him Hedron; he's spying for the River Kingdom; looks like we have two Keshes, desert one is now Esselt
+
+*Note:* answers above this one still say Kheldar; he is Hedron everywhere else. The workbook calls his employers the River
+Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Esselt; the other Kesh is Feist's.
+
+### Q338: Hedron's orders (2026-12-23)
+
+*Q338: What did the River Kingdoms send Hedron to find out?*
+
+> Monitor trade and how religious maneuvering was impacting government, generic stuff

@@ -343,7 +343,7 @@ func _run() -> void:
 
 	# ---- income: kills 15, captures 25, talks 20, routs 10
 	check(_p.map_income(1, false, 1, 1, 1) == 200 + 15 + 25 + 10 + 20, "income: 200 + 15 a kill + 25 a capture + 10 a rout + 20 a talk (270)")
-	check(_p.map_income(0, true, 0, 2, 1) == int(round((200 + 20 + 20) * 1.5)), "(Kheldar's x1.5 covers them)")
+	check(_p.map_income(0, true, 0, 2, 1) == int(round((200 + 20 + 20) * 1.5)), "(Hedron's x1.5 covers them)")
 	_reset()
 	m = await _setup("map_d02", ["u_jost"], [Vector2i(8, 8)], [{"arch": _levy(), "pos": Vector2i(2, 4)}, {"arch": _levy(), "pos": Vector2i(2, 6)}, {"arch": _levy(), "pos": Vector2i(3, 5)}, {"arch": _levy(), "pos": Vector2i(3, 7)}])
 	m.enemies[0].defeated = true                       # a kill

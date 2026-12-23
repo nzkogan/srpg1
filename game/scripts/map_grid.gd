@@ -31,7 +31,7 @@ extends Node2D
 ##   T   = Talk: then an arrow key (or a click) on an adjacent enemy tries to talk it
 ##         down (a chance; only some enemies listen) -- it leaves the map unharmed
 ##   W   = select the next cargo unit (maps with cargo: walk it to the E tile)
-##   B   = Bribe (Kheldar): then an arrow key (or a click) on an adjacent enemy
+##   B   = Bribe (Hedron): then an arrow key (or a click) on an adjacent enemy
 ##         pays gold to turn it neutral for the rest of the map (one a map, no bosses)
 ##   P   = suspend: save the battle exactly as it stands and return to the overworld
 ##   F5  = quick save: the same save, but you stay and play on (the overworld offers it again)
@@ -125,7 +125,7 @@ var _phase_targets: Dictionary = {} # pids an enemy attacked in the current enem
 var _target_idx := 0
 var _shove_mode := false       # [S] pressed: the next arrow key / click picks who to push
 var _bribe_mode := false       # [B] pressed: the next arrow key / click picks who to bribe
-var bribed_count := 0          # enemies turned neutral on this map (Kheldar's bribe)
+var bribed_count := 0          # enemies turned neutral on this map (Hedron's bribe)
 var move_cost: Dictionary = {}       # pid -> movement spent this turn (the Karkadann's charge reads it)
 var _clerk_lines: Array[String] = []   # F1: what the clerk has written down since the last turn began
 var _clerk_counts: Dictionary = {}     # F1: who has brought down how many
@@ -1083,7 +1083,7 @@ func _on_map_won() -> void:
 const MAX_SUPPORT_LINES_SHOWN := 2
 
 ## Income and class unlocks for a win. Gold: 200 + 15 per enemy defeated + 25 per
-## enemy captured + 10 per enemy routed + 20 per enemy talked down (x1.5 if Kheldar is still on the map), paid once per map. Returns the line to show.
+## enemy captured + 10 per enemy routed + 20 per enemy talked down (x1.5 if Hedron is still on the map), paid once per map. Returns the line to show.
 func _settle_rewards() -> String:
 	if _is_flashback():
 		return ""     # the prologue has no income and none of the main roster
@@ -1101,11 +1101,11 @@ func _settle_rewards() -> String:
 				talks += 1
 			else:
 				kills += 1
-	var factor := unit_positions.has("u_kheldar")
+	var factor := unit_positions.has("u_hedron")
 	var gold := Progression.award_income(map_id, kills, factor, captures, routs, talks)
 	var parts: Array[String] = []
 	if gold > 0:
-		parts.append("Income: +%d gold%s." % [gold, " (Kheldar's cut)" if factor else ""])
+		parts.append("Income: +%d gold%s." % [gold, " (Hedron's cut)" if factor else ""])
 		var attach := Deputy.supply_attachment_gold(map_id)
 		if attach > 0:
 			GameState.gold += attach
@@ -2186,7 +2186,7 @@ func _skald_toward(dir: Vector2i) -> void:
 func _cap(text: String) -> String:
 	return text.substr(0, 1).to_upper() + text.substr(1)
 
-## [B]: Kheldar offers a bribe. Lists what each adjacent enemy would cost; the next
+## [B]: Hedron offers a bribe. Lists what each adjacent enemy would cost; the next
 ## arrow key (or a click) picks one, any other key cancels.
 func _begin_bribe() -> void:
 	if units.is_empty():

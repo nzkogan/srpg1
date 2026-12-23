@@ -91,7 +91,7 @@ func _run() -> void:
 	check(_pa.row("pat_05")["blessing_effect"] == "eff_clarity", "its third by the Archer (Clarity)")
 
 	# ---- births and lean
-	for u in ["u_avatar", "u_jost", "u_ricberta", "u_emmerich", "u_sigrun", "u_waldrada", "u_tancred", "u_maren", "u_brandt", "u_solveig", "u_gunnar", "u_edda", "u_anselm", "u_kheldar", "u_dietmar", "u_torvald", "u_rinsa", "u_kest"]:
+	for u in ["u_avatar", "u_jost", "u_ricberta", "u_emmerich", "u_sigrun", "u_waldrada", "u_tancred", "u_maren", "u_brandt", "u_solveig", "u_gunnar", "u_edda", "u_anselm", "u_hedron", "u_dietmar", "u_torvald", "u_rinsa", "u_kest"]:
 		var b: Dictionary = _pa.birth_of_unit(u)
 		if b["sign"] == "" or b["day"] < 1 or b["day"] > 30 or b["sign"] != root.get_node("Almanac").sign_of(u):
 			check(false, "%s has a birth under their own sign (%s)" % [u, str(b)])

@@ -8,13 +8,13 @@
     "title": "The tally house",
     "map_id": "map_d01",
     "sect_id": null,
-    "recruits_unit_ids": "u_kheldar",
+    "recruits_unit_ids": "u_hedron",
     "notes": null,
     "tonal_register": "cold",
     "teaches_system": "positioning",
     "location_id": "loc_tally_house",
     "unlock_after": "ch_f00",
-    "story_job": "DRAFTED. Open on the clerk's real job: counting grain that is not there. Kheldar's manifest discrepancy starts here, and Kheldar is the first to offer credit against the shortfall -- the first strand of the network the Enlightened One will inherit."
+    "story_job": "DRAFTED. Open on the clerk's real job: counting grain that is not there. Hedron's manifest discrepancy starts here, and Hedron is the first to offer credit against the shortfall -- the first strand of the network the Enlightened One will inherit."
   },
   {
     "chapter_id": "ch_d02",

@@ -74,7 +74,7 @@ func _run() -> void:
 	# ---- canon: who carries the action, what the deed needs
 	_reset()
 	check(_p.can_capture("u_gunnar"), "Gunnar (bounty hunter) has the Capture action")
-	check(not _p.can_capture("u_jost") and not _p.can_capture("u_kheldar"), "Jost and Kheldar don't (Kheldar's trick is a bribe, not a capture)")
+	check(not _p.can_capture("u_jost") and not _p.can_capture("u_hedron"), "Jost and Hedron don't (Hedron's trick is a bribe, not a capture)")
 	_p.ensure("u_rinsa")
 	_gs.progression["u_rinsa"]["class_id"] = "cls_pardoner"
 	check(_p.can_capture("u_rinsa"), "the Pardoner hybrid ('seal not kill') has it too, whoever wears the class")
@@ -110,7 +110,7 @@ func _run() -> void:
 
 	# ---- ransom
 	check(_p.map_income(2, false, 0) == 230 and _p.map_income(2, false, 3) == 305, "income: 200 + 15 per defeat + 25 per capture")
-	check(_p.map_income(2, true, 3) == 458, "...and Kheldar's x1.5 applies to the ransom too")
+	check(_p.map_income(2, true, 3) == 458, "...and Hedron's x1.5 applies to the ransom too")
 	_reset()
 	check(_p.award_income("map_x", 1, false, 2) == 265 and _gs.gold == 265, "award_income pays defeats and captures")
 
@@ -202,13 +202,13 @@ func _run() -> void:
 
 	# ---- captures aren't kills for the map's income, and count as fighting for no-hit
 	_reset()
-	m = await _setup(["u_gunnar", "u_kheldar"], [Vector2i(5, 5), Vector2i(1, 1)],
+	m = await _setup(["u_gunnar", "u_hedron"], [Vector2i(5, 5), Vector2i(1, 1)],
 		[{"arch": _arch("A", {"hp": 20}), "pos": Vector2i(7, 5)}, {"arch": _arch("B", {"hp": 20}), "pos": Vector2i(1, 8)}, {"arch": _arch("C", {"hp": 20}), "pos": Vector2i(8, 8)}])
 	m.enemies[0].hp = 4
 	_capture(m, 0)
 	m.enemies[1].defeated = true         # one killed
 	var text: String = m._settle_rewards()
-	check(_gs.gold == int(round((200 + 15 * 1 + 25 * 1) * 1.5)), "win income: 1 defeat + 1 capture, with Kheldar's cut (gold %d)" % _gs.gold)
+	check(_gs.gold == int(round((200 + 15 * 1 + 25 * 1) * 1.5)), "win income: 1 defeat + 1 capture, with Hedron's cut (gold %d)" % _gs.gold)
 	check(text.contains("Untouched") or text.contains("no hit map"), "a captor that was never struck earns the no-hit deed (capturing counts as fighting) (%s)" % text)
 	m.queue_free()
 	await process_frame

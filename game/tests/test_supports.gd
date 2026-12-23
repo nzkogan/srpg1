@@ -118,10 +118,10 @@ func _run() -> void:
 	_gs.support_ranks.clear()
 	check(_sup.support_status("u_kest") == {"paired": false}, "no ranks -> unpaired")
 	_sup.raise_rank("sup_rinsa_kest")            # C
-	_sup.raise_rank("sup_kheldar_kest")          # C
+	_sup.raise_rank("sup_hedron_kest")          # C
 	var st: Dictionary = _sup.support_status("u_kest")
 	check(st["paired"] and st["tier"] == "C", "paired at C")
-	check(st["chain_id"] == "sup_kheldar_kest" and st["partner"] == "u_kheldar",
+	check(st["chain_id"] == "sup_hedron_kest" and st["partner"] == "u_hedron",
 		"tie at the same rank breaks by chain_id order, deterministically")
 	_sup.raise_rank("sup_rinsa_kest")            # B
 	st = _sup.support_status("u_kest")
@@ -132,9 +132,9 @@ func _run() -> void:
 	st = _sup.support_status("u_kest")
 	check(st["tier"] == "S" and st["romantic"], "S rank reads as romantic")
 	st = _sup.support_status("u_kest", ["u_rinsa"])
-	check(st["paired"] and st["partner"] == "u_kheldar",
+	check(st["paired"] and st["partner"] == "u_hedron",
 		"exclude_partners skips a partner and falls back to the next closest bond")
-	check(_sup.support_status("u_kest", ["u_rinsa", "u_kheldar"]) == {"paired": false},
+	check(_sup.support_status("u_kest", ["u_rinsa", "u_hedron"]) == {"paired": false},
 		"excluding every ranked partner reads as unpaired")
 	check(_sup.support_status("u_rinsa")["partner"] == "u_kest",
 		"the bond is visible from both sides")

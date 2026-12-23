@@ -89,7 +89,7 @@ def column(title, cids, cls=""):
 
 act1_d = sorted(c for c in chapters if c.startswith("ch_d"))
 act1_a = sorted(c for c in chapters if c.startswith("ch_a"))
-kheldar = ""
+hedron = ""
 
 para = [
  ("ch_p_poemen", "after chapter 5 on either road"), ("ch_p_simurgh", "after chapter 5"), ("ch_p_pambo", "after chapter 6"),
@@ -103,7 +103,7 @@ para_html = "".join(
     for c, when in para)
 
 act1 = f"""
-<section class="act" id="act1"><header class="ah"><span class="an">Act 1</span><h3>The crossing</h3><p>The year after the war. Two routes, each ten chapters, each starting in a different institution's shadow: a clerk on the Diadem's docks, a healer's cart at the Assembly's gate. Kheldar, the smuggler, is on both.</p></header>
+<section class="act" id="act1"><header class="ah"><span class="an">Act 1</span><h3>The crossing</h3><p>The year after the war. Two routes, each ten chapters, each starting in a different institution's shadow: a clerk on the Diadem's docks, a healer's cart at the Assembly's gate. Hedron, the smuggler, is on both.</p></header>
 <div class="split">{column("The Diadem road", act1_d, "c-d")}{column("The Assembly road", act1_a, "c-a")}</div>
 <div class="side"><h5>The side roads: paralogues of the Named</h5><p class="note">Five creatures pact with an object (a feather, a shadow, a nest, a song, a register). Each paralogue is a capstone you may capture, kill or leave. Capture them gently and they become mounts; kill one and the others will not be taken (the Named know each other).</p><ol>{para_html}</ol></div>
 <div class="bridge" data-layer="play">&darr; The Act 1 finale hands the party into <b>Memory F1</b>, the scribes' quarter, before Act 2 begins.</div></section>"""

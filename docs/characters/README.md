@@ -38,7 +38,7 @@ stats and growths.
 ### Both routes
 - [Avatar](u_avatar.md) · Strategist · *Look not filled in*
 - [Ricberta](u_ricberta.md) · Trained (lance) · *Look not filled in*
-- [Kheldar](u_kheldar.md) · Factor · *Look not filled in*
+- [Hedron](u_hedron.md) · Factor · *Look not filled in*
 - [Rinsa](u_rinsa.md) · Sapper · *Look not filled in*
 
 ### Veterans
