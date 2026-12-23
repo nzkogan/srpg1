@@ -1,6 +1,6 @@
 """Chapter 1's opening: the granary scenes in Nick's words, replacing the 2026-11-18 placeholders. 2026-12-23.
 
-Story ledger Q249, Q328 to Q344. The scripts are game/dialogue/sc_d01_pre and sc_d01_post; word_count is filled from them.
+Story ledger Q249, Q328 to Q347. The scripts are game/dialogue/sc_d01_pre and sc_d01_post; word_count is filled from them.
 The unnamed thief becomes an npc so he can speak. The second scene needs Dietmar alive.
 Reverse: delete the npc_granary_thief row and restore the two scenes rows and scripts from git."""
 import re

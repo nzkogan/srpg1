@@ -1,5 +1,5 @@
 # sc_d01_pre -- the opening, from NICK's answers (2026-12-23, story ledger Q328 to Q331, Q343 and Q249). The spoken lines are his.
-# The narration only puts his staging in order. A TK line is a gap for Nick to write: don't fill it.
+# The narration only puts his staging in order.
 > The Avatar is about to clock out. The boss has already left.
 > Rickard tells them that shipments are past due at the granary, but he can't be arsed to see why this late in the day.
 > By the time the Avatar gets there, night is falling. Several men are loading grain sacks onto a cart.

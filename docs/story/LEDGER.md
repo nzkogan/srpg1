@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 348. Move a question to "Answers" when Nick answers it.
+Next number: 349. Move a question to "Answers" when Nick answers it.
 
-- **Q347.** Where does hemsap come from?
+- **Q348.** Hemsap comes from the cities Hedron spies for. What does he leave out when he tells the company about it?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1326,3 +1326,11 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 > yours.'
 
 *Note:* the poison is hemsap, it costs a limb, and the antidote is a salve.
+
+### Q347: where hemsap comes from (2026-12-23)
+
+*Q347: Where does hemsap come from?*
+
+> The hemsap is from the river cities, where they take their various intrigues seriously
+
+*Note:* the river cities are the River Kingdoms, Hedron's employers (Q336).

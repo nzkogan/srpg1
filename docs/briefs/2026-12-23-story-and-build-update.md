@@ -56,7 +56,7 @@ Don't build it. (Q323 to Q327)
 | Two support talks after each chapter won | `game/scripts/supports.gd`, `game/scripts/support_viewer.gd` |
 
 Planned but not built: the Kindra chapter (`docs/design/KINDRA_DESIGN.md`, with Nick's scenes for it word for word).
-Chapter 1's opening is now in Nick's words, with TK lines where he hasn't written yet: `game/dialogue/sc_d01_pre.txt` and
+Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.txt` and
 `game/dialogue/sc_d01_post.txt`.
 
 ## Where graphics would help
@@ -76,6 +76,6 @@ Chapter 1's opening is now in Nick's words, with TK lines where he hasn't writte
 
 ## Open for Nick
 
-- Where does hemsap, the poison, come from? (Q347)
+- What does Hedron leave out when he tells the company about hemsap? (Q348)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
