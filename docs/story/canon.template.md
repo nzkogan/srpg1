@@ -152,7 +152,9 @@ askin'?' And start to fight” (Q331). The Avatar “uses his training from the 
 and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
 first sign is that “Their weapons are dipped in poison from the other side of the continent” (Q332). The one who
 recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He steps out of
-hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339). He's there because “He's a spy”
+hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339).
+Dietmar asks: “To whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?” (Q340)
+Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). In {{ch_d02}} the army takes food from a house that can't
 refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.

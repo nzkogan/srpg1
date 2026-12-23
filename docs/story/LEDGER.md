@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 341. Move a question to "Answers" when Nick answers it.
+Next number: 342. Move a question to "Answers" when Nick answers it.
 
-- **Q340.** What does Dietmar say to Hedron after the antidote?
+- **Q341.** Dietmar asks who he is and why he's at a granary at sundown. What does Hedron answer?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1270,3 +1270,9 @@ Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Es
 *Q339: Hedron is a spy. Why does he step out and tell the Avatar about the poison?*
 
 > Dietmar is grazed by the poison, Hedron has an antidote and offers it freely
+
+### Q340: what Dietmar says after the antidote (2026-12-23)
+
+*Q340: What does Dietmar say to Hedron after the antidote?*
+
+> 'To whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?'
