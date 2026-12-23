@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 331. Move a question to "Answers" when Nick answers it.
+Next number: 332. Move a question to "Answers" when Nick answers it.
 
-- **Q330.** The Avatar finds several men loading grain sacks onto a cart. What's the first thing the Avatar says to them?
+- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1208,3 +1208,9 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 *Q329: Night is falling when the Avatar reaches the granary. What do they walk in on?*
 
 > Several men loading grain sacks onto a cart
+
+### Q330: the Avatar's first words to an enemy (2026-12-23)
+
+*Q330: What's the first thing the Avatar says to the men at the granary?*
+
+> The Avatar asks them who signed off on this

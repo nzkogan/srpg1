@@ -94,25 +94,25 @@ tome. The Venerated's tomb is a place of regular pilgrimage for them, “their M
 Venerated. *Open: who has the tome.*
 
 The Avatar finds out the old monk lied by taking Kindra's herb at the monastery, “attuned to a vision of the past”
-(Q286). They see “the warpainted face of the zealots with strange runic markings” (Q317), and a loud bell is ringing. Their
-“parents' hands clasped, then gradually pull away from each other” (Q317). Then “a bull with wings” flies into the village
-and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a flower up to its face” (Q317), and the vision
-ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318). A
-scout had warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time.
-Haagenti, he says, “has watched you longer than I” (Q322). “Haagenti was one
-of the gods Sargath bound” (Q323), and the Avatar is Sargath's heir. “He wants to be freed from the book” (Q324). Sargath's book is “in the library of the
-capital city” (Q325): the great library at Kaisareia. To free him, “Sargath's heir has to strike his
-name out” (Q326). That is kept for one of the endings, or a sequel (Q327).
+(Q286). They see “the warpainted face of the zealots with strange runic markings” (Q317), and a loud bell is ringing.
+Their “parents' hands clasped, then gradually pull away from each other” (Q317). Then “a bull with wings” flies into
+the village and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a flower up to its face” (Q317),
+and the vision ends.
 
-They confront the old monk: “The Avatar asks him why he never told them” (Q319).
-He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,
-the Avatar forgives” (Q287): “The Avatar says he understands and embraces him” (Q321).
-He says “he wanted to protect the avatar and that he succeeded” (Q288). The Avatar “sensed the demon part via kindred
-and was shocked, the monk volunteered the rest” (Q288). Afterwards the Avatar
-receives a boon, “a combat skill that uses HP to increase damage” (the boon answer):
-“the old monk teaches it to them, his last lesson” (Q289). And “he's dying, the demon's pact is coming due” (Q290).
-It costs him “his soul, and all the
-wisdom he gained with it” (Q291). But “what he taught can't be taken back” (Q292).
+The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318). A scout had
+warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time. Haagenti, he
+says, “has watched you longer than I” (Q322). “Haagenti was one of the gods Sargath bound” (Q323), and the Avatar is
+Sargath's heir. “He wants to be freed from the book” (Q324). Sargath's book is “in the library of the capital city”
+(Q325): the great library at Kaisareia. To free him, “Sargath's heir has to strike his name out” (Q326). That is kept
+for one of the endings, or a sequel (Q327).
+
+They confront the old monk: “The Avatar asks him why he never told them” (Q319). He answers: “I wanted you to live,
+and that is not living” (Q320). And “the monk doesn't deny it, the Avatar forgives” (Q287): “The Avatar says he
+understands and embraces him” (Q321). He says “he wanted to protect the avatar and that he succeeded” (Q288). The
+Avatar “sensed the demon part via kindred and was shocked, the monk volunteered the rest” (Q288). Afterwards the
+Avatar receives a boon, “a combat skill that uses HP to increase damage” (the boon answer): “the old monk teaches it
+to them, his last lesson” (Q289). And “he's dying, the demon's pact is coming due” (Q290). It costs him “his soul, and
+all the wisdom he gained with it” (Q291). But “what he taught can't be taken back” (Q292).
 
 The lesson is called Soul Induction (Q293). When it's done, the old monk steps back and says: “As drink to my lips, my
 blood is bound, Haagenti I am yours, as then as is now” (Q293). Haagenti appears behind him, “gives him a dark embrace
@@ -144,14 +144,15 @@ of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where th
 You start on one side of the old war or the other. Both routes begin with hungry or sick people and not enough to give
 them.
 
-**With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is “about to
-clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328). “By the time
-the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a cart” (Q329). The Avatar “uses
-his training from the monks to fend off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named
-Kheldar slips away, and later joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a
-thief named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital
-costs the villages on the way. *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first
-sight of the silent, living in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
+**With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is
+“about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
+“By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
+cart” (Q329). “The Avatar asks them who signed off on this” (Q330), and then “uses his training from the monks to fend
+off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named Kheldar slips away, and later
+joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a thief named Kest, caught in the
+act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
+*The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
+in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
 
 **With the Assembly**, it starts at a city gate in *The winter dole*, with a medicine cart, a crowd and looters. In *The still night* a
 preacher is winning over a half-emptied town one person at a time. *The chapterhouse* is a ruin, an escape and a holy relic
@@ -317,18 +318,19 @@ that flooded a town” (Q274). Now “he's tired and ready to die” (Q275), but
 (Q276). With Kindred, the people of Kindra “feel his exhaustion and know he's ready to die” (Q282). They haven't let him
 go, because they have nowhere else to live.
 
-In an optional chapter, planned but not built yet, “Solveig presents to the town council, then they vote” (Q305). The council is
-“a big circle of folks sitting down around a fire” (Q305). She “tells them the truth, including what she stands to gain” (Q306).
-“Bijou speaks first, they ask where the town will go” (Q307). “The Avatar answers, they tell them the monks took
-them in” (Q308). The town votes: “They stand up one by one, Bijou stands last” (Q309). Then the “party evacuates the town before the dam breaks” (Q277). What they won't leave behind is “Their elderly, they have to get elaborate
-wagons” (Q310). In the first one rides the oldest person in Kindra, “Bijou's grandmother Anjuli” (Q311), who “was in favor of leaving; she tells Bijou to fetch her good boots” (Q312). To break
-the stone, “Solveig must reach the gargoyle and place her hand upon its chest three times. After the first time the
-gargoyle loses its sense of self and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for
-our sunset” (Q286).
+In an optional chapter, planned but not built yet, “Solveig presents to the town council, then they vote” (Q305). The
+council is “a big circle of folks sitting down around a fire” (Q305). She “tells them the truth, including what she
+stands to gain” (Q306). “Bijou speaks first, they ask where the town will go” (Q307). “The Avatar answers, they tell
+them the monks took them in” (Q308). The town votes: “They stand up one by one, Bijou stands last” (Q309). Then the
+“party evacuates the town before the dam breaks” (Q277). What they won't leave behind is “Their elderly, they have to
+get elaborate wagons” (Q310). In the first one rides the oldest person in Kindra, “Bijou's grandmother Anjuli” (Q311),
+who “was in favor of leaving; she tells Bijou to fetch her good boots” (Q312). To break the stone, “Solveig must reach
+the gargoyle and place her hand upon its chest three times. After the first time the gargoyle loses its sense of self
+and fights back.” (Q286) His last words to her before it: “perhaps we are both ready for our sunset” (Q286).
 
-When Kindra floods, “the monks take them in” (Q284): “they took in the avatar, they don't turn people away” (Q285). The door: “The old monk
-opens it, he says 'come in'” (Q313). Then “The weather is bad and they can't
-travel for a few days” (Q314). “The old monk suggests” that the Avatar try Kindred (Q315). About what it might show, “He suspects
+When Kindra floods, “the monks take them in” (Q284): “they took in the avatar, they don't turn people away” (Q285).
+The door: “The old monk opens it, he says 'come in'” (Q313). Then “The weather is bad and they can't travel for a few
+days” (Q314). “The old monk suggests” that the Avatar try Kindred (Q315). About what it might show, “He suspects
 enough and he's at peace with it” (Q316). The herb is how the Avatar learns the old monk lied.
 
 ## Every chapter, in order
@@ -391,7 +393,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q330.** The Avatar finds several men loading grain sacks onto a cart. What's the first thing the Avatar says to them?
+- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
