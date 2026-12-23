@@ -73,6 +73,6 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- Who recognizes the poison on the granary thieves' weapons, and how? (Q334)
+- What was Kheldar doing at the granary that night? (Q335)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

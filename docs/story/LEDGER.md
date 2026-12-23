@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 335. Move a question to "Answers" when Nick answers it.
+Next number: 336. Move a question to "Answers" when Nick answers it.
 
-- **Q334.** Who recognizes the poison on the men's weapons, and how do they know it?
+- **Q335.** What was Kheldar doing at the granary that night?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1231,3 +1231,11 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 > Their weapons are dipped in poison from the other side of the continent
 
 *Note:* story only. The game has no poison rule, and none is planned while systems are frozen.
+
+### Q334: who recognizes the poison (2026-12-23)
+
+*Q334: Who recognizes the poison on the men's weapons, and how do they know it?*
+
+> Kheldar, he's a worldly fellow
+
+*Note:* so he speaks to the company after the fight. The map still has him escape on turn 6 (the workbook's note on him).
