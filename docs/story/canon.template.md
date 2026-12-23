@@ -144,7 +144,9 @@ of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where th
 You start on one side of the old war or the other. Both routes begin with hungry or sick people and not enough to give
 them.
 
-**With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. The Avatar “uses
+**With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. The Avatar is “about to
+clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328). “By the time
+the Avatar gets there night is falling” (Q328). The Avatar “uses
 his training from the monks to fend off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named
 Kheldar slips away, and later joins you. In {{ch_d02}} the army takes food from a house that can't refuse, and a
 thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital

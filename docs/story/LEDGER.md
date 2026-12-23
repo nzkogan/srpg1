@@ -11,8 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 328. Move a question to "Answers" when Nick answers it.
+Next number: 330. Move a question to "Answers" when Nick answers it.
 
+- **Q329.** Night is falling when the Avatar reaches the granary. What do they walk in on?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1193,3 +1194,11 @@ gave away and nobody has found (Q253, Q255). Both readings put to Nick.
 are being written.
 
 > Whoa whoa that's gotta be one of the endings/sequel material too big a jump
+
+### Q328: how chapter 1 starts (2026-12-23)
+
+*Q328: Write the first meeting between the Avatar, Sigrun and Dietmar.* He starts earlier than the meeting. The meeting's
+lines are still to come, and `sc_d01_pre` stays a placeholder until then.
+
+> The chapter starts with the Avatar about to clock out. His boss has already left, and someone tells him there are
+> issues at the grainary, but they can't be arsed to go. By the time the Avatar gets there night is falling.

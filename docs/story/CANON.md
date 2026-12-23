@@ -144,7 +144,9 @@ of the mind, but not in an elitist fashion.” (Q5) The clerk's desk is where th
 You start on one side of the old war or the other. Both routes begin with hungry or sick people and not enough to give
 them.
 
-**With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar “uses
+**With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is “about to
+clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328). “By the time
+the Avatar gets there night is falling” (Q328). The Avatar “uses
 his training from the monks to fend off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named
 Kheldar slips away, and later joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a
 thief named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital
@@ -389,6 +391,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
+- **Q329.** Night is falling when the Avatar reaches the granary. What do they walk in on?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
