@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 320. Move a question to "Answers" when Nick answers it.
+Next number: 321. Move a question to "Answers" when Nick answers it.
 
-- **Q319.** The Avatar comes out of the vision and finds the old monk. What's the first thing they say to him?
+- **Q320.** The talk between the Avatar and the old monk, from “why did you never tell me?” to the forgiveness, in Nick's
+  words. Q287, Q288 and Q318 say what happens in it.
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1118,3 +1119,9 @@ is the Avatar. Both readings put to Nick. The monks who "saw his parents slain" 
 > The old monk called him to save the village
 
 This confirms that the winged bull in the vision (Q317) is Haagenti.
+
+### Q319: the Avatar's first question (2026-12-23)
+
+*Q319: The Avatar comes out of the vision and finds the old monk. What's the first thing they say to him?*
+
+> The Avatar asks him why he never told them
