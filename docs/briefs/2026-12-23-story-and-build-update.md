@@ -75,6 +75,6 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- Why does Hedron, a spy, tell the Avatar about the poison? (Q339)
+- What does Dietmar say to Hedron after the antidote? (Q340)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

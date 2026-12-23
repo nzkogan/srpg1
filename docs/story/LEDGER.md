@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 340. Move a question to "Answers" when Nick answers it.
+Next number: 341. Move a question to "Answers" when Nick answers it.
 
-- **Q339.** Hedron is a spy. Why does he step out and tell the Avatar about the poison?
+- **Q340.** What does Dietmar say to Hedron after the antidote?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1264,3 +1264,9 @@ Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Es
 *Q338: What did the River Kingdoms send Hedron to find out?*
 
 > Monitor trade and how religious maneuvering was impacting government, generic stuff
+
+### Q339: why Hedron steps out (2026-12-23)
+
+*Q339: Hedron is a spy. Why does he step out and tell the Avatar about the poison?*
+
+> Dietmar is grazed by the poison, Hedron has an antidote and offers it freely
