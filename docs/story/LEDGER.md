@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 318. Move a question to "Answers" when Nick answers it.
+Next number: 319. Move a question to "Answers" when Nick answers it.
 
-- **Q317.** The Avatar takes Kindred and sees the past. What's the first thing they see?
+- **Q318.** Why did Haagenti come to the village that night?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1098,3 +1098,15 @@ offers it is Q315.
 *Q316: When the old monk suggests Kindred, does he know what the Avatar will see?*
 
 > He suspects enough and he's at peace with it
+
+### Q317: the vision (2026-12-23)
+
+*Q317: The Avatar takes Kindred and sees the past. What's the first thing they see?*
+
+> The Avatar sees the warpainted face of the zealots with strange runic markings. A loud bell is ringing. People
+> are fleeing, he sees his parents' hands clasped, then gradually pull away from each other. He then sees a bull
+> with wings fly into the village, the zealots flee. A toddler walks up to the bull and holds a flower up to its
+> face. Then the avatar flashes back to current times.
+
+Read as: the winged bull is Haagenti (in the old demon books he appears as a bull with a griffin's wings), and the toddler
+is the Avatar. Both readings put to Nick. The monks who "saw his parents slain" (Q252) aren't in the vision.
