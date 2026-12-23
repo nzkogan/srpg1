@@ -70,9 +70,9 @@ vote. The council is a big circle of folks sitting down around a fire" (Q305). "
 the truth, including what she stands to gain" (Q306). "Bijou speaks first, they ask
 where the town will go" (Q307). "The Avatar answers, they tell them the monks took
 them in" (Q308). The vote: "They stand up one
-by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and where Sargath's book is now (Q325).
+by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and how to free Haagenti (Q326).
 Haagenti had been watching the Avatar because "Haagenti was one of the gods Sargath bound" (Q323).
-"He wants to be freed from the book" (Q324). The talk with the old monk is written (Q319 to Q322, below).
+"He wants to be freed from the book" (Q324), which is "in the library of the capital city" (Q325). The talk with the old monk is written (Q319 to Q322, below).
 The vision itself is written (Q317, in the ledger): Haagenti came because "the old monk called him to save the village" (Q318).
 What they won't leave behind: "Their elderly, they have to get elaborate wagons" (Q310). The wagons can be escort cargo, as
 in Diadem 3, so this needs no new rules. In the first wagon: "Bijou's grandmother Anjuli", the oldest person in Kindra (Q311). "She was in favor of

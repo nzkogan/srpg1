@@ -11,10 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 326. Move a question to "Answers" when Nick answers it.
+Next number: 327. Move a question to "Answers" when Nick answers it.
 
-- **Q325.** Where is Sargath's book now? (Canon has two old books: the one the gods are bound in, and the tome the
-  zealots wanted. Are they the same one? See Q255.)
+- **Q326.** What has to happen to Sargath's book for Haagenti to go free?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1173,3 +1172,12 @@ The Avatar is Sargath's heir (Q168).
 *Q324: Sargath bound Haagenti, and the Avatar is Sargath's heir. What does Haagenti want from them?*
 
 > He wants to be freed from the book
+
+### Q325: where Sargath's book is (2026-12-23)
+
+*Q325: Where is Sargath's book now?*
+
+> The book is in the library of the capital city
+
+Read as the great library at Kaisareia, the Diadem's capital. So it isn't the tome the zealots wanted, which the family
+gave away and nobody has found (Q253, Q255). Both readings put to Nick.
