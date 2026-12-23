@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 316. Move a question to "Answers" when Nick answers it.
+Next number: 317. Move a question to "Answers" when Nick answers it.
 
-- **Q315.** Snowed or rained in at the monastery: who offers the Avatar Kindred, and what do they say?
+- **Q316.** When the old monk suggests Kindred, does he know what the Avatar will see?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1084,3 +1084,11 @@ Read as: the monks took the Avatar in, as a child (Q285).
 offers it is Q315.
 
 > The weather is bad and they can't travel for a few days
+
+### Q315: who suggests Kindred (2026-12-23)
+
+*Q315: Who offers the Avatar Kindred, and what do they say?*
+
+> The old monk suggests it, thinks he would benefit
+
+"He" is read as the Avatar.
