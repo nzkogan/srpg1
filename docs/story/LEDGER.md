@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 315. Move a question to "Answers" when Nick answers it.
+Next number: 316. Move a question to "Answers" when Nick answers it.
 
-- **Q314.** At the monastery, how does the Avatar come to take Kindred?
+- **Q315.** Snowed or rained in at the monastery: who offers the Avatar Kindred, and what do they say?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1077,3 +1077,10 @@ Read as: the monks took the Avatar in, as a child (Q285).
 *Q313: Kindra reaches the monastery. Who opens the door, and what's the first thing they say?*
 
 > The old monk opens it, he says 'come in'
+
+### Q314: how the Avatar comes to take Kindred (2026-12-23)
+
+*Q314: At the monastery, how does the Avatar come to take Kindred?* This gives the time and the reason they stay; who
+offers it is Q315.
+
+> The weather is bad and they can't travel for a few days

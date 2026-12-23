@@ -306,8 +306,8 @@ gargoyle loses its sense of self and fights back.” (Q286) His last words to he
 our sunset” (Q286).
 
 When Kindra floods, “the monks take them in” (Q284): “they took in the avatar, they don't turn people away” (Q285). The door: “The old monk
-opens it, he says 'come in'” (Q313). At
-the monastery, the herb is how the Avatar learns the old monk lied.
+opens it, he says 'come in'” (Q313). Then “The weather is bad and they can't
+travel for a few days” (Q314). In those days at the monastery, the herb is how the Avatar learns the old monk lied.
 
 ## Every chapter, in order
 
