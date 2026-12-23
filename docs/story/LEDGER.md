@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 349. Move a question to "Answers" when Nick answers it.
+Next number: 350. Move a question to "Answers" when Nick answers it.
 
-- **Q348.** Hemsap comes from the cities Hedron spies for. What does he leave out when he tells the company about it?
+- **Q349.** After that drink, what makes the Avatar, Sigrun, Dietmar and Hedron stick together?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1334,3 +1334,10 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 > The hemsap is from the river cities, where they take their various intrigues seriously
 
 *Note:* the river cities are the River Kingdoms, Hedron's employers (Q336).
+
+### Q348: what Hedron leaves out (2026-12-23)
+
+*Q348: Hemsap comes from the cities Hedron spies for. What does he leave out when he tells the company about it?*
+
+> He doesn't know why these people would have this poison, his city state prefers strong trading relationships and
+> doesn't want to be implicated

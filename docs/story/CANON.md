@@ -159,7 +159,9 @@ Hedron answers: “A concerned citizen at the right place at the right time. I m
 “The Avatar says, 'for better or for worse you have a sharp eye. Can we buy you a drink?'” (Q342)
 “Hedron tells them over the drink” (Q345) what it was: “This blade was coated in hemsap, the salve I gave you will prevent
 further damage but you nearly had one less arm to swing that weapon of yours” (Q346). It comes “from the river cities, where they take their various intrigues seriously”
-(Q347), and those are the people Hedron works for.
+(Q347), and those are the people Hedron works for. What he keeps to himself is that “He doesn't know why these people
+would have this poison”, and that “his city state prefers strong trading relationships and doesn't want to be implicated”
+(Q348).
 Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). In *The weighbridge* the army takes food from a house that can't
@@ -406,7 +408,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q348.** Hemsap comes from the cities Hedron spies for. What does he leave out when he tells the company about it?
+- **Q349.** After that drink, what makes the Avatar, Sigrun, Dietmar and Hedron stick together?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

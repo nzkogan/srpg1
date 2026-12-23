@@ -159,7 +159,9 @@ Hedron answers: “A concerned citizen at the right place at the right time. I m
 “The Avatar says, 'for better or for worse you have a sharp eye. Can we buy you a drink?'” (Q342)
 “Hedron tells them over the drink” (Q345) what it was: “This blade was coated in hemsap, the salve I gave you will prevent
 further damage but you nearly had one less arm to swing that weapon of yours” (Q346). It comes “from the river cities, where they take their various intrigues seriously”
-(Q347), and those are the people Hedron works for.
+(Q347), and those are the people Hedron works for. What he keeps to himself is that “He doesn't know why these people
+would have this poison”, and that “his city state prefers strong trading relationships and doesn't want to be implicated”
+(Q348).
 Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). In {{ch_d02}} the army takes food from a house that can't

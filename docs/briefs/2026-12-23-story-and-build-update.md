@@ -76,6 +76,6 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- What does Hedron leave out when he tells the company about hemsap? (Q348)
+- After that drink, what makes the four of them stick together? (Q349)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
