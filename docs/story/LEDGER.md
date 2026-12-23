@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 311. Move a question to "Answers" when Nick answers it.
+Next number: 312. Move a question to "Answers" when Nick answers it.
 
-- **Q310.** The people of Kindra have to pack before the dam breaks. What won't they leave behind?
+- **Q311.** Who is the oldest person in Kindra, riding in the first wagon?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1053,3 +1053,9 @@ Read as: the monks took the Avatar in, as a child (Q285).
 *Q309: When the circle votes, what does the player see?*
 
 > They stand up one by one, Bijou stands last
+
+### Q310: what Kindra won't leave behind (2026-12-23)
+
+*Q310: The town has to pack before the dam breaks. What won't they leave behind?*
+
+> Their elderly, they have to get elaborate wagons
