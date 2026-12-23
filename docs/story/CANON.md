@@ -147,9 +147,10 @@ them.
 **With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is
 “about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
 “By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
-cart” (Q329). “The Avatar asks them who signed off on this” (Q330), and then “uses his training from the monks to fend
-off several attackers” (Q249), and Sigrun and Dietmar run in to help. A smuggler named Kheldar slips away, and later
-joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a thief named Kest, caught in the
+cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer
+“'who's askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several
+attackers” (Q249), and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a
+conspiracy” (Q331). A smuggler named Kheldar slips away, and later joins you. In *The weighbridge* the army takes food from a house that can't refuse, and a thief named Kest, caught in the
 act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
@@ -393,7 +394,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
+- **Q332.** On the night of the granary fight, what's the first sign that these men aren't ordinary thieves?
+- **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

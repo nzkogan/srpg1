@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 332. Move a question to "Answers" when Nick answers it.
+Next number: 334. Move a question to "Answers" when Nick answers it.
 
-- **Q331.** The Avatar asks the men at the granary who signed off on this. What do they answer?
+- **Q332.** On the night of the granary fight, what's the first sign that these men aren't ordinary thieves?
+- **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1214,3 +1215,11 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 *Q330: What's the first thing the Avatar says to the men at the granary?*
 
 > The Avatar asks them who signed off on this
+
+### Q331: what the men at the granary answer (2026-12-23)
+
+*Q331: The Avatar asks the men at the granary who signed off on this. What do they answer?*
+
+> they tell the Avatar 'who's askin'?' And start to fight. Ultimately it's a conspiracy
+
+*Note:* who is behind it is still open (Q333).
