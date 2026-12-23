@@ -227,6 +227,8 @@ barracks lists them under "Other deeds" with progress.
     `cargo_units.person = yes`, so the screen says civilians. Orion is `must_survive`: if he dies the map is lost. It is
     won when he is across and nobody is left on the causeway. DRAFTED: their hit points and start tiles, that the other
     five may die without ending the game, and Brandt taking Kheldar's place in the default squad.
+    Since 2026-12-23 (ledger Q301) Tyra is there too and must also live. The three of them start cut off, halfway up the
+    causeway (`maps.start_tiles`), with two privateers coming up behind (all drafted). Seven people to escort now.
     Brandt's death there also loses the map (`maps.must_live_ids`, ledger Q264). Winning gives him Tyra's amulet, an
     ability with the pool `gift:<map>:<unit>`: always on, no slot, nobody can pick it. The +10 hit is DRAFTED.
   - Not modelled: civilians chasing the cart and looters killing them (a01's own note), the wagons' defence and the
