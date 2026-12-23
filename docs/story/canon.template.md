@@ -147,14 +147,14 @@ them.
 **With the Diadem**, it starts at night on the capital's docks, in {{ch_d01}}, with grain missing. The Avatar is
 “about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
 “By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
-cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer
-“'who's askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several
-attackers” (Q249), and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a
-conspiracy” (Q331), and the first sign is that “Their weapons are dipped in poison from the other side of the
-continent” (Q332). The one who recognizes it is Hedron, a
-smuggler and “a worldly fellow” (Q334), who later joins you. He's there that night because “He's a spy” (Q335), and “he's spying for the River
-Kingdom” (Q336). In {{ch_d02}} the army takes food from a
-house that can't refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
+cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer “'who's
+askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several attackers” (Q249),
+and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
+first sign is that “Their weapons are dipped in poison from the other side of the continent” (Q332). The one who
+recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He's there because “He's a spy”
+(Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
+maneuvering was impacting government, generic stuff” (Q338). In {{ch_d02}} the army takes food from a house that can't
+refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
 {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
 

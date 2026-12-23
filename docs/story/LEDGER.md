@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 339. Move a question to "Answers" when Nick answers it.
+Next number: 340. Move a question to "Answers" when Nick answers it.
 
-- **Q338.** What did the River Kingdoms send Hedron to find out?
+- **Q339.** Hedron is a spy. Why does he step out and tell the Avatar about the poison?
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1258,3 +1258,9 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 
 *Note:* answers above this one still say Kheldar; he is Hedron everywhere else. The workbook calls his employers the River
 Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Esselt; the other Kesh is Feist's.
+
+### Q338: Hedron's orders (2026-12-23)
+
+*Q338: What did the River Kingdoms send Hedron to find out?*
+
+> Monitor trade and how religious maneuvering was impacting government, generic stuff
