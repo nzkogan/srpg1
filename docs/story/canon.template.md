@@ -97,7 +97,9 @@ The Avatar finds out the old monk lied by taking Kindra's herb at the monastery,
 (Q286). They see “the warpainted face of the zealots with strange runic markings” (Q317), and a loud bell is ringing. Their
 “parents' hands clasped, then gradually pull away from each other” (Q317). Then “a bull with wings” flies into the village
 and “the zealots flee” (Q317). “A toddler walks up to the bull and holds a flower up to its face” (Q317), and the vision
-ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318).
+ends. The bull is Haagenti, and the toddler is the Avatar. “The old monk called him to save the village” (Q318). A
+scout had warned him that the zealots “were on the move” (Q322), and he knew the monks couldn't get there in time.
+Haagenti, he says, “has watched you longer than I” (Q322). *Open: why.*
 
 They confront the old monk: “The Avatar asks him why he never told them” (Q319).
 He answers: “I wanted you to live, and that is not living” (Q320). And “the monk doesn't deny it,

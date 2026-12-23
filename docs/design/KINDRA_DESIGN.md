@@ -24,9 +24,9 @@ is his is quoted; the rest is a proposal.
 >
 > The gargoyle: perhaps we are both ready for our sunset
 
-## Nick's scene: the talk after the vision (Q320, Q321)
+## Nick's scene: the talk after the vision (Q320 to Q322)
 
-Nick's words, with the three changes Nick made in Q321. The ledger keeps the first version.
+Nick's words, with the three changes from Q321 and the line added in Q322. The ledger keeps the first version.
 
 > The Avatar- I'm not sure I can believe what I just saw. Old monk- what's that, child? The Avatar- a village
 > ablaze...men covered in...runes?...bells and an impossible figure, that somehow... I feel ...is you. Old monk-
@@ -34,11 +34,13 @@ Nick's words, with the three changes Nick made in Q321. The ledger keeps the fir
 > That bull? Old monk- not in so many words, we'll call it a mutual benefactor. It's hard to tell anymore. The
 > Avatar- why didn't you tell me any of this? Old Monk- can't say you've ever asked me if I made any pacts with the
 > Old Ones as far as I remember. Avatar- you know what I mean! With how I've struggled with direction, who I should
-> be... Old Monk- to what end? Dedicate your life to revenge against shadowy figures you've never seen, likely as
-> old as me? I've known those on that path. I wanted you to live, and that is not living.
+> be... The old monk- a scout let me know they were on the move and I knew we couldn't reach you in time. But I
+> knew someone who could, someone who has watched you longer than I, I suppose. Some of what you have heard of the
+> Old Ones is true, some is not. Haagenti saved you on my behalf. Old Monk- to what end? Dedicate your life to
+> revenge against shadowy figures you've never seen, likely as old as me? I've known those on that path. I wanted
+> you to live, and that is not living.
 
-Then: "The Avatar says he understands and embraces him" (Q321). Open: the line where the old monk says that he called the
-bull, and why (Q318, Q322).
+Then: "The Avatar says he understands and embraces him" (Q321).
 
 ## Nick's scene: the last lesson (Q293)
 
@@ -68,8 +70,8 @@ vote. The council is a big circle of folks sitting down around a fire" (Q305). "
 the truth, including what she stands to gain" (Q306). "Bijou speaks first, they ask
 where the town will go" (Q307). "The Avatar answers, they tell them the monks took
 them in" (Q308). The vote: "They stand up one
-by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and one line in the talk with the old monk (Q322).
-That talk is written (Q319 to Q321, below).
+by one, Bijou stands last" (Q309). Open: Solveig's and the Avatar's words, and why Haagenti had been watching the
+Avatar (Q323). The talk with the old monk is written (Q319 to Q322, below).
 The vision itself is written (Q317, in the ledger): Haagenti came because "the old monk called him to save the village" (Q318).
 What they won't leave behind: "Their elderly, they have to get elaborate wagons" (Q310). The wagons can be escort cargo, as
 in Diadem 3, so this needs no new rules. In the first wagon: "Bijou's grandmother Anjuli", the oldest person in Kindra (Q311). "She was in favor of
