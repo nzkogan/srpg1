@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 314. Move a question to "Answers" when Nick answers it.
+Next number: 315. Move a question to "Answers" when Nick answers it.
 
-- **Q313.** Kindra reaches the monastery. Who opens the door, and what's the first thing they say?
+- **Q314.** At the monastery, how does the Avatar come to take Kindred?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1071,3 +1071,9 @@ Read as: the monks took the Avatar in, as a child (Q285).
 *Q312: Bijou comes to help Anjuli into the wagon. What does Anjuli say?*
 
 > She was in favor of leaving; she tells Bijou to fetch her good boots
+
+### Q313: the monastery door (2026-12-23)
+
+*Q313: Kindra reaches the monastery. Who opens the door, and what's the first thing they say?*
+
+> The old monk opens it, he says 'come in'
