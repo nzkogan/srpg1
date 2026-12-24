@@ -50,7 +50,7 @@ Sloane MS 3825). Quotes keep its spelling. A proposal for Nick to choose from, n
 ## To settle before building
 
 - What everything costs, and how many of each there are.
-- **Who can use the combination weapons.** A unit's weapon types come from its class. All 21 pairs now have one. The class crests need classes to open; Nick named them
+- **Who can use the combination weapons.** A unit's weapon types come from its class. Every pair has one but lance + rite, which the Templar left (Q383). The class crests need classes to open; Nick named them
   from the grid in `WEAPON_PAIRS.md` (Q382). The Spellblade, Arcane Knight, Battlemage, Sagittarian,
   Chevalier, Monk, Cestus, Guardian, Warden, Kyudoka and Vanguard exist now, and open after the Sarn chapter until crests are built.
 - "Enhanced" suggests an ordinary shopping menu too, for a company without the card. The game has no shop of any kind yet.

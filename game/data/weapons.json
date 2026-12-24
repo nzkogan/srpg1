@@ -1024,5 +1024,23 @@
     "effective_vs": null,
     "convoy_qty": 0,
     "effect": null
+  },
+  {
+    "weapon_id": "wpn_hammer",
+    "name": "Hammer",
+    "art": "axe",
+    "tier": "mid",
+    "might": 9,
+    "hit": 75,
+    "crit": 0,
+    "weight": 10,
+    "uses": 25,
+    "range_min": 1,
+    "range_max": 1,
+    "notes": "OVERLAP WEAPON (NICK, ledger Q383). Numbers DRAFTED. Ricberta receives it on becoming a Templar.",
+    "req_arts": "axe|faith",
+    "effective_vs": null,
+    "convoy_qty": 0,
+    "effect": null
   }
 ]

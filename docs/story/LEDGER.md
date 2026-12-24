@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 384. Move a question to "Answers" when Nick answers it.
+Next number: 385. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q383 (follow-up).** Is the Templar axe + rite (holy, can heal) or axe + tome (the Battlemage's pair)?
-- **Q382.** Weapon names for the 11 pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
+- **Q384.** Whose hammer is it before it is Ricberta's?
+- **Q382.** A class name for lance + rite, and weapon names for the pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1609,5 +1609,6 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > Templar is axe and tome, Ricberta comes with a hammer specifically
 
-*Not built yet. The Templar was lance + rite (Q239), and axe + tome is the Battlemage (Q382), so the pair is being checked with
-Nick.*
+> Templar is axe and rite
+
+*The second answer is the one that stands. This replaces lance + rite (Q239).*

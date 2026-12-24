@@ -1,4 +1,4 @@
-"""Weapons that need two skills, named by Nick from the grid in docs/design/WEAPON_PAIRS.md (story ledger, Q382).
+"""Weapons that need two skills, named by Nick from the grid in docs/design/WEAPON_PAIRS.md (story ledger, Q382; the Hammer Q383).
 Names and pairs are Nick's; every number is DRAFTED. Nothing hands them out yet. Re-runnable: add a line to PAIRS and run again,
 then regenerate the data and run tools/make_weapon_pairs.py.
 Reverse: delete the rows."""
@@ -11,6 +11,7 @@ PAIRS = [
     ('wpn_bow_blade', 'Bow Blade', 'bow', 'sword|bow', 7, 80, 5, 7, 25, 1, 2),
     ('wpn_bayonet', 'Bayonet', 'bow', 'axe|bow', 8, 75, 0, 9, 25, 1, 2),
     ('wpn_katar', 'Katar', 'brawl', 'lance|brawl', 7, 85, 15, 5, 25, 1, 1),
+    ('wpn_hammer', 'Hammer', 'axe', 'axe|faith', 9, 75, 0, 10, 25, 1, 1),        # Ricberta's, as a Templar
 ]
 wb = openpyxl.load_workbook('canon.xlsx')
 ws = wb['weapons']
@@ -25,6 +26,8 @@ for wid, name, art, req, might, hit, crit, weight, uses, lo, hi in PAIRS:
     row = {'weapon_id': wid, 'name': name, 'art': art, 'tier': 'mid', 'might': might, 'hit': hit, 'crit': crit, 'weight': weight,
            'uses': uses, 'range_min': lo, 'range_max': hi, 'req_arts': req, 'convoy_qty': 0,
            'notes': 'OVERLAP WEAPON (NICK, ledger Q382). Numbers DRAFTED. Nothing hands it out yet.'}
+    if wid == 'wpn_hammer':
+        row['notes'] = 'OVERLAP WEAPON (NICK, ledger Q383). Numbers DRAFTED. Ricberta receives it on becoming a Templar.'
     for k, v in row.items():
         ws.cell(row=at, column=hdr.index(k) + 1).value = v
 wb.save('canon.xlsx')

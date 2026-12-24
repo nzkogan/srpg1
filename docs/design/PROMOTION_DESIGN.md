@@ -63,8 +63,8 @@ ability picks the new class can't offer are dropped. Hybrids are not a recertifi
 **Hybrid unlocks** (`classes.unlock_map_id`, drafted, thematic): Billman = Throat Pass (map_tp19, where the
 halberd-bearers stand), Ferryman = the Drowned March's lake (map_p_poemen), Pardoner = the mercy chapter
 (map_h33_mercy), Ash Ascetic = the Stepped Coast's lake (map_p_pambo), Miasma Warden = the Dove Colony
-(map_p_karkadann). Until then they show red and locked, with the map to win. The **Templar** (lance + faith, from
-Trained (lance); added 2026-12-19 at Nick's word, story ledger Q239) has no unlock map yet and is offered at level 15
+(map_p_karkadann). Until then they show red and locked, with the map to win. The **Templar** (axe + faith since
+Q383, still from Trained (lance) so Ricberta can take it, and Ricberta receives the Hammer; story ledger Q239) has no unlock map yet and is offered at level 15
 like an order class. Where it opens waits on which faith's knights they are (Q239).
 
 **Late joiners.** The first time a unit is fielded (not merely looked at), if it is more than 3 levels under the

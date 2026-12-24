@@ -272,7 +272,7 @@ proves somebody right.
   the sentence, “pure of heart” (the support answer).
 - **{{u_sigrun}}** is a courier who shares Ricberta's values and “playfully nudges her to open up” (the support answer).
   They fall for each other, and it's easy: “sometimes people vibe” (Q237). If the war puts them on different sides, “both
-  feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows.
+  feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows. As a Templar she “comes with a hammer specifically” (Q383).
 - **{{u_kest}}** is a thief from a shrunken city who argues with herself aloud. The other voice used to be her twin
   brother's. The worthless thing she stole carries his birth sign, and it will matter. *Open: what it proves.*
 - **{{u_hedron}}** is a smuggler who says everyone owes him and hardly ever collects.
