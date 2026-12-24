@@ -1575,3 +1575,13 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *Q381: How does Al-San come to have the Tigers' own weapon for sale?*
 
 > resale, Al-San knows lots of people
+
+### Q382: names for the weapon pairs (2026-12-24)
+
+*Q382: What are the names for the open weapon pairs? (the grid in docs/design/WEAPON_PAIRS.md; more to come)*
+
+> let's create a quick matrix showing weapon by weapon combinations so we can name each (including what we already have),
+> then we'll do a matrix of classes based on weapon x weapon mastery
+
+> Sword-Lance is a Glaive, another sword gauntlet is the pata, sword + bow is the bow blade; axe + bow is the bayonet, lance +
+> gauntlet is the Katar

@@ -1,0 +1,30 @@
+"""Weapons that need two skills, named by Nick from the grid in docs/design/WEAPON_PAIRS.md (story ledger, Q382).
+Names and pairs are Nick's; every number is DRAFTED. Nothing hands them out yet. Re-runnable: add a line to PAIRS and run again,
+then regenerate the data and run tools/make_weapon_pairs.py.
+Reverse: delete the rows."""
+import openpyxl
+
+# id, name, art (physical or magic, and which triangle face it would have), pair, might, hit, crit, weight, uses, range
+PAIRS = [
+    ('wpn_glaive', 'Glaive', 'lance', 'sword|lance', 9, 80, 5, 9, 25, 1, 1),
+    ('wpn_pata', 'Pata', 'sword', 'brawl|sword', 9, 80, 10, 8, 25, 1, 1),
+    ('wpn_bow_blade', 'Bow Blade', 'bow', 'sword|bow', 7, 80, 5, 7, 25, 1, 2),
+    ('wpn_bayonet', 'Bayonet', 'bow', 'axe|bow', 8, 75, 0, 9, 25, 1, 2),
+    ('wpn_katar', 'Katar', 'brawl', 'lance|brawl', 7, 85, 15, 5, 25, 1, 1),
+]
+wb = openpyxl.load_workbook('canon.xlsx')
+ws = wb['weapons']
+hdr = [c.value for c in ws[1]]
+for wid, name, art, req, might, hit, crit, weight, uses, lo, hi in PAIRS:
+    ids = [ws.cell(row=r, column=1).value for r in range(1, ws.max_row + 1)]
+    if wid in ids:
+        at = ids.index(wid) + 1
+    else:
+        at = max(i for i, v in enumerate(ids, 1) if str(v or '').startswith('wpn_')) + 1
+        ws.insert_rows(at)
+    row = {'weapon_id': wid, 'name': name, 'art': art, 'tier': 'mid', 'might': might, 'hit': hit, 'crit': crit, 'weight': weight,
+           'uses': uses, 'range_min': lo, 'range_max': hi, 'req_arts': req, 'convoy_qty': 0,
+           'notes': 'OVERLAP WEAPON (NICK, ledger Q382). Numbers DRAFTED. Nothing hands it out yet.'}
+    for k, v in row.items():
+        ws.cell(row=at, column=hdr.index(k) + 1).value = v
+wb.save('canon.xlsx')

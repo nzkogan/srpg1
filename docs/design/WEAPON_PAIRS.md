@@ -2,32 +2,32 @@
 
 Nick, 2026-12-24: "let's create a quick matrix showing weapon by weapon combinations so we can name each (including what we
 already have), then we'll do a matrix of classes based on weapon x weapon mastery". Names are Nick's; **?** is open.
-Read from the workbook on 2026-12-24.
+Generated from the workbook by `tools/make_weapon_pairs.py`; add weapons in `tools/canon_edits/weapon_pairs.py`.
 
-## Weapons that need both skills (6 of 21)
+## Weapons that need both skills (10 of 21 pairs)
 
-| | Lance | Axe | Bow | Gauntlet | Reason (tome) | Faith (rite) |
+| | Lance | Axe | Bow | Gauntlet | Tome | Rite |
 |---|---|---|---|---|---|---|
-| **Sword** | **?** | Bardiche | **?** | Tiger Shuriken | **?** | **?** |
-| **Lance** | · | Halberd | **?** | **?** | **?** | **?** |
-| **Axe** | · | · | **?** | Maul | **?** | **?** |
+| **Sword** | Glaive | Bardiche | Bow Blade | Tiger Shuriken / Pata | **?** | **?** |
+| **Lance** | · | Halberd | **?** | Katar | **?** | **?** |
+| **Axe** | · | · | Bayonet | Maul | **?** | **?** |
 | **Bow** | · | · | · | Slingshot | **?** | **?** |
 | **Gauntlet** | · | · | · | · | **?** | **?** |
-| **Reason (tome)** | · | · | · | · | · | Censer |
+| **Tome** | · | · | · | · | · | Censer |
 
-## Classes that have both skills (10 of 21)
+## Classes that have both skills (10 of 21 pairs)
 
-| | Lance | Axe | Bow | Gauntlet | Reason (tome) | Faith (rite) |
+| | Lance | Axe | Bow | Gauntlet | Tome | Rite |
 |---|---|---|---|---|---|---|
 | **Sword** | **?** | **?** | Fianna | **?** | **?** | Vitez / Exarch |
 | **Lance** | · | Billman | Immortal | **?** | **?** | Templar |
 | **Axe** | · | · | **?** | Jaguar knight | **?** | Ferryman |
 | **Bow** | · | · | · | **?** | **?** | Pardoner |
 | **Gauntlet** | · | · | · | · | Ash Ascetic | **?** |
-| **Reason (tome)** | · | · | · | · | · | Miasma Warden |
+| **Tome** | · | · | · | · | · | Miasma Warden |
 
 ## Gaps
 
-- **A class, but no weapon for it:** Sword + Bow, Sword + Faith (rite), Lance + Bow, Lance + Faith (rite), Axe + Faith (rite), Bow + Faith (rite), Gauntlet + Reason (tome).
-- **A weapon, but no class for it:** Sword + Axe, Sword + Gauntlet, Bow + Gauntlet.
-- **Neither yet:** Sword + Lance, Sword + Reason (tome), Lance + Gauntlet, Lance + Reason (tome), Axe + Bow, Axe + Reason (tome), Bow + Reason (tome), Gauntlet + Faith (rite).
+- **A class, but no weapon for it:** Sword + Rite, Lance + Bow, Lance + Rite, Axe + Rite, Bow + Rite, Gauntlet + Tome.
+- **A weapon, but no class for it:** Sword + Lance, Sword + Axe, Sword + Gauntlet, Lance + Gauntlet, Axe + Bow, Bow + Gauntlet.
+- **Neither yet:** Sword + Tome, Lance + Tome, Axe + Tome, Bow + Tome, Gauntlet + Rite.
