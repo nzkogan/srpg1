@@ -14,7 +14,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 Next number: 383. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q382.** What are the three classes the crests open called? (gauntlet + sword, axe + sword, gauntlet + bow)
+- **Q382.** Weapon names for the open pairs, then class names: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
