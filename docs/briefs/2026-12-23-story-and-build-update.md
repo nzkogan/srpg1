@@ -78,7 +78,6 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- Ricberta turns on her own captain in chapter 2. What does that make her to the Diadem afterwards? (Q352)
 - What does she say when she switches sides? (Q353)
 - What does the family there give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?

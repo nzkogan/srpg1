@@ -13,8 +13,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 Next number: 355. Move a question to "Answers" when Nick answers it.
 
-- **Q352.** Ricberta turns on her own captain at the weighbridge. What does that make her to the Diadem afterwards? (Q235
-  has her staying a Diadem sergeant on this route.)
 - **Q353.** What does Ricberta say when she switches sides?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
@@ -1365,3 +1363,12 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 > The soldiers, Ricberta switches sides when the steward pleads; you can get a helpful item if you reach the family in FE
 > GBA style; after the battle Ricberta discloses that the boss of the troop (and level) likely took a bribe before they
 > reached the area
+
+### Q352: what Ricberta is to the Diadem afterwards (2026-12-24)
+
+*Q352: After Ricberta turns on her own captain, what is she to the Diadem?*
+
+> the captain is marked a traitor, Ricberta isn't really being seditious
+
+This replaced an answer he had sent just before and interrupted: "She's a deserter, but Sigrun vouches for her". So she
+isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches for her.

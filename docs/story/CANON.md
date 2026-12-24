@@ -170,7 +170,8 @@ They leave the capital together. “The Avatar has a contract to execute the aud
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
 allies” (Q349). In *The weighbridge* they find “Soldiers loading a family's grain while the steward
 pleads” (Q350). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351).
-Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351). A thief
+Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351). It's the captain who “is marked a traitor”, and “Ricberta
+isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
 named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
@@ -414,8 +415,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q352.** Ricberta turns on her own captain at the weighbridge. What does that make her to the Diadem afterwards? (Q235
-  has her staying a Diadem sergeant on this route.)
 - **Q353.** What does Ricberta say when she switches sides?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
