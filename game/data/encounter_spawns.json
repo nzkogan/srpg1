@@ -10,7 +10,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Stands on the defend-point tile (D) -- literally where the crowd/townsfolk are.",
-    "drop_weapon_id": "wpn_zographos_codex"
+    "drop_weapon_id": "wpn_zographos_codex",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a02_mook1",
@@ -23,7 +25,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Pre-placed on the narrow street, west side.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a02_mook2",
@@ -36,7 +40,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Pre-placed on the narrow street, east side.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a02_den",
@@ -49,7 +55,9 @@
     "max_waves": 4,
     "wave_size": 1,
     "notes": "Wide-street edge. Interval/cap (every 2 turns, 4 waves max) are invented -- map_a02's own design_note doesn't state a cadence the way map_a03's does; chosen to fit turn_limit=8 without becoming unwinnable attrition.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a03_boss",
@@ -62,7 +70,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Guards the reliquary from one tile north.",
-    "drop_weapon_id": "wpn_bow_mid"
+    "drop_weapon_id": "wpn_bow_mid",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a03_mook1",
@@ -75,7 +85,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Pre-placed near the reliquary, west side.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a03_mook2",
@@ -88,7 +100,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Pre-placed further into the open ward, south-east.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a03_den",
@@ -101,7 +115,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Adjacent to the reliquary. Interval/wave size taken directly from map_a03's own design_note: 'reinforces every 3 turns forever' -- max_waves is null (unlimited), the one den where that's literal text, not an invented cap.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f00_garrison",
@@ -114,7 +130,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Migrated from map_grid.gd's old hardcoded ENEMY_SPAWN_POS=Vector2i(9,11) (x=col, y=row) -- same tile, now data-driven like every other map's spawns, instead of a second parallel enemy-spawn code path.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_x11_captain_west",
@@ -127,7 +145,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Reuses the generic miniboss template (not a new named character -- no identity is named in map_x11's design_note) at the west crossing, matching 'two simultaneous timed objectives at opposite edges.'",
-    "drop_weapon_id": "wpn_lance_high"
+    "drop_weapon_id": "wpn_lance_high",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_x11_captain_east",
@@ -140,7 +160,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Same template, east crossing. Two instances of the same archetype, not two distinct characters -- consistent with nothing being named in the source text.",
-    "drop_weapon_id": "wpn_perun_brand"
+    "drop_weapon_id": "wpn_perun_brand",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_x11_mook1",
@@ -153,7 +175,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Act 2 escalation over Act 1's commoner-tier mooks -- ea_privateer (trained tier) reused.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_x11_mook2",
@@ -166,7 +190,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_x11_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_x11_den",
@@ -179,7 +205,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "Interval/cap invented (map_x11's design_note gives no cadence, only reinforcement_source=den) -- 3 turns/3 waves chosen to fit turn_limit=9 without becoming unwinnable attrition, same reasoning as spn_a02_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_b15_mook1",
@@ -192,7 +220,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "'preachers convert green levies' (map_b15's own design_note) -- green levies ARE ea_conscript_levy, per that archetype's own note. The preacher itself still isn't modeled as combat (same call made for map_a02).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_b15_mook2",
@@ -205,7 +235,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_b15_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a01_mook1",
@@ -218,7 +250,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "ea_looter's own first_seen_map_id is map_a01 -- 'looters kill them if unshielded' is this map's own design_note. No den (reinforcement_source=none).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a01_mook2",
@@ -231,7 +265,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_a01_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d05_den_port",
@@ -244,7 +280,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "'Privateers board from the map edges... GRAPPLE LINES ARE THE DENS' (map_d05's own design_note) -- port-side den. Interval invented (2 turns), max_waves null (unlimited) since the note frames this as an ongoing voyage threat, not a one-off; turn_limit=10 caps total spawns naturally.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d05_den_starboard",
@@ -257,7 +295,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Starboard-side den, same grounding as spn_d05_den_port -- 'the map edges' is plural.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d05_mook1",
@@ -270,7 +310,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Already-boarded privateers, same archetype as the dens produce.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d05_mook2",
@@ -283,7 +325,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_d05_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_v21_den",
@@ -296,7 +340,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "No named identity in ch_v21's own notes beyond 'complicit hands' generally -- ea_hardened_veteran (the generic sidequest-tier template) reused as the lord's household guard, an Act2 step up from Act1's commoner mooks.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_v21_mook1",
@@ -309,7 +355,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_v21_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_v21_mook2",
@@ -322,7 +370,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_v21_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_v22_den",
@@ -335,7 +385,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "No named identity; ea_conscript_levy reused as a mob disrupting the ritual, the same archetype used for crowd-adjacent threats at map_d02/map_b15.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_v22_mook1",
@@ -348,7 +400,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_v22_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_v22_mook2",
@@ -361,7 +415,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_v22_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_c21_den",
@@ -374,7 +430,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "sect_court's own notes say 'ambushes at reunion' but name no one -- ea_privateer reused for hired-mercenary ambushers, the same archetype already established as paid muscle at map_d05.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_c21_mook1",
@@ -387,7 +445,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_c21_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_c21_mook2",
@@ -400,7 +460,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_c21_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m21_den",
@@ -413,7 +475,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "sect_march's own notes: 'Prophecy NPCs convert green levies' -- ea_conscript_levy is that archetype, reused directly.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m21_mook1",
@@ -426,7 +490,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_m21_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m21_mook2",
@@ -439,7 +505,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_m21_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m21_mook4",
@@ -452,7 +520,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: chases Brandt, Orion and Tyra up the causeway (ledger Q301).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m21_mook3",
@@ -465,7 +535,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: chases Brandt, Orion and Tyra up the causeway (ledger Q301).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m22_den",
@@ -478,7 +550,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "sect_march's notes put 'the prophets and the crown's clerks in the same archive for opposite reasons' -- ea_hardened_veteran reused as the crown's own guards, distinct from the levies at map_m21.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m22_mook1",
@@ -491,7 +565,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_m22_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_m22_mook2",
@@ -504,7 +580,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_m22_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_r16_mook1",
@@ -517,7 +595,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "No named identity; reinforcement_source=none on this map itself, so mooks only, no den -- ea_looter reused for opportunists working the toll road.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_r16_mook2",
@@ -530,7 +610,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_r16_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e31_den",
@@ -543,7 +625,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "No named identity; ea_war_captain (generic miniboss template) reused at Act3 scale, a step up from the Act1/2 mooks used elsewhere for this sect.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e31_mook1",
@@ -556,7 +640,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_e31_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e31_mook2",
@@ -569,7 +655,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_e31_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e32s_mook1",
@@ -582,7 +670,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "end_sanctified: 'NOT a boss fight against him... ranks and legions made literal and playable for the first time.' ea_war_captain reused three times to read as a legion, not a single named threat -- no real Lesser Key roster is invented here, that's separate future content.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e32s_mook2",
@@ -595,7 +685,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_e32s_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e32s_mook3",
@@ -608,7 +700,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_e32s_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e32s_den",
@@ -621,7 +715,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "See spn_e32s_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_e32p_boss",
@@ -634,7 +730,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "end_perverse: 'the party fights HIM directly.' ea_warlord (the generic boss-tier template) is the closest existing fit -- no unique stat line invented for him specifically, that's real future content. No den, matching this map's own design_note ('reads as a direct, personal fight... not an attritional one').",
-    "drop_weapon_id": "wpn_sword_high"
+    "drop_weapon_id": "wpn_sword_high",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_h31_den",
@@ -647,7 +745,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "sect_id TBD on this whole route (see ch_h31's own note) -- ea_war_captain reused as generic conquest-army muscle, no faction identity implied.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_h31_mook1",
@@ -660,7 +760,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_h31_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_h31_mook2",
@@ -673,7 +775,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_h31_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_h33_den",
@@ -686,7 +790,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "No named identity; ea_war_captain reused, same tier as ch_h31 (the same movement, now underground).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_h33_mook1",
@@ -699,7 +805,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_h33_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_h33_mook2",
@@ -712,7 +820,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_h33_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw1_den",
@@ -725,7 +835,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "'costly, attritional' (endings.end_hierophant_execution) -- ea_war_captain reused per front, same as ch_h31/ch_h33_mercy.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw1_mook1",
@@ -738,7 +850,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_hw1_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw1_mook2",
@@ -751,7 +865,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_hw1_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw2_den",
@@ -764,7 +880,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "Same grounding and tier as spn_hw1_den -- the war's second, similarly grinding front.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw2_mook1",
@@ -777,7 +895,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_hw2_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw2_mook2",
@@ -790,7 +910,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_hw2_den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw3_boss",
@@ -803,7 +925,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Closing chapter of the invented War arc -- ea_warlord (boss-tier template) reused for 'where it finally stops,' the arc's toughest fight.",
-    "drop_weapon_id": "wpn_axe_high|wpn_stgeorge_spear"
+    "drop_weapon_id": "wpn_axe_high|wpn_stgeorge_spear",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_hw3_den",
@@ -816,7 +940,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "Still attritional even at the close -- one last reinforcement den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_ppoemen_boss",
@@ -829,7 +955,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "npcs.npc_poemen: 'paralogue capstone.' ea_warlord reused for capstone-tier difficulty. Repositioned (2026-09-24) to row5/col12 -- dry shoreline ground at the map's new eastern shore, next to the regrounded seize tile, not in the lake patch the old row5/col8 coordinate now falls inside.",
-    "drop_weapon_id": "wpn_axe_high|wpn_rostam_bow"
+    "drop_weapon_id": "wpn_axe_high|wpn_rostam_bow",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_ppambo_boss",
@@ -842,7 +970,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "npcs.npc_pambo: 'paralogue capstone,' same treatment as map_p_poemen.",
-    "drop_weapon_id": "wpn_axe_high|wpn_svyatogor_grip"
+    "drop_weapon_id": "wpn_axe_high|wpn_svyatogor_grip",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_pshadhavar_boss",
@@ -855,7 +985,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "locations.loc_lowest_terrace / named.nmd_shadhavar: the creature itself, placed mid-terrace, one tile east of the seize tile at row4/col8 (see game/data/maps/map_p_shadhavar.txt) -- same adjacent-not-overlapping placement used for spn_ppoemen_boss after that map's own correction.",
-    "drop_weapon_id": "wpn_reason_high"
+    "drop_weapon_id": "wpn_reason_high",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_psimurgh_boss",
@@ -868,7 +1000,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "locations.loc_simurgh_nest / named.nmd_simurgh: the creature at her nest, one tile east of the seize tile at row6/col8 (see game/data/maps/map_p_simurgh.txt) -- same adjacent-not-overlapping placement used for spn_ppoemen_boss and spn_pshadhavar_boss.",
-    "drop_weapon_id": "wpn_faith_high"
+    "drop_weapon_id": "wpn_faith_high",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_pkarkadann_boss",
@@ -881,7 +1015,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "locations.loc_dove_colony / named.nmd_karkadann: the creature guarding the clearing's center, one tile east of the seize tile at row4/col8 (see game/data/maps/map_p_karkadann.txt) -- same adjacent-not-overlapping placement used for every other Named stand-in this session. ADDENDUM (2026-11-18, vertical slice): DRAFTED. Stands on the colony's heart (the seize tile), so the clearing is taken by facing it.",
-    "drop_weapon_id": "wpn_brawl_high"
+    "drop_weapon_id": "wpn_brawl_high",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_panzu_boss",
@@ -894,7 +1030,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "locations.loc_flats_interior / named.nmd_anzu: the creature standing alone in the open flat, one tile east of the seize tile at row6/col9 (see game/data/maps/map_p_anzu.txt) -- same adjacent-not-overlapping placement used for every other Named stand-in this session.",
-    "drop_weapon_id": "wpn_bow_high"
+    "drop_weapon_id": "wpn_bow_high",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_phuma_mook1",
@@ -907,7 +1045,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "No named identity, same reuse as map_r16's own two looter mooks -- 'opportunists working the toll road', this time the open stretch rather than the toll-city itself. reinforcement_source=none, mooks only, no den.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_phuma_mook2",
@@ -920,7 +1060,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_phuma_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_pburiedworks_boss",
@@ -933,7 +1075,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "No named identity, same reuse ch_v21's own encounter_spawns row already used ea_hardened_veteran for -- 'complicit hands' generally, the works' overseer guarding the archive doorway.",
-    "drop_weapon_id": "wpn_astaroth_goetia"
+    "drop_weapon_id": "wpn_astaroth_goetia",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_pburiedworks_mook",
@@ -946,7 +1090,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_pburiedworks_boss -- a second complicit guard on the south corridor bypass.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d07_boss",
@@ -959,7 +1105,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Scavengers picking through the ruin -- the renunciants who live here are not combatants, see chapters.ch_d07.",
-    "drop_weapon_id": "wpn_neith_bow"
+    "drop_weapon_id": "wpn_neith_bow",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d10_boss",
@@ -972,7 +1120,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "The gate captain -- 'the Unstained will not talk to you' means this is the answer instead.",
-    "drop_weapon_id": "wpn_morningstar"
+    "drop_weapon_id": "wpn_morningstar",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d10_mook",
@@ -985,7 +1135,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Household guard, same 'complicit hands' reuse as ch_v21/ch_p_buried_works.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a07_boss",
@@ -998,7 +1150,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Escarpment fighting -- an organized veteran force holding the cliff edge.",
-    "drop_weapon_id": "wpn_vila_moonbow"
+    "drop_weapon_id": "wpn_vila_moonbow",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a09_boss",
@@ -1011,7 +1165,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "sect_march's own 'Prophecy NPCs convert green levies' -- levies mid-conversion.",
-    "drop_weapon_id": "wpn_miroslav_gospel"
+    "drop_weapon_id": "wpn_miroslav_gospel",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a10_boss",
@@ -1024,7 +1180,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "The chapel's defender captain, mirroring ch_d10's gate captain.",
-    "drop_weapon_id": "wpn_lance_mid"
+    "drop_weapon_id": "wpn_lance_mid",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_a10_mook",
@@ -1037,7 +1195,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Household guard, same composition as ch_d10.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_k21_boss",
@@ -1050,7 +1210,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Act3 tier per this session's own precedent (order/paragon-tier reuse, not commoner mooks) -- the district's defending captain.",
-    "drop_weapon_id": "wpn_axe_high|wpn_svarog_cleaver"
+    "drop_weapon_id": "wpn_axe_high|wpn_svarog_cleaver",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_k21_mook",
@@ -1063,7 +1225,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_k21_boss.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_k22_boss",
@@ -1076,7 +1240,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Paragon-tier capstone for the district's climax, guarding the colossus's base.",
-    "drop_weapon_id": "wpn_lemegeton"
+    "drop_weapon_id": "wpn_lemegeton",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_k22_mook",
@@ -1089,7 +1255,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_k22_boss.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_ct19_mook1",
@@ -1102,7 +1270,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Ashland locals guarding the ash crossing, no boss -- same road-map pattern as ch_p_huma/ch_d09.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_ct19_mook2",
@@ -1115,7 +1285,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_ct19_mook1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_tp19_boss",
@@ -1128,7 +1300,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "The pass's garrison captain -- 'held by whoever taxes it' reads as an organized force, not bandits.",
-    "drop_weapon_id": "wpn_lance_high|wpn_slavonic_enoch"
+    "drop_weapon_id": "wpn_lance_high|wpn_slavonic_enoch",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_rf20_boss",
@@ -1141,7 +1315,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "A contesting force at the reunion point itself.",
-    "drop_weapon_id": "wpn_sword_high|wpn_marko_claymore"
+    "drop_weapon_id": "wpn_sword_high|wpn_marko_claymore",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_rf20_mook1",
@@ -1154,7 +1330,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Opportunists near one column's own camp.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_rf20_mook2",
@@ -1167,7 +1345,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Opportunists near the other column's own camp.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_tp19_billman",
@@ -1180,7 +1360,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "A halberd line behind the pass's captain -- the pass is 'held by whoever taxes it', and a toll garrison keeps polearm infantry against riders. Drafted 2026-10-02.",
-    "drop_weapon_id": "wpn_halberd"
+    "drop_weapon_id": "wpn_halberd",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_rf20_billman",
@@ -1193,7 +1375,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "One halberd-bearer with the contesting force at the reunion point; see spn_tp19_billman. Drafted 2026-10-02.",
-    "drop_weapon_id": "wpn_halberd"
+    "drop_weapon_id": "wpn_halberd",
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_01",
@@ -1206,7 +1390,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": "FLASHBACK F1: the quarter's raiders (reused archetypes) -- zealots of the deposed patrons' cults come for the copy; no names",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_02",
@@ -1219,7 +1405,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_03",
@@ -1232,7 +1420,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_04",
@@ -1245,7 +1435,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_05",
@@ -1258,7 +1450,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_06",
@@ -1271,7 +1465,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_07",
@@ -1284,7 +1480,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f01_08",
@@ -1297,7 +1495,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_01",
@@ -1310,7 +1510,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": "FLASHBACK F2: the unbelieving provinces' levies, all on the field at the start; nothing reinforces",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_02",
@@ -1323,7 +1525,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_03",
@@ -1336,7 +1540,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_04",
@@ -1349,7 +1555,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_05",
@@ -1362,7 +1570,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_06",
@@ -1375,7 +1585,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_07",
@@ -1388,7 +1600,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_08",
@@ -1401,7 +1615,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_09",
@@ -1414,7 +1630,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_10",
@@ -1427,7 +1645,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_11",
@@ -1440,7 +1660,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_12",
@@ -1453,7 +1675,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_13",
@@ -1466,7 +1690,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_f02_14",
@@ -1479,7 +1705,9 @@
     "max_waves": null,
     "wave_size": null,
     "notes": null,
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d01_boss",
@@ -1492,7 +1720,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: on the tally house door (the seize tile); the map is won by taking it from him.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d01_lane1",
@@ -1505,7 +1735,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: in a warehouse lane (foot only).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d01_lane2",
@@ -1518,7 +1750,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: in a warehouse lane (foot only).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d01_yard",
@@ -1531,7 +1765,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: in the yard, the first contact.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d01_quay1",
@@ -1544,7 +1780,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: on the quay, guarding the way to the door.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d01_quay2",
@@ -1557,7 +1795,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: on the quay, where the rider comes round.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_boss",
@@ -1570,7 +1810,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: the captain, on the weighbridge (the seize tile).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_ret1",
@@ -1583,7 +1825,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: the captain's guard.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_ret2",
@@ -1596,7 +1840,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: the captain's guard.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_ret3",
@@ -1609,7 +1855,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: inside the gate, against the rider.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_levy1",
@@ -1622,7 +1870,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "Green levies in the field: they flee below half HP (the chapter teaches dispersal).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_levy2",
@@ -1635,7 +1885,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_d02_levy1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_levy3",
@@ -1648,7 +1900,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "See spn_d02_levy1.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_ret4",
@@ -1661,7 +1915,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: a soldier out in the field with the levies, stiffening them.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d02_den",
@@ -1674,7 +1930,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "More levies come up the road every 3 turns, 3 times, until it is taken.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_boss",
@@ -1687,7 +1945,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: at the north end of the bridge, beside the only crossing a wagon can use.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_bridge",
@@ -1700,7 +1960,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: at the south end of the bridge.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_ford",
@@ -1713,7 +1975,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: watching the ford (foot only).",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_road",
@@ -1726,7 +1990,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: on the road south of the river.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_north",
@@ -1739,7 +2005,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: near the delivery point.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_levy",
@@ -1752,20 +2020,24 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "A pressed levy on the road.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_ambush1",
     "map_id": "map_d03",
     "kind": "mook",
-    "enemy_id": "ea_ford_bandit",
+    "enemy_id": "ea_jost",
     "row": 8,
     "col": 1,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
-    "notes": "DRAFTED: waiting by the west road for the wagons.",
-    "drop_weapon_id": null
+    "notes": "Jost, by the west road. Joins if the Avatar talks to Jost (ledger Q368). Where Jost stands is DRAFTED.",
+    "drop_weapon_id": null,
+    "recruit_unit_id": "u_jost",
+    "recruit_by_id": "u_avatar"
   },
   {
     "spawn_id": "spn_d03_ambush2",
@@ -1778,7 +2050,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED: on the road, between the wagons and the bridge.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_d03_den",
@@ -1791,7 +2065,9 @@
     "max_waves": 1,
     "wave_size": 2,
     "notes": "'turn 8 NE reinforcements' (map_d03's design note): two more bandits once, from the north-east.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_forest_1",
@@ -1804,7 +2080,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_forest_2",
@@ -1817,7 +2095,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_forest_3",
@@ -1830,7 +2110,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_forest_4",
@@ -1843,7 +2125,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_forest_5",
@@ -1856,7 +2140,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_forest_6",
@@ -1869,7 +2155,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_town_1",
@@ -1882,7 +2170,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_town_2",
@@ -1895,7 +2185,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_town_3",
@@ -1908,7 +2200,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_town_4",
@@ -1921,7 +2215,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_town_5",
@@ -1934,7 +2230,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_town_6",
@@ -1947,7 +2245,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_1",
@@ -1960,7 +2260,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_2",
@@ -1973,7 +2275,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_3",
@@ -1986,7 +2290,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_4",
@@ -1999,7 +2305,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_5",
@@ -2012,7 +2320,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_6",
@@ -2025,7 +2335,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_castle_7",
@@ -2038,7 +2350,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_gorge_1",
@@ -2051,7 +2365,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_gorge_2",
@@ -2064,7 +2380,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_gorge_3",
@@ -2077,7 +2395,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_gorge_4",
@@ -2090,7 +2410,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_gorge_5",
@@ -2103,7 +2425,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_port_1",
@@ -2116,7 +2440,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_port_2",
@@ -2129,7 +2455,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_port_3",
@@ -2142,7 +2470,9 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_port_4",
@@ -2155,7 +2485,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_port_5",
@@ -2168,7 +2500,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_medina_1",
@@ -2181,7 +2515,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_medina_2",
@@ -2194,7 +2530,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_medina_3",
@@ -2207,7 +2545,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_medina_4",
@@ -2220,7 +2560,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_medina_5",
@@ -2233,7 +2575,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_medina_6",
@@ -2246,7 +2590,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_1",
@@ -2259,7 +2605,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_2",
@@ -2272,7 +2620,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_3",
@@ -2285,7 +2635,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_4",
@@ -2298,7 +2650,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_5",
@@ -2311,7 +2665,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_6",
@@ -2324,7 +2680,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_cave_1",
@@ -2337,7 +2695,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_cave_2",
@@ -2350,7 +2710,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_cave_3",
@@ -2363,7 +2725,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_cave_4",
@@ -2376,7 +2740,9 @@
     "max_waves": null,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   },
   {
     "spawn_id": "spn_t_cave_5",
@@ -2389,6 +2755,8 @@
     "max_waves": 3,
     "wave_size": 1,
     "notes": "DRAFTED 2026-11-30 (template): a starter enemy, meant to be replaced.",
-    "drop_weapon_id": null
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null
   }
 ]

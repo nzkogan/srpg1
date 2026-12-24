@@ -84,7 +84,7 @@
     "boss_gated_until_turn": 0,
     "boss_gate_reason": null,
     "forced_deploy_ids": null,
-    "deploy_slots": 8,
+    "deploy_slots": 10,
     "approaches": "bridge choke|southern ford (foot only)|north bank escort line",
     "cargo_needed": 2,
     "enemy_polity_id": "pol_assembly",

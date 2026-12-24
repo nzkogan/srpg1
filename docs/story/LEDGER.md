@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 361. Move a question to "Answers" when Nick answers it.
+Next number: 370. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q360.** What do the four southern river cities gain if the Diadem falls?
+- **Q369.** What does the Avatar say to Jost in the middle of the fight?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1423,3 +1423,65 @@ the poison. His city isn't named yet; it isn't one of the four.
 *Q333: What do the Tigers want with the Diadem's grain?*
 
 > They want to starve the capital and destabilize the Diadem
+
+### Q360: what the four southern cities gain (2026-12-24)
+
+*Q360: What do those four cities gain if the Diadem falls?*
+
+> they want a trade monopoly, they are going to invade Anbar and consolidate power, and they run a smuggling operation
+> through the southeastern edge of the monsoon coast through the mountains
+
+*Note:* in the workbook Anbar is the River Kingdoms' seat, and the monsoon coast belongs to the Green Ports, who sell grain
+to both sides and are where the Diadem's fleet goes in chapter 5. Not said: how the Diadem's fall helps against Anbar.
+
+### Q361: Hedron's city (2026-12-24)
+
+*Q361: Which city is Hedron from?*
+
+> Hedron is from Cyrgus, our rename of the other Kesh
+
+*Note:* the workbook only ever had one Kesh, now Esselt, so Cyrgus is a new city there and nothing else was renamed. It isn't
+one of the southern four (Q359).
+
+### Q362: what the Tigers smuggle (2026-12-24)
+
+*Q362: What are the Tigers smuggling through the mountains?*
+
+> rare earth metals for weapons, coffee
+
+### Q363: what Hedron misses about home (2026-12-24)
+
+*Q363: What does Hedron miss about Cyrgus?*
+
+> Hedron misses the sheep's milk cheese, the rolling hills, the minstrels, his dog
+
+### Q364: who has the dog (2026-12-24)
+
+*Q364: Who is looking after Hedron's dog?*
+
+> His younger sister Edna is looking after the dog
+
+### Q365: what Edna believes (2026-12-24)
+
+*Q365: What does Edna think her brother does for a living?*
+
+> She thinks he's a traveling merchant
+
+### Q366: who is waiting on the grain road (2026-12-24)
+
+*Q366: Who is waiting for the company on the grain road?*
+
+> Bandits hired by the Tigers to stop the wagons; we may also need more units to join the Avatar, three wagons is a lot to
+> protect for the current company
+
+### Q367: who joins on the grain road (2026-12-24)
+
+*Q367: Who joins the company on the grain road, and why?*
+
+> Jost, the Tigers hired his gang and stiffed them
+
+### Q368: how Jost comes over (2026-12-24)
+
+*Q368: How does Jost come over to the company?*
+
+> Avatar talks to him mid-battle, Fire Emblem style

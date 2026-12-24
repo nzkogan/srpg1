@@ -21,7 +21,7 @@
     "status": "recruitable",
     "route": "diadem",
     "join_chapter_id": "ch_d03",
-    "join_condition": "talk after village visit",
+    "join_condition": "the Avatar talks to Jost mid-battle on map_d03 (ledger Q368)",
     "base_class_id": "cls_tr_axe",
     "growth_profile_id": "gp_bruiser",
     "venerated_candidate": "yes",

@@ -163,7 +163,7 @@ further damage but you nearly had one less arm to swing that weapon of yours” 
 would have this poison”, and that “his city state prefers strong trading relationships and doesn't want to be implicated”
 (Q348).
 Hedron is there because “He's a spy”
-(Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
+(Q335), and “he's spying for the River Kingdom” (Q336): “Hedron is from Cyrgus” (Q361), one of its cities. He “misses the sheep's milk cheese, the rolling hills, the minstrels, his dog” (Q363). “His younger sister Edna is looking after the dog” (Q364), and “She thinks he's a traveling merchant” (Q365). His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). As for the Tiger
 organization, the southern cities' shared spies, “He's from a rival city state and actively works against them” (Q359).
 
@@ -173,9 +173,9 @@ allies” (Q349). In {{ch_d02}} they find “Soldiers loading a family's grain w
 pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351): “She saw the captain leave his tent with a torch” (Q356).
 She doesn't know who he met. It was “Yngis of Nirash” (Q357), “the deputy commander of the
-Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). It's the captain who “is marked a traitor”, and “Ricberta
+Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). Behind that, “they want a trade monopoly, they are going to invade Anbar and consolidate power, and they run a smuggling operation through the southeastern edge of the monsoon coast through the mountains” (Q360): “rare earth metals for weapons, coffee” (Q362). Anbar is the seat of all twelve river cities. It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
-named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
+named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} there are “Bandits hired by the Tigers to stop the wagons” (Q366). One of them, Jost, joins you, because “the Tigers hired his gang and stiffed them” (Q367). The “Avatar talks to him mid-battle” (Q368). You also learn what feeding the capital costs the villages on the way.
 {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at {{ch_d10}}, before a door that won't open.
 
