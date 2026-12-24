@@ -269,6 +269,8 @@ func _ready() -> void:
 		_restore_units(snap)
 	view.draw_unit_tokens()
 	_place_surveyor()
+	for tile in _open_visits():
+		view.add_visit(tile)
 	if snap.is_empty():
 		_spawn_encounter()
 	else:
@@ -884,7 +886,33 @@ func _try_move_to(pos: Vector2i) -> void:
 			info_text = "Victory."
 			return
 
+	_visit(unit, pos)
 	_update_status_label()
+
+## The doors on this map still worth knocking on: tile -> weapon id (maps.visits, "row,col:weapon_id|..."). A unit that
+## stops on one is given the weapon, into the convoy, once a playthrough.
+func _open_visits() -> Dictionary:
+	var out := {}
+	for part in str(map_row["visits"] if map_row.get("visits") != null else "").split("|", false):
+		var at := part.get_slice(":", 0).split(",")
+		var tile := Vector2i(int(at[1]), int(at[0]))
+		if not GameState.drops_claimed.has(_visit_id(tile)):
+			out[tile] = part.get_slice(":", 1)
+	return out
+
+func _visit_id(tile: Vector2i) -> String:
+	return "visit:%s:%d,%d" % [map_id, tile.y, tile.x]
+
+func _visit(unit: Dictionary, tile: Vector2i) -> void:
+	var visits := _open_visits()
+	if not visits.has(tile):
+		return
+	var given := Equipment.claim_drop(_visit_id(tile), visits[tile])
+	if given == "":
+		return
+	info_text = "The family gives %s a %s (in the convoy)." % [unit.get("name"), given]
+	if view != null:
+		view.remove_visit(tile)
 
 func _recompute_and_draw() -> void:
 	current_reachable.clear()
@@ -3775,6 +3803,8 @@ func _update_status_label() -> void:
 				header += " -- %s must live" % (", ".join(must.slice(0, -1)) + " and " + must[-1] if must.size() > 1 else must[0])
 		else:
 			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
+	if not _open_visits().is_empty():
+		header += " -- A family to reach (the gold door)"
 	lines.append(header)
 	var controls := "[Space] / right-click: actions -- [F] attack -- [Tab] retarget -- [E] weapon -- [N] / Enter: next turn -- click a tile to move"
 	for u in units:

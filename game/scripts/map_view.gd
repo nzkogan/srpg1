@@ -64,6 +64,7 @@ const ENEMY_TOKEN_COLOR := Color(0.55, 0.12, 0.12, 0.95)
 const NEUTRAL_TOKEN_COLOR := Color(0.62, 0.55, 0.18, 0.95) # a bribed enemy: stood down for the map
 const MINE_COLOR := Color("c4443a")
 const SURVEYOR_COLOR := Color(0.91, 0.76, 0.29, 0.95)
+const VISIT_COLOR := Color(0.95, 0.78, 0.25)
 
 var map: Node2D = null                 # the battle (map_grid.gd)
 var tile_rects: Dictionary = {}        # Vector2i -> ColorRect: each tile's plain colour, hidden under the painter
@@ -73,6 +74,7 @@ var shadow_layer: Node2D = null        # the Huma's shadow
 var highlight_layer: Node2D = null     # the selected unit's move range
 var unit_tokens: Dictionary = {}       # punit_id -> {container: Node2D, bg: ColorRect}
 var mine_markers: Dictionary = {}      # Vector2i -> the marker node
+var visit_markers: Dictionary = {}     # Vector2i -> the frame round a door to knock on
 var info_label: Label = null           # the message line: what just happened
 var status_label: Label = null         # the status line: turn, objective, controls
 var forecast_label: RichTextLabel = null
@@ -240,6 +242,23 @@ func clear_mines() -> void:
 	for marker in mine_markers.values():
 		marker.queue_free()
 	mine_markers.clear()
+
+## A door to knock on (maps.visits): a plain gold frame until someone has called.
+func add_visit(tile: Vector2i) -> void:
+	var mark := ReferenceRect.new()
+	mark.editor_only = false
+	mark.border_color = VISIT_COLOR
+	mark.border_width = 3.0
+	mark.size = Vector2(CELL_SIZE - 3, CELL_SIZE - 3)
+	mark.position = _tile_px(tile) + Vector2(1, 1)
+	mark.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	add_child(mark)
+	visit_markers[tile] = mark
+
+func remove_visit(tile: Vector2i) -> void:
+	if visit_markers.has(tile):
+		visit_markers[tile].queue_free()
+		visit_markers.erase(tile)
 
 ## The crown's surveyor at the camp (writ maps).
 func add_surveyor(tile: Vector2i) -> void:

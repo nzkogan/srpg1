@@ -366,12 +366,23 @@
     "scene_id": "sc_d02_pre",
     "chapter_id": "ch_d02",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|u_emmerich|u_ricberta",
+    "speaker_ids": "u_ricberta",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "A requisition writ for a house that has already said no. Emmerich's figures are the Baron's; Ricberta knows the writ a little too well for someone who had it read to her. The levies in the field were farmers last week.",
+    "summary": "Soldiers load a family's grain while the steward pleads. Ricberta, who came with them, switches sides.",
     "status": "drafted",
-    "word_count": "118"
+    "word_count": "28"
+  },
+  {
+    "scene_id": "sc_d02_ricberta",
+    "chapter_id": "ch_d02",
+    "type": "post-battle",
+    "speaker_ids": "u_ricberta",
+    "depends_on_flags": null,
+    "depends_on_units": "u_ricberta",
+    "summary": "Ricberta tells the company that the boss of the troop likely took a bribe before they reached the area.",
+    "status": "drafted",
+    "word_count": "26"
   },
   {
     "scene_id": "sc_d02_post",

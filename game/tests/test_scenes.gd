@@ -38,7 +38,7 @@ func _run() -> void:
 	var types := {}
 	for r in _s.rows():
 		types[r["type"]] = int(types.get(r["type"], 0)) + 1
-	check(_s.rows().size() == 41 and types == {"post-battle": 29, "pre-battle": 11, "narrative": 1}, "41 scenes: 29 after the battle, 11 before (Alexia's among them), 1 narrative (%s)" % str(types))
+	check(_s.rows().size() == 42 and types == {"post-battle": 30, "pre-battle": 11, "narrative": 1}, "42 scenes: 30 after the battle, 11 before (Alexia's among them), 1 narrative (%s)" % str(types))
 	# Brandt, Tyra and Orion (story ledger Q300, Q303): only once Brandt has joined, and only while he lives
 	check(_s.pending("ch_m21", "post-battle").is_empty(), "no reunion before Brandt has joined")
 	root.get_node("Progression").ensure("u_brandt")
@@ -108,7 +108,7 @@ func _run() -> void:
 	check(_s.script("sc_x11_writ").is_empty() and _s.script("sc_nope").is_empty(), "no file, no script")
 	var memory: Array = _s.script("sc_f00_post")
 	check(memory.any(func(l): return l["speaker_id"] == "pu_nashar"), "a memory's own people speak (the prologue roster)")
-	for sid in ["sc_f00_pre", "sc_f00_post", "sc_d01_pre", "sc_d01_post", "sc_d02_pre", "sc_d02_post", "sc_d03_pre", "sc_d03_post", "sc_p_karkadann_pre", "sc_p_karkadann"]:
+	for sid in ["sc_f00_pre", "sc_f00_post", "sc_d01_pre", "sc_d01_post", "sc_d02_pre", "sc_d02_ricberta", "sc_d02_post", "sc_d03_pre", "sc_d03_post", "sc_p_karkadann_pre", "sc_p_karkadann"]:
 		var r: Dictionary = _s.row(sid)
 		var named: Array = _s.script(sid).filter(func(l): return l["name"] != "")
 		check(not r.is_empty() and named.all(func(l): return l["speaker_id"] != ""), "%s: every speaker in the script is one of the scene's speakers" % sid)

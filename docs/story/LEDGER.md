@@ -11,9 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 352. Move a question to "Answers" when Nick answers it.
+Next number: 355. Move a question to "Answers" when Nick answers it.
 
-- **Q351.** At the weighbridge, who does the company end up fighting?
+- **Q352.** Ricberta turns on her own captain at the weighbridge. What does that make her to the Diadem afterwards? (Q235
+  has her staying a Diadem sergeant on this route.)
+- **Q353.** What does Ricberta say when she switches sides?
+- **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1354,3 +1357,11 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 *Q350: When the company reaches the weighbridge, what do they walk in on?*
 
 > Soldiers loading a family's grain while the steward pleads
+
+### Q351: who they fight at the weighbridge (2026-12-24)
+
+*Q351: At the weighbridge, who does the company end up fighting?*
+
+> The soldiers, Ricberta switches sides when the steward pleads; you can get a helpful item if you reach the family in FE
+> GBA style; after the battle Ricberta discloses that the boss of the troop (and level) likely took a bribe before they
+> reached the area

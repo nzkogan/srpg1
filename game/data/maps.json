@@ -30,7 +30,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_d02",
@@ -52,7 +53,7 @@
     "deploy_slots": 8,
     "approaches": "hedgerow foot path|open road (riding)|the weighbridge itself",
     "cargo_needed": null,
-    "enemy_polity_id": "pol_assembly",
+    "enemy_polity_id": "pol_diadem",
     "breach_symbols": null,
     "image_stage": null,
     "image_col": null,
@@ -63,7 +64,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": "1,14:wpn_lance_mid"
   },
   {
     "map_id": "map_d03",
@@ -96,7 +98,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_a01",
@@ -129,7 +132,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_a02",
@@ -162,7 +166,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_a03",
@@ -195,7 +200,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_x11",
@@ -228,7 +234,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_b15",
@@ -261,7 +268,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_d05",
@@ -294,7 +302,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_f00",
@@ -327,7 +336,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_v21",
@@ -360,7 +370,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_v22",
@@ -393,7 +404,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_c21",
@@ -426,7 +438,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_m21",
@@ -459,7 +472,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": "u_brandt",
-    "start_tiles": "u_brandt:7,9|cargo_m21_orion:7,10|cargo_m21_tyra:7,8"
+    "start_tiles": "u_brandt:7,9|cargo_m21_orion:7,10|cargo_m21_tyra:7,8",
+    "visits": null
   },
   {
     "map_id": "map_m22",
@@ -492,7 +506,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_r16",
@@ -525,7 +540,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_e31",
@@ -558,7 +574,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_e32_sanctified",
@@ -591,7 +608,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_e32_perverse",
@@ -624,7 +642,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_h31",
@@ -657,7 +676,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_h33_mercy",
@@ -690,7 +710,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_h34_war1",
@@ -723,7 +744,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_h34_war2",
@@ -756,7 +778,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_h34_war3",
@@ -789,7 +812,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_poemen",
@@ -822,7 +846,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_pambo",
@@ -855,7 +880,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_shadhavar",
@@ -888,7 +914,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_simurgh",
@@ -921,7 +948,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_karkadann",
@@ -954,7 +982,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_anzu",
@@ -987,7 +1016,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_huma",
@@ -1020,7 +1050,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_p_buried_works",
@@ -1053,7 +1084,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_d07",
@@ -1086,7 +1118,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_d10",
@@ -1119,7 +1152,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_a07",
@@ -1152,7 +1186,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_a09",
@@ -1185,7 +1220,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_a10",
@@ -1218,7 +1254,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_k21",
@@ -1251,7 +1288,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_k22",
@@ -1284,7 +1322,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_ct19",
@@ -1317,7 +1356,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_tp19",
@@ -1350,7 +1390,8 @@
     "palette": "maghreb",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_rf20",
@@ -1383,7 +1424,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_f01",
@@ -1416,7 +1458,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_f02",
@@ -1449,7 +1492,8 @@
     "palette": "balkan",
     "template": "no",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_forest",
@@ -1482,7 +1526,8 @@
     "palette": "balkan",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_town",
@@ -1515,7 +1560,8 @@
     "palette": "balkan",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_castle",
@@ -1548,7 +1594,8 @@
     "palette": "balkan",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_gorge",
@@ -1581,7 +1628,8 @@
     "palette": "balkan",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_port",
@@ -1614,7 +1662,8 @@
     "palette": "maghreb",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_medina",
@@ -1647,7 +1696,8 @@
     "palette": "maghreb",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_kasbah",
@@ -1680,7 +1730,8 @@
     "palette": "maghreb",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   },
   {
     "map_id": "map_t_cave",
@@ -1713,6 +1764,7 @@
     "palette": "cave",
     "template": "yes",
     "must_live_ids": null,
-    "start_tiles": null
+    "start_tiles": null,
+    "visits": null
   }
 ]

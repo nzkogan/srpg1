@@ -64,6 +64,8 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 - **The support talks screen.** It has its own brief: `docs/briefs/2026-12-19-support-talks.md`.
 - **Healing and Chi Riposte have no look on the map.** The rules only write a line of text. The view is
   `game/scripts/map_view.gd`.
+- **The family's door in chapter 2 is a plain gold frame** (`add_visit` in `game/scripts/map_view.gd`; see
+  `docs/design/VISITS_DESIGN.md`). The company now fights the soldiers there, not the family's steward.
 - **The reunion has no art.** Portraits go in `game/art/portraits/` as `u_brandt.png`, `u_avatar.png`, `npc_tyra.png` and
   `npc_orion.png`. The backdrop is `game/art/backdrops/ch_m21.png`; one image covers all three scenes. Neither folder
   exists yet. Sizes are in `game/art/README.md`, and character sheets are in `docs/characters/` (none for Tyra or Orion).
@@ -76,6 +78,8 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- At the weighbridge in chapter 2, who does the company end up fighting? (Q351)
+- Ricberta turns on her own captain in chapter 2. What does that make her to the Diadem afterwards? (Q352)
+- What does she say when she switches sides? (Q353)
+- What does the family there give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
