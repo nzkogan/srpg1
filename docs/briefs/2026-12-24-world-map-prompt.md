@@ -34,6 +34,8 @@ THE LAND, from north to south:
   southern part is THE HERD LANDS. Mountains close it off from the south.
 - On the WESTERN part of the plateau, a small stream runs down from the southern mountains. An old dam of huge boulders
   holds back a small lake, and the little town of Kindra sits just below the dam. The stream runs on to Marrow.
+- High in the mountains between Kindra and Kaisareia stands an old stone monastery with a bell tower and terraced herb
+  gardens. A steep path leads up to it from Kindra and down from it to the capital. Give it NO name.
 - South-west: a dry, ochre peninsula split from north to south by the rift, a long narrow arm of water. The capital,
   Kaisareia, is a large walled twin city on BOTH banks where the rift is narrowest, joined by a bridge.
 - The peninsula's west side is THE STEPPED COAST: three raised terraces like giant stairs, each one an old shoreline. A
@@ -63,7 +65,7 @@ LETTERING: region and sea names in spaced capitals, town names smaller in upper 
 as written here. Use each name once only. Add no other words anywhere.
 
 DO NOT include: numbered pins, icons, a legend, a title, a compass rose, a border, a page fold, modern roads, or
-any place called Kesh. Do not copy the words "(ruin)" or "the stranded harbour" from the guide. There is no lake on the south-western peninsula.
+any place called Kesh. Do not copy the words "(ruin)" "the monastery" or "the stranded harbour" from the guide. There is no lake on the south-western peninsula.
 ```
 
 ## Follow-up lines
@@ -80,6 +82,7 @@ any place called Kesh. Do not copy the words "(ruin)" or "the stranded harbour" 
 | The desert oasis Kesh | **Esselt** | "looks like we have two Keshes, desert one is now Esselt" (Q337) |
 | The other Kesh, at the north end of the River Kingdoms | **Cyrgus**, with rolling hills and sheep | "Hedron is from Cyrgus, our rename of the other Kesh" (Q361); "the sheep's milk cheese, the rolling hills" (Q363) |
 | Nothing | **Kindra**, a stream and a dam of boulders above it | "western portion of the high plateau" (Q278); "carrying boulders to dam a river" (Q274) |
+| Nothing | **The monastery**, with a path up from Kindra and down to the capital | "in the mountains between Kindra and the capital" (Q370) |
 | No name for the northern forest's west | **The Drowned March** | "drowned march is perfect locale for Viking style folks" (Q251) |
 | The lake and its mountain on the capital's peninsula | In the **Drowned March**, with the old shoreline and the bell tower | the workbook: `rgn_drowned_march`, `loc_lake_shore`, `loc_simurgh_nest` |
 | "The Throat" beside the River Kingdoms | The one gap in the **western** wall, just before Lade | the workbook: "the one gap through the wall"; Lade is the "first oasis past the wall" |
@@ -94,16 +97,16 @@ any place called Kesh. Do not copy the words "(ruin)" or "the stranded harbour" 
 
 - The exact spots of Halder, Kolm, Nikaia, Sardeis, Eresh, Sindar and Pelagos. Canon gives each a region, not a point.
 - Which way Kindra's stream runs, and that it joins the river at Marrow.
+- What the monastery looks like (stone, a bell tower, herb gardens), and the two paths.
 - The two names for the northern forest side by side: the Drowned March in the west and middle, the Taiga in the east.
 
 ## Open for Nick
 
-- TK: Where is the monastery? Canon doesn't say, so it isn't on the map. What is fixed: the drowned men raided it, it is near
-  enough to the Avatar's village for the monks to have reached it, and Kindra's people travel there by wagon.
+- TK: What is the monastery called? (Q371) Until it has a name, it is drawn without one.
 - TK: What are the three other southern river cities called? Nirash is the only one with a name.
 
 ## Check the result
 
 - 21 town names and 17 region and sea names, each spelled right and used once.
-- One gap in the Shoulder. Kaisareia on both banks. Kindra **below** its dam. Cyrgus north, Nirash south.
+- One gap in the Shoulder. Kaisareia on both banks. Kindra **below** its dam. The monastery in the mountains south of Kindra, with no name. Cyrgus north, Nirash south.
 - One big lake, in the north. No pins, no legend, no Kesh.

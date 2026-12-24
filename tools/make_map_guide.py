@@ -64,6 +64,13 @@ line([(322, 374), (316, 395), (306, 420), (301, 446), (298, 468)], BLUE, 27)
 # the smugglers' way: the monsoon coast's south-east edge, over the mountains, to the southern river cities
 line([(930, 640), (922, 610), (936, 585), (926, 560), (934, 530), (940, 508)], (120, 84, 50), 5)
 
+# the monastery (Q370), and its paths from Kindra and to the capital
+line([(456, 280), (436, 300), (412, 322)], (120, 84, 50), 5)
+line([(400, 332), (372, 366), (344, 410), (316, 462)], (120, 84, 50), 5)
+d.rectangle((397 * Z, 316 * Z, 417 * Z, 330 * Z), fill=HALO, outline=INK, width=3)
+d.rectangle((403 * Z, 305 * Z, 410 * Z, 318 * Z), fill=HALO, outline=INK, width=3)
+d.polygon([(401 * Z, 305 * Z), (412 * Z, 305 * Z), (406 * Z, 296 * Z)], fill=INK)
+text(392, 322, 'the monastery', 11, 'rm')
 for x, y, s, size in [(545, 158, 'THE DROWNED MARCH', 15), (800, 165, 'THE TAIGA', 14), (598, 268, 'THE HIGH PLATEAU', 15),
                       (690, 318, 'THE HERD LANDS', 12), (390, 470, 'THE\nASHLAND', 14), (412, 582, 'THE GLASS\nFLATS', 13),
                       (650, 525, 'THE SALT DESERT', 17), (530, 425, 'THE THROAT', 12), (545, 360, 'THE SHOULDER', 12), (290, 822, 'THE SCATTERED\nISLES', 14)]:

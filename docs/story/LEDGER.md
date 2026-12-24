@@ -11,9 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 370. Move a question to "Answers" when Nick answers it.
+Next number: 372. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
+- **Q371.** What is the monastery called?
 - **Q369.** What does the Avatar say to Jost in the middle of the fight?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1485,3 +1486,9 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *Q368: How does Jost come over to the company?*
 
 > Avatar talks to him mid-battle, Fire Emblem style
+
+### Q370: where the monastery is (2026-12-24)
+
+*Q370: Where is the monastery?*
+
+> in the mountains between Kindra and the capital
