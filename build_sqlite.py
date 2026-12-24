@@ -91,7 +91,7 @@ NUMERIC = {
         "move_infantry", "move_armor", "move_riding", "move_flying",
         "move_infantry_wet", "move_armor_wet", "hazard_dmg",
     },
-    "encounter_spawns": {"row", "col", "spawn_interval", "max_waves", "wave_size"},
+    "encounter_spawns": {"row", "col", "spawn_interval", "max_waves", "wave_size", "runs_within", "run_to_row", "run_to_col"},
     "promotion_rules": {"value"},
     "abilities": {"hit", "avoid", "crit", "dodge", "dmg", "guard", "speed", "exp_pct"},
     "epithets": {"count_needed"},

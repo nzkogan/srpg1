@@ -11,10 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 374. Move a question to "Answers" when Nick answers it.
+Next number: 376. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q373.** What happens if the boss of Jost's gang gets away?
+- **Q374.** If the boss of Jost's gang gets away, where does the company meet the extra enemies?
+- **Q375.** What is the secret shop, and who runs it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1509,3 +1510,10 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *Q372: What does Jost say back to the Avatar?*
 
 > Jost says 'the boss is a coward, flank him or he'll get away'
+
+### Q373: the boss who runs (2026-12-24)
+
+*Q373: What happens if the boss of Jost's gang gets away?*
+
+> the boss does try to escape, he drops a member card to a secret shop later in the game. If he gets away there are more
+> enemies in a later map

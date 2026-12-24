@@ -27,5 +27,17 @@ grain road (`map_d03`).
 ## Not built
 
 - A talk scene with portraits. The words show in the message line.
-- The boss getting away. Jost says he will ("flank him or he'll get away", Q372), but the captain has no rule for running
-  yet; it waits on Q373 and on Nick, because systems are frozen.
+
+## The boss who runs
+
+Nick, 2026-12-24 (Q373): "the boss does try to escape, he drops a member card to a secret shop later in the game. If he gets
+away there are more enemies in a later map". Built because Nick decided it, though systems are otherwise frozen.
+
+- The boss holds the bridge until anyone in the company is within 4 tiles, or until hurt. Then he stops fighting and runs,
+  a full move a turn, for the north-east corner. That takes him past the ford, so "flank him" (Q372) is good advice.
+- Caught: the member card drops. Reaching the corner, or still being on the field when the map is won, counts as away.
+- `flag_d03_boss` is set to `caught` or `escaped` when the map is won, never before.
+- **Data:** `encounter_spawns.runs_within`, `run_to_row`, `run_to_col`, `keepsake`, `outcome_flag`. **Code:** `map_grid.gd`
+  (`_loses_nerve`, `_enemy_run_to`, `_settle_outcomes`). Tests: `game/tests/test_boss_runs.gd`.
+- **Drafted guesses to confirm:** the 4 tiles, the corner, and that an unbeaten boss counts as away.
+- **Not built:** the secret shop (Q375), and the extra enemies in the later map (Q374). Until then the card does nothing.

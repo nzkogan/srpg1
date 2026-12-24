@@ -13,7 +13,12 @@
     "drop_weapon_id": "wpn_zographos_codex",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a02_mook1",
@@ -29,7 +34,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a02_mook2",
@@ -45,7 +55,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a02_den",
@@ -61,7 +76,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a03_boss",
@@ -77,7 +97,12 @@
     "drop_weapon_id": "wpn_bow_mid",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a03_mook1",
@@ -93,7 +118,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a03_mook2",
@@ -109,7 +139,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a03_den",
@@ -125,7 +160,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f00_garrison",
@@ -141,7 +181,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_x11_captain_west",
@@ -157,7 +202,12 @@
     "drop_weapon_id": "wpn_lance_high",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_x11_captain_east",
@@ -173,7 +223,12 @@
     "drop_weapon_id": "wpn_perun_brand",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_x11_mook1",
@@ -189,7 +244,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_x11_mook2",
@@ -205,7 +265,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_x11_den",
@@ -221,7 +286,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_b15_mook1",
@@ -237,7 +307,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_b15_mook2",
@@ -253,7 +328,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a01_mook1",
@@ -269,7 +349,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a01_mook2",
@@ -285,7 +370,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d05_den_port",
@@ -301,7 +391,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d05_den_starboard",
@@ -317,7 +412,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d05_mook1",
@@ -333,7 +433,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d05_mook2",
@@ -349,7 +454,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_v21_den",
@@ -365,7 +475,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_v21_mook1",
@@ -381,7 +496,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_v21_mook2",
@@ -397,7 +517,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_v22_den",
@@ -413,7 +538,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_v22_mook1",
@@ -429,7 +559,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_v22_mook2",
@@ -445,7 +580,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_c21_den",
@@ -461,7 +601,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_c21_mook1",
@@ -477,7 +622,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_c21_mook2",
@@ -493,7 +643,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m21_den",
@@ -509,7 +664,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m21_mook1",
@@ -525,7 +685,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m21_mook2",
@@ -541,7 +706,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m21_mook4",
@@ -557,7 +727,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m21_mook3",
@@ -573,7 +748,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m22_den",
@@ -589,7 +769,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m22_mook1",
@@ -605,7 +790,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_m22_mook2",
@@ -621,7 +811,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_r16_mook1",
@@ -637,7 +832,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_r16_mook2",
@@ -653,7 +853,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e31_den",
@@ -669,7 +874,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e31_mook1",
@@ -685,7 +895,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e31_mook2",
@@ -701,7 +916,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e32s_mook1",
@@ -717,7 +937,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e32s_mook2",
@@ -733,7 +958,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e32s_mook3",
@@ -749,7 +979,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e32s_den",
@@ -765,7 +1000,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_e32p_boss",
@@ -781,7 +1021,12 @@
     "drop_weapon_id": "wpn_sword_high",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_h31_den",
@@ -797,7 +1042,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_h31_mook1",
@@ -813,7 +1063,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_h31_mook2",
@@ -829,7 +1084,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_h33_den",
@@ -845,7 +1105,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_h33_mook1",
@@ -861,7 +1126,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_h33_mook2",
@@ -877,7 +1147,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw1_den",
@@ -893,7 +1168,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw1_mook1",
@@ -909,7 +1189,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw1_mook2",
@@ -925,7 +1210,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw2_den",
@@ -941,7 +1231,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw2_mook1",
@@ -957,7 +1252,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw2_mook2",
@@ -973,7 +1273,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw3_boss",
@@ -989,7 +1294,12 @@
     "drop_weapon_id": "wpn_axe_high|wpn_stgeorge_spear",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_hw3_den",
@@ -1005,7 +1315,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_ppoemen_boss",
@@ -1021,7 +1336,12 @@
     "drop_weapon_id": "wpn_axe_high|wpn_rostam_bow",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_ppambo_boss",
@@ -1037,7 +1357,12 @@
     "drop_weapon_id": "wpn_axe_high|wpn_svyatogor_grip",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_pshadhavar_boss",
@@ -1053,7 +1378,12 @@
     "drop_weapon_id": "wpn_reason_high",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_psimurgh_boss",
@@ -1069,7 +1399,12 @@
     "drop_weapon_id": "wpn_faith_high",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_pkarkadann_boss",
@@ -1085,7 +1420,12 @@
     "drop_weapon_id": "wpn_brawl_high",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_panzu_boss",
@@ -1101,7 +1441,12 @@
     "drop_weapon_id": "wpn_bow_high",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_phuma_mook1",
@@ -1117,7 +1462,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_phuma_mook2",
@@ -1133,7 +1483,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_pburiedworks_boss",
@@ -1149,7 +1504,12 @@
     "drop_weapon_id": "wpn_astaroth_goetia",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_pburiedworks_mook",
@@ -1165,7 +1525,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d07_boss",
@@ -1181,7 +1546,12 @@
     "drop_weapon_id": "wpn_neith_bow",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d10_boss",
@@ -1197,7 +1567,12 @@
     "drop_weapon_id": "wpn_morningstar",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d10_mook",
@@ -1213,7 +1588,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a07_boss",
@@ -1229,7 +1609,12 @@
     "drop_weapon_id": "wpn_vila_moonbow",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a09_boss",
@@ -1245,7 +1630,12 @@
     "drop_weapon_id": "wpn_miroslav_gospel",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a10_boss",
@@ -1261,7 +1651,12 @@
     "drop_weapon_id": "wpn_lance_mid",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_a10_mook",
@@ -1277,7 +1672,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_k21_boss",
@@ -1293,7 +1693,12 @@
     "drop_weapon_id": "wpn_axe_high|wpn_svarog_cleaver",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_k21_mook",
@@ -1309,7 +1714,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_k22_boss",
@@ -1325,7 +1735,12 @@
     "drop_weapon_id": "wpn_lemegeton",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_k22_mook",
@@ -1341,7 +1756,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_ct19_mook1",
@@ -1357,7 +1777,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_ct19_mook2",
@@ -1373,7 +1798,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_tp19_boss",
@@ -1389,7 +1819,12 @@
     "drop_weapon_id": "wpn_lance_high|wpn_slavonic_enoch",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_rf20_boss",
@@ -1405,7 +1840,12 @@
     "drop_weapon_id": "wpn_sword_high|wpn_marko_claymore",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_rf20_mook1",
@@ -1421,7 +1861,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_rf20_mook2",
@@ -1437,7 +1882,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_tp19_billman",
@@ -1453,7 +1903,12 @@
     "drop_weapon_id": "wpn_halberd",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_rf20_billman",
@@ -1469,7 +1924,12 @@
     "drop_weapon_id": "wpn_halberd",
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_01",
@@ -1485,7 +1945,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_02",
@@ -1501,7 +1966,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_03",
@@ -1517,7 +1987,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_04",
@@ -1533,7 +2008,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_05",
@@ -1549,7 +2029,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_06",
@@ -1565,7 +2050,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_07",
@@ -1581,7 +2071,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f01_08",
@@ -1597,7 +2092,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_01",
@@ -1613,7 +2113,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_02",
@@ -1629,7 +2134,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_03",
@@ -1645,7 +2155,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_04",
@@ -1661,7 +2176,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_05",
@@ -1677,7 +2197,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_06",
@@ -1693,7 +2218,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_07",
@@ -1709,7 +2239,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_08",
@@ -1725,7 +2260,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_09",
@@ -1741,7 +2281,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_10",
@@ -1757,7 +2302,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_11",
@@ -1773,7 +2323,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_12",
@@ -1789,7 +2344,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_13",
@@ -1805,7 +2365,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_f02_14",
@@ -1821,7 +2386,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d01_boss",
@@ -1837,7 +2407,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d01_lane1",
@@ -1853,7 +2428,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d01_lane2",
@@ -1869,7 +2449,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d01_yard",
@@ -1885,7 +2470,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d01_quay1",
@@ -1901,7 +2491,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d01_quay2",
@@ -1917,7 +2512,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_boss",
@@ -1933,7 +2533,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_ret1",
@@ -1949,7 +2554,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_ret2",
@@ -1965,7 +2575,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_ret3",
@@ -1981,7 +2596,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_levy1",
@@ -1997,7 +2617,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_levy2",
@@ -2013,7 +2638,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_levy3",
@@ -2029,7 +2659,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_ret4",
@@ -2045,7 +2680,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d02_den",
@@ -2061,7 +2701,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_boss",
@@ -2073,11 +2718,16 @@
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
-    "notes": "DRAFTED: at the north end of the bridge, beside the only crossing a wagon can use.",
+    "notes": "DRAFTED: at the north end of the bridge, beside the only crossing a wagon can use. Tries to escape (NICK, ledger Q373). DRAFTED: runs once anyone is within 4 tiles, or once hurt, for the north-east corner.",
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": 4,
+    "run_to_row": 1,
+    "run_to_col": 19,
+    "keepsake": "member card",
+    "outcome_flag": "flag_d03_boss"
   },
   {
     "spawn_id": "spn_d03_bridge",
@@ -2093,7 +2743,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_ford",
@@ -2109,7 +2764,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_road",
@@ -2125,7 +2785,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_north",
@@ -2141,7 +2806,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_levy",
@@ -2157,7 +2827,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_ambush1",
@@ -2173,7 +2848,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": "u_jost",
     "recruit_by_id": "u_avatar",
-    "recruit_reply": "The boss is a coward, flank him or he'll get away."
+    "recruit_reply": "The boss is a coward, flank him or he'll get away.",
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_ambush2",
@@ -2189,7 +2869,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_d03_den",
@@ -2205,7 +2890,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_forest_1",
@@ -2221,7 +2911,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_forest_2",
@@ -2237,7 +2932,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_forest_3",
@@ -2253,7 +2953,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_forest_4",
@@ -2269,7 +2974,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_forest_5",
@@ -2285,7 +2995,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_forest_6",
@@ -2301,7 +3016,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_town_1",
@@ -2317,7 +3037,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_town_2",
@@ -2333,7 +3058,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_town_3",
@@ -2349,7 +3079,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_town_4",
@@ -2365,7 +3100,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_town_5",
@@ -2381,7 +3121,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_town_6",
@@ -2397,7 +3142,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_1",
@@ -2413,7 +3163,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_2",
@@ -2429,7 +3184,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_3",
@@ -2445,7 +3205,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_4",
@@ -2461,7 +3226,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_5",
@@ -2477,7 +3247,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_6",
@@ -2493,7 +3268,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_castle_7",
@@ -2509,7 +3289,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_gorge_1",
@@ -2525,7 +3310,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_gorge_2",
@@ -2541,7 +3331,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_gorge_3",
@@ -2557,7 +3352,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_gorge_4",
@@ -2573,7 +3373,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_gorge_5",
@@ -2589,7 +3394,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_port_1",
@@ -2605,7 +3415,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_port_2",
@@ -2621,7 +3436,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_port_3",
@@ -2637,7 +3457,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_port_4",
@@ -2653,7 +3478,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_port_5",
@@ -2669,7 +3499,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_medina_1",
@@ -2685,7 +3520,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_medina_2",
@@ -2701,7 +3541,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_medina_3",
@@ -2717,7 +3562,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_medina_4",
@@ -2733,7 +3583,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_medina_5",
@@ -2749,7 +3604,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_medina_6",
@@ -2765,7 +3625,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_kasbah_1",
@@ -2781,7 +3646,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_kasbah_2",
@@ -2797,7 +3667,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_kasbah_3",
@@ -2813,7 +3688,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_kasbah_4",
@@ -2829,7 +3709,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_kasbah_5",
@@ -2845,7 +3730,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_kasbah_6",
@@ -2861,7 +3751,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_cave_1",
@@ -2877,7 +3772,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_cave_2",
@@ -2893,7 +3793,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_cave_3",
@@ -2909,7 +3814,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_cave_4",
@@ -2925,7 +3835,12 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   },
   {
     "spawn_id": "spn_t_cave_5",
@@ -2941,6 +3856,11 @@
     "drop_weapon_id": null,
     "recruit_unit_id": null,
     "recruit_by_id": null,
-    "recruit_reply": null
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null
   }
 ]

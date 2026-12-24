@@ -887,6 +887,13 @@ def main():
                  "recruit_unit_id and recruit_by_id go together: who joins, and who talks them round")
         if r.get("recruit_unit_id") and r.get("kind") != "mook":
             fail("c07", "blocking", f"encounter_spawns.{sid}", "only a 'mook' row can carry a recruit")
+        runs = [r.get(k) not in (None, "") for k in ("runs_within", "run_to_row", "run_to_col")]
+        if any(runs) and not all(runs):
+            fail("c07", "blocking", f"encounter_spawns.{sid}", "runs_within, run_to_row and run_to_col go together")
+        elif all(runs) and width and height and not (0 <= r["run_to_col"] < width and 0 <= r["run_to_row"] < height):
+            fail("c07", "blocking", f"encounter_spawns.{sid}", "run_to_row/run_to_col is outside the map")
+        if r.get("outcome_flag") and r["outcome_flag"] not in {f["flag_id"] for f in tabs["canon_flags"]}:
+            fail("c07", "blocking", f"encounter_spawns.{sid}", f"outcome_flag '{r['outcome_flag']}' does not exist")
         if r.get("kind") == "den" and not r.get("spawn_interval"):
             fail("c07", "blocking", f"encounter_spawns.{sid}",
                  "kind 'den' requires a spawn_interval")
