@@ -43,6 +43,10 @@ func _initialize() -> void:
 	_select(m, "u_sigrun")
 	m._begin_talk()
 	check(m.info_label.text.contains("Jost: will only talk to the Avatar") or m.info_label.text.contains("Jost: will only talk to Avatar"), "the menu says who can (%s)" % m.info_label.text)
+	var hp: int = m.unit_hp["u_sigrun"]
+	var at: Vector2i = j.pos
+	m._enemy_act(j, RandomNumberGenerator.new())
+	check(m.unit_hp["u_sigrun"] == hp and j.pos == at and m.enemy_log[-1] == "Jost hesitates.", "Jost hesitates: no move, no attack")
 	m._talk_toward(Vector2i(-1, 0))
 	check(not j.defeated and not m.attacked_this_turn.has("u_sigrun"), "Sigrun can't talk Jost round, and it costs nothing to try")
 
@@ -54,7 +58,7 @@ func _initialize() -> void:
 	m._begin_talk()
 	check(m.info_label.text.contains("Jost: will listen"), "the Avatar is told Jost will listen")
 	m._talk_toward(Vector2i(-1, 0))
-	check(m.info_label.text.contains("Jost joins the company"), "Jost joins (%s)" % m.info_label.text)
+	check(m.info_label.text.contains("you hesitate; you know this is wrong") and m.info_label.text.contains("Jost joins the company"), "Jost joins (%s)" % m.info_label.text)
 	check(j.defeated and m.unit_positions.get("u_jost") == j.pos and m.unit_hp["u_jost"] == 11, "on the same tile, with the HP left")
 	check(m.attacked_this_turn.has("u_avatar") and not m.attacked_this_turn.has("u_jost") and gs.gold == gold, "it takes the Avatar's action; Jost can act at once")
 	check(m.view.unit_tokens.has("u_jost"), "Jost's token is on the company's side")

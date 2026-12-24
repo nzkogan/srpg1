@@ -3022,6 +3022,9 @@ func _best_attack(attacker: Dictionary, weapon: Dictionary, reach: Dictionary, o
 	return best
 
 func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
+	if inst.has("recruit"):
+		enemy_log.append("%s hesitates." % _cap(_enemy_label(inst)))       # hangs back, but strikes back if struck
+		return
 	if not unit_positions.is_empty() and Progression.is_routing(inst.archetype, int(inst.hp), int(inst.max_hp), inst.kind == "boss"):
 		_enemy_flee(inst)
 		return

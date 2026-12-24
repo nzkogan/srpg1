@@ -5,7 +5,9 @@ grain road (`map_d03`).
 
 ## Rules
 
-- A recruit starts the battle on the other side, under their own name, and fights like any other enemy.
+- A recruit starts the battle on the other side, under their own name. They
+  hesitate ("you there, you hesitate", Q369): they don't move or start a fight, but they strike back if struck. The enemy
+  turn says so ("Jost hesitates."), which is the hint to go and talk.
 - One person in the company can talk them round: for Jost, the Avatar. Stand beside them and Talk. It always works, and
   takes the speaker's action. Anyone else is told who to send, at no cost.
 - They change sides on the spot, keep the HP they had left, and can move and act that same turn.
@@ -25,4 +27,4 @@ grain road (`map_d03`).
 ## Not built
 
 - A talk scene with portraits. The words show in the message line.
-- Jost doesn't hold back from attacking before the talk.
+- The recruit's answer (Q372). Only the speaker's line shows.
