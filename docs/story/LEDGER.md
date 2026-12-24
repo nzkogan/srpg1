@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 385. Move a question to "Answers" when Nick answers it.
+Next number: 386. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q384.** Whose hammer is it before it is Ricberta's?
+- **Q385.** Where has the hammer been since Ricberta's father died?
 - **Q382.** A class name for lance + rite, and weapon names for the pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1612,3 +1612,9 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 > Templar is axe and rite
 
 *The second answer is the one that stands. This replaces lance + rite (Q239).*
+
+### Q384: whose hammer it was (2026-12-24)
+
+*Q384: Whose hammer was it before it was Ricberta's?*
+
+> it was her father's hammer, he was a blacksmith
