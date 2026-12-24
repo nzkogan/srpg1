@@ -544,5 +544,31 @@
     "named_id": null,
     "affiliation": "individual",
     "death_noun": "axe"
+  },
+  {
+    "enemy_id": "ea_jost",
+    "name": "Jost",
+    "weapon_art": "axe",
+    "weapon_tier": "basic",
+    "movement_type": "infantry",
+    "tier": "trained",
+    "level": 5,
+    "hp": 23,
+    "str": 8,
+    "mag": 3,
+    "dex": 8,
+    "spd": 8,
+    "lck": 7,
+    "def": 6,
+    "res": 4,
+    "behavior": "NICK (ledger Q367, Q368): one of the gang the Tigers hired and stiffed. The Avatar can talk to Jost mid-battle.",
+    "first_seen_map_id": "map_d03",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": "TK: What do the Avatar and Jost say to each other?",
+    "named_id": null,
+    "affiliation": "band",
+    "death_noun": "axe"
   }
 ]

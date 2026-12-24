@@ -1,5 +1,4 @@
-# sc_d03_post -- after the battle. Jost's reason is NICK's (2026-12-24, story ledger Q367); the 2026-11-18 placeholder talk is gone.
-# A TK line is a gap for Nick to write: don't fill it.
+# sc_d03_post -- after the battle. Jost's reason and how Jost comes over are NICK's (2026-12-24, story ledger Q367, Q368).
+# What the Avatar says mid-battle is ea_jost's talk_line in canon.xlsx, still a TK.
 > The north bank. The wagons that made it are counted.
 > The Tigers hired Jost's gang and stiffed them.
-> TK: How does Jost come over to the company?

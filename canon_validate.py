@@ -465,7 +465,7 @@ def main():
             fail("c07", "blocking", f"enemy_archetypes.{eid}", f"talk_mod '{tm}' must be a whole number")
         if tm not in (None, "") and not ea.get("talk_line"):
             fail("c07", "warning", f"enemy_archetypes.{eid}", "is talkable but has no talk_line")
-        if tm in (None, "") and ea.get("talk_line"):
+        if tm in (None, "") and ea.get("talk_line") and eid not in {s["enemy_id"] for s in tabs["encounter_spawns"] if s.get("recruit_unit_id")}:
             fail("c07", "warning", f"enemy_archetypes.{eid}", "has a talk_line but no talk_mod, so it can never be talked down")
 
     # --- c07m the forge system: weapon effects are known; a master forge has a place and a
@@ -879,6 +879,14 @@ def main():
         if width and height and not (0 <= col < width and 0 <= row < height):
             fail("c07", "blocking", f"encounter_spawns.{sid}",
                  f"(row={row}, col={col}) is outside {r['map_id']}'s {width}x{height} grid")
+        for col_name in ("recruit_unit_id", "recruit_by_id"):
+            if r.get(col_name) and r[col_name] not in ids["units"]:
+                fail("c07", "blocking", f"encounter_spawns.{sid}", f"{col_name} '{r[col_name]}' does not exist")
+        if bool(r.get("recruit_unit_id")) != bool(r.get("recruit_by_id")):
+            fail("c07", "blocking", f"encounter_spawns.{sid}",
+                 "recruit_unit_id and recruit_by_id go together: who joins, and who talks them round")
+        if r.get("recruit_unit_id") and r.get("kind") != "mook":
+            fail("c07", "blocking", f"encounter_spawns.{sid}", "only a 'mook' row can carry a recruit")
         if r.get("kind") == "den" and not r.get("spawn_interval"):
             fail("c07", "blocking", f"encounter_spawns.{sid}",
                  "kind 'den' requires a spawn_interval")

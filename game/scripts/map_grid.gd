@@ -345,52 +345,15 @@ func _build_units() -> Array:
 		memory.append_array(_cargo_rows())
 		return memory
 
-	var units_by_id: Dictionary = {}
-	for row in Canon.get_table("units"):
-		units_by_id[row["unit_id"]] = row
-	var classes_by_id: Dictionary = {}
-	for row in Canon.get_table("classes"):
-		classes_by_id[row["class_id"]] = row
-
 	var result: Array = []
 	var roster_ids: Array[String] = []
 	for uid in deploy_unit_ids:
 		if not Defections.is_gone(uid) and not Mounts.is_resting(uid):        # a defector has left the company; a vigil keeper sits this one out
 			roster_ids.append(uid)
 	for i in roster_ids.size():
-		var unit_id: String = roster_ids[i]
-		var base: Dictionary = {}
-		for row in Canon.get_table("unit_base_stats"):
-			if row["unit_id"] == unit_id:
-				base = row.duplicate()
-				break
+		var base := _roster_row(roster_ids[i])
 		if base.is_empty():
 			continue
-		var uinfo: Dictionary = units_by_id.get(unit_id, {})
-		var class_row: Dictionary = classes_by_id.get(uinfo.get("base_class_id"), {})
-		if Progression.is_known_unit(unit_id):
-			# a certified unit moves and fights as its CURRENT class (a Cavalier rides, a General is
-			# armor), not the one it was recruited as
-			var current := Progression.class_row(unit_id)
-			if not current.is_empty():
-				class_row = current
-		var movement_type: String = Mounts.movement_for(unit_id, str(class_row.get("movement", "infantry")))   # a mount gives its movement
-		var art = class_row.get("art_primary", "none")
-		if art == "none":
-			art = null
-
-		base["punit_id"] = unit_id
-		base["name"] = uinfo.get("name", unit_id)
-		base["movement_type"] = movement_type
-		base["move"] = MOVEMENT_TYPE_DEFAULT_MOVE.get(movement_type, 5)
-		base["weapon_art"] = art
-		# proficient arts -- what a weapon's req_arts is checked against
-		base["arts"] = Equipment.unit_arts(unit_id)
-		if Progression.is_known_unit(unit_id):
-			_apply_progression(base, unit_id)
-		base["dmg_vs_statue"] = 0
-		base["what_they_do"] = "no weapon_art on their class (%s)" % class_row.get("name", "?")
-
 		var col: int = deploy_col_start + i * deploy_col_step
 		col = clampi(col, 0, grid[0].length() - 1)
 		base["deploy_row"] = deploy_row
@@ -400,6 +363,45 @@ func _build_units() -> Array:
 	result.append_array(_cargo_rows())
 	_apply_start_tiles(result)
 	return result
+
+## One company member as a battle row, at their current level, class, mount and weapon ({} if canon has no such unit).
+func _roster_row(unit_id: String) -> Dictionary:
+	var base: Dictionary = {}
+	for row in Canon.get_table("unit_base_stats"):
+		if row["unit_id"] == unit_id:
+			base = row.duplicate()
+			break
+	if base.is_empty():
+		return {}
+	var uinfo: Dictionary = _canon_row("units", "unit_id", unit_id)
+	var class_row: Dictionary = _canon_row("classes", "class_id", uinfo.get("base_class_id"))
+	if Progression.is_known_unit(unit_id):
+		# a certified unit moves and fights as its CURRENT class (a Cavalier rides, a General is
+		# armor), not the one it was recruited as
+		var current := Progression.class_row(unit_id)
+		if not current.is_empty():
+			class_row = current
+	var movement_type: String = Mounts.movement_for(unit_id, str(class_row.get("movement", "infantry")))   # a mount gives its movement
+	var art = class_row.get("art_primary", "none")
+	if art == "none":
+		art = null
+
+	base["punit_id"] = unit_id
+	base["name"] = uinfo.get("name", unit_id)
+	base["movement_type"] = movement_type
+	base["move"] = MOVEMENT_TYPE_DEFAULT_MOVE.get(movement_type, 5)
+	base["weapon_art"] = art
+	# proficient arts -- what a weapon's req_arts is checked against
+	base["arts"] = Equipment.unit_arts(unit_id)
+	if Progression.is_known_unit(unit_id):
+		_apply_progression(base, unit_id)
+	base["dmg_vs_statue"] = 0
+	base["what_they_do"] = "no weapon_art on their class (%s)" % class_row.get("name", "?")
+	return base
+
+func _canon_row(table: String, key: String, id) -> Dictionary:
+	var row = Canon.find_by(table, key, id) if id != null else null
+	return row if row != null else {}
 
 ## maps.start_tiles ("id:row,col|..."): people who start away from the deploy row, e.g. Brandt beside his son on The
 ## Drowned March (Nick, 2026-12-22, ledger Q301). Only if the first one named is on the map.
@@ -541,6 +543,8 @@ func _spawn_encounter() -> void:
 		var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
 		if archetype.is_empty():
 			continue
+		if row.get("recruit_unit_id") != null and not _recruit_waits(str(row["recruit_unit_id"])):
+			continue
 		next_id = _spawn_enemy_instance(archetype, Vector2i(int(row["col"]), int(row["row"])), row["kind"], next_id, row)
 	_spawn_lieutenants(next_id)
 
@@ -594,6 +598,9 @@ func _spawn_enemy_instance(archetype: Dictionary, pos: Vector2i, kind: String, n
 		"defeated": false,
 		"token": {},
 	}
+	if spawn_row.get("recruit_unit_id") != null:
+		inst["recruit"] = str(spawn_row["recruit_unit_id"])
+		inst["recruit_by"] = str(spawn_row.get("recruit_by_id", ""))
 	enemies.append(inst)
 	if is_inside_tree() and view != null:
 		view.add_enemy_token(inst)
@@ -840,7 +847,7 @@ func _try_move_to(pos: Vector2i) -> void:
 		return
 	for inst in enemies:
 		if not inst.defeated and inst.pos == pos:
-			info_text = "That tile is occupied by the %s." % inst.archetype.get("name")
+			info_text = "That tile is occupied by %s." % _enemy_label(inst)
 			return
 
 	unit_positions[pid] = pos
@@ -1055,6 +1062,7 @@ var _reward_text := ""
 func _on_map_won() -> void:
 	_support_lines.clear()
 	var newly := not GameState.won_maps.has(map_id)
+	_note_recruit_falls()
 	var fallen := Epilogue.commit(_death_fates())     # the map is won: this map's falls are final
 	var vigil: Array = [] if _is_flashback() else Mounts.end_vigils()        # the chapter is won: the vigil is over
 	_reward_text = _settle_rewards()
@@ -1127,6 +1135,8 @@ func _settle_rewards() -> String:
 				routs += 1
 			elif e.get("talked", false):
 				talks += 1
+			elif e.get("joined", false):
+				pass                # changed sides: nobody was beaten
 			else:
 				kills += 1
 	var factor := unit_positions.has("u_hedron")
@@ -1322,7 +1332,7 @@ func _attack_enemy() -> void:
 		info["distance"], rng, int(unit_hp.get(pid, 0)), int(target.hp), _uses_of(unit), -1)
 	attacked_this_turn[pid] = true
 	var ename: String = target.archetype.get("name")
-	var lines := _describe_exchange(result, unit.get("name"), "the %s" % ename)
+	var lines := _describe_exchange(result, unit.get("name"), _enemy_label(target))
 	var hp_before: int = target.hp
 	target.hp = int(result["def_hp"])
 	unit_hp[pid] = int(result["atk_hp"])
@@ -1336,7 +1346,7 @@ func _attack_enemy() -> void:
 		info_text += " The charge lands: %s will be stuck next turn." % unit.get("name")
 
 	if target.hp == 0:
-		info_text += " The %s falls." % ename
+		info_text += " %s falls." % _cap(_enemy_label(target))
 		_credit_kill(pid, target)
 		_last_actor = pid
 		var drop := _defeat_enemy(target)
@@ -1395,7 +1405,7 @@ func _capture_enemy() -> void:
 	var ename: String = target.archetype.get("name")
 	var check := _capture_gate(target)
 	if not check["ok"]:
-		info_text = "The %s cannot be captured: %s." % [ename, check["reason"]]
+		info_text = "%s cannot be captured: %s." % [_cap(_enemy_label(target)), check["reason"]]
 		return
 	var rng := rng_override
 	if rng == null:
@@ -1495,9 +1505,14 @@ func _push_path(from: Vector2i, dir: Vector2i, dist: int, movement_type: String)
 	return {"dest": cur, "stopped_by": {}}
 
 ## Display name of an _occupant() result, as it reads mid-sentence.
+## An enemy as it reads mid-sentence: "the Looter", but a person by name ("Jost").
+func _enemy_label(inst: Dictionary) -> String:
+	var ename := str(inst.archetype.get("name", "enemy"))
+	return ename if inst.has("recruit") else "the %s" % ename
+
 func _occupant_label(who: Dictionary) -> String:
 	if who.has("enemy"):
-		return "the %s" % who["enemy"].archetype.get("name")
+		return _enemy_label(who["enemy"])
 	for u in units:
 		if u.get("punit_id", "") == who["ally"]:
 			return str(u.get("name"))
@@ -2295,7 +2310,7 @@ func _bribe_toward(dir: Vector2i) -> void:
 	if inst.get("neutral", false):
 		info_text = "%s has already been paid off." % _cap(label)
 		return
-	if inst.kind == "boss":
+	if inst.kind == "boss" or inst.has("recruit"):
 		info_text = "%s cannot be bought." % _cap(label)
 		return
 	var cost := Progression.bribe_cost(int(inst.archetype.get("level", 1)))
@@ -2332,7 +2347,9 @@ func _begin_talk() -> void:
 		var who := _occupant(n)
 		if who.has("enemy") and not who["enemy"].get("neutral", false):
 			var inst: Dictionary = who["enemy"]
-			if not Progression.can_talk_to(inst.archetype):
+			if inst.has("recruit"):
+				offers.append("%s: %s" % [_enemy_label(inst), "will listen" if inst["recruit_by"] == pid else "will only talk to %s" % _canon_name(inst["recruit_by"])])
+			elif not Progression.can_talk_to(inst.archetype):
 				offers.append("%s: nothing to say" % _cap(_occupant_label(who)))
 			elif inst.get("talk_failed", false):
 				offers.append("%s: has stopped listening" % _cap(_occupant_label(who)))
@@ -2391,6 +2408,9 @@ func _talk_toward(dir: Vector2i) -> void:
 		return
 	var inst: Dictionary = who["enemy"]
 	var label := _occupant_label(who)
+	if inst.has("recruit"):
+		_recruit(unit, inst)
+		return
 	if not Progression.can_talk_to(inst.archetype):
 		info_text = "%s has nothing to say to %s." % [_cap(label), unit.get("name")]
 		return
@@ -2423,6 +2443,45 @@ func _talk_toward(dir: Vector2i) -> void:
 	info_text = ("Victory. " if map_won else "") + text
 	_update_status_label()
 	_update_forecast()
+
+# ------------------------------------------------------------------ recruits
+#
+# An encounter_spawns row with a recruit_unit_id is a person who starts on the other side. When recruit_by_id (one of
+# the company) stands beside them and talks, they change sides on the spot: no roll, the same tile, the HP they had
+# left, and they may act at once. See docs/design/RECRUIT_DESIGN.md.
+
+## Whether this person is still out there to meet: not on a replay of a won map, and not once dead.
+func _recruit_waits(unit_id: String) -> bool:
+	return not _is_flashback() and not GameState.won_maps.has(map_id) and not Epilogue.is_dead(unit_id)
+
+func _canon_name(unit_id: String) -> String:
+	return str(_canon_row("units", "unit_id", unit_id).get("name", unit_id))
+
+func _recruit(speaker: Dictionary, inst: Dictionary) -> void:
+	var pid := str(speaker.get("punit_id", ""))
+	if inst["recruit_by"] != pid:
+		info_text = "%s will only talk to %s." % [_enemy_label(inst), _canon_name(inst["recruit_by"])]
+		return
+	attacked_this_turn[pid] = true
+	inst.defeated = true
+	inst["joined"] = true
+	_remove_enemy_token(inst)
+	var row := _roster_row(inst["recruit"])
+	units.append(row)
+	unit_positions[inst["recruit"]] = inst.pos
+	unit_hp[inst["recruit"]] = clampi(int(inst.hp), 1, int(row.get("hp", 1)))
+	if view != null:
+		view.add_unit_token(row)
+	_last_actor = pid
+	info_text = "%s talks to %s. \"%s\"\n%s joins the company." % [speaker.get("name"), row["name"], inst.archetype.get("talk_line", "..."), row["name"]]
+	_update_status_label()
+	_update_forecast()
+
+## People who could have been talked round and were killed instead are dead for good, like anyone in the company.
+func _note_recruit_falls() -> void:
+	for inst in enemies:
+		if inst.has("recruit") and inst.defeated and not inst.get("joined", false):
+			Epilogue.note_fall(str(inst["recruit"]), map_id, {"type": "unknown"})
 
 func _talk_deed(pid: String, unit_name: String) -> Array[String]:
 	return _earn_deed(pid, "ep_talk", unit_name)
@@ -2734,6 +2793,8 @@ func _forecast_info(unit: Dictionary, inst: Dictionary) -> Dictionary:
 
 ## Whether this enemy can be taken now: Progression's rule, plus the Named refusing once they have heard of a kill.
 func _capture_gate(inst: Dictionary) -> Dictionary:
+	if inst.has("recruit"):
+		return {"ok": false, "reason": "someone here could talk to them instead"}
 	var named = inst.archetype.get("named_id")
 	var check := Progression.capture_check(int(inst.hp), int(inst.max_hp), inst.kind == "boss", named != null)
 	if check["ok"] and named != null and not _is_flashback() and Forge.named_wary():
@@ -3007,7 +3068,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 	_phase_targets[pid] = true
 	var uname: String = defender.get("name", pid)
 	var ename: String = inst.archetype.get("name", "enemy")
-	enemy_log.append(_describe_exchange(result, "the %s" % ename, uname))
+	enemy_log.append(_describe_exchange(result, _enemy_label(inst), uname))
 	# swap the result's sides: for the unit, "atk" strikes are the enemy's
 	enemy_log.append_array(_note_exchange(pid, inst, {"strikes": result["strikes"], "enemy_attacked": true,
 		"def_strikes": result["def_strikes"]}, inst_hp_before))
@@ -3025,7 +3086,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 		# the unit fought (countered): it earns EXP, though the log only shows level-ups
 		enemy_log.append_array(_award_exp(defender_row_for(pid), inst, inst.hp == 0, rng, false))
 	if inst.hp == 0:
-		enemy_log.append("The %s falls." % ename)
+		enemy_log.append("%s falls." % _cap(_enemy_label(inst)))
 		_credit_kill(pid, inst)
 		_last_actor = pid
 		var drop := _defeat_enemy(inst)
@@ -3305,6 +3366,9 @@ func _take_suspension() -> Dictionary:
 func _restore_units(snap: Dictionary) -> void:
 	unit_positions.clear()
 	unit_hp.clear()
+	for d in snap["enemies"]:
+		if d.get("joined", false):
+			units.append(_roster_row(str(d["recruit"])))        # changed sides before the battle was suspended
 	var present := {}
 	for u in units:
 		present[u.get("punit_id", "")] = true

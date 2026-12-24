@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 369. Move a question to "Answers" when Nick answers it.
+Next number: 370. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q368.** How does Jost come over to the company?
+- **Q369.** What does the Avatar say to Jost in the middle of the fight?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1479,3 +1479,9 @@ one of the southern four (Q359).
 *Q367: Who joins the company on the grain road, and why?*
 
 > Jost, the Tigers hired his gang and stiffed them
+
+### Q368: how Jost comes over (2026-12-24)
+
+*Q368: How does Jost come over to the company?*
+
+> Avatar talks to him mid-battle, Fire Emblem style

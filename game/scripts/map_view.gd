@@ -275,16 +275,19 @@ func add_surveyor(tile: Vector2i) -> void:
 func draw_unit_tokens() -> void:
 	for unit in map.units:
 		var pid = unit.get("punit_id")
-		if not map.unit_positions.has(pid):
-			continue
-		var t := _token(map.unit_positions[pid], String(unit.get("name", "?")), TOKEN_COLOR)
-		if not map._is_flashback() and Progression.is_known_unit(pid):
-			var birth := Patrons.birth_of_unit(pid)
-			var sg := Patrons.make_sigil(Patrons.patron_for(str(birth["sign"]), int(birth["day"])), Patrons.side_of(Patrons.lean_of_unit(pid)), 5.0)
-			if sg != null:
-				sg.position = Vector2(CELL_SIZE - 9, 9)         # the pact mark: their patron's seal, in the hand of the side they lean to
-				t.container.add_child(sg)
-		unit_tokens[pid] = t
+		if map.unit_positions.has(pid):
+			add_unit_token(unit)
+
+func add_unit_token(unit: Dictionary) -> void:
+	var pid = unit.get("punit_id")
+	var t := _token(map.unit_positions[pid], String(unit.get("name", "?")), TOKEN_COLOR)
+	if not map._is_flashback() and Progression.is_known_unit(pid):
+		var birth := Patrons.birth_of_unit(pid)
+		var sg := Patrons.make_sigil(Patrons.patron_for(str(birth["sign"]), int(birth["day"])), Patrons.side_of(Patrons.lean_of_unit(pid)), 5.0)
+		if sg != null:
+			sg.position = Vector2(CELL_SIZE - 9, 9)         # the pact mark: their patron's seal, in the hand of the side they lean to
+			t.container.add_child(sg)
+	unit_tokens[pid] = t
 
 func move_unit_token(pid: String) -> void:
 	var token = unit_tokens.get(pid)

@@ -175,7 +175,7 @@ Afterwards she tells them that the boss of the troop “likely took a bribe befo
 She doesn't know who he met. It was “Yngis of Nirash” (Q357), “the deputy commander of the
 Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). Behind that, “they want a trade monopoly, they are going to invade Anbar and consolidate power, and they run a smuggling operation through the southeastern edge of the monsoon coast through the mountains” (Q360): “rare earth metals for weapons, coffee” (Q362). Anbar is the seat of all twelve river cities. It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
-named Kest, caught in the act, keeps one small worthless thing. In *The grain road* there are “Bandits hired by the Tigers to stop the wagons” (Q366). One of them, Jost, joins you, because “the Tigers hired his gang and stiffed them” (Q367). You also learn what feeding the capital costs the villages on the way.
+named Kest, caught in the act, keeps one small worthless thing. In *The grain road* there are “Bandits hired by the Tigers to stop the wagons” (Q366). One of them, Jost, joins you, because “the Tigers hired his gang and stiffed them” (Q367). The “Avatar talks to him mid-battle” (Q368). You also learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
 
@@ -419,7 +419,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 ## What Nick still has to decide
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q368.** How does Jost come over to the company?
+- **Q369.** What does the Avatar say to Jost in the middle of the fight?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

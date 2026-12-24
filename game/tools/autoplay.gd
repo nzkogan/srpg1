@@ -88,6 +88,10 @@ func _act(unit: Dictionary, pid: String) -> void:
 		_retreat(unit, reach, occupied)
 		return
 
+	# 4b. a recruit within reach of the one who can talk to them
+	if _recruit_someone(pid, reach, occupied):
+		return
+
 	# 5. heal: a faith unit tends the most hurt ally under half HP that it can stand beside
 	if m.can_heal(unit) and _heal_someone(pid, reach, occupied):
 		return
@@ -161,6 +165,8 @@ func _best_attack_tile(unit: Dictionary, weapon: Dictionary, reach: Dictionary, 
 		if occupied.has(tile) and tile != here:
 			continue
 		for inst in m._enemies_in_range(tile, weapon):
+			if inst.has("recruit"):
+				continue                    # leave them for whoever can talk to them
 			if _counter_could_kill(unit, weapon, inst, tile):
 				continue
 			var hp := int(inst.hp)
@@ -169,6 +175,25 @@ func _best_attack_tile(unit: Dictionary, weapon: Dictionary, reach: Dictionary, 
 				best_score = score
 				best = {"tile": tile, "target": inst}
 	return best
+
+## Walks beside a recruit this unit can talk round (the fewest enemies in reach of the tile) and talks to them.
+func _recruit_someone(pid: String, reach: Dictionary, occupied: Dictionary) -> bool:
+	var here: Vector2i = m.unit_positions[pid]
+	for inst in m.enemies:
+		if inst.defeated or inst.get("recruit_by", "") != pid:
+			continue
+		var best := Vector2i(-1, -1)
+		for tile in reach:
+			if (occupied.has(tile) and tile != here) or m._distance(tile, inst.pos) != 1:
+				continue
+			if best == Vector2i(-1, -1) or _threat_at(tile) < _threat_at(best):
+				best = tile
+		if best != Vector2i(-1, -1):
+			if best != here:
+				m._try_move_to(best)
+			m._talk_toward(inst.pos - best)
+			return true
+	return false
 
 ## Moves beside the most hurt ally under HEAL_BELOW_PCT of max HP (the shortest walk there) and heals them.
 ## Returns whether it healed.

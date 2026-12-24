@@ -81,7 +81,8 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 - The Tigers, the southern river cities' spies, want to starve the capital, and their cities mean to invade Anbar. They
   smuggle rare metals for weapons, and coffee, over the mountains.
 - Bandits hired by the Tigers wait on the grain road in chapter 3. Jost joins
-  there, because they never paid his gang. How does he come over? (Q368)
+  there, because they never paid his gang. The Avatar talks Jost round mid-battle.
+  What does the Avatar say? (Q369)
 - What does the family at the weighbridge in chapter 2 give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
