@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 355. Move a question to "Answers" when Nick answers it.
+Next number: 356. Move a question to "Answers" when Nick answers it.
 
-- **Q353.** What does Ricberta say when she switches sides?
+- **Q355.** What does the steward say while pleading, that Ricberta can't stand by and hear?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -1372,3 +1372,9 @@ Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where N
 
 This replaced an answer he had sent just before and interrupted: "She's a deserter, but Sigrun vouches for her". So she
 isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches for her.
+
+### Q353: what Ricberta says when she switches sides (2026-12-24)
+
+*Q353: What does Ricberta say when she switches sides?*
+
+> Ricberta says 'This isn't what I signed up for'

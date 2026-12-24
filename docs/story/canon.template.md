@@ -169,7 +169,7 @@ maneuvering was impacting government, generic stuff” (Q338).
 They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
 allies” (Q349). In {{ch_d02}} they find “Soldiers loading a family's grain while the steward
-pleads” (Q350). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351).
+pleads” (Q350). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351). It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
 named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.

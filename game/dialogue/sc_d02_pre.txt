@@ -1,6 +1,6 @@
-# sc_d02_pre -- from NICK's answers (2026-12-23 and 24, story ledger Q350, Q351). The narration only puts his staging in order.
+# sc_d02_pre -- from NICK's answers (2026-12-23 and 24, story ledger Q350, Q351, Q353). The narration only puts his staging in order.
 # A TK line is a gap for Nick to write: don't fill it.
 > Soldiers are loading a family's grain while the steward pleads.
 > TK: What does the steward say?
 > Ricberta, one of the soldiers, switches sides.
-> TK: What does Ricberta say?
+Ricberta: This isn't what I signed up for.
