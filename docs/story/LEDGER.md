@@ -14,7 +14,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 Next number: 376. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q374.** If the boss of Jost's gang gets away, where does the company meet the extra enemies?
 - **Q375.** What is the secret shop, and who runs it?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1517,3 +1516,9 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > the boss does try to escape, he drops a member card to a secret shop later in the game. If he gets away there are more
 > enemies in a later map
+
+### Q374: where the boss turns up again (2026-12-24)
+
+*Q374: If he gets away, where does the company run into him and his people again?*
+
+> at the Stranded Harbour, he's working for the Tigers now

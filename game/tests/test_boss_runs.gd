@@ -10,8 +10,8 @@ func check(ok: bool, what: String) -> void:
 		fails += 1
 		print("  FAIL: ", what)
 
-func _map() -> Node:
-	var m: Node = load("res://scenes/map_d03.tscn").instantiate()
+func _map(id := "map_d03") -> Node:
+	var m: Node = load("res://scenes/%s.tscn" % id).instantiate()
 	root.add_child(m)
 	await process_frame
 	return m
@@ -73,6 +73,31 @@ func _initialize() -> void:
 	m = await _map()
 	m.map_won = true
 	check(gs.get_flag("flag_d03_boss") == "escaped", "won with the boss still on the field: the boss is gone too")
+
+	m.queue_free()
+	await process_frame
+
+	# the Stranded Harbour (Q374)
+	for how in ["", "caught", "escaped"]:
+		gs.reset()
+		if how != "":
+			gs.set_flag("flag_d03_boss", how)
+		m = await _map("map_d07")
+		var there: Array = m.enemies.filter(func(e): return str(e.archetype["enemy_id"]).begins_with("ea_ford"))
+		check(there.size() == (3 if how == "escaped" else 0), "harbour, boss '%s': %d of his people" % [how, there.size()])
+		check(m.info_label.text.contains("works for the Tigers now") == (how == "escaped"), "and the opening line says so only then")
+		if how == "escaped":
+			var avatar := 0
+			for i in m.units.size():
+				if m.units[i]["punit_id"] == "u_avatar":
+					avatar = i
+			m.unit_positions["u_avatar"] = Vector2i(11, 4)
+			m._next_turn()
+			m._select_unit(avatar)
+			m._try_move_to(Vector2i(10, 4))
+			check(not m.map_won, "the harbour can't be taken while he stands on it")
+		m.queue_free()
+		await process_frame
 
 	print("%d checks, %d failed" % [checks, fails])
 	print("ALL PASSED" if fails == 0 else "FAILED")

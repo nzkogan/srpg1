@@ -535,7 +535,7 @@ func _weapon_for_art(art: String) -> Dictionary:
 func _spawn_encounter() -> void:
 	var next_id := 0
 	for row in Canon.get_table("encounter_spawns"):
-		if row["map_id"] != map_id:
+		if row["map_id"] != map_id or not _spawn_applies(row):
 			continue
 		if row["kind"] == "den":
 			dens.append({"spawn_row": row, "waves_spawned": 0})
@@ -546,7 +546,16 @@ func _spawn_encounter() -> void:
 		if row.get("recruit_unit_id") != null and not _recruit_waits(str(row["recruit_unit_id"])):
 			continue
 		next_id = _spawn_enemy_instance(archetype, Vector2i(int(row["col"]), int(row["row"])), row["kind"], next_id, row)
+		if row.get("arrival_line") != null:
+			_intro_lines.append(str(row["arrival_line"]))
 	_spawn_lieutenants(next_id)
+
+## Rows with encounter_spawns.only_if ("flag_id=value") are on the map only if that is how things went earlier.
+func _spawn_applies(row: Dictionary) -> bool:
+	if row.get("only_if") == null:
+		return true
+	var parts := str(row["only_if"]).split("=")
+	return str(GameState.get_flag(parts[0], "")) == parts[1]
 
 ## Defectors who now stand on this map as lieutenants: next to the boss (else the first foe,
 ## else the middle of the map), on the nearest free tile they can stand on. Never the boss.

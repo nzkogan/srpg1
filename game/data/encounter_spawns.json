@@ -18,7 +18,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a02_mook1",
@@ -39,7 +41,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a02_mook2",
@@ -60,7 +64,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a02_den",
@@ -81,7 +87,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a03_boss",
@@ -102,7 +110,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a03_mook1",
@@ -123,7 +133,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a03_mook2",
@@ -144,7 +156,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a03_den",
@@ -165,7 +179,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f00_garrison",
@@ -186,7 +202,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_x11_captain_west",
@@ -207,7 +225,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_x11_captain_east",
@@ -228,7 +248,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_x11_mook1",
@@ -249,7 +271,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_x11_mook2",
@@ -270,7 +294,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_x11_den",
@@ -291,7 +317,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_b15_mook1",
@@ -312,7 +340,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_b15_mook2",
@@ -333,7 +363,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a01_mook1",
@@ -354,7 +386,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a01_mook2",
@@ -375,7 +409,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d05_den_port",
@@ -396,7 +432,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d05_den_starboard",
@@ -417,7 +455,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d05_mook1",
@@ -438,7 +478,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d05_mook2",
@@ -459,7 +501,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_v21_den",
@@ -480,7 +524,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_v21_mook1",
@@ -501,7 +547,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_v21_mook2",
@@ -522,7 +570,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_v22_den",
@@ -543,7 +593,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_v22_mook1",
@@ -564,7 +616,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_v22_mook2",
@@ -585,7 +639,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_c21_den",
@@ -606,7 +662,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_c21_mook1",
@@ -627,7 +685,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_c21_mook2",
@@ -648,7 +708,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m21_den",
@@ -669,7 +731,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m21_mook1",
@@ -690,7 +754,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m21_mook2",
@@ -711,7 +777,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m21_mook4",
@@ -732,7 +800,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m21_mook3",
@@ -753,7 +823,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m22_den",
@@ -774,7 +846,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m22_mook1",
@@ -795,7 +869,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_m22_mook2",
@@ -816,7 +892,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_r16_mook1",
@@ -837,7 +915,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_r16_mook2",
@@ -858,7 +938,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e31_den",
@@ -879,7 +961,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e31_mook1",
@@ -900,7 +984,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e31_mook2",
@@ -921,7 +1007,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e32s_mook1",
@@ -942,7 +1030,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e32s_mook2",
@@ -963,7 +1053,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e32s_mook3",
@@ -984,7 +1076,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e32s_den",
@@ -1005,7 +1099,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_e32p_boss",
@@ -1026,7 +1122,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_h31_den",
@@ -1047,7 +1145,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_h31_mook1",
@@ -1068,7 +1168,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_h31_mook2",
@@ -1089,7 +1191,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_h33_den",
@@ -1110,7 +1214,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_h33_mook1",
@@ -1131,7 +1237,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_h33_mook2",
@@ -1152,7 +1260,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw1_den",
@@ -1173,7 +1283,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw1_mook1",
@@ -1194,7 +1306,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw1_mook2",
@@ -1215,7 +1329,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw2_den",
@@ -1236,7 +1352,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw2_mook1",
@@ -1257,7 +1375,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw2_mook2",
@@ -1278,7 +1398,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw3_boss",
@@ -1299,7 +1421,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_hw3_den",
@@ -1320,7 +1444,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_ppoemen_boss",
@@ -1341,7 +1467,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_ppambo_boss",
@@ -1362,7 +1490,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_pshadhavar_boss",
@@ -1383,7 +1513,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_psimurgh_boss",
@@ -1404,7 +1536,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_pkarkadann_boss",
@@ -1425,7 +1559,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_panzu_boss",
@@ -1446,7 +1582,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_phuma_mook1",
@@ -1467,7 +1605,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_phuma_mook2",
@@ -1488,7 +1628,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_pburiedworks_boss",
@@ -1509,7 +1651,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_pburiedworks_mook",
@@ -1530,7 +1674,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d07_boss",
@@ -1551,7 +1697,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d10_boss",
@@ -1572,7 +1720,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d10_mook",
@@ -1593,7 +1743,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a07_boss",
@@ -1614,7 +1766,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a09_boss",
@@ -1635,7 +1789,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a10_boss",
@@ -1656,7 +1812,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_a10_mook",
@@ -1677,7 +1835,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_k21_boss",
@@ -1698,7 +1858,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_k21_mook",
@@ -1719,7 +1881,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_k22_boss",
@@ -1740,7 +1904,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_k22_mook",
@@ -1761,7 +1927,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_ct19_mook1",
@@ -1782,7 +1950,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_ct19_mook2",
@@ -1803,7 +1973,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_tp19_boss",
@@ -1824,7 +1996,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_rf20_boss",
@@ -1845,7 +2019,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_rf20_mook1",
@@ -1866,7 +2042,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_rf20_mook2",
@@ -1887,7 +2065,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_tp19_billman",
@@ -1908,7 +2088,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_rf20_billman",
@@ -1929,7 +2111,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_01",
@@ -1950,7 +2134,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_02",
@@ -1971,7 +2157,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_03",
@@ -1992,7 +2180,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_04",
@@ -2013,7 +2203,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_05",
@@ -2034,7 +2226,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_06",
@@ -2055,7 +2249,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_07",
@@ -2076,7 +2272,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f01_08",
@@ -2097,7 +2295,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_01",
@@ -2118,7 +2318,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_02",
@@ -2139,7 +2341,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_03",
@@ -2160,7 +2364,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_04",
@@ -2181,7 +2387,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_05",
@@ -2202,7 +2410,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_06",
@@ -2223,7 +2433,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_07",
@@ -2244,7 +2456,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_08",
@@ -2265,7 +2479,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_09",
@@ -2286,7 +2502,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_10",
@@ -2307,7 +2525,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_11",
@@ -2328,7 +2548,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_12",
@@ -2349,7 +2571,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_13",
@@ -2370,7 +2594,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_f02_14",
@@ -2391,7 +2617,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d01_boss",
@@ -2412,7 +2640,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d01_lane1",
@@ -2433,7 +2663,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d01_lane2",
@@ -2454,7 +2686,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d01_yard",
@@ -2475,7 +2709,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d01_quay1",
@@ -2496,7 +2732,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d01_quay2",
@@ -2517,7 +2755,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_boss",
@@ -2538,7 +2778,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_ret1",
@@ -2559,7 +2801,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_ret2",
@@ -2580,7 +2824,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_ret3",
@@ -2601,7 +2847,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_levy1",
@@ -2622,7 +2870,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_levy2",
@@ -2643,7 +2893,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_levy3",
@@ -2664,7 +2916,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_ret4",
@@ -2685,7 +2939,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d02_den",
@@ -2706,7 +2962,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_boss",
@@ -2727,7 +2985,9 @@
     "run_to_row": 1,
     "run_to_col": 19,
     "keepsake": "member card",
-    "outcome_flag": "flag_d03_boss"
+    "outcome_flag": "flag_d03_boss",
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_bridge",
@@ -2748,7 +3008,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_ford",
@@ -2769,7 +3031,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_road",
@@ -2790,7 +3054,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_north",
@@ -2811,7 +3077,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_levy",
@@ -2832,7 +3100,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_ambush1",
@@ -2853,7 +3123,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_ambush2",
@@ -2874,7 +3146,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_d03_den",
@@ -2895,7 +3169,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_forest_1",
@@ -2916,7 +3192,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_forest_2",
@@ -2937,7 +3215,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_forest_3",
@@ -2958,7 +3238,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_forest_4",
@@ -2979,7 +3261,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_forest_5",
@@ -3000,7 +3284,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_forest_6",
@@ -3021,7 +3307,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_town_1",
@@ -3042,7 +3330,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_town_2",
@@ -3063,7 +3353,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_town_3",
@@ -3084,7 +3376,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_town_4",
@@ -3105,7 +3399,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_town_5",
@@ -3126,7 +3422,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_town_6",
@@ -3147,7 +3445,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_1",
@@ -3168,7 +3468,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_2",
@@ -3189,7 +3491,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_3",
@@ -3210,7 +3514,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_4",
@@ -3231,7 +3537,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_5",
@@ -3252,7 +3560,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_6",
@@ -3273,7 +3583,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_castle_7",
@@ -3294,7 +3606,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_gorge_1",
@@ -3315,7 +3629,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_gorge_2",
@@ -3336,7 +3652,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_gorge_3",
@@ -3357,7 +3675,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_gorge_4",
@@ -3378,7 +3698,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_gorge_5",
@@ -3399,7 +3721,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_port_1",
@@ -3420,7 +3744,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_port_2",
@@ -3441,7 +3767,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_port_3",
@@ -3462,7 +3790,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_port_4",
@@ -3483,7 +3813,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_port_5",
@@ -3504,7 +3836,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_medina_1",
@@ -3525,7 +3859,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_medina_2",
@@ -3546,7 +3882,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_medina_3",
@@ -3567,7 +3905,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_medina_4",
@@ -3588,7 +3928,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_medina_5",
@@ -3609,7 +3951,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_medina_6",
@@ -3630,7 +3974,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_kasbah_1",
@@ -3651,7 +3997,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_kasbah_2",
@@ -3672,7 +4020,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_kasbah_3",
@@ -3693,7 +4043,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_kasbah_4",
@@ -3714,7 +4066,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_kasbah_5",
@@ -3735,7 +4089,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_kasbah_6",
@@ -3756,7 +4112,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_cave_1",
@@ -3777,7 +4135,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_cave_2",
@@ -3798,7 +4158,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_cave_3",
@@ -3819,7 +4181,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_cave_4",
@@ -3840,7 +4204,9 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
   },
   {
     "spawn_id": "spn_t_cave_5",
@@ -3861,6 +4227,77 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null
+  },
+  {
+    "spawn_id": "spn_d07_captain",
+    "map_id": "map_d07",
+    "kind": "boss",
+    "enemy_id": "ea_ford_captain",
+    "row": 4,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "NICK (ledger Q374): \"he's working for the Tigers now\". DRAFTED: on the tile to seize.",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": "flag_d03_boss=escaped",
+    "arrival_line": "The Ford captain who got away on the grain road is here. He works for the Tigers now."
+  },
+  {
+    "spawn_id": "spn_d07_captain_man1",
+    "map_id": "map_d07",
+    "kind": "mook",
+    "enemy_id": "ea_ford_bandit",
+    "row": 3,
+    "col": 9,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED: with the Ford captain.",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": "flag_d03_boss=escaped",
+    "arrival_line": null
+  },
+  {
+    "spawn_id": "spn_d07_captain_man2",
+    "map_id": "map_d07",
+    "kind": "mook",
+    "enemy_id": "ea_ford_bandit",
+    "row": 6,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED: with the Ford captain.",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": "flag_d03_boss=escaped",
+    "arrival_line": null
   }
 ]

@@ -40,4 +40,7 @@ away there are more enemies in a later map". Built because Nick decided it, thou
 - **Data:** `encounter_spawns.runs_within`, `run_to_row`, `run_to_col`, `keepsake`, `outcome_flag`. **Code:** `map_grid.gd`
   (`_loses_nerve`, `_enemy_run_to`, `_settle_outcomes`). Tests: `game/tests/test_boss_runs.gd`.
 - **Drafted guesses to confirm:** the 4 tiles, the corner, and that an unbeaten boss counts as away.
-- **Not built:** the secret shop (Q375), and the extra enemies in the later map (Q374). Until then the card does nothing.
+- **If he got away** he is "at the Stranded Harbour, he's working for the Tigers now" (Q374): on `map_d07`'s seize tile, with
+  two men. `encounter_spawns.only_if` (`flag_id=value`) puts a row on the map only then; `arrival_line` shows as it opens.
+  Drafted: the two men, where they stand, the same stats as before, and that he doesn't run a second time or drop the card.
+- **Not built:** the secret shop (Q375). Until then the card does nothing.
