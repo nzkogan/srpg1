@@ -55,6 +55,7 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   canon, generated: edit `canon.template.md` and run `python3 tools/make_canon_doc.py` after any change to the ledger,
   chapters or units (CI checks it). Its voice is plain and about people and places.
 - `docs/design/*_DESIGN.md` one doc per built system, each with "Drafted guesses to confirm" and "Not built".
+  `WEAPON_PAIRS.md` (which weapon and class goes with each pair of weapon skills) is generated: `python3 tools/make_weapon_pairs.py`.
 - `tools/` flipbook/timeline generators, `run_tests.sh`, and `canon_edits/` (every scripted workbook change, kept so it
   can be re-run or reversed). `blender/` scripts for the F0 block-out (the glb is in Git LFS).
 

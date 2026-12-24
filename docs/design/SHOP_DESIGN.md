@@ -1,6 +1,6 @@
 # Al-San's shop
 
-Not built. This page collects what Nick has decided (story ledger, Q373 to Q381, 2026-12-24), so it can be built in one go.
+Not built. This page collects what Nick has decided (story ledger, Q373 to Q382, 2026-12-24), so it can be built in one go.
 
 ## Decided
 
@@ -14,6 +14,7 @@ Not built. This page collects what Nick has decided (story ledger, Q373 to Q381,
   accessories, permanent stat boosts".
 - **New combination weapons** (Q379): "Tiger Shuriken are a new combination item sold there (gauntlet + sword), the bardiche
   (axe + sword), the slingshot (gauntlet + bow)". In the workbook with drafted numbers; nothing hands them out yet.
+  Nick has since named a weapon for every pair but lance + tome (Q382): `WEAPON_PAIRS.md`.
 - **Accessories** (Q379): "named after demons enhancing each main stat type, we'll research the demon associated with each".
 - **Who made them** (Q380): "acolytes of the demons made the accessories".
 - **Class upgrade items are class crests** (Q380): "Al-San sells class crests that open up weapon possibilities".
@@ -40,8 +41,8 @@ Sloane MS 3825). Quotes keep its spelling. A proposal for Nick to choose from, n
 
 ## What the game already has for each
 
-- **Combination weapons:** built (`weapons.req_arts`). Three existed before Q379: the Halberd (axe and lance), the Maul (axe and brawl) and
-  the Censer (reason and faith). The Maul and the Censer can't be found anywhere in the game today.
+- **Combination weapons:** built (`weapons.req_arts`). Only the Halberd (dropped by two enemies) and
+  Ricberta's Hammer can be found in the game today. Which of the others Al-San stocks is open.
 - **Accessories:** only Tyra's amulet, as a gift that always applies and takes no slot (`Progression.gifts`). An accessory you
   buy and hand to anyone needs a slot and a way to move it.
 - **Class crests:** none. Certifying costs gold from level 15 and nothing else. A crest opens a class that gold alone can't.
@@ -50,9 +51,9 @@ Sloane MS 3825). Quotes keep its spelling. A proposal for Nick to choose from, n
 ## To settle before building
 
 - What everything costs, and how many of each there are.
-- **Who can use the combination weapons.** A unit's weapon types come from its class. All 21 pairs now have one. The class crests need classes to open; Nick named them
-  from the grid in `WEAPON_PAIRS.md` (Q382). The Spellblade, Arcane Knight, Battlemage, Sagittarian,
-  Chevalier, Monk, Cestus, Guardian, Warden, Kyudoka, Vanguard and Astrata exist now, and open after the Sarn chapter until crests are built.
+- Which demon goes with which stat: the table above is a proposal.
+- **Which classes the crests open.** A unit's weapon types come from its class, and all 21 pairs have one. The twelve Nick named
+  (Q382, Q385) open after the Sarn chapter until crests are built: `PROMOTION_DESIGN.md`.
 - "Enhanced" suggests an ordinary shopping menu too, for a company without the card. The game has no shop of any kind yet.
 - Chapters 15 and 18 have the objective `purchase`, which was never built: neither can be won (tested 2026-12-24: every enemy
   beaten, 30 turns waited). Chapter 15 also blocks chapter 18 and the Throat Pass. Buying in battle and buying in a shop

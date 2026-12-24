@@ -28,6 +28,19 @@ def grid(d):
     return out
 
 
+def numbers():
+    out = '| Weapon | Pair | Might | Hit | Crit | Weight | Uses | Range | Hits with |\n|---|---|---|---|---|---|---|---|---|\n'
+    for w in table('weapons'):
+        if not w.get('req_arts'):
+            continue
+        reach = str(w['range_min']) if w['range_min'] == w['range_max'] else f"{w['range_min']}-{w['range_max']}"
+        uses = 'never wears out' if w.get('effect') == 'unbreakable' else w['uses']
+        pair = ' + '.join(ARTS[a] for a in w['req_arts'].split('|'))
+        out += (f"| {w['name']} | {pair} | {w['might']} | {w['hit']} | {w['crit']} | {w['weight']} | {uses} | {reach} | "
+                f"{'MAG' if w['art'] in ('reason', 'faith') else 'STR'} |\n")
+    return out
+
+
 def gaps(have, lack):
     return ', '.join(f'{ARTS[a]} + {ARTS[b]}' for a, b in PAIRS
                      if (frozenset((a, b)) in weapons) == have and (frozenset((a, b)) in classes) == lack) or 'none'
@@ -50,5 +63,20 @@ Generated from the workbook by `tools/make_weapon_pairs.py`; add weapons in `too
 - **A class, but no weapon for it:** {gaps(False, True)}.
 - **A weapon, but no class for it:** {gaps(True, False)}.
 - **Neither yet:** {gaps(False, False)}.
+
+## The weapons' numbers (all drafted)
+
+{numbers()}
+## Drafted guesses to confirm
+
+- Every number above, and which weapons hit with MAG instead of STR.
+- The twelve classes named on 2026-12-24 have no signature skill, walk (only the Chevalier rides, Nick's word) and open after
+  the Sarn chapter. Details: `PROMOTION_DESIGN.md`.
+- The Reliquary Sword was named for the Exarch, but the Vitez has the same pair and can use it too.
+
+## Not built
+
+- Nothing sells or drops these weapons, apart from the Halberd (two enemies drop it) and Ricberta's Hammer. Most wait for
+  Al-San's shop (`SHOP_DESIGN.md`).
 ''')
 print(open('docs/design/WEAPON_PAIRS.md', encoding='utf8').read())

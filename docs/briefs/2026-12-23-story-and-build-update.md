@@ -85,7 +85,10 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
   smuggle rare metals for weapons, and coffee, over the mountains.
 - Bandits hired by the Tigers wait on the grain road in chapter 3. Jost joins
   there, because they never paid his gang. The Avatar talks Jost round mid-battle.
-  What is the Arcane Knight's weapon called? (Q382)
+- Since then (2026-12-24): twelve new classes and 18 combination weapons are named, with no art; `docs/design/WEAPON_PAIRS.md`.
+  Ricberta's hammer, as a Templar, was her father's.
+- What is the Arcane Knight's weapon called? (Q382)
+- Whose relic is in the hilt of the Exarch's Reliquary Sword? (Q386)
 - What does the family at the weighbridge in chapter 2 give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
