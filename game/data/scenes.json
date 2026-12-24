@@ -366,12 +366,12 @@
     "scene_id": "sc_d02_pre",
     "chapter_id": "ch_d02",
     "type": "pre-battle",
-    "speaker_ids": "u_ricberta",
+    "speaker_ids": "npc_weighbridge_steward|u_ricberta",
     "depends_on_flags": null,
     "depends_on_units": null,
     "summary": "Soldiers load a family's grain while the steward pleads. Ricberta, who came with them, switches sides.",
     "status": "drafted",
-    "word_count": "30"
+    "word_count": "37"
   },
   {
     "scene_id": "sc_d02_ricberta",

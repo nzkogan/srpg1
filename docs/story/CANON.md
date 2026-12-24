@@ -169,7 +169,7 @@ maneuvering was impacting government, generic stuff” (Q338).
 They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
 allies” (Q349). In *The weighbridge* they find “Soldiers loading a family's grain while the steward
-pleads” (Q350). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
+pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351). It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
 named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
@@ -415,7 +415,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q355.** What does the steward say while pleading, that Ricberta can't stand by and hear?
+- **Q356.** What did Ricberta see or hear that makes her think the captain took a bribe?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?

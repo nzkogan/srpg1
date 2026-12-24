@@ -9,7 +9,7 @@ bribe before they reached the area".
 - maps gets visits: "row,col:weapon_id". Stopping on that tile puts the weapon in the convoy, once a playthrough.
   DRAFTED: the tile, and the Steel Lance (what the family gives is ledger Q354).
 - A new scene after the battle, sc_d02_ricberta, before Kest's. The scripts mark what Nick hasn't written with TK.
-Reverse: restore the rows from git, and delete the visits column and sc_d02_ricberta."""
+Reverse: restore the rows from git, and delete the visits column, npc_weighbridge_steward and sc_d02_ricberta."""
 import re
 import openpyxl
 
@@ -59,8 +59,17 @@ def words(sid):
     return sum(len(re.sub(r'^[^:>]*:\s*|^>\s*', '', l).split()) for l in lines)
 
 
+ws = wb['npcs']
+if not row_of(ws, 'npc_weighbridge_steward'):
+    r = row_of(ws, 'npc_granary_thief') + 1
+    ws.insert_rows(r)
+    for k in range(1, ws.max_column + 1):
+        ws.cell(r, k)._style = ws.cell(r - 1, k)._style
+    ws.cell(r, 1).value = 'npc_weighbridge_steward'
+put(ws, row_of(ws, 'npc_weighbridge_steward'), {'name': 'Steward', 'role': "the family's steward", 'act1': 'yes', 'act2': 'no', 'act3': 'no',
+    'canon_dependent': 'no', 'notes': 'pleads with the soldiers taking the grain in chapter 2 (NICK, ledger Q350, Q355)'})
 ws = wb['scenes']
-put(ws, row_of(ws, 'sc_d02_pre'), {'speaker_ids': 'u_ricberta', 'word_count': words('sc_d02_pre'),
+put(ws, row_of(ws, 'sc_d02_pre'), {'speaker_ids': 'npc_weighbridge_steward|u_ricberta', 'word_count': words('sc_d02_pre'),
     'summary': "Soldiers load a family's grain while the steward pleads. Ricberta, who came with them, switches sides."})
 if not row_of(ws, 'sc_d02_ricberta'):
     r = row_of(ws, 'sc_d02_post')

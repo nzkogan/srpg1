@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 356. Move a question to "Answers" when Nick answers it.
+Next number: 357. Move a question to "Answers" when Nick answers it.
 
-- **Q355.** What does the steward say while pleading, that Ricberta can't stand by and hear?
+- **Q356.** What did Ricberta see or hear that makes her think the captain took a bribe?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -1378,3 +1378,9 @@ isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches f
 *Q353: What does Ricberta say when she switches sides?*
 
 > Ricberta says 'This isn't what I signed up for'
+
+### Q355: what the steward says (2026-12-24)
+
+*Q355: What does the steward say?*
+
+> The steward says 'The mother is pregnant, they don't have enough for the lot to survive'

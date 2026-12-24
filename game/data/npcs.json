@@ -108,5 +108,15 @@
     "act3": "no",
     "canon_dependent": "no",
     "notes": "one of the men loading the cart in chapter 1 (NICK, ledger Q329, Q331)"
+  },
+  {
+    "npc_id": "npc_weighbridge_steward",
+    "name": "Steward",
+    "role": "the family's steward",
+    "act1": "yes",
+    "act2": "no",
+    "act3": "no",
+    "canon_dependent": "no",
+    "notes": "pleads with the soldiers taking the grain in chapter 2 (NICK, ledger Q350, Q355)"
   }
 ]
