@@ -124,9 +124,9 @@
     "name": "Al-San",
     "role": "secret shopkeeper",
     "act1": "no",
-    "act2": "no",
+    "act2": "yes",
     "act3": "no",
     "canon_dependent": "no",
-    "notes": "a Sarnian who runs the secret shop: unique weapons, tomes and items, for whoever holds the member card (NICK, ledger Q373, Q375). TK: where is the shop?"
+    "notes": "a Sarnian who runs the secret shop in Sarn: unique weapons, tomes and items, for whoever holds the member card (NICK, ledger Q373, Q375, Q376)"
   }
 ]

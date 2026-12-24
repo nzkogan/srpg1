@@ -267,7 +267,7 @@
     "notes": "sect_road's own sovereign seat ('the Toll League'). Doctrine: 'redemption is a purchase word -- to redeem is to buy back' -- reuses the same 'purchase' objective_verb map_b15 already established for this sect, rather than inventing a different one for their second chapter.",
     "tonal_register": "warm",
     "teaches_system": "redemption-as-purchase",
-    "location_id": "loc_caravanserai",
+    "location_id": "loc_sarn",
     "unlock_after": "ch_b15",
     "story_job": null
   },
