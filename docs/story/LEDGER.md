@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 379. Move a question to "Answers" when Nick answers it.
+Next number: 380. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q378.** What is on Al-San's shelves that the company can't get anywhere else?
+- **Q379.** Take one thing off Al-San's shelves: whose was it before?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1545,3 +1545,10 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > Al-San says 'well friends, you either have interesting allies or interesting enemies. Right this way.' And then you get
 > the enhanced shopping menu
+
+### Q378: what Al-San sells (2026-12-24)
+
+*Q378: What is on Al-San's shelves that the company can't get anywhere else?*
+
+> Class upgrade items, rare combination weapons (requires skill in multiple weapon types), accessories, permanent stat
+> boosts
