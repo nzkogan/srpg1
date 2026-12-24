@@ -56,6 +56,8 @@ chapter.
 
 ## Not built
 
+- A new painted map: the prompt, a guide picture and the list of changes are in
+  `docs/briefs/2026-12-24-world-map-prompt.md`.
 - Map art: nodes are squares over soft regional ovals, not the painted map. The PNG would need new pins to match canon.
 - Random encounters, shops or events on the road; travel is free and instant in story time.
 - The painted map's extra places (Sarn and Esselt as separate oases, the herd camps): canon's `locations` doesn't have them.

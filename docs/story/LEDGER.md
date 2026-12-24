@@ -1440,8 +1440,8 @@ to both sides and are where the Diadem's fleet goes in chapter 5. Not said: how 
 
 > Hedron is from Cyrgus, our rename of the other Kesh
 
-*Note:* the workbook only ever had one Kesh, now Esselt, so Cyrgus is a new city there and nothing else was renamed. It isn't
-one of the southern four (Q359).
+*Note:* the workbook only had one Kesh, now Esselt, but the old painted map has two. The other one is at the north end of the
+River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four (Q359).
 
 ### Q362: what the Tigers smuggle (2026-12-24)
 
