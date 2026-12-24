@@ -163,7 +163,7 @@ further damage but you nearly had one less arm to swing that weapon of yours” 
 would have this poison”, and that “his city state prefers strong trading relationships and doesn't want to be implicated”
 (Q348).
 Hedron is there because “He's a spy”
-(Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
+(Q335), and “he's spying for the River Kingdom” (Q336): “Hedron is from Cyrgus” (Q361), one of its cities. His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). As for the Tiger
 organization, the southern cities' shared spies, “He's from a rival city state and actively works against them” (Q359).
 
@@ -419,7 +419,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 ## What Nick still has to decide
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q361.** Which river city is Hedron from?
 - **Q362.** What do the Tigers smuggle through the mountains?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

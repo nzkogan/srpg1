@@ -14,7 +14,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 Next number: 363. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q361.** Which river city is Hedron from?
 - **Q362.** What do the Tigers smuggle through the mountains?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1434,3 +1433,12 @@ the poison. His city isn't named yet; it isn't one of the four.
 
 *Note:* in the workbook Anbar is the River Kingdoms' seat, and the monsoon coast belongs to the Green Ports, who sell grain
 to both sides and are where the Diadem's fleet goes in chapter 5. Not said: how the Diadem's fall helps against Anbar.
+
+### Q361: Hedron's city (2026-12-24)
+
+*Q361: Which city is Hedron from?*
+
+> Hedron is from Cyrgus, our rename of the other Kesh
+
+*Note:* the workbook only ever had one Kesh, now Esselt, so Cyrgus is a new city there and nothing else was renamed. It isn't
+one of the southern four (Q359).

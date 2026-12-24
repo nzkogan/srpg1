@@ -136,6 +136,14 @@
     "notes": "a mound with a modern village on top; the city underneath is still being dug out of it"
   },
   {
+    "settlement_id": "set_cyrgus",
+    "name": "Cyrgus",
+    "polity_id": "pol_rivers",
+    "status": "living",
+    "region_id": "rgn_glass_flats",
+    "notes": "NICK (story ledger): Hedron's city (Q361); a rival of the four southern cities (Q359); prefers strong trading relationships (Q348). DRAFTED: its region, taken from the other River Kingdoms cities."
+  },
+  {
     "settlement_id": "set_sindar",
     "name": "Sindar",
     "polity_id": "pol_ports",
