@@ -11,10 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 361. Move a question to "Answers" when Nick answers it.
+Next number: 363. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q360.** What do the four southern river cities gain if the Diadem falls?
+- **Q361.** Which river city is Hedron from?
+- **Q362.** What do the Tigers smuggle through the mountains?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1423,3 +1424,13 @@ the poison. His city isn't named yet; it isn't one of the four.
 *Q333: What do the Tigers want with the Diadem's grain?*
 
 > They want to starve the capital and destabilize the Diadem
+
+### Q360: what the four southern cities gain (2026-12-24)
+
+*Q360: What do those four cities gain if the Diadem falls?*
+
+> they want a trade monopoly, they are going to invade Anbar and consolidate power, and they run a smuggling operation
+> through the southeastern edge of the monsoon coast through the mountains
+
+*Note:* in the workbook Anbar is the River Kingdoms' seat, and the monsoon coast belongs to the Green Ports, who sell grain
+to both sides and are where the Diadem's fleet goes in chapter 5. Not said: how the Diadem's fall helps against Anbar.
