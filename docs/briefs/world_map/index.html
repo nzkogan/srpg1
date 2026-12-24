@@ -36,19 +36,18 @@ pre{background:var(--soft);padding:18px;border-radius:4px;white-space:pre-wrap;o
 <main>
 <h2>What changed from the old map</h2><dl id="changes"></dl>
 <h2>Still open</h2>
-<ul><li>What is the monastery called? It is drawn without a name for now.</li>
-<li>What are the three other southern river cities called? Only Nirash has a name.</li>
+<ul><li>What are the three other southern river cities called? Only Nirash has a name.</li>
 <li>These spots are guesses: Halder, Kolm, Nikaia, Sardeis, Eresh, Sindar and Pelagos. Canon gives each a region, not a point.</li>
-<li>Also guesses: which way Kindra's stream runs, the monastery's look and its two paths, and where the Drowned March ends and the Taiga begins.</li></ul>
+<li>Also guesses: which way Kindra's stream runs, how Yaha looks and its two paths, and where the Drowned March ends and the Taiga begins.</li></ul>
 <div class="row"><h2>Prompt for redrawing it</h2><button id="copy">Copy prompt</button></div>
 <p>Upload the layout guide to Gemini, then paste this.</p>
 <pre id="prompt" tabindex="0">Loading the prompt…</pre>
 </main>
 <script>{
 const $=i=>document.getElementById(i),view=$('view'),sheet=$('sheet'),W=1024,H=871;
-const places={'Towns':[['Anbar',908,463],['Anthe',254,494],['Cyrgus',926,324],['Eresh',951,386],['Esselt',740,490],['Halder',335,119],['Kaisareia',298,471],['Kindra',460,274],['Kolm (ruin)',673,146],['Lade',509,493],['Marrow',433,234],['The monastery',407,322],['Nikaia',236,396],['Nirash',942,502],['Ostrova',706,236],['Pelagos',398,776],['Sardeis (ruin)',350,502],['Sarn',657,472],['Sindar',711,757],['The stranded harbour (ruin)',214,438],['Thessala',297,543],['Vashti',368,434],['Vetch',340,250]],
+const places={'Towns':[['Anbar',908,463],['Anthe',254,494],['Cyrgus',926,324],['Eresh',951,386],['Esselt',740,490],['Halder',335,119],['Kaisareia',298,471],['Kindra',460,274],['Kolm (ruin)',673,146],['Lade',509,493],['Marrow',433,234],['Nikaia',236,396],['Nirash',942,502],['Ostrova',706,236],['Pelagos',398,776],['Sardeis (ruin)',350,502],['Sarn',657,472],['Sindar',711,757],['The stranded harbour (ruin)',214,438],['Thessala',297,543],['Vashti',368,434],['Vetch',340,250],['Yaha (the monastery)',407,322]],
 'Regions':[['The Ashland',390,470],['The Drowned March',545,190],['The Glass Flats',408,560],['The Herd Lands',690,318],['The High Plateau',598,268],['The Ice Shelf',500,36],['The Monsoon Coast',745,672],['The River Kingdoms',900,407],['The Salt Desert',650,525],['The Scattered Isles',390,800],['The Shoulder',478,392],['The Stepped Coast',215,470],['The Taiga',800,165],['The Throat',470,472]]};
-const changes=[['Two Keshes','The desert oasis is now Esselt. The other, at the north end of the River Kingdoms, is now Cyrgus.'],['Kindra','New: on the western plateau, below its dam.'],['The monastery','New: in the mountains between Kindra and the capital.'],['The Drowned March','Now named. The lake with the bell tower moved here from the capital’s peninsula.'],['The Throat','Moved to the western wall, just before Lade. It is the only gap.'],['The Shoulder','The mountain wall between the Ashland and the Salt Desert now has its name.'],['Kaisareia','Now on both banks where the rift is narrowest.'],['The Ashland','The new label for the Cindered Plains.'],['The mountain path','New and unlabelled: from the south-east of the Monsoon Coast to the southern river cities.'],['Towns','Ten more are named: Halder, Marrow, Ostrova, Kolm, Nikaia, Thessala, Sardeis, Eresh, Sindar and Pelagos.']];
+const changes=[['Two Keshes','The desert oasis is now Esselt. The other, at the north end of the River Kingdoms, is now Cyrgus.'],['Kindra','New: on the western plateau, below its dam.'],['Yaha','New: the monastery, in the mountains between Kindra and the capital.'],['The Drowned March','Now named. The lake with the bell tower moved here from the capital’s peninsula.'],['The Throat','Moved to the western wall, just before Lade. It is the only gap.'],['The Shoulder','The mountain wall between the Ashland and the Salt Desert now has its name.'],['Kaisareia','Now on both banks where the rift is narrowest.'],['The Ashland','The new label for the Cindered Plains.'],['The mountain path','New and unlabelled: from the south-east of the Monsoon Coast to the southern river cities.'],['Towns','Ten more are named: Halder, Marrow, Ostrova, Kolm, Nikaia, Thessala, Sardeis, Eresh, Sindar and Pelagos.']];
 $('changes').innerHTML=changes.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
 $('find').innerHTML+=Object.entries(places).map(([g,l])=>`<optgroup label="${g}">${l.map(([n,x,y])=>`<option value="${x},${y}">${n}</option>`).join('')}</optgroup>`).join('');
 let z=1;const base=()=>Math.min(view.clientWidth,view.clientHeight*W/H);

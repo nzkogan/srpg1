@@ -77,7 +77,7 @@ raiders they knew, and went out to meet them. They reached the village and “sa
 the child in, taught them to read and to fight, and sent them to the city at sixteen “when monastery life didn't suit
 them.” (Q154) They still love the monks' patience and wisdom, and never could share their faith.
 
-The monastery is “in the mountains between Kindra and the capital” (Q370). The monks make jardineur, a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect
+The monastery is called “Yaha” (Q371), and it is “in the mountains between Kindra and the capital” (Q370). The monks make jardineur, a liqueur in the vein of St. Germain or Chartreuse, and “learned martial arts to protect
 their stash.” (Q250) So the Avatar fights with their hands, in a style “akin to drunken monkey” (the style answer). “A
 Viking style war band from the north” (Q251) robbed them first. These were the drowned men, out of the Drowned March,
 and it took three years to rebuild their stocks. Then one of the monks' leaders “sought the blessing of one of the 72
