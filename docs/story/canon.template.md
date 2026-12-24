@@ -163,7 +163,7 @@ further damage but you nearly had one less arm to swing that weapon of yours” 
 would have this poison”, and that “his city state prefers strong trading relationships and doesn't want to be implicated”
 (Q348).
 Hedron is there because “He's a spy”
-(Q335), and “he's spying for the River Kingdom” (Q336): “Hedron is from Cyrgus” (Q361), one of its cities. His orders were routine: “Monitor trade and how religious
+(Q335), and “he's spying for the River Kingdom” (Q336): “Hedron is from Cyrgus” (Q361), one of its cities. He “misses the sheep's milk cheese, the rolling hills, the minstrels, his dog” (Q363). His orders were routine: “Monitor trade and how religious
 maneuvering was impacting government, generic stuff” (Q338). As for the Tiger
 organization, the southern cities' shared spies, “He's from a rival city state and actively works against them” (Q359).
 

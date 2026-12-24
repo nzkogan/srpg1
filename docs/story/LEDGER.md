@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 364. Move a question to "Answers" when Nick answers it.
+Next number: 365. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q363.** What does Hedron miss about Cyrgus?
+- **Q364.** Who is looking after Hedron's dog?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1448,3 +1448,9 @@ one of the southern four (Q359).
 *Q362: What are the Tigers smuggling through the mountains?*
 
 > rare earth metals for weapons, coffee
+
+### Q363: what Hedron misses about home (2026-12-24)
+
+*Q363: What does Hedron miss about Cyrgus?*
+
+> Hedron misses the sheep's milk cheese, the rolling hills, the minstrels, his dog
