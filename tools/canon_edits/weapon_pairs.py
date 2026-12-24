@@ -12,6 +12,9 @@ PAIRS = [
     ('wpn_bayonet', 'Bayonet', 'bow', 'axe|bow', 8, 75, 0, 9, 25, 1, 2),
     ('wpn_katar', 'Katar', 'brawl', 'lance|brawl', 7, 85, 15, 5, 25, 1, 1),
     ('wpn_hammer', 'Hammer', 'axe', 'axe|faith', 9, 75, 0, 10, 25, 1, 1),        # Ricberta's, as a Templar
+    ('wpn_athame', 'Athame', 'reason', 'sword|reason', 7, 85, 10, 4, 25, 1, 1),  # a blade that hits with MAG
+    ('wpn_lamin', 'Lamin', 'reason', 'brawl|reason', 8, 80, 0, 5, 25, 1, 2),
+    ('wpn_vajra', 'Vajra', 'brawl', 'brawl|faith', 8, 85, 5, 6, 25, 1, 1),
 ]
 wb = openpyxl.load_workbook('canon.xlsx')
 ws = wb['weapons']

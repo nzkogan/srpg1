@@ -1600,6 +1600,8 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > sword and axe can be vanguard
 
+> Monk is Vajra, Ash Ascetic is Lamin, Spellblade is Athame
+
 *So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini is a spare name; Astrata went to
 lance + rite (Q385).*
 
