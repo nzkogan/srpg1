@@ -413,9 +413,9 @@
     "speaker_ids": "u_avatar|u_jost",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "Jost, who slept through the morning on the bandits' side of the bridge, would rather walk beside the grain than wait for it at a ford.",
+    "summary": "Jost joins: the Tigers hired Jost's gang and stiffed them.",
     "status": "drafted",
-    "word_count": "86"
+    "word_count": "27"
   },
   {
     "scene_id": "sc_p_karkadann_pre",
