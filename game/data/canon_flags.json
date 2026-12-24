@@ -12,5 +12,12 @@
     "allowed_values": "mercy | execution",
     "affects": "which chapter fires next: ch_h33_mercy (Subterfuge) vs. ch_h34_war1/2/3 (The War); endings.end_hierophant_mercy vs. end_hierophant_execution",
     "severity": "blocking"
+  },
+  {
+    "flag_id": "flag_d03_boss",
+    "question": "On the grain road, was the boss of Jost's gang caught, or did he get away?",
+    "allowed_values": "caught | escaped",
+    "affects": "caught: the company holds the member card to Al-San's secret shop in Sarn, chapter 18 (ledger Q373, Q375, Q376; not built yet). escaped: he and two men are at the Stranded Harbour, working for the Tigers (ledger Q373, Q374).",
+    "severity": "info"
   }
 ]

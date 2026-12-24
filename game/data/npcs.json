@@ -118,5 +118,15 @@
     "act3": "no",
     "canon_dependent": "no",
     "notes": "pleads with the soldiers taking the grain in chapter 2 (NICK, ledger Q350, Q355)"
+  },
+  {
+    "npc_id": "npc_al_san",
+    "name": "Al-San",
+    "role": "secret shopkeeper",
+    "act1": "no",
+    "act2": "yes",
+    "act3": "no",
+    "canon_dependent": "no",
+    "notes": "a Sarnian who runs the secret shop in Sarn: unique weapons, tomes and items, for whoever holds the member card (NICK, ledger Q373, Q375, Q376)"
   }
 ]

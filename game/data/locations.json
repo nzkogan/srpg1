@@ -544,5 +544,19 @@
     "patron_id": "pat_49",
     "patron_side": "balanced",
     "patron_note": "the town below the dam: the voice of rushing waters"
+  },
+  {
+    "location_id": "loc_sarn",
+    "name": "Sarn",
+    "region_id": "rgn_the_throat",
+    "route": "both",
+    "chapters": "18",
+    "acts": "2",
+    "what_the_ground_is_for": "the middle oasis; the League's treaty was signed here and is read aloud every year",
+    "map_x": 1095,
+    "map_y": 270,
+    "patron_id": "pat_26",
+    "patron_side": "balanced",
+    "patron_note": "a treaty read aloud, and a trade nobody mentions"
   }
 ]

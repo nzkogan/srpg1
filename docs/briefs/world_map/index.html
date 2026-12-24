@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>World map</title>
+<meta name="claude:search" content="A zoomable fantasy world map of a continent for a tactics role-playing game. Pick a town or region to jump to it, drag to look around, and zoom in. Below are the changes from the old map, the open questions and a copyable prompt for redrawing it. Parchment and sea-green atlas look. Also: game atlas, worldbuilding map.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&family=Alegreya+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d5e4e0,#10262a);--ink:light-dark(#1f2a26,#e6ede4);--soft:light-dark(#bcd3ce,#1c3a3f);--red:light-dark(#9c2f1c,#ff9a7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",Calibri,sans-serif;overflow-x:clip}
+header,main{padding:20px max(4vw,16px)}
+header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:end;justify-content:space-between}
+h1,h2{font-family:"IM Fell English SC",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:44px}h2{font-size:30px;margin:36px 0 12px}
+header p{margin:4px 0 0}
+.tools{display:flex;gap:8px;flex-wrap:wrap}
+button,select{font:inherit;font-size:16px;min-height:44px;min-width:44px;padding:0 14px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);cursor:pointer}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#view{height:min(78vh,900px);overflow:auto;background:#cfdcd2;cursor:grab;touch-action:pan-x pan-y}
+#view.drag{cursor:grabbing}
+#sheet{position:relative;margin:auto}
+#sheet img{display:block;width:100%;user-select:none;-webkit-user-drag:none}
+#ring{position:absolute;width:56px;height:56px;margin:-28px;border:4px solid #b3200a;border-radius:50%;box-shadow:0 0 0 3px #fff9;pointer-events:none}
+@media(max-width:600px){#view{height:88vw}}
+main{max-width:1240px;margin:auto}
+dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px 36px}
+dt{font-weight:700;font-size:19px}dd{margin:0}
+li{margin:6px 0;max-width:70ch}ul{padding-left:20px}
+pre{background:var(--soft);padding:18px;border-radius:4px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 "Alegreya Sans",Calibri,sans-serif;max-height:460px;overflow:auto}
+.row{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin-top:36px}.row h2{margin:0}
+</style></head><body>
+<header><div><h1>World map</h1><p id="state">Layout guide, 24 December 2026. The rough shapes are stand-ins until the painted version replaces it.</p></div>
+<div class="tools"><select id="find" aria-label="Find a place"><option value="">Find a place</option></select>
+<button id="out" aria-label="Zoom out">−</button><button id="in" aria-label="Zoom in">+</button><button id="fit">Whole map</button></div></header>
+<div id="view" tabindex="0" aria-label="Map. Scroll or drag to move."><div id="sheet"><img src="map.jpg" alt="Map of the continent, from the Ice Shelf in the north to the Southern Reaches"><div id="ring" hidden></div></div></div>
+<main>
+<h2>What changed from the old map</h2><dl id="changes"></dl>
+<h2>Still open</h2>
+<ul><li>What are the three other southern river cities called? Only Nirash has a name.</li>
+<li>These spots are guesses: Halder, Kolm, Nikaia, Sardeis, Eresh, Sindar and Pelagos. Canon gives each a region, not a point.</li>
+<li>Also guesses: which way Kindra's stream runs, how Yaha looks and its two paths, and where the Drowned March ends and the Taiga begins.</li></ul>
+<div class="row"><h2>Prompt for redrawing it</h2><button id="copy">Copy prompt</button></div>
+<p>Upload the layout guide to Gemini, then paste this.</p>
+<pre id="prompt" tabindex="0">Loading the prompt…</pre>
+</main>
+<script>{
+const $=i=>document.getElementById(i),view=$('view'),sheet=$('sheet'),W=1024,H=871;
+const places={'Towns':[['Anbar',908,463],['Anthe',254,494],['Cyrgus',926,324],['Eresh',951,386],['Esselt',740,490],['Halder',335,119],['Kaisareia',298,471],['Kindra',460,274],['Kolm (ruin)',673,146],['Lade',509,493],['Marrow',433,234],['Nikaia',236,396],['Nirash',942,502],['Ostrova',706,236],['Pelagos',398,776],['Sardeis (ruin)',350,502],['Sarn',657,472],['Sindar',711,757],['The stranded harbour (ruin)',214,438],['Thessala',297,543],['Vashti',368,434],['Vetch',340,250],['Yaha (the monastery)',407,322]],
+'Regions':[['The Ashland',390,470],['The Drowned March',545,190],['The Glass Flats',408,560],['The Herd Lands',690,318],['The High Plateau',598,268],['The Ice Shelf',500,36],['The Monsoon Coast',745,672],['The River Kingdoms',900,407],['The Salt Desert',650,525],['The Scattered Isles',390,800],['The Shoulder',478,392],['The Stepped Coast',215,470],['The Taiga',800,165],['The Throat',470,472]]};
+const changes=[['Two Keshes','The desert oasis is now Esselt. The other, at the north end of the River Kingdoms, is now Cyrgus.'],['Kindra','New: on the western plateau, below its dam.'],['Yaha','New: the monastery, in the mountains between Kindra and the capital.'],['The Drowned March','Now named. The lake with the bell tower moved here from the capital’s peninsula.'],['The Throat','Moved to the western wall, just before Lade. It is the only gap.'],['The Shoulder','The mountain wall between the Ashland and the Salt Desert now has its name.'],['Kaisareia','Now on both banks where the rift is narrowest.'],['The Ashland','The new label for the Cindered Plains.'],['The mountain path','New and unlabelled: from the south-east of the Monsoon Coast to the southern river cities.'],['Towns','Ten more are named: Halder, Marrow, Ostrova, Kolm, Nikaia, Thessala, Sardeis, Eresh, Sindar and Pelagos.']];
+$('changes').innerHTML=changes.map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+$('find').innerHTML+=Object.entries(places).map(([g,l])=>`<optgroup label="${g}">${l.map(([n,x,y])=>`<option value="${x},${y}">${n}</option>`).join('')}</optgroup>`).join('');
+let z=1;const base=()=>Math.min(view.clientWidth,view.clientHeight*W/H);
+const show=(nz,x,y)=>{const w=sheet.clientWidth||1,cx=x??(view.scrollLeft+view.clientWidth/2)/w,cy=y??(view.scrollTop+view.clientHeight/2)/(w*H/W);
+z=Math.min(6,Math.max(1,nz));const n=base()*z;sheet.style.width=n+'px';view.scrollLeft=cx*n-view.clientWidth/2;view.scrollTop=cy*n*H/W-view.clientHeight/2};
+$('in').onclick=()=>show(z*1.5);$('out').onclick=()=>show(z/1.5);
+$('fit').onclick=()=>{$('ring').hidden=true;$('find').value='';show(1)};
+$('find').onchange=e=>{if(!e.target.value)return $('fit').click();const[x,y]=e.target.value.split(',').map(Number);
+$('ring').style.left=x/W*100+'%';$('ring').style.top=y/H*100+'%';$('ring').hidden=false;show(Math.max(z,2.5),x/W,y/H)};
+let d=null;view.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0&&e.offsetX>=0){d=[e.clientX+view.scrollLeft,e.clientY+view.scrollTop];view.classList.add('drag')}});
+addEventListener('pointermove',e=>{if(d){view.scrollLeft=d[0]-e.clientX;view.scrollTop=d[1]-e.clientY}});
+addEventListener('pointerup',()=>{d=null;view.classList.remove('drag')});
+view.addEventListener('dragstart',e=>e.preventDefault());
+addEventListener('resize',()=>show(z));show(1);
+fetch('prompt.txt').then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>$('prompt').textContent=t.trim()).catch(()=>$('prompt').textContent='The prompt did not load. Reload the page to try again.');
+$('copy').onclick=async()=>{let m='Copied';try{await navigator.clipboard.writeText($('prompt').textContent)}catch{getSelection().selectAllChildren($('prompt'));m='Selected, now copy it'}$('copy').textContent=m;setTimeout(()=>$('copy').textContent='Copy prompt',2500)};
+}</script></body></html>

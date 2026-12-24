@@ -5,13 +5,15 @@ grain road (`map_d03`).
 
 ## Rules
 
-- A recruit starts the battle on the other side, under their own name, and fights like any other enemy.
+- A recruit starts the battle on the other side, under their own name. They
+  hesitate ("you there, you hesitate", Q369): they don't move or start a fight, but they strike back if struck. The enemy
+  turn says so ("Jost hesitates."), which is the hint to go and talk.
 - One person in the company can talk them round: for Jost, the Avatar. Stand beside them and Talk. It always works, and
   takes the speaker's action. Anyone else is told who to send, at no cost.
 - They change sides on the spot, keep the HP they had left, and can move and act that same turn.
 - They can't be captured or bribed.
 - **Data:** `encounter_spawns.recruit_unit_id` (who joins) and `recruit_by_id` (who can talk to them). What is said is the
-  archetype's `talk_line`. `canon_validate.py` checks both ids.
+  archetype's `talk_line`; the answer is `recruit_reply`. `canon_validate.py` checks both ids.
 - **Code:** `map_grid.gd` (`_recruit`, `_recruit_waits`, `_note_recruit_falls`), `map_view.gd` (`add_unit_token`). The
   auto-player leaves recruits alone and sends the right person to talk. Tests: `game/tests/test_recruit.gd`.
 
@@ -25,4 +27,20 @@ grain road (`map_d03`).
 ## Not built
 
 - A talk scene with portraits. The words show in the message line.
-- Jost doesn't hold back from attacking before the talk.
+
+## The boss who runs
+
+Nick, 2026-12-24 (Q373): "the boss does try to escape, he drops a member card to a secret shop later in the game. If he gets
+away there are more enemies in a later map". Built because Nick decided it, though systems are otherwise frozen.
+
+- The boss holds the bridge until anyone in the company is within 4 tiles, or until hurt. Then he stops fighting and runs,
+  a full move a turn, for the north-east corner. That takes him past the ford, so "flank him" (Q372) is good advice.
+- Caught: the member card drops. Reaching the corner, or still being on the field when the map is won, counts as away.
+- `flag_d03_boss` is set to `caught` or `escaped` when the map is won, never before.
+- **Data:** `encounter_spawns.runs_within`, `run_to_row`, `run_to_col`, `keepsake`, `outcome_flag`. **Code:** `map_grid.gd`
+  (`_loses_nerve`, `_enemy_run_to`, `_settle_outcomes`). Tests: `game/tests/test_boss_runs.gd`.
+- **Drafted guesses to confirm:** the 4 tiles, the corner, and that an unbeaten boss counts as away.
+- **If he got away** he is "at the Stranded Harbour, he's working for the Tigers now" (Q374): on `map_d07`'s seize tile, with
+  two men. `encounter_spawns.only_if` (`flag_id=value`) puts a row on the map only then; `arrival_line` shows as it opens.
+  Drafted: the two men, where they stand, the same stats as before, and that he doesn't run a second time or drop the card.
+- **Not built:** the secret shop the card opens; see `SHOP_DESIGN.md`. Until then the card does nothing.

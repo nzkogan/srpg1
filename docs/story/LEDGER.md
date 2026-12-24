@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 372. Move a question to "Answers" when Nick answers it.
+Next number: 387. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q371.** What is the monastery called?
-- **Q369.** What does the Avatar say to Jost in the middle of the fight?
+- **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
+- **Q386.** Whose relic is in the hilt of the Exarch's Reliquary Sword?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1492,3 +1492,144 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *Q370: Where is the monastery?*
 
 > in the mountains between Kindra and the capital
+
+### Q371: the monastery's name (2026-12-24)
+
+*Q371: What is the monastery called?*
+
+> Yaha
+
+### Q369: what the Avatar says to Jost (2026-12-24)
+
+*Q369: What does the Avatar say to Jost in the middle of the fight?*
+
+> The Avatar says, 'you there, you hesitate; you know this is wrong, we can protect you if you join us'
+
+### Q372: what Jost says back (2026-12-24)
+
+*Q372: What does Jost say back to the Avatar?*
+
+> Jost says 'the boss is a coward, flank him or he'll get away'
+
+### Q373: the boss who runs (2026-12-24)
+
+*Q373: What happens if the boss of Jost's gang gets away?*
+
+> the boss does try to escape, he drops a member card to a secret shop later in the game. If he gets away there are more
+> enemies in a later map
+
+### Q374: where the boss turns up again (2026-12-24)
+
+*Q374: If he gets away, where does the company run into him and his people again?*
+
+> at the Stranded Harbour, he's working for the Tigers now
+
+### Q375: the secret shop (2026-12-24)
+
+*Q375: What is the secret shop, and who runs it?*
+
+> the secret shop holds unique weapons, tomes, and items, and is run by a Sarnian named Al-San
+
+### Q376: where the secret shop is (2026-12-24)
+
+*Q376: Where does the company find Al-San's shop?*
+
+> do we have any chapters in Sarn proper? It should be around mid game we get to the secret shop
+
+*No chapter was set in Sarn. Offered: move chapter 18, The Toll League, from Lade to Sarn, with Al-San's shop there.*
+
+> Move chapter 18 to Sarn
+
+### Q377: showing Al-San the card (2026-12-24)
+
+*Q377: What happens when the company shows Al-San the member card?*
+
+> Al-San says 'well friends, you either have interesting allies or interesting enemies. Right this way.' And then you get
+> the enhanced shopping menu
+
+### Q378: what Al-San sells (2026-12-24)
+
+*Q378: What is on Al-San's shelves that the company can't get anywhere else?*
+
+> Class upgrade items, rare combination weapons (requires skill in multiple weapon types), accessories, permanent stat
+> boosts
+
+### Q379: more of Al-San's stock (2026-12-24)
+
+*Q379: Take one thing off Al-San's shelves: whose was it before?*
+
+> Tiger Shuriken are a new combination item sold there (gauntlet + sword), the bardiche (axe + sword), the slingshot
+> (gauntlet + bow). We'll have accessories named after demons enhancing each main stat type, we'll research the demon
+> associated with each
+
+*Whose any of it was is still open. The research is in `docs/design/SHOP_DESIGN.md`.*
+
+### Q380: the acolytes, the crests and the shuriken (2026-12-24)
+
+*Q380: Who made the accessories named after demons?*
+
+> acolytes of the demons made the accessories; Al-San sells class crests that open up weapon possibilities; the shuriken
+> are the go-to weapon of the Tigers
+
+### Q381: how Al-San got the shuriken (2026-12-24)
+
+*Q381: How does Al-San come to have the Tigers' own weapon for sale?*
+
+> resale, Al-San knows lots of people
+
+### Q382: names for the weapon pairs (2026-12-24)
+
+*Q382: What are the names for the open weapon pairs? (the grid in docs/design/WEAPON_PAIRS.md; more to come)*
+
+> let's create a quick matrix showing weapon by weapon combinations so we can name each (including what we already have),
+> then we'll do a matrix of classes based on weapon x weapon mastery
+
+> Sword-Lance is a Glaive, another sword gauntlet is the pata, sword + bow is the bow blade; axe + bow is the bayonet, lance +
+> gauntlet is the Katar
+
+> Lance + Bow class is Assini, gauntlet + tome is Astrata, tome + lance is Arcane Knight, tome + axe is Battlemage, tome +
+> sword is Spellblade, tome + bow is Sagittarian
+
+> no need to overwrite if we already have something
+
+> gauntlet + rite is Monk, sword + lance is chevalier
+
+> make the Chevalier mounted; Sword + Gauntlet is Cestus; Sword + Axe is a Huscarl; Lance + Gauntlet is Guardian; Axe + Bow is
+> Warden; Bow + Gauntlet is Kyudoka
+
+> ah nevermind about the Huscarl
+
+> sword and axe can be vanguard
+
+> Monk is Vajra, Ash Ascetic is Lamin, Spellblade is Athame
+
+> Sagittarian is Astrolabe, Pardoner is Indulgence, Battlemage is Labrys
+
+> Astrata is Vesper, Exarch is Reliquary Sword, Immortal is Atlatl
+
+*So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini is a spare name; Astrata went to
+lance + rite (Q385).*
+
+### Q383: Ricberta's hammer (2026-12-24)
+
+*Q383: What does Ricberta carry as a Templar?*
+
+> Templar is axe and tome, Ricberta comes with a hammer specifically
+
+> Templar is axe and rite
+
+*The second answer is the one that stands. This replaces lance + rite (Q239).*
+
+### Q384: whose hammer it was (2026-12-24)
+
+*Q384: Whose hammer was it before it was Ricberta's?*
+
+> it was her father's hammer, he was a blacksmith
+
+### Q385: the hammer never breaks, and the Astrata (2026-12-24)
+
+*Q385: Where has the hammer been since Ricberta's father died?*
+
+> make the hammer unbreakable, lance and rite is Astrata
+
+> her mother kept it, she refused to sell it

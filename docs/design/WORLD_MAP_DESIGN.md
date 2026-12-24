@@ -21,7 +21,7 @@ it carries no coordinates, so the game could not use it.
   length, along the bends). It can't be redirected mid-walk. Where it stands is saved
   (`GameState.world_location`), so a loaded game puts it back.
 - **Chapters live at locations.** `chapters.location_id` places each chapter (several can share a place: Vashti gate
-  has three, the Lade caravanserai five). **Enter** -- or clicking the place you're standing on -- plays the next
+  has three, the Lade caravanserai several). **Enter** -- or clicking the place you're standing on -- plays the next
   open chapter there; once everything is won it replays the last one.
 - **The map fills in as you play.** `chapters.unlock_after` is a pipe-separated list of chapter ids; winning *any*
   of them opens the chapter (blank = open from the start). Blue = something to play here, green = everything here
@@ -60,7 +60,7 @@ chapter.
   `docs/briefs/2026-12-24-world-map-prompt.md`.
 - Map art: nodes are squares over soft regional ovals, not the painted map. The PNG would need new pins to match canon.
 - Random encounters, shops or events on the road; travel is free and instant in story time.
-- The painted map's extra places (Sarn and Esselt as separate oases, the herd camps): canon's `locations` doesn't have them.
+- The painted map's extra places (Esselt as a separate oasis, the herd camps): canon's `locations` doesn't have them.
 - Unlocking by anything but a won chapter (flags, supports, the supply network that "some paralogues stay dark" on).
 
 ## Where it lives

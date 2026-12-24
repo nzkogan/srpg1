@@ -188,7 +188,8 @@ func _income_and_unlocks() -> void:
 	for cls in root.get_node("Canon").get_table("classes"):
 		if cls.get("unlock_map_id") != null:
 			all_unlocks[cls["class_id"]] = cls["unlock_map_id"]
-	check(all_unlocks.size() == 6 and all_unlocks["cls_tzitzimitl"] == "map_p_simurgh", "five hybrid classes and the Tzitzimitl carry an unlock map")
+	check(all_unlocks.size() == 18 and all_unlocks["cls_tzitzimitl"] == "map_p_simurgh", "seventeen hybrid classes and the Tzitzimitl carry an unlock map")
+	check(not _p.is_class_unlocked("cls_spellblade") and _p.on_map_won("map_r16") == ["Spellblade", "Arcane Knight", "Battlemage", "Sagittarian", "Chevalier", "Monk", "Cestus", "Guardian", "Warden", "Kyudoka", "Vanguard", "Astrata"], "the twelve classes named for the crests stay locked until Sarn")
 
 func _certification() -> void:
 	check(_p.promotion_fee(15) == 300 and _p.promotion_fee(16) == 400 and _p.promotion_fee(20) == 800, "fee: 300 at 15, +100 a level after")
@@ -256,7 +257,7 @@ func _certification() -> void:
 	check(r["ok"] and _eq.unit_arts("u_jost") == ["axe", "lance"], "Jost certifies as a Billman and now knows axe AND lance")
 	check(_eq.can_wield("u_jost", "wpn_halberd"), "...so he can wield the halberd")
 	check(_p.stats_for("u_jost")["spd"] == 8 + int(_p.param("jump_spd")), "hybrids (infantry) carry no shape overlay")
-	# the Templar (Nick, story ledger Q239): lance + faith, open at level 15 to any lance unit
+	# the Templar (Nick, story ledger Q383): axe + faith, open at level 15 to any lance unit
 	_reset(); _gs.gold = 5000
 	_p.state("u_ricberta"); _gs.progression["u_ricberta"]["level"] = 15
 	var tem_opt := {}
@@ -265,8 +266,10 @@ func _certification() -> void:
 	check(not tem_opt.is_empty() and not tem_opt["locked"], "a lance unit is offered the Templar, unlocked")
 	check(not _eq.can_wield("u_ricberta", "wpn_faith_basic"), "before certifying, Ricberta can't wield a rite")
 	r = _p.promote("u_ricberta", "cls_templar")
-	check(r["ok"] and _eq.unit_arts("u_ricberta") == ["lance", "faith"], "Ricberta certifies as a Templar and knows lance AND faith")
-	check(_eq.can_wield("u_ricberta", "wpn_faith_basic") and _eq.can_wield("u_ricberta", "wpn_lance_mid"), "...so she wields rites and lances")
+	check(r["ok"] and _eq.unit_arts("u_ricberta") == ["axe", "faith"], "Ricberta certifies as a Templar and knows axe AND faith")
+	check(_eq.equipped("u_ricberta").get("weapon_id", "") == "wpn_hammer", "...and comes with the hammer in hand")
+	check(_eq.spend_use("u_ricberta", 99).is_empty() and _eq.equipped("u_ricberta").get("weapon_id", "") == "wpn_hammer" and not _eq.describe(_eq.equipped("u_ricberta")).contains("("), "...which never wears out")
+	check(_eq.can_wield("u_ricberta", "wpn_faith_basic") and _eq.can_wield("u_ricberta", "wpn_axe_mid") and not _eq.can_wield("u_ricberta", "wpn_lance_basic"), "...rites and axes, and no more lances")
 	# the personal milestone and the shadow line
 	_reset(); _gs.gold = 5000
 	_p.state("u_avatar"); _gs.progression["u_avatar"]["level"] = 15

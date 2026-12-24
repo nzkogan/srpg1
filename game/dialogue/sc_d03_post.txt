@@ -1,4 +1,4 @@
 # sc_d03_post -- after the battle. Jost's reason and how Jost comes over are NICK's (2026-12-24, story ledger Q367, Q368).
-# What the Avatar says mid-battle is ea_jost's talk_line in canon.xlsx, still a TK.
+# What the Avatar says mid-battle is ea_jost's talk_line in canon.xlsx (NICK, Q369).
 > The north bank. The wagons that made it are counted.
 > The Tigers hired Jost's gang and stiffed them.

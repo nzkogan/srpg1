@@ -349,5 +349,14 @@
     "kind": "trail",
     "waypoints": null,
     "notes": null
+  },
+  {
+    "path_id": "path_caravanserai_sarn",
+    "from_location_id": "loc_caravanserai",
+    "to_location_id": "loc_sarn",
+    "route": "both",
+    "kind": "road",
+    "waypoints": null,
+    "notes": null
   }
 ]

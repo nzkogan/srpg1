@@ -60,7 +60,7 @@ func _run() -> void:
 	# ---- the graph, as canon lays it out
 	var ow := _fresh()
 	await process_frame
-	check(ow.locations.size() == 39 and ow.edges.size() == 39, "39 locations (three of them memories) and 39 paths load (%d, %d)" % [ow.locations.size(), ow.edges.size()])
+	check(ow.locations.size() == 40 and ow.edges.size() == 40, "40 locations (three of them memories) and 40 paths load (%d, %d)" % [ow.locations.size(), ow.edges.size()])
 	var on_canvas := true
 	for lid in ow.locations:
 		var p: Vector2 = ow.locations[lid]["pos"]
@@ -206,7 +206,8 @@ func _run() -> void:
 	for e in ow.locations["loc_caravanserai"]["chapters"]:
 		order.append(e.chapter["chapter_id"])
 	# the Enlightened One's road: e31, the four shared chapters (stand-ins at the caravanserai), then the two endings (36)
-	check(order.size() == 9 and order.slice(0, 7) == ["ch_b15", "ch_r16", "ch_e31", "ch_e32", "ch_e33", "ch_e34", "ch_e35"], "a place's chapters are in story order, acts first (%s)" % str(order))
+	check(order.size() == 8 and order.slice(0, 6) == ["ch_b15", "ch_e31", "ch_e32", "ch_e33", "ch_e34", "ch_e35"], "a place's chapters are in story order, acts first (%s)" % str(order))
+	check(ow.next_chapter("loc_sarn").chapter["chapter_id"] == "ch_r16" and ow.path_between("loc_caravanserai", "loc_sarn").size() == 2, "the Toll League chapter is in Sarn, one road on from Lade")
 	_free(ow)
 	await process_frame
 

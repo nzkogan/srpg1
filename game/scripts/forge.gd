@@ -347,6 +347,8 @@ func order(forge_id: String, weapon_id: String) -> Dictionary:
 ## One line saying what a legendary weapon's special does ("" for an ordinary weapon).
 func effect_text(weapon: Dictionary) -> String:
 	match str(weapon.get("effect", "")):
+		"unbreakable":
+			return "Never wears out."
 		"heal_allies":
 			return "Heals each ally beside the wielder for %d on a hit." % int(Progression.param("forge_heal"))
 		"unmake":

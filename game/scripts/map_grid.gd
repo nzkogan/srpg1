@@ -535,7 +535,7 @@ func _weapon_for_art(art: String) -> Dictionary:
 func _spawn_encounter() -> void:
 	var next_id := 0
 	for row in Canon.get_table("encounter_spawns"):
-		if row["map_id"] != map_id:
+		if row["map_id"] != map_id or not _spawn_applies(row):
 			continue
 		if row["kind"] == "den":
 			dens.append({"spawn_row": row, "waves_spawned": 0})
@@ -546,7 +546,16 @@ func _spawn_encounter() -> void:
 		if row.get("recruit_unit_id") != null and not _recruit_waits(str(row["recruit_unit_id"])):
 			continue
 		next_id = _spawn_enemy_instance(archetype, Vector2i(int(row["col"]), int(row["row"])), row["kind"], next_id, row)
+		if row.get("arrival_line") != null:
+			_intro_lines.append(str(row["arrival_line"]))
 	_spawn_lieutenants(next_id)
+
+## Rows with encounter_spawns.only_if ("flag_id=value") are on the map only if that is how things went earlier.
+func _spawn_applies(row: Dictionary) -> bool:
+	if row.get("only_if") == null:
+		return true
+	var parts := str(row["only_if"]).split("=")
+	return str(GameState.get_flag(parts[0], "")) == parts[1]
 
 ## Defectors who now stand on this map as lieutenants: next to the boss (else the first foe,
 ## else the middle of the map), on the nearest free tile they can stand on. Never the boss.
@@ -601,6 +610,14 @@ func _spawn_enemy_instance(archetype: Dictionary, pos: Vector2i, kind: String, n
 	if spawn_row.get("recruit_unit_id") != null:
 		inst["recruit"] = str(spawn_row["recruit_unit_id"])
 		inst["recruit_by"] = str(spawn_row.get("recruit_by_id", ""))
+		inst["recruit_reply"] = str(spawn_row["recruit_reply"]) if spawn_row.get("recruit_reply") != null else ""
+	if spawn_row.get("runs_within") != null:
+		inst["runs_within"] = int(spawn_row["runs_within"])
+		inst["run_to"] = [int(spawn_row["run_to_col"]), int(spawn_row["run_to_row"])]     # an array, so a suspended battle keeps it
+	if spawn_row.get("keepsake") != null:
+		inst["keepsake"] = str(spawn_row["keepsake"])
+	if spawn_row.get("outcome_flag") != null:
+		inst["outcome_flag"] = str(spawn_row["outcome_flag"])
 	enemies.append(inst)
 	if is_inside_tree() and view != null:
 		view.add_enemy_token(inst)
@@ -1076,6 +1093,8 @@ func _on_map_won() -> void:
 	if _is_flashback() and Flashback.has_rule(map_id, "lost_page"):
 		Flashback.lose_a_page(rng_override)       # F1: a page of the copy is lost, and nothing says which
 		_reward_text = (_reward_text + " The clerk counts the sheets and is satisfied.").strip_edges()
+	if newly and not _is_flashback():
+		_reward_text = (_reward_text + " " + " ".join(_settle_outcomes())).strip_edges()
 	var held := _settle_morphs()
 	if not held.is_empty():
 		_reward_text = (_reward_text + " " + " ".join(held)).strip_edges()
@@ -1135,8 +1154,8 @@ func _settle_rewards() -> String:
 				routs += 1
 			elif e.get("talked", false):
 				talks += 1
-			elif e.get("joined", false):
-				pass                # changed sides: nobody was beaten
+			elif e.get("joined", false) or e.get("got_away", false):
+				pass                # changed sides, or escaped: nobody was beaten
 			else:
 				kills += 1
 	var factor := unit_positions.has("u_hedron")
@@ -2473,7 +2492,10 @@ func _recruit(speaker: Dictionary, inst: Dictionary) -> void:
 	if view != null:
 		view.add_unit_token(row)
 	_last_actor = pid
-	info_text = "%s talks to %s. \"%s\"\n%s joins the company." % [speaker.get("name"), row["name"], inst.archetype.get("talk_line", "..."), row["name"]]
+	info_text = "%s talks to %s. \"%s\"\n" % [speaker.get("name"), row["name"], inst.archetype.get("talk_line", "...")]
+	if inst["recruit_reply"] != "":
+		info_text += "%s: \"%s\"\n" % [row["name"], inst["recruit_reply"]]
+	info_text += "%s joins the company." % row["name"]
 	_update_status_label()
 	_update_forecast()
 
@@ -2586,7 +2608,7 @@ func _uses_of(unit: Dictionary) -> int:
 	if unit.get("weapon_id", "") != "" or not _is_roster_unit(unit):
 		return -1
 	var equipped := Equipment.equipped(unit.get("punit_id", ""))
-	return int(equipped["uses"]) if not equipped.is_empty() else -1
+	return int(equipped["uses"]) if not equipped.is_empty() and not Equipment.is_unbreakable(equipped["weapon_id"]) else -1
 
 ## Charges `strikes` uses to the unit's weapon; returns " X's Y breaks!" if that
 ## broke it, else "".
@@ -2913,6 +2935,8 @@ func _defeat_enemy(inst: Dictionary) -> String:
 	var material := _named_material(inst, "killed")
 	if material != "":
 		_material_notes.append(material)
+	if inst.has("keepsake"):
+		_material_notes.append("%s drops a %s." % [_cap(_enemy_label(inst)), inst["keepsake"]])
 	if inst.has("defector"):
 		var gone := Defections.on_lieutenant_down(str(inst["defector"]), "killed")
 		if gone != "":
@@ -3022,6 +3046,12 @@ func _best_attack(attacker: Dictionary, weapon: Dictionary, reach: Dictionary, o
 	return best
 
 func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
+	if inst.has("recruit"):
+		enemy_log.append("%s hesitates." % _cap(_enemy_label(inst)))       # hangs back, but strikes back if struck
+		return
+	if inst.has("run_to") and _loses_nerve(inst):
+		_enemy_run_to(inst)
+		return
 	if not unit_positions.is_empty() and Progression.is_routing(inst.archetype, int(inst.hp), int(inst.max_hp), inst.kind == "boss"):
 		_enemy_flee(inst)
 		return
@@ -3128,6 +3158,55 @@ func _enemy_flee(inst: Dictionary) -> void:
 	elif best != inst.pos:
 		_enemy_move(inst, best)
 		enemy_log.append("The %s breaks and runs." % ename)
+
+## Someone who saves their own skin (encounter_spawns.runs_within, story ledger Q373) loses their nerve once hurt, or once
+## the company is that many tiles away, and doesn't get it back.
+func _loses_nerve(inst: Dictionary) -> bool:
+	if not inst.get("running", false):
+		var near: bool = unit_positions.keys().any(func(p): return _distance(unit_positions[p], inst.pos) <= int(inst["runs_within"]))
+		inst["running"] = near or int(inst.hp) < int(inst.max_hp)
+	return inst["running"]
+
+## They stop fighting and make for one tile, a full move a turn. Reaching it, they have got away: no kill, no gold, and nothing dropped.
+func _enemy_run_to(inst: Dictionary) -> void:
+	var goal := _a2v(inst["run_to"])
+	var mtype: String = inst.archetype.get("movement_type", "infantry")
+	var reach := _compute_reachable(inst.pos, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)), mtype)
+	var occupied := {}
+	for pid in unit_positions:
+		occupied[unit_positions[pid]] = true
+	for other in enemies:
+		if other != inst and not other.defeated:
+			occupied[other.pos] = true
+	var best: Vector2i = inst.pos
+	for dest in reach:
+		if not occupied.has(dest) and _distance(dest, goal) < _distance(best, goal):
+			best = dest
+	_enemy_move(inst, best)
+	if inst.defeated:
+		return                    # a mine on the way
+	if best == goal:
+		inst.defeated = true
+		inst["got_away"] = true
+		_remove_enemy_token(inst)
+		enemy_log.append("%s gets away." % _cap(_enemy_label(inst)))
+	else:
+		enemy_log.append("%s runs for it." % _cap(_enemy_label(inst)))
+
+## The map is won: what became of anyone the story keeps track of (encounter_spawns.outcome_flag). Still on the field counts
+## as gone. Returns the lines to show.
+func _settle_outcomes() -> Array[String]:
+	var lines: Array[String] = []
+	for inst in enemies:
+		if not inst.has("outcome_flag"):
+			continue
+		var caught: bool = inst.defeated and not inst.get("got_away", false)
+		GameState.set_flag(str(inst["outcome_flag"]), "caught" if caught else "escaped")
+		if not caught:
+			lines.append("%s got away." % _cap(_enemy_label(inst)))
+		elif inst.has("keepsake"):
+			lines.append("You keep the %s." % inst["keepsake"])
+	return lines
 
 func _on_map_edge(pos: Vector2i) -> bool:
 	return pos.x == 0 or pos.y == 0 or pos.y == grid.size() - 1 or pos.x == grid[0].length() - 1

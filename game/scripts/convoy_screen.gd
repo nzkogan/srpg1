@@ -187,7 +187,8 @@ func detail_text() -> String:
 	var row := Equipment.weapon_row(entry["weapon_id"])
 	var req: Array = CombatScript.required_arts(row)
 	var lines: Array[String] = []
-	lines.append("[b][font_size=20]%s[/font_size][/b]   %d / %d uses" % [row.get("name", entry["weapon_id"]), entry["uses"], int(row.get("uses", entry["uses"]))])
+	var uses := "never wears out" if Equipment.is_unbreakable(entry["weapon_id"]) else "%d / %d uses" % [entry["uses"], int(row.get("uses", entry["uses"]))]
+	lines.append("[b][font_size=20]%s[/font_size][/b]   %s" % [row.get("name", entry["weapon_id"]), uses])
 	lines.append("%s -- requires %s" % [row.get("art", "?"), " + ".join(req)])
 	var rng := str(row.get("range_min", 1)) if row.get("range_min") == row.get("range_max") else "%s-%s" % [row.get("range_min", 1), row.get("range_max", 1)]
 	lines.append("Might %s   Hit %s   Crit %s   Weight %s   Range %s" % [row.get("might"), row.get("hit"), row.get("crit"), row.get("weight"), rng])

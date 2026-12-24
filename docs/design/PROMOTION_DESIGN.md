@@ -63,9 +63,18 @@ ability picks the new class can't offer are dropped. Hybrids are not a recertifi
 **Hybrid unlocks** (`classes.unlock_map_id`, drafted, thematic): Billman = Throat Pass (map_tp19, where the
 halberd-bearers stand), Ferryman = the Drowned March's lake (map_p_poemen), Pardoner = the mercy chapter
 (map_h33_mercy), Ash Ascetic = the Stepped Coast's lake (map_p_pambo), Miasma Warden = the Dove Colony
-(map_p_karkadann). Until then they show red and locked, with the map to win. The **Templar** (lance + faith, from
-Trained (lance); added 2026-12-19 at Nick's word, story ledger Q239) has no unlock map yet and is offered at level 15
-like an order class. Where it opens waits on which faith's knights they are (Q239).
+(map_p_karkadann). Until then they show red and locked, with the map to win. The **Templar** (story ledger Q239)
+has no unlock map yet and is offered at level 15 like an order class. Where it opens waits on which faith's knights they
+are. Since Q383 it is axe + faith, but still grows from Trained (lance) so that Ricberta can take it: the vows mean putting
+down the lance. Ricberta receives the **Hammer** on certifying (`Progression.CERTIFY_GIFTS`), in hand, or in the convoy if
+already carrying a full load. It was her father's, a blacksmith, and it never wears out (`weapons.effect` =
+`unbreakable`; Q383 to Q385).
+
+**Classes for the weapon pairs** (2026-12-24, Q382 and Q385; the grid is `WEAPON_PAIRS.md`). Nick named twelve hybrids so that
+every pair of weapon skills has a class: Spellblade, Arcane Knight, Battlemage, Sagittarian, Chevalier (rides), Monk, Cestus,
+Guardian, Warden, Kyudoka, Vanguard and Astrata. They open after Sarn (map_r16), standing in for the class crests Al-San will
+sell (Q380). That chapter can't be won until the shop is built, so nobody can reach them in play yet. The Immortal and the
+Ash Ascetic kept their pairs: "no need to overwrite if we already have something".
 
 **Late joiners.** The first time a unit is fielded (not merely looked at), if it is more than 3 levels under the
 squad median it is raised to **median - 3** by its own expected growth (no dice, so it is repeatable). Units
@@ -357,8 +366,10 @@ the +5 growth and the silver weapons immediately, and nobody has to optimise a l
 - First-pass numbers: the fee curve, the +25 jump, the +5 growth, the EXP formula and the ability values are all
   rows in `promotion_rules` / `abilities` and want playtesting.
 - The unlock maps are my thematic guesses; canon doesn't say when hybrids open.
+- The twelve pair classes' details are guesses: which Trained class each grows from, on foot (except the Chevalier), no
+  signature skill, opening after Sarn.
 - The Templar's details are guesses: hybrid tier, infantry movement, no signature skill or class ability, no unlock
-  map. Since the heal action (HEAL_DESIGN.md) it heals, as every faith class does.
+  map, and growing from the lance. Since the heal action (HEAL_DESIGN.md) it heals, as every faith class does.
 - The Exarch (cls_exarch, Sigrun's senior form on the Sanctification route) is in canon but never offered. No signal
   says a run is on the Sanctification route before its last map (`ascension_signals` isn't built), so there is
   nothing to gate it on yet. Nick (ledger Q241): she is blessed by the Enlightened One after heroic deeds, in a

@@ -36,6 +36,9 @@ extends Node
 
 const STATS: Array[String] = ["hp", "str", "mag", "dex", "spd", "lck", "def", "res"]
 const ARTS: Array[String] = ["sword", "lance", "axe", "bow", "brawl", "reason", "faith"]
+## A weapon that comes with a certification: unit -> {class: weapon}. Ricberta's hammer (Nick, story ledger Q383).
+const CERTIFY_GIFTS := {"u_ricberta": {"cls_templar": "wpn_hammer"}}
+
 const PROMOTED_TIERS: Array[String] = ["order", "paragon", "hybrid"]
 
 ## The between-maps screen for all of this (opened with B on the overworld).
@@ -397,6 +400,11 @@ func promote(unit_id: String, class_id: String) -> Dictionary:
 	for s in STATS:
 		st["gains"][s] = int(st["gains"][s]) + int(param("jump_%s" % s))
 	_trim_abilities(unit_id)
+	var gift: String = CERTIFY_GIFTS.get(unit_id, {}).get(class_id, "")
+	if gift != "":
+		Equipment.convoy_add(gift)
+		if Equipment.take(unit_id, GameState.convoy.size() - 1):     # full hands: it waits in the convoy
+			Equipment.equip(unit_id, Equipment.inventory(unit_id).size() - 1)
 	return {"ok": true, "reason": "", "fee": fee}
 
 ## The stats the unit would have right after certifying into class_id: now +

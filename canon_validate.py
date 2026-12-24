@@ -90,7 +90,7 @@ DECLARED_GAPS = {
 MATRIX_ARTS = ["sword", "lance", "axe", "bow", "brawl", "reason", "faith"]
 MATRIX_MOVES = ["infantry", "armor", "riding", "flying"]
 WEAPON_TIERS = ["worn", "basic", "mid", "high", "legendary", "mythic"]
-WEAPON_EFFECTS = {"heal_allies", "unmake", "pull", "res_strike", "renew", "drain", "recoil"}
+WEAPON_EFFECTS = {"heal_allies", "unmake", "pull", "res_strike", "renew", "drain", "recoil", "unbreakable"}
 SPECIALTY_ARTS = {"edged": {"sword"}, "hafted": {"lance", "axe"}, "missile": {"bow"}}
 
 MAX_CONSECUTIVE_SAME_VERB = 2
@@ -887,6 +887,18 @@ def main():
                  "recruit_unit_id and recruit_by_id go together: who joins, and who talks them round")
         if r.get("recruit_unit_id") and r.get("kind") != "mook":
             fail("c07", "blocking", f"encounter_spawns.{sid}", "only a 'mook' row can carry a recruit")
+        runs = [r.get(k) not in (None, "") for k in ("runs_within", "run_to_row", "run_to_col")]
+        if any(runs) and not all(runs):
+            fail("c07", "blocking", f"encounter_spawns.{sid}", "runs_within, run_to_row and run_to_col go together")
+        elif all(runs) and width and height and not (0 <= r["run_to_col"] < width and 0 <= r["run_to_row"] < height):
+            fail("c07", "blocking", f"encounter_spawns.{sid}", "run_to_row/run_to_col is outside the map")
+        if r.get("only_if"):
+            flag, _, value = str(r["only_if"]).partition("=")
+            row_f = next((f for f in tabs["canon_flags"] if f["flag_id"] == flag), None)
+            if row_f is None or value not in [v.strip() for v in str(row_f.get("allowed_values")).split("|")]:
+                fail("c07", "blocking", f"encounter_spawns.{sid}", f"only_if '{r['only_if']}' is not a flag and one of its values")
+        if r.get("outcome_flag") and r["outcome_flag"] not in {f["flag_id"] for f in tabs["canon_flags"]}:
+            fail("c07", "blocking", f"encounter_spawns.{sid}", f"outcome_flag '{r['outcome_flag']}' does not exist")
         if r.get("kind") == "den" and not r.get("spawn_interval"):
             fail("c07", "blocking", f"encounter_spawns.{sid}",
                  "kind 'den' requires a spawn_interval")

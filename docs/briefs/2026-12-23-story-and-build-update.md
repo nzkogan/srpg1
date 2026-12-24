@@ -69,6 +69,9 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 - **The reunion has no art.** Portraits go in `game/art/portraits/` as `u_brandt.png`, `u_avatar.png`, `npc_tyra.png` and
   `npc_orion.png`. The backdrop is `game/art/backdrops/ch_m21.png`; one image covers all three scenes. Neither folder
   exists yet. Sizes are in `game/art/README.md`, and character sheets are in `docs/characters/` (none for Tyra or Orion).
+- **The battle message line.** It was under the controls and fell off the window on maps 14 tiles tall, so nobody could read
+  it. It is now right of the map, bottom aligned (`build_hud` in `map_view.gd`). Still rough: a long enemy report can touch
+  the fine print of the forecast panel when both are open.
 
 ## Leave alone
 
@@ -82,7 +85,10 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
   smuggle rare metals for weapons, and coffee, over the mountains.
 - Bandits hired by the Tigers wait on the grain road in chapter 3. Jost joins
   there, because they never paid his gang. The Avatar talks Jost round mid-battle.
-  What does the Avatar say? (Q369)
+- Since then (2026-12-24): twelve new classes and 18 combination weapons are named, with no art; `docs/design/WEAPON_PAIRS.md`.
+  Ricberta's hammer, as a Templar, was her father's.
+- What is the Arcane Knight's weapon called? (Q382)
+- Whose relic is in the hilt of the Exarch's Reliquary Sword? (Q386)
 - What does the family at the weighbridge in chapter 2 give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
