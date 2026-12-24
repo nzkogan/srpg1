@@ -11,11 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 360. Move a question to "Answers" when Nick answers it.
+Next number: 361. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q333.** Who is behind the stolen grain, and what do they want it for? (Half answered: the captain at the weighbridge met
-  the Tigers' deputy commander, Q357 and Q358. What the Tigers want with it is open.)
+- **Q360.** What do the four southern river cities gain if the Diadem falls?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1223,7 +1222,7 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 
 > they tell the Avatar 'who's askin'?' And start to fight. Ultimately it's a conspiracy
 
-*Note:* who is behind it is still open (Q333).
+*Note:* who is behind it is answered in Q357, Q358 and Q333.
 
 ### Q332: the first sign of the conspiracy (2026-12-23)
 
@@ -1418,3 +1417,9 @@ isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches f
 
 *Note:* this sits beside Q338, where his orders were routine, and Q348, where he doesn't know why the men at the granary had
 the poison. His city isn't named yet; it isn't one of the four.
+
+### Q333: what the stolen grain is for (2026-12-24)
+
+*Q333: What do the Tigers want with the Diadem's grain?*
+
+> They want to starve the capital and destabilize the Diadem

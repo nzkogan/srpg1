@@ -173,7 +173,7 @@ allies” (Q349). In {{ch_d02}} they find “Soldiers loading a family's grain w
 pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351): “She saw the captain leave his tent with a torch” (Q356).
 She doesn't know who he met. It was “Yngis of Nirash” (Q357), “the deputy commander of the
-Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). It's the captain who “is marked a traitor”, and “Ricberta
+Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
 named Kest, caught in the act, keeps one small worthless thing. In {{ch_d03}} you learn what feeding the capital costs the villages on the way.
 {{ch_d05}} takes you across the sea to buy grain on borrowed money. {{ch_d07}} is a first sight of the silent, living

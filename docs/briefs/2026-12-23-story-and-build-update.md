@@ -78,7 +78,8 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- What do the Tigers, the southern river cities' spies, want with the Diadem's grain? (Q333)
+- The Tigers, the southern river cities' spies, want to starve the capital. What do their cities gain if the Diadem
+  falls? (Q360)
 - What does the family there give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
