@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 365. Move a question to "Answers" when Nick answers it.
+Next number: 366. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q364.** Who is looking after Hedron's dog?
+- **Q365.** What does Edna think her brother does for a living?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1454,3 +1454,9 @@ one of the southern four (Q359).
 *Q363: What does Hedron miss about Cyrgus?*
 
 > Hedron misses the sheep's milk cheese, the rolling hills, the minstrels, his dog
+
+### Q364: who has the dog (2026-12-24)
+
+*Q364: Who is looking after Hedron's dog?*
+
+> His younger sister Edna is looking after the dog
