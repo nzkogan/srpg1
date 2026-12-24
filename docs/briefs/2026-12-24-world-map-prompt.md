@@ -12,6 +12,13 @@ The old map is `world_map_with_forges.png`. Quoted words are Nick's, with the st
    follow-up lines rather than starting over.
 4. Ask for the version with no words as well. The game can print the names itself, and they will always be spelled right.
 
+## The map page
+
+The current map is on a private page: https://claude.ai/artifact/Wb7NrptmXX9pEwk3ruDWF4 (Nick, 2026-12-24: "let's stamp that
+map to an artifact so we can access it and update as needed"). Update that page, don't make a second one. Its three files are
+`world_map/index.html`, `map.jpg` (a copy of `world_map/guide.jpg` until there is a painted map) and `prompt.txt` (the prompt
+below). When the map changes, check the place finder's coordinates in `index.html` too.
+
 ## The prompt
 
 ```
@@ -65,7 +72,7 @@ LETTERING: region and sea names in spaced capitals, town names smaller in upper 
 as written here. Use each name once only. Add no other words anywhere.
 
 DO NOT include: numbered pins, icons, a legend, a title, a compass rose, a border, a page fold, modern roads, or
-any place called Kesh. Do not copy the words "(ruin)" "the monastery" or "the stranded harbour" from the guide. There is no lake on the south-western peninsula.
+any place called Kesh. Do not copy the words "(ruin)", "the monastery" or "the stranded harbour" from the guide. There is no lake on the south-western peninsula.
 ```
 
 ## Follow-up lines
