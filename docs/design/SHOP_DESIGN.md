@@ -1,6 +1,6 @@
 # Al-San's shop
 
-Not built. This page collects what Nick has decided (story ledger, Q373 to Q378, 2026-12-24), so it can be built in one go.
+Not built. This page collects what Nick has decided (story ledger, Q373 to Q379, 2026-12-24), so it can be built in one go.
 
 ## Decided
 
@@ -12,10 +12,32 @@ Not built. This page collects what Nick has decided (story ledger, Q373 to Q378,
   this way.' And then you get the enhanced shopping menu".
 - **On the shelves** (Q378): "Class upgrade items, rare combination weapons (requires skill in multiple weapon types),
   accessories, permanent stat boosts".
+- **New combination weapons** (Q379): "Tiger Shuriken are a new combination item sold there (gauntlet + sword), the bardiche
+  (axe + sword), the slingshot (gauntlet + bow)". In the workbook with drafted numbers; nothing hands them out yet.
+- **Accessories** (Q379): "named after demons enhancing each main stat type, we'll research the demon associated with each".
+
+## Research: a demon for each stat (2026-12-24)
+
+Source: the Ars Goetia as edited by Joseph H. Peterson, http://www.esotericarchives.com/solomon/goetia.htm (British Library
+Sloane MS 3825). Quotes keep its spelling. A proposal for Nick to choose from, not canon. All eight are among canon's 72.
+
+| Stat | Demon | Why |
+|---|---|---|
+| HP | Buer (10) | "healeth all distempers in Man" |
+| Strength | Marchosias (35) | "is a strong fighter" |
+| Magic | Paimon (9) | "can teach all arts and siences, and other secret Things" |
+| Dexterity | Leraje (14) | "in the likeness of an archer, cladd in green carring a Bow and quiver" |
+| Speed | Seere (70) | "can pass over the whole world in the Twinckling of an Eye" |
+| Luck | Bune (26) | "giveth Riches to a man". Also the spirit drafted for Sarn itself |
+| Defense | Sabnock (43) | "an armed souldier with a Lyons head"; builds castles "to furnish them with armour" |
+| Resistance | Flauros (64) | "will not suffer him to be Tempted by any spirit or otherwise" |
+
+- Best fits: Leraje, Seere, Sabnock. Loosest: Bune (riches, not luck) and Paimon (knowledge, not magic power).
+- Left out on purpose: Haagenti, Samigina and Belial, who already have parts in the story.
 
 ## What the game already has for each
 
-- **Combination weapons:** built (`weapons.req_arts`). Three exist: the Halberd (axe and lance), the Maul (axe and brawl) and
+- **Combination weapons:** built (`weapons.req_arts`). Three existed before Q379: the Halberd (axe and lance), the Maul (axe and brawl) and
   the Censer (reason and faith). The Maul and the Censer can't be found anywhere in the game today.
 - **Accessories:** only Tyra's amulet, as a gift that always applies and takes no slot (`Progression.gifts`). An accessory you
   buy and hand to anyone needs a slot and a way to move it.
@@ -26,6 +48,8 @@ Not built. This page collects what Nick has decided (story ledger, Q373 to Q378,
 
 - What everything costs, and how many of each there are.
 - What a class upgrade item does that gold doesn't: certify early, skip the fee, or open a class nobody else teaches.
+- **Nobody can use the three new weapons yet.** A unit's weapon types come from its class, and no class has gauntlet + sword,
+  axe + sword or gauntlet + bow. Classes that do, opened by Al-San's class upgrade items, would answer both points at once.
 - "Enhanced" suggests an ordinary shopping menu too, for a company without the card. The game has no shop of any kind yet.
 - Chapters 15 and 18 have the objective `purchase`, which was never built: neither can be won (tested 2026-12-24: every enemy
   beaten, 30 turns waited). Chapter 15 also blocks chapter 18 and the Throat Pass. Buying in battle and buying in a shop
