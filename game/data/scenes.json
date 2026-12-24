@@ -382,7 +382,7 @@
     "depends_on_units": "u_ricberta",
     "summary": "Ricberta tells the company that the boss of the troop likely took a bribe before they reached the area.",
     "status": "drafted",
-    "word_count": "26"
+    "word_count": "39"
   },
   {
     "scene_id": "sc_d02_post",

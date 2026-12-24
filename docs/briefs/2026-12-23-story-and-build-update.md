@@ -78,7 +78,7 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- What did Ricberta see or hear that makes her think the captain took a bribe? (Q356)
+- Who was the captain in chapter 2 going to meet when he left his tent with a torch? (Q357)
 - What does the family there give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
