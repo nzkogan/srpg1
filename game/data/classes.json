@@ -1063,5 +1063,20 @@
     "unlock_map_id": "map_r16",
     "map_actions": null,
     "certifies_into": null
+  },
+  {
+    "class_id": "cls_vanguard",
+    "name": "Vanguard",
+    "tier": "hybrid",
+    "art_primary": "axe",
+    "art_secondary": "sword",
+    "movement": "infantry",
+    "promotes_from": "cls_tr_axe",
+    "signature_skill": null,
+    "provenance": "setting-new",
+    "notes": "NICK's name and pair (ledger Q382). DRAFTED: no signature skill, and on foot unless movement says riding. Opens after Sarn, standing in for Al-San's class crest until the shop is built.",
+    "unlock_map_id": "map_r16",
+    "map_actions": null,
+    "certifies_into": null
   }
 ]
