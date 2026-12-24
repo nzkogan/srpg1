@@ -601,6 +601,7 @@ func _spawn_enemy_instance(archetype: Dictionary, pos: Vector2i, kind: String, n
 	if spawn_row.get("recruit_unit_id") != null:
 		inst["recruit"] = str(spawn_row["recruit_unit_id"])
 		inst["recruit_by"] = str(spawn_row.get("recruit_by_id", ""))
+		inst["recruit_reply"] = str(spawn_row["recruit_reply"]) if spawn_row.get("recruit_reply") != null else ""
 	enemies.append(inst)
 	if is_inside_tree() and view != null:
 		view.add_enemy_token(inst)
@@ -2473,7 +2474,10 @@ func _recruit(speaker: Dictionary, inst: Dictionary) -> void:
 	if view != null:
 		view.add_unit_token(row)
 	_last_actor = pid
-	info_text = "%s talks to %s. \"%s\"\n%s joins the company." % [speaker.get("name"), row["name"], inst.archetype.get("talk_line", "..."), row["name"]]
+	info_text = "%s talks to %s. \"%s\"\n" % [speaker.get("name"), row["name"], inst.archetype.get("talk_line", "...")]
+	if inst["recruit_reply"] != "":
+		info_text += "%s: \"%s\"\n" % [row["name"], inst["recruit_reply"]]
+	info_text += "%s joins the company." % row["name"]
 	_update_status_label()
 	_update_forecast()
 

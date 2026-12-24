@@ -11,6 +11,7 @@ extends Node2D
 ## dictionaries; the slot holds this view's nodes for that enemy, and the battle never reads it).
 
 const CELL_SIZE := 32
+const MAP_MARGIN := 48.0             # where every map scene puts its top left corner in the 1152x648 window
 const FORECAST_X_GAP := 36
 
 const ForecastView := preload("res://scripts/forecast_view.gd")
@@ -132,8 +133,8 @@ func _add_label(text: String, pos: Vector2) -> void:
 	label.add_theme_font_size_override("font_size", 12)
 	add_child(label)
 
-## The status and message lines (stacked under the map, so a long controls line pushes the message down instead of
-## drawing over it), the forecast panel beside the map, and the action menu.
+## The status line under the map; the forecast panel beside it, with the message line below that (under the map, the
+## message fell off the bottom of the window on any map 14 tiles tall); and the action menu.
 func build_hud() -> void:
 	var grid: Array = map.grid
 	var hud := VBoxContainer.new()
@@ -146,19 +147,28 @@ func build_hud() -> void:
 	status_label.custom_minimum_size = Vector2(hud.custom_minimum_size.x, 0)
 	status_label.text = map.status_text
 	hud.add_child(status_label)
-	info_label = Label.new()
-	info_label.autowrap_mode = TextServer.AUTOWRAP_WORD
-	info_label.custom_minimum_size = Vector2(hud.custom_minimum_size.x, 0)
-	info_label.text = map.info_text
-	hud.add_child(info_label)
 
 	forecast_label = RichTextLabel.new()
 	forecast_label.bbcode_enabled = true
 	forecast_label.scroll_active = false
 	forecast_label.position = Vector2(grid[0].length() * CELL_SIZE + FORECAST_X_GAP, 0)
-	forecast_label.size = Vector2(maxf(300.0, 1152.0 - forecast_label.position.x - 8.0), 440)
+	forecast_label.size = Vector2(maxf(300.0, 1152.0 - MAP_MARGIN - forecast_label.position.x - 8.0), 440)
 	forecast_label.visible = false
 	add_child(forecast_label)
+
+	# the message sits at the bottom of the window, right of the map and the controls, and grows upwards
+	var box := Control.new()
+	box.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	box.position = Vector2(maxf(forecast_label.position.x, hud.custom_minimum_size.x + FORECAST_X_GAP), 0)
+	box.size = Vector2(1152.0 - MAP_MARGIN - 8.0 - box.position.x, 648.0 - MAP_MARGIN - 8.0)
+	add_child(box)
+	info_label = Label.new()
+	info_label.autowrap_mode = TextServer.AUTOWRAP_WORD
+	info_label.add_theme_font_size_override("font_size", 14)
+	info_label.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	info_label.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	info_label.text = map.info_text
+	box.add_child(info_label)
 
 	action_menu = ActionMenuScript.new()
 	action_menu.chosen.connect(func(key: int): map._press(key))

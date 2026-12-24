@@ -13,7 +13,7 @@ grain road (`map_d03`).
 - They change sides on the spot, keep the HP they had left, and can move and act that same turn.
 - They can't be captured or bribed.
 - **Data:** `encounter_spawns.recruit_unit_id` (who joins) and `recruit_by_id` (who can talk to them). What is said is the
-  archetype's `talk_line`. `canon_validate.py` checks both ids.
+  archetype's `talk_line`; the answer is `recruit_reply`. `canon_validate.py` checks both ids.
 - **Code:** `map_grid.gd` (`_recruit`, `_recruit_waits`, `_note_recruit_falls`), `map_view.gd` (`add_unit_token`). The
   auto-player leaves recruits alone and sends the right person to talk. Tests: `game/tests/test_recruit.gd`.
 
@@ -27,4 +27,5 @@ grain road (`map_d03`).
 ## Not built
 
 - A talk scene with portraits. The words show in the message line.
-- The recruit's answer (Q372). Only the speaker's line shows.
+- The boss getting away. Jost says he will ("flank him or he'll get away", Q372), but the captain has no rule for running
+  yet; it waits on Q373 and on Nick, because systems are frozen.

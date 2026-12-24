@@ -1,9 +1,10 @@
 """Jost can be talked round on the grain road (map_d03). 2026-12-24, Nick (story ledger, Q368): "Avatar talks to him
 mid-battle, Fire Emblem style". Re-runnable.
-- encounter_spawns gains recruit_unit_id (who joins) and recruit_by_id (who can talk them round).
+- encounter_spawns gains recruit_unit_id (who joins), recruit_by_id (who can talk them round) and recruit_reply (what they
+  answer).
 - Jost takes the place of the bandit by the west road (spn_d03_ambush1), with Jost's own stats from unit_base_stats.
-- The talk line is what the Avatar says, in Nick's words (Q369). What Jost answers is open (Q372).
-Reverse: ambush1 back to ea_ford_bandit, delete ea_jost, clear the two new columns."""
+- The talk line is what the Avatar says, in Nick's words (Q369). So is what Jost answers (Q372).
+Reverse: ambush1 back to ea_ford_bandit, delete ea_jost, clear the three new columns."""
 import openpyxl
 
 wb = openpyxl.load_workbook('canon.xlsx')
@@ -25,7 +26,7 @@ def put(tab, key, vals):
 
 
 ws = wb['encounter_spawns']
-for name in ('recruit_unit_id', 'recruit_by_id'):
+for name in ('recruit_unit_id', 'recruit_by_id', 'recruit_reply'):
     if name not in head(ws):
         ws.cell(1, ws.max_column + 1).value = name
 
@@ -40,6 +41,7 @@ put('enemy_archetypes', 'ea_jost', {
     'affiliation': 'band', 'death_noun': 'axe'})
 put('encounter_spawns', 'spn_d03_ambush1', {
     'enemy_id': 'ea_jost', 'recruit_unit_id': 'u_jost', 'recruit_by_id': 'u_avatar',
+    'recruit_reply': "The boss is a coward, flank him or he'll get away.",
     'notes': 'Jost, by the west road. Joins if the Avatar talks to Jost (ledger Q368). Jost hesitates and starts no fight (Q369). Where Jost stands is DRAFTED.'})
 put('units', 'u_jost', {'join_condition': 'the Avatar talks to Jost mid-battle on map_d03 (ledger Q368)'})
 put('scenes', 'sc_d03_post', {'summary': "Jost is with the company: the Tigers hired Jost's gang and stiffed them, and the Avatar talked to Jost mid-battle."})

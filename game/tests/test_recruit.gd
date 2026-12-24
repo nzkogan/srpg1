@@ -58,10 +58,14 @@ func _initialize() -> void:
 	m._begin_talk()
 	check(m.info_label.text.contains("Jost: will listen"), "the Avatar is told Jost will listen")
 	m._talk_toward(Vector2i(-1, 0))
-	check(m.info_label.text.contains("you hesitate; you know this is wrong") and m.info_label.text.contains("Jost joins the company"), "Jost joins (%s)" % m.info_label.text)
+	check(m.info_label.text.contains("you hesitate; you know this is wrong") and m.info_label.text.contains("Jost: \"The boss is a coward") and m.info_label.text.contains("Jost joins the company"), "Jost joins (%s)" % m.info_label.text)
 	check(j.defeated and m.unit_positions.get("u_jost") == j.pos and m.unit_hp["u_jost"] == 11, "on the same tile, with the HP left")
 	check(m.attacked_this_turn.has("u_avatar") and not m.attacked_this_turn.has("u_jost") and gs.gold == gold, "it takes the Avatar's action; Jost can act at once")
 	check(m.view.unit_tokens.has("u_jost"), "Jost's token is on the company's side")
+	for i in 3:
+		await process_frame
+	var seen: Rect2 = m.info_label.get_global_rect()
+	check(seen.size.y > 0 and Rect2(0, 0, 1152, 648).encloses(seen), "the words are inside the window (%s)" % seen)
 	_select(m, "u_jost")
 	check(not m.current_reachable.is_empty() and not m._weapon_for_unit(m.units[m.selected_unit_index]).is_empty(), "Jost can move and is armed")
 
