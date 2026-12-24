@@ -4,11 +4,11 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 
 ## Handoff, 2026-12-24
 
-**State.** Work is on `claude/friendly-carson-vmktmw`. `main` and the two online canon docs stop at Q370 (the grain road and
-the world map); everything since is on the branch only. Validator 0 blocking / 19 warning / 13 info; 58 tests and a sweep of
+**State.** Work is on `claude/friendly-carson-vmktmw`. `main` and the two online canon docs were brought up to date through
+Q385 on 2026-12-24. Validator 0 blocking / 19 warning / 13 info; 58 tests and a sweep of
 53 maps pass.
 
-**Decided since then** (Nick's words are in `docs/story/LEDGER.md`, Q369 and Q371 to Q385):
+**Decided since the last merge** (Nick's words are in `docs/story/LEDGER.md`, Q369 and Q371 to Q385):
 - The monastery is Yaha. Jost is talked round mid-battle; the gang's boss runs, and turns up at the Stranded Harbour if he
   gets away. If caught he drops the member card to Al-San's shop in Sarn (chapter 18).
 - Al-San sells class crests, combination weapons, demon accessories made by the demons' acolytes, and stat boosts
@@ -27,9 +27,8 @@ the world map); everything since is on the branch only. Validator 0 blocking / 1
 **Next steps**
 1. On Nick's word: build the shop and the `purchase` objective together. Until then chapters 15 and 18 can't be won, and the
    twelve new classes can't be reached.
-2. On Nick's word: merge to `main` and update the two online docs.
-3. Slice scenes still waiting for Nick's words: `sc_d02_ricberta`, `sc_d03_pre` and Kest's.
-4. The regenerated world map, when it arrives: check it against `docs/briefs/2026-12-24-world-map-prompt.md`.
+2. Slice scenes still waiting for Nick's words: `sc_d02_ricberta`, `sc_d03_pre` and Kest's.
+3. The regenerated world map, when it arrives: check it against `docs/briefs/2026-12-24-world-map-prompt.md`.
 
 ## Where things stand
 
