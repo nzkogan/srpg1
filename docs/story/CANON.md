@@ -272,7 +272,7 @@ proves somebody right.
   the sentence, “pure of heart” (the support answer).
 - **Sigrun** is a courier who shares Ricberta's values and “playfully nudges her to open up” (the support answer).
   They fall for each other, and it's easy: “sometimes people vibe” (Q237). If the war puts them on different sides, “both
-  feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows. As a Templar she “comes with a hammer specifically” (Q383): “it was her father's hammer, he was a blacksmith” (Q384).
+  feel a hollow place where the relationship should be” (Q238), and Ricberta takes holy vows. As a Templar she “comes with a hammer specifically” (Q383): “it was her father's hammer, he was a blacksmith” (Q384). After he died “her mother kept it, she refused to sell it” (Q385).
 - **Kest** is a thief from a shrunken city who argues with herself aloud. The other voice used to be her twin
   brother's. The worthless thing she stole carries his birth sign, and it will matter. *Open: what it proves.*
 - **Hedron** is a smuggler who says everyone owes him and hardly ever collects.
@@ -419,7 +419,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 ## What Nick still has to decide
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q385.** Where has the hammer been since Ricberta's father died?
 - **Q382.** Weapon names for the pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

@@ -14,7 +14,6 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 Next number: 386. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q385.** Where has the hammer been since Ricberta's father died?
 - **Q382.** Weapon names for the pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1622,6 +1621,8 @@ lance + rite (Q385).*
 
 ### Q385: the hammer never breaks, and the Astrata (2026-12-24)
 
-*Q385: Where has the hammer been since Ricberta's father died? (still open)*
+*Q385: Where has the hammer been since Ricberta's father died?*
 
 > make the hammer unbreakable, lance and rite is Astrata
+
+> her mother kept it, she refused to sell it
