@@ -164,7 +164,8 @@ would have this poison”, and that “his city state prefers strong trading rel
 (Q348).
 Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
-maneuvering was impacting government, generic stuff” (Q338). 
+maneuvering was impacting government, generic stuff” (Q338). As for the Tiger
+organization, the southern cities' shared spies, “He's from a rival city state and actively works against them” (Q359).
 
 They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
@@ -417,9 +418,9 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q359.** What is Hedron to the Tiger organization?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q333.** Who is behind the stolen grain, and what do they want it for?
+- **Q333.** Who is behind the stolen grain, and what do they want it for? (Half answered: the captain at the weighbridge met
+  the Tigers' deputy commander, Q357 and Q358. What the Tigers want with it is open.)
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

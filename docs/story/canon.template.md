@@ -164,7 +164,8 @@ would have this poison”, and that “his city state prefers strong trading rel
 (Q348).
 Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
-maneuvering was impacting government, generic stuff” (Q338). 
+maneuvering was impacting government, generic stuff” (Q338). As for the Tiger
+organization, the southern cities' shared spies, “He's from a rival city state and actively works against them” (Q359).
 
 They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading

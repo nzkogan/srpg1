@@ -13,9 +13,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 Next number: 360. Move a question to "Answers" when Nick answers it.
 
-- **Q359.** What is Hedron to the Tiger organization?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q333.** Who is behind the stolen grain, and what do they want it for?
+- **Q333.** Who is behind the stolen grain, and what do they want it for? (Half answered: the captain at the weighbridge met
+  the Tigers' deputy commander, Q357 and Q358. What the Tigers want with it is open.)
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1409,3 +1409,12 @@ isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches f
 
 *Note:* canon has twelve cities in the River Kingdoms and names three: Anbar, Nirash and Eresh. The workbook says they are
 "indifferent" to the war.
+
+### Q359: Hedron and the Tigers (2026-12-24)
+
+*Q359: What is Hedron to the Tigers?*
+
+> He's from a rival city state and actively works against them
+
+*Note:* this sits beside Q338, where his orders were routine, and Q348, where he doesn't know why the men at the granary had
+the poison. His city isn't named yet; it isn't one of the four.
