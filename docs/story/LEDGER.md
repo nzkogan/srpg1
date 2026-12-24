@@ -1591,4 +1591,6 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > no need to overwrite if we already have something
 
+> gauntlet + rite is Monk, sword + lance is chevalier
+
 *So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini and Astrata are spare names.*

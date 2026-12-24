@@ -188,8 +188,8 @@ func _income_and_unlocks() -> void:
 	for cls in root.get_node("Canon").get_table("classes"):
 		if cls.get("unlock_map_id") != null:
 			all_unlocks[cls["class_id"]] = cls["unlock_map_id"]
-	check(all_unlocks.size() == 10 and all_unlocks["cls_tzitzimitl"] == "map_p_simurgh", "nine hybrid classes and the Tzitzimitl carry an unlock map")
-	check(not _p.is_class_unlocked("cls_spellblade") and _p.on_map_won("map_r16") == ["Spellblade", "Arcane Knight", "Battlemage", "Sagittarian"], "the four tome classes stay locked until Sarn")
+	check(all_unlocks.size() == 12 and all_unlocks["cls_tzitzimitl"] == "map_p_simurgh", "eleven hybrid classes and the Tzitzimitl carry an unlock map")
+	check(not _p.is_class_unlocked("cls_spellblade") and _p.on_map_won("map_r16") == ["Spellblade", "Arcane Knight", "Battlemage", "Sagittarian", "Chevalier", "Monk"], "the six classes named for the crests stay locked until Sarn")
 
 func _certification() -> void:
 	check(_p.promotion_fee(15) == 300 and _p.promotion_fee(16) == 400 and _p.promotion_fee(20) == 800, "fee: 300 at 15, +100 a level after")

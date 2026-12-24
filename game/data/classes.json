@@ -973,5 +973,35 @@
     "unlock_map_id": "map_r16",
     "map_actions": null,
     "certifies_into": null
+  },
+  {
+    "class_id": "cls_chevalier",
+    "name": "Chevalier",
+    "tier": "hybrid",
+    "art_primary": "sword",
+    "art_secondary": "lance",
+    "movement": "infantry",
+    "promotes_from": "cls_tr_sword",
+    "signature_skill": null,
+    "provenance": "setting-new",
+    "notes": "NICK's name and pair (ledger Q382). DRAFTED: on foot, no signature skill. Opens after Sarn, standing in for Al-San's class crest until the shop is built.",
+    "unlock_map_id": "map_r16",
+    "map_actions": null,
+    "certifies_into": null
+  },
+  {
+    "class_id": "cls_monk",
+    "name": "Monk",
+    "tier": "hybrid",
+    "art_primary": "brawl",
+    "art_secondary": "faith",
+    "movement": "infantry",
+    "promotes_from": "cls_tr_brawl",
+    "signature_skill": null,
+    "provenance": "setting-new",
+    "notes": "NICK's name and pair (ledger Q382). DRAFTED: on foot, no signature skill. Opens after Sarn, standing in for Al-San's class crest until the shop is built.",
+    "unlock_map_id": "map_r16",
+    "map_actions": null,
+    "certifies_into": null
   }
 ]
