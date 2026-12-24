@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 376. Move a question to "Answers" when Nick answers it.
+Next number: 377. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q375.** What is the secret shop, and who runs it?
+- **Q376.** Where does the company find Al-San's shop?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1522,3 +1522,9 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *Q374: If he gets away, where does the company run into him and his people again?*
 
 > at the Stranded Harbour, he's working for the Tigers now
+
+### Q375: the secret shop (2026-12-24)
+
+*Q375: What is the secret shop, and who runs it?*
+
+> the secret shop holds unique weapons, tomes, and items, and is run by a Sarnian named Al-San

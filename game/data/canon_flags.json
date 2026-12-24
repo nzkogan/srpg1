@@ -17,7 +17,7 @@
     "flag_id": "flag_d03_boss",
     "question": "On the grain road, was the boss of Jost's gang caught, or did he get away?",
     "allowed_values": "caught | escaped",
-    "affects": "caught: the company holds the member card to a secret shop later in the game (TK: what is the shop, and who runs it?). escaped: he and two men are at the Stranded Harbour, working for the Tigers (ledger Q373, Q374).",
+    "affects": "caught: the company holds the member card to Al-San's secret shop, later in the game (ledger Q373, Q375; TK: where is it?). escaped: he and two men are at the Stranded Harbour, working for the Tigers (ledger Q373, Q374).",
     "severity": "info"
   }
 ]
