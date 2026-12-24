@@ -51,8 +51,9 @@ Sloane MS 3825). Quotes keep its spelling. A proposal for Nick to choose from, n
 
 - What everything costs, and how many of each there are.
 - **Nobody can use the three new weapons yet.** A unit's weapon types come from its class, and no class has gauntlet + sword,
-  axe + sword or gauntlet + bow. The class crests need three new classes to open, one for each pair; Nick
-  names them (Q382).
+  axe + sword or gauntlet + bow. The class crests need classes to open; Nick is naming them
+  from the grid in `WEAPON_PAIRS.md` (Q382). The Spellblade, Arcane Knight, Battlemage and Sagittarian exist now, and open
+  after the Sarn chapter until crests are built.
 - "Enhanced" suggests an ordinary shopping menu too, for a company without the card. The game has no shop of any kind yet.
 - Chapters 15 and 18 have the objective `purchase`, which was never built: neither can be won (tested 2026-12-24: every enemy
   beaten, 30 turns waited). Chapter 15 also blocks chapter 18 and the Throat Pass. Buying in battle and buying in a shop

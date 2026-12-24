@@ -1585,3 +1585,10 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > Sword-Lance is a Glaive, another sword gauntlet is the pata, sword + bow is the bow blade; axe + bow is the bayonet, lance +
 > gauntlet is the Katar
+
+> Lance + Bow class is Assini, gauntlet + tome is Astrata, tome + lance is Arcane Knight, tome + axe is Battlemage, tome +
+> sword is Spellblade, tome + bow is Sagittarian
+
+> no need to overwrite if we already have something
+
+*So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini and Astrata are spare names.*

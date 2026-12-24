@@ -15,19 +15,19 @@ Generated from the workbook by `tools/make_weapon_pairs.py`; add weapons in `too
 | **Gauntlet** | · | · | · | · | **?** | **?** |
 | **Tome** | · | · | · | · | · | Censer |
 
-## Classes that have both skills (10 of 21 pairs)
+## Classes that have both skills (14 of 21 pairs)
 
 | | Lance | Axe | Bow | Gauntlet | Tome | Rite |
 |---|---|---|---|---|---|---|
-| **Sword** | **?** | **?** | Fianna | **?** | **?** | Vitez / Exarch |
-| **Lance** | · | Billman | Immortal | **?** | **?** | Templar |
-| **Axe** | · | · | **?** | Jaguar knight | **?** | Ferryman |
-| **Bow** | · | · | · | **?** | **?** | Pardoner |
+| **Sword** | **?** | **?** | Fianna | **?** | Spellblade | Vitez / Exarch |
+| **Lance** | · | Billman | Immortal | **?** | Arcane Knight | Templar |
+| **Axe** | · | · | **?** | Jaguar knight | Battlemage | Ferryman |
+| **Bow** | · | · | · | **?** | Sagittarian | Pardoner |
 | **Gauntlet** | · | · | · | · | Ash Ascetic | **?** |
 | **Tome** | · | · | · | · | · | Miasma Warden |
 
 ## Gaps
 
-- **A class, but no weapon for it:** Sword + Rite, Lance + Bow, Lance + Rite, Axe + Rite, Bow + Rite, Gauntlet + Tome.
+- **A class, but no weapon for it:** Sword + Tome, Sword + Rite, Lance + Bow, Lance + Tome, Lance + Rite, Axe + Tome, Axe + Rite, Bow + Tome, Bow + Rite, Gauntlet + Tome.
 - **A weapon, but no class for it:** Sword + Lance, Sword + Axe, Sword + Gauntlet, Lance + Gauntlet, Axe + Bow, Bow + Gauntlet.
-- **Neither yet:** Sword + Tome, Lance + Tome, Axe + Tome, Bow + Tome, Gauntlet + Rite.
+- **Neither yet:** Gauntlet + Rite.
