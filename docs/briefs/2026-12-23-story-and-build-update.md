@@ -78,7 +78,7 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
 
 ## Open for Nick
 
-- Who is Yngis of Nirash, the one the captain in chapter 2 met? (Q358)
+- What is Hedron to the Tiger organization, the river cities' spies who met the captain in chapter 2? (Q359)
 - What does the family there give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?
