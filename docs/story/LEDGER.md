@@ -14,7 +14,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 Next number: 383. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q382.** Weapon names for the open pairs, then class names: `docs/design/WEAPON_PAIRS.md`
+- **Q382.** A class name for sword + axe, and weapon names for the 11 pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1592,5 +1592,10 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 > no need to overwrite if we already have something
 
 > gauntlet + rite is Monk, sword + lance is chevalier
+
+> make the Chevalier mounted; Sword + Gauntlet is Cestus; Sword + Axe is a Huscarl; Lance + Gauntlet is Guardian; Axe + Bow is
+> Warden; Bow + Gauntlet is Kyudoka
+
+> ah nevermind about the Huscarl
 
 *So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini and Astrata are spare names.*
