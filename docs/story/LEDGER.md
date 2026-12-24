@@ -11,9 +11,9 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 358. Move a question to "Answers" when Nick answers it.
+Next number: 359. Move a question to "Answers" when Nick answers it.
 
-- **Q357.** Who was the captain going to meet when he left his tent with a torch?
+- **Q358.** Who is Yngis in Nirash?
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q333.** Who is behind the stolen grain, and what do they want it for?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -1390,3 +1390,12 @@ isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches f
 *Q356: What did Ricberta see or hear that makes her think the captain was bribed?*
 
 > She saw the captain leave his tent with a torch
+
+### Q357: who the captain met (2026-12-24)
+
+*Q357: Who was the captain going to meet?*
+
+> the captain met Yngis of Nirash
+
+*Note:* Nirash is already in canon, a delta city of the River Kingdoms. Those are the river cities the hemsap comes from
+(Q347) and Hedron's employers (Q336). Yngis is new.
