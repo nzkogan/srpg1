@@ -8,7 +8,7 @@ import openpyxl
 NOTE = "OVERLAP WEAPON, sold by Al-San (NICK, ledger Q379). Numbers DRAFTED. No class has this pair yet. "
 ROWS = [
     {'weapon_id': 'wpn_tiger_shuriken', 'name': 'Tiger Shuriken', 'art': 'sword', 'might': 6, 'hit': 85, 'crit': 10,
-     'weight': 4, 'uses': 25, 'range_min': 1, 'range_max': 2, 'req_arts': 'brawl|sword', 'notes': NOTE + 'Light, near or far.'},
+     'weight': 4, 'uses': 25, 'range_min': 1, 'range_max': 2, 'req_arts': 'brawl|sword', 'notes': NOTE + 'Light, near or far. "the go-to weapon of the Tigers" (NICK, ledger Q380).'},
     {'weapon_id': 'wpn_bardiche', 'name': 'Bardiche', 'art': 'axe', 'might': 11, 'hit': 70, 'crit': 5,
      'weight': 12, 'uses': 25, 'range_min': 1, 'range_max': 1, 'req_arts': 'axe|sword', 'notes': NOTE + 'Heavy, and the hardest hitter of the overlap weapons.'},
     {'weapon_id': 'wpn_slingshot', 'name': 'Slingshot', 'art': 'bow', 'might': 6, 'hit': 80, 'crit': 0,

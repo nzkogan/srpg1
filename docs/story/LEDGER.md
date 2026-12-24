@@ -11,10 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 381. Move a question to "Answers" when Nick answers it.
+Next number: 383. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q380.** Who made the accessories named after demons?
+- **Q381.** How does Al-San come to have the Tigers' own weapon for sale?
+- **Q382.** What are the three classes the crests open called? (gauntlet + sword, axe + sword, gauntlet + bow)
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1562,3 +1563,10 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 > associated with each
 
 *Whose any of it was is still open. The research is in `docs/design/SHOP_DESIGN.md`.*
+
+### Q380: the acolytes, the crests and the shuriken (2026-12-24)
+
+*Q380: Who made the accessories named after demons?*
+
+> acolytes of the demons made the accessories; Al-San sells class crests that open up weapon possibilities; the shuriken
+> are the go-to weapon of the Tigers

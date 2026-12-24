@@ -1,6 +1,6 @@
 # Al-San's shop
 
-Not built. This page collects what Nick has decided (story ledger, Q373 to Q379, 2026-12-24), so it can be built in one go.
+Not built. This page collects what Nick has decided (story ledger, Q373 to Q380, 2026-12-24), so it can be built in one go.
 
 ## Decided
 
@@ -15,6 +15,9 @@ Not built. This page collects what Nick has decided (story ledger, Q373 to Q379,
 - **New combination weapons** (Q379): "Tiger Shuriken are a new combination item sold there (gauntlet + sword), the bardiche
   (axe + sword), the slingshot (gauntlet + bow)". In the workbook with drafted numbers; nothing hands them out yet.
 - **Accessories** (Q379): "named after demons enhancing each main stat type, we'll research the demon associated with each".
+- **Who made them** (Q380): "acolytes of the demons made the accessories".
+- **Class upgrade items are class crests** (Q380): "Al-San sells class crests that open up weapon possibilities".
+- **The shuriken** (Q380) "are the go-to weapon of the Tigers".
 
 ## Research: a demon for each stat (2026-12-24)
 
@@ -41,15 +44,15 @@ Sloane MS 3825). Quotes keep its spelling. A proposal for Nick to choose from, n
   the Censer (reason and faith). The Maul and the Censer can't be found anywhere in the game today.
 - **Accessories:** only Tyra's amulet, as a gift that always applies and takes no slot (`Progression.gifts`). An accessory you
   buy and hand to anyone needs a slot and a way to move it.
-- **Class upgrade items:** none. Certifying costs gold from level 15 and nothing else, so what would the item do?
+- **Class crests:** none. Certifying costs gold from level 15 and nothing else. A crest opens a class that gold alone can't.
 - **Permanent stat boosts:** none.
 
 ## To settle before building
 
 - What everything costs, and how many of each there are.
-- What a class upgrade item does that gold doesn't: certify early, skip the fee, or open a class nobody else teaches.
 - **Nobody can use the three new weapons yet.** A unit's weapon types come from its class, and no class has gauntlet + sword,
-  axe + sword or gauntlet + bow. Classes that do, opened by Al-San's class upgrade items, would answer both points at once.
+  axe + sword or gauntlet + bow. The class crests need three new classes to open, one for each pair; Nick
+  names them (Q382).
 - "Enhanced" suggests an ordinary shopping menu too, for a company without the card. The game has no shop of any kind yet.
 - Chapters 15 and 18 have the objective `purchase`, which was never built: neither can be won (tested 2026-12-24: every enemy
   beaten, 30 turns waited). Chapter 15 also blocks chapter 18 and the Throat Pass. Buying in battle and buying in a shop
