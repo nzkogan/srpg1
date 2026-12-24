@@ -4,12 +4,12 @@ Nick, 2026-12-24: "let's create a quick matrix showing weapon by weapon combinat
 already have), then we'll do a matrix of classes based on weapon x weapon mastery". Names are Nick's; **?** is open.
 Generated from the workbook by `tools/make_weapon_pairs.py`; add weapons in `tools/canon_edits/weapon_pairs.py`.
 
-## Weapons that need both skills (17 of 21 pairs)
+## Weapons that need both skills (20 of 21 pairs)
 
 | | Lance | Axe | Bow | Gauntlet | Tome | Rite |
 |---|---|---|---|---|---|---|
-| **Sword** | Glaive | Bardiche | Bow Blade | Tiger Shuriken / Pata | Athame | **?** |
-| **Lance** | · | Halberd | **?** | Katar | **?** | **?** |
+| **Sword** | Glaive | Bardiche | Bow Blade | Tiger Shuriken / Pata | Athame | Reliquary Sword |
+| **Lance** | · | Halberd | Atlatl | Katar | **?** | Vesper |
 | **Axe** | · | · | Bayonet | Maul | Labrys | Hammer |
 | **Bow** | · | · | · | Slingshot | Astrolabe | Indulgence |
 | **Gauntlet** | · | · | · | · | Lamin | Vajra |
@@ -28,6 +28,6 @@ Generated from the workbook by `tools/make_weapon_pairs.py`; add weapons in `too
 
 ## Gaps
 
-- **A class, but no weapon for it:** Sword + Rite, Lance + Bow, Lance + Tome, Lance + Rite.
+- **A class, but no weapon for it:** Lance + Tome.
 - **A weapon, but no class for it:** none.
 - **Neither yet:** none.
