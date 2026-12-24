@@ -16,6 +16,6 @@ else:
 for k, v in {'settlement_id': 'set_cyrgus', 'name': 'Cyrgus', 'polity_id': 'pol_rivers', 'status': 'living', 'region_id': 'rgn_glass_flats',
              'notes': "NICK (story ledger): Hedron's city (Q361); a rival of the four southern cities (Q359); prefers strong trading "
                       "relationships (Q348). He \"misses the sheep's milk cheese, the rolling hills, the minstrels, his dog\" (Q363). "
-                      "DRAFTED: its region, taken from the other River Kingdoms cities."}.items():
+                      "At the north end of the River Kingdoms: the old painted map's second Kesh (world_map_with_forges.png)."}.items():
     ws.cell(r, h[k]).value = v
 wb.save('canon.xlsx')
