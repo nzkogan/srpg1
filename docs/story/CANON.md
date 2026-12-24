@@ -145,16 +145,37 @@ You start on one side of the old war or the other. Both routes begin with hungry
 them.
 
 **With the Diadem**, it starts at night on the capital's docks, in *The tally house*, with grain missing. The Avatar is
-“about to clock out” when somebody “tells him there are issues at the grainary, but they can't be arsed to go” (Q328).
+“about to clock out” (Q328) when “Some guy named Rickard” (Q343) says shipments are overdue at the granary, and that he
+can't be arsed to go and see why.
 “By the time the Avatar gets there night is falling” (Q328), and there are “Several men loading grain sacks onto a
 cart” (Q329). “The Avatar asks them who signed off on this” (Q330). They answer “'who's
 askin'?' And start to fight” (Q331). The Avatar “uses his training from the monks to fend off several attackers” (Q249),
-and Sigrun and Dietmar run in to help. The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
+and Sigrun and Dietmar run in to help. “Sigrun asks what's going on” (Q343). The theft is bigger than it looks: “Ultimately it's a conspiracy” (Q331), and the
 first sign is that “Their weapons are dipped in poison from the other side of the continent” (Q332). The one who
-recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He's there because “He's a spy”
+recognizes it is Hedron, a smuggler and “a worldly fellow” (Q334), who later joins you. He steps out of
+hiding because “Dietmar is grazed by the poison, Hedron has an antidote and offers it freely” (Q339). He says it “brusquely, 'Step aside, I'm here to help'” (Q344).
+Dietmar asks: “Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?” (Q340)
+Hedron answers: “A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers either.” (Q341)
+“The Avatar says, 'for better or for worse you have a sharp eye. Can we buy you a drink?'” (Q342)
+“Hedron tells them over the drink” (Q345) what it was: “This blade was coated in hemsap, the salve I gave you will prevent
+further damage but you nearly had one less arm to swing that weapon of yours” (Q346). It comes “from the river cities, where they take their various intrigues seriously”
+(Q347), and those are the people Hedron works for. What he keeps to himself is that “He doesn't know why these people
+would have this poison”, and that “his city state prefers strong trading relationships and doesn't want to be implicated”
+(Q348).
+Hedron is there because “He's a spy”
 (Q335), and “he's spying for the River Kingdom” (Q336). His orders were routine: “Monitor trade and how religious
-maneuvering was impacting government, generic stuff” (Q338). In *The weighbridge* the army takes food from a house that can't
-refuse, and a thief named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
+maneuvering was impacting government, generic stuff” (Q338). As for the Tiger
+organization, the southern cities' shared spies, “He's from a rival city state and actively works against them” (Q359).
+
+They leave the capital together. “The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the
+cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
+allies” (Q349). In *The weighbridge* they find “Soldiers loading a family's grain while the steward
+pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
+Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351): “She saw the captain leave his tent with a torch” (Q356).
+She doesn't know who he met. It was “Yngis of Nirash” (Q357), “the deputy commander of the
+Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). It's the captain who “is marked a traitor”, and “Ricberta
+isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
+named Kest, caught in the act, keeps one small worthless thing. In *The grain road* you learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
 
@@ -397,8 +418,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q339.** Hedron is a spy. Why does he step out and tell the Avatar about the poison?
-- **Q333.** Who is behind the stolen grain, and what do they want it for?
+- **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
+- **Q360.** What do the four southern river cities gain if the Diadem falls?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?

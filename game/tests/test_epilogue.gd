@@ -89,11 +89,12 @@ func _run() -> void:
 	check(ea["affiliation"] == "band" and ea["death_noun"] == "axe", "a looter is a band that swings an axe")
 	var m_d02 = root.get_node("Canon").find_by("maps", "map_id", "map_d02")
 	var m_k21 = root.get_node("Canon").find_by("maps", "map_id", "map_k21")
-	check(m_d02["enemy_polity_id"] == "pol_assembly" and m_k21["enemy_polity_id"] == null, "a Diadem-route map fields Assembly soldiers; a both-route map names none")
+	var m_d03 = root.get_node("Canon").find_by("maps", "map_id", "map_d03")
+	check(m_d02["enemy_polity_id"] == "pol_diadem" and m_d03["enemy_polity_id"] == "pol_assembly" and m_k21["enemy_polity_id"] == null, "a Diadem-route map fields Assembly soldiers, except the troop at the weighbridge; a both-route map names none")
 
 	# ---- classify: who gets the credit
 	var lev: Dictionary = {"archetype": _arch("Conscript levy"), "kind": "mook"}
-	var k: Dictionary = _e.classify(lev, "map_d02")
+	var k: Dictionary = _e.classify(lev, "map_d03")
 	check(k["type"] == "polity" and k["id"] == "pol_assembly" and k["noun"] == "lance", "a state's soldier on a Diadem map is the Assembly's")
 	k = _e.classify(lev, "map_k21")
 	check(k["type"] == "band" and k["who"] == "conscript levy", "...and on a map that names no polity, a band")
@@ -239,13 +240,13 @@ func _run() -> void:
 	m._enemy_phase()
 	check(not m.unit_positions.has("u_gunnar") and _e.is_pending("u_gunnar") and not _e.is_dead("u_gunnar"), "an enemy phase kill is pending")
 	var pr: Dictionary = _gs.epilogue["pending"]["u_gunnar"]
-	check(pr["killed_by_type"] == "polity" and pr["killed_by_id"] == "pol_assembly" and pr["noun"] == "lance" and pr["enemy_idx"] == 0 and not pr["own_action"], "...credited to an Assembly lance, with the enemy's index")
+	check(pr["killed_by_type"] == "polity" and pr["killed_by_id"] == "pol_diadem" and pr["noun"] == "lance" and pr["enemy_idx"] == 0 and not pr["own_action"], "...credited to a Diadem lance, with the enemy's index")
 	check(pr["weapon_id"] != "", "...with the weapon it carried")
 	var cap: Dictionary = m.capture_state()
 	check(cap["state"]["epilogue"]["pending"].has("u_gunnar"), "a mid-map suspension carries the pending fall")
 	m.map_won = true        # the setter runs _on_map_won
 	check(_e.is_dead("u_gunnar") and _d.is_gone("u_gunnar") and not _e.is_dead("u_ricberta"), "winning the map makes the fall final")
-	check(m._reward_text.contains("Gunnar fell at the weighbridge to an Assembly lance."), "the win screen reads the sentence (%s)" % m._reward_text)
+	check(m._reward_text.contains("Gunnar fell at the weighbridge to a Diadem lance."), "the win screen reads the sentence (%s)" % m._reward_text)
 	check(_e.death("u_gunnar")["weapon_fate"] == "lost_to_enemy", "the levy still stood and holds the weapon: lost")
 	m.queue_free()
 	await process_frame

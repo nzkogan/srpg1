@@ -56,13 +56,16 @@ Don't build it. (Q323 to Q327)
 | Two support talks after each chapter won | `game/scripts/supports.gd`, `game/scripts/support_viewer.gd` |
 
 Planned but not built: the Kindra chapter (`docs/design/KINDRA_DESIGN.md`, with Nick's scenes for it word for word).
-Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nick is writing it now.
+Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.txt` and
+`game/dialogue/sc_d01_post.txt`.
 
 ## Where graphics would help
 
 - **The support talks screen.** It has its own brief: `docs/briefs/2026-12-19-support-talks.md`.
 - **Healing and Chi Riposte have no look on the map.** The rules only write a line of text. The view is
   `game/scripts/map_view.gd`.
+- **The family's door in chapter 2 is a plain gold frame** (`add_visit` in `game/scripts/map_view.gd`; see
+  `docs/design/VISITS_DESIGN.md`). The company now fights the soldiers there, not the family's steward.
 - **The reunion has no art.** Portraits go in `game/art/portraits/` as `u_brandt.png`, `u_avatar.png`, `npc_tyra.png` and
   `npc_orion.png`. The backdrop is `game/art/backdrops/ch_m21.png`; one image covers all three scenes. Neither folder
   exists yet. Sizes are in `game/art/README.md`, and character sheets are in `docs/characters/` (none for Tyra or Orion).
@@ -75,6 +78,8 @@ Still placeholder text: chapter 1's opening, `game/dialogue/sc_d01_pre.txt`. Nic
 
 ## Open for Nick
 
-- Why does Hedron, a spy, tell the Avatar about the poison? (Q339)
+- The Tigers, the southern river cities' spies, want to starve the capital. What do their cities gain if the Diadem
+  falls? (Q360)
+- What does the family there give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

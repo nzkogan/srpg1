@@ -1,8 +1,9 @@
-# sc_d01_pre -- DRAFTED 2026-11-18 (vertical slice). A placeholder for Nick to rewrite.
-> Kaisareia, the dockside tally house. Night. The war ended a year ago; the grain did not come back with the peace.
-Avatar: The ledger says four hundred sacks came off the ships this week. The warehouse says two hundred and ten. One of them is lying, and ledgers don't eat.
-Sigrun: There's a crew in the lanes. They've been carrying sacks out the back since the bell.
-Dietmar: In my day the watch would have cleared the quay before the clerks lit their candles.
-Avatar: In your day there was a watch. Tonight there's us. The door first: whoever holds the tally house holds the count.
-Sigrun: The lanes are too narrow for a horse.
-Dietmar: Then I'll go round by the water. I've ridden further for less.
+# sc_d01_pre -- the opening, from NICK's answers (2026-12-23, story ledger Q328 to Q331, Q343 and Q249). The spoken lines are his.
+# The narration only puts his staging in order.
+> The Avatar is about to clock out. The boss has already left.
+> Rickard tells them that shipments are past due at the granary, but he can't be arsed to see why this late in the day.
+> By the time the Avatar gets there, night is falling. Several men are loading grain sacks onto a cart.
+Avatar: Who signed off on this?
+Thief: Who's askin'?
+> Sigrun and Dietmar run in.
+Sigrun: What's going on?

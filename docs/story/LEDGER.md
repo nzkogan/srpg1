@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 340. Move a question to "Answers" when Nick answers it.
+Next number: 361. Move a question to "Answers" when Nick answers it.
 
-- **Q339.** Hedron is a spy. Why does he step out and tell the Avatar about the poison?
-- **Q333.** Who is behind the stolen grain, and what do they want it for?
+- **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
+- **Q360.** What do the four southern river cities gain if the Diadem falls?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1222,7 +1222,7 @@ lines are still to come, and `sc_d01_pre` stays a placeholder until then.
 
 > they tell the Avatar 'who's askin'?' And start to fight. Ultimately it's a conspiracy
 
-*Note:* who is behind it is still open (Q333).
+*Note:* who is behind it is answered in Q357, Q358 and Q333.
 
 ### Q332: the first sign of the conspiracy (2026-12-23)
 
@@ -1264,3 +1264,162 @@ Kingdoms, twelve old cities. Kesh, the last oasis city of the Toll League, is Es
 *Q338: What did the River Kingdoms send Hedron to find out?*
 
 > Monitor trade and how religious maneuvering was impacting government, generic stuff
+
+### Q339: why Hedron steps out (2026-12-23)
+
+*Q339: Hedron is a spy. Why does he step out and tell the Avatar about the poison?*
+
+> Dietmar is grazed by the poison, Hedron has an antidote and offers it freely
+
+### Q340: what Dietmar says after the antidote (2026-12-23)
+
+*Q340: What does Dietmar say to Hedron after the antidote?*
+
+> 'To whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?'
+
+His edit the same day: "It was a slip get rid of the 'to' in to whom". So the line is:
+
+> 'Whom do I have to thank for my sudden fortune? And why the hell is he at a granary at sundown?'
+
+### Q341: what Hedron answers (2026-12-23)
+
+*Q341: Dietmar asks who he is and why he's at a granary at sundown. What does Hedron answer?*
+
+> 'A concerned citizen at the right place at the right time. I must say, none of you lot strike me as day laborers
+> either.'
+
+Built: the opening scenes, `sc_d01_pre` and `sc_d01_post`, with TK lines where Nick hasn't written yet.
+
+### Q343: the two gaps before the fight (2026-12-23)
+
+*Q343: Who tells the Avatar about the granary, and which of Sigrun and Dietmar asks what's going on?*
+
+> Some guy named Rickard tells them that shipments are passed due at the granary, but he can't be be arsed to see why
+> this late in the day. Sigrun asks what's going on.
+
+### Q344: what Hedron says as he steps out (2026-12-23)
+
+*Q344: What does Hedron say as he steps out?*
+
+> Hedron tells the group brusquely, 'Step aside, I'm here to help'
+
+### Q342: the Avatar's reply to Hedron (2026-12-23)
+
+*Q342: What does the Avatar say to Hedron's "none of you lot strike me as day laborers either"?*
+
+> The Avatar says, 'for better or for worse you have a sharp eye. Can we buy you a drink?'
+
+### Q345: when Hedron explains the poison (2026-12-23)
+
+*Q345: How does Hedron tell them the poison is from the other side of the continent?*
+
+> Hedron tells them over the drink
+
+*Note:* his words are still open (Q346).
+
+### Q346: what Hedron says about the poison (2026-12-23)
+
+*Q346: Over the drink, what does Hedron say about the poison, in his own words?*
+
+> Hedron says 'Hard to say anyone that's been poisoned is lucky, but Dietmar this was your day. This blade was coated in
+> hemsap, the salve I gave you will prevent further damage but you nearly had one less arm to swing that weapon of
+> yours.'
+
+*Note:* the poison is hemsap, it costs a limb, and the antidote is a salve.
+
+### Q347: where hemsap comes from (2026-12-23)
+
+*Q347: Where does hemsap come from?*
+
+> The hemsap is from the river cities, where they take their various intrigues seriously
+
+*Note:* the river cities are the River Kingdoms, Hedron's employers (Q336).
+
+### Q348: what Hedron leaves out (2026-12-23)
+
+*Q348: Hemsap comes from the cities Hedron spies for. What does he leave out when he tells the company about it?*
+
+> He doesn't know why these people would have this poison, his city state prefers strong trading relationships and
+> doesn't want to be implicated
+
+### Q349: why the four stick together (2026-12-23)
+
+*Q349: After that drink, what makes the Avatar, Sigrun, Dietmar and Hedron stick together?*
+
+> The Avatar has a contract to execute the audit and Sigrun and Dietmar could use the cash; Hedron is traveling that way
+> anyway to try and figure out what's going on with grain supplies with his trading allies
+
+### Q350: what they walk in on at the weighbridge (2026-12-23)
+
+*Q350: When the company reaches the weighbridge, what do they walk in on?*
+
+> Soldiers loading a family's grain while the steward pleads
+
+### Q351: who they fight at the weighbridge (2026-12-24)
+
+*Q351: At the weighbridge, who does the company end up fighting?*
+
+> The soldiers, Ricberta switches sides when the steward pleads; you can get a helpful item if you reach the family in FE
+> GBA style; after the battle Ricberta discloses that the boss of the troop (and level) likely took a bribe before they
+> reached the area
+
+### Q352: what Ricberta is to the Diadem afterwards (2026-12-24)
+
+*Q352: After Ricberta turns on her own captain, what is she to the Diadem?*
+
+> the captain is marked a traitor, Ricberta isn't really being seditious
+
+This replaced an answer he had sent just before and interrupted: "She's a deserter, but Sigrun vouches for her". So she
+isn't a deserter, and Q235 stands. He hasn't said whether Sigrun still vouches for her.
+
+### Q353: what Ricberta says when she switches sides (2026-12-24)
+
+*Q353: What does Ricberta say when she switches sides?*
+
+> Ricberta says 'This isn't what I signed up for'
+
+### Q355: what the steward says (2026-12-24)
+
+*Q355: What does the steward say?*
+
+> The steward says 'The mother is pregnant, they don't have enough for the lot to survive'
+
+### Q356: why Ricberta suspects a bribe (2026-12-24)
+
+*Q356: What did Ricberta see or hear that makes her think the captain was bribed?*
+
+> She saw the captain leave his tent with a torch
+
+### Q357: who the captain met (2026-12-24)
+
+*Q357: Who was the captain going to meet?*
+
+> the captain met Yngis of Nirash
+
+*Note:* Nirash is already in canon, a delta city of the River Kingdoms. Those are the river cities the hemsap comes from
+(Q347) and Hedron's employers (Q336). Yngis is new.
+
+### Q358: who Yngis is (2026-12-24)
+
+*Q358: Who is Yngis in Nirash?*
+
+> Yngis in Nirash is the deputy commander of the Tiger organization, an intelligence alliance among the four southernmost
+> River kingdom city-states
+
+*Note:* canon has twelve cities in the River Kingdoms and names three: Anbar, Nirash and Eresh. The workbook says they are
+"indifferent" to the war.
+
+### Q359: Hedron and the Tigers (2026-12-24)
+
+*Q359: What is Hedron to the Tigers?*
+
+> He's from a rival city state and actively works against them
+
+*Note:* this sits beside Q338, where his orders were routine, and Q348, where he doesn't know why the men at the granary had
+the poison. His city isn't named yet; it isn't one of the four.
+
+### Q333: what the stolen grain is for (2026-12-24)
+
+*Q333: What do the Tigers want with the Diadem's grain?*
+
+> They want to starve the capital and destabilize the Diadem

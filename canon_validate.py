@@ -437,6 +437,15 @@ def main():
             rc = at.split(",")
             if who not in people or len(rc) != 2 or not all(x.isdigit() for x in rc) or int(rc[0]) >= m["height"] or int(rc[1]) >= m["width"]:
                 fail("c07", "blocking", f"maps.{mid}", f"start_tiles '{part}' is not a known person on a tile inside the map (id:row,col)")
+    weapon_ids = {w["weapon_id"] for w in tabs["weapons"]}
+    for mid, m in maps_by_id.items():
+        for part in str(m.get("visits") or "").split("|"):
+            if not part:
+                continue
+            at, _, wid = part.partition(":")
+            rc = at.split(",")
+            if wid not in weapon_ids or len(rc) != 2 or not all(x.isdigit() for x in rc) or int(rc[0]) >= m["height"] or int(rc[1]) >= m["width"]:
+                fail("c07", "blocking", f"maps.{mid}", f"visits '{part}' is not a tile inside the map and a weapon (row,col:weapon_id)")
     for mid, m in maps_by_id.items():
         need = m.get("cargo_needed")
         if need in (None, "", 0):

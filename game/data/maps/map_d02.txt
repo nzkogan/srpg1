@@ -1,8 +1,9 @@
 # map_d02 -- The weighbridge   16 x 12   (layout DRAFTED 2026-11-18, vertical slice)
 #   . open ground   h hedgerow (blocks riding only)   d the estate gate (riding)
 #   * the weighbridge (seize). The estate hedge stops a rider except at the gate on the far side.
+#   b the family's house; its door is the tile below it, 1,14 (maps.visits)
 
-................
+.............bb.
 ..*.............
 ................
 hhhhhhhhhhhhhddd

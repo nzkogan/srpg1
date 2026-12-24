@@ -344,34 +344,45 @@
     "scene_id": "sc_d01_pre",
     "chapter_id": "ch_d01",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|u_sigrun|u_dietmar",
+    "speaker_ids": "u_avatar|npc_granary_thief|u_sigrun",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "The tally house at night. The ledger and the warehouse disagree by half; a crew is carrying sacks out through the lanes. The lanes are too narrow for a horse.",
+    "summary": "The Avatar, about to clock out, finds several men loading grain sacks onto a cart and asks who signed off on this.",
     "status": "drafted",
-    "word_count": "122"
+    "word_count": "70"
   },
   {
     "scene_id": "sc_d01_post",
     "chapter_id": "ch_d01",
     "type": "post-battle",
-    "speaker_ids": "u_avatar|u_hedron",
+    "speaker_ids": "u_dietmar|u_hedron|u_avatar",
     "depends_on_flags": null,
-    "depends_on_units": null,
-    "summary": "Hedron's manifest says what the Avatar's ledger says. The difference left on a boat. Hedron offers credit against the shortfall, on fair terms.",
+    "depends_on_units": "u_dietmar",
+    "summary": "Dietmar is grazed by poison from the other side of the continent. Hedron has the antidote and offers it freely.",
     "status": "drafted",
-    "word_count": "87"
+    "word_count": "151"
   },
   {
     "scene_id": "sc_d02_pre",
     "chapter_id": "ch_d02",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|u_emmerich|u_ricberta",
+    "speaker_ids": "npc_weighbridge_steward|u_ricberta",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "A requisition writ for a house that has already said no. Emmerich's figures are the Baron's; Ricberta knows the writ a little too well for someone who had it read to her. The levies in the field were farmers last week.",
+    "summary": "Soldiers load a family's grain while the steward pleads. Ricberta, who came with them, switches sides.",
     "status": "drafted",
-    "word_count": "118"
+    "word_count": "37"
+  },
+  {
+    "scene_id": "sc_d02_ricberta",
+    "chapter_id": "ch_d02",
+    "type": "post-battle",
+    "speaker_ids": "u_ricberta",
+    "depends_on_flags": null,
+    "depends_on_units": "u_ricberta",
+    "summary": "Ricberta tells the company that the boss of the troop likely took a bribe before they reached the area.",
+    "status": "drafted",
+    "word_count": "39"
   },
   {
     "scene_id": "sc_d02_post",
