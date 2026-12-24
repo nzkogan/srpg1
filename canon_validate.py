@@ -90,7 +90,7 @@ DECLARED_GAPS = {
 MATRIX_ARTS = ["sword", "lance", "axe", "bow", "brawl", "reason", "faith"]
 MATRIX_MOVES = ["infantry", "armor", "riding", "flying"]
 WEAPON_TIERS = ["worn", "basic", "mid", "high", "legendary", "mythic"]
-WEAPON_EFFECTS = {"heal_allies", "unmake", "pull", "res_strike", "renew", "drain", "recoil"}
+WEAPON_EFFECTS = {"heal_allies", "unmake", "pull", "res_strike", "renew", "drain", "recoil", "unbreakable"}
 SPECIALTY_ARTS = {"edged": {"sword"}, "hafted": {"lance", "axe"}, "missile": {"bow"}}
 
 MAX_CONSECUTIVE_SAME_VERB = 2

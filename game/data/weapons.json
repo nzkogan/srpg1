@@ -1037,10 +1037,10 @@
     "uses": 25,
     "range_min": 1,
     "range_max": 1,
-    "notes": "OVERLAP WEAPON (NICK, ledger Q383). Numbers DRAFTED. Ricberta receives it on becoming a Templar.",
+    "notes": "OVERLAP WEAPON (NICK, ledger Q383). Numbers DRAFTED. Ricberta receives it on becoming a Templar. It was her father's, a blacksmith (Q384). Never wears out (NICK, Q385).",
     "req_arts": "axe|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": "unbreakable"
   }
 ]

@@ -15,7 +15,7 @@ Next number: 386. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q385.** Where has the hammer been since Ricberta's father died?
-- **Q382.** A class name for lance + rite, and weapon names for the pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
+- **Q382.** Weapon names for the pairs that have a class but no weapon: `docs/design/WEAPON_PAIRS.md`
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1601,7 +1601,8 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 
 > sword and axe can be vanguard
 
-*So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini and Astrata are spare names.*
+*So lance + bow stays the Immortal and gauntlet + tome stays the Ash Ascetic. Assini is a spare name; Astrata went to
+lance + rite (Q385).*
 
 ### Q383: Ricberta's hammer (2026-12-24)
 
@@ -1618,3 +1619,9 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *Q384: Whose hammer was it before it was Ricberta's?*
 
 > it was her father's hammer, he was a blacksmith
+
+### Q385: the hammer never breaks, and the Astrata (2026-12-24)
+
+*Q385: Where has the hammer been since Ricberta's father died? (still open)*
+
+> make the hammer unbreakable, lance and rite is Astrata

@@ -85,7 +85,7 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
   smuggle rare metals for weapons, and coffee, over the mountains.
 - Bandits hired by the Tigers wait on the grain road in chapter 3. Jost joins
   there, because they never paid his gang. The Avatar talks Jost round mid-battle.
-  What is the lance + rite class called, and the weapons for pairs that have only a class? (Q382) Where has the hammer been since Ricberta's father died? (Q385)
+  What are the weapons for pairs that have only a class? (Q382) Where has the hammer been since Ricberta's father died? (Q385)
 - What does the family at the weighbridge in chapter 2 give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

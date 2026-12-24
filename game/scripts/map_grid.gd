@@ -2608,7 +2608,7 @@ func _uses_of(unit: Dictionary) -> int:
 	if unit.get("weapon_id", "") != "" or not _is_roster_unit(unit):
 		return -1
 	var equipped := Equipment.equipped(unit.get("punit_id", ""))
-	return int(equipped["uses"]) if not equipped.is_empty() else -1
+	return int(equipped["uses"]) if not equipped.is_empty() and not Equipment.is_unbreakable(equipped["weapon_id"]) else -1
 
 ## Charges `strikes` uses to the unit's weapon; returns " X's Y breaks!" if that
 ## broke it, else "".

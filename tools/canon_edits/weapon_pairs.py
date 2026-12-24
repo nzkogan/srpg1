@@ -27,7 +27,9 @@ for wid, name, art, req, might, hit, crit, weight, uses, lo, hi in PAIRS:
            'uses': uses, 'range_min': lo, 'range_max': hi, 'req_arts': req, 'convoy_qty': 0,
            'notes': 'OVERLAP WEAPON (NICK, ledger Q382). Numbers DRAFTED. Nothing hands it out yet.'}
     if wid == 'wpn_hammer':
-        row['notes'] = 'OVERLAP WEAPON (NICK, ledger Q383). Numbers DRAFTED. Ricberta receives it on becoming a Templar.'
+        row['notes'] = ("OVERLAP WEAPON (NICK, ledger Q383). Numbers DRAFTED. Ricberta receives it on becoming a Templar. It was "
+                        "her father's, a blacksmith (Q384). Never wears out (NICK, Q385).")
+        row['effect'] = 'unbreakable'
     for k, v in row.items():
         ws.cell(row=at, column=hdr.index(k) + 1).value = v
 wb.save('canon.xlsx')

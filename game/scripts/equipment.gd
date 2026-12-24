@@ -49,7 +49,13 @@ func weapon_name(weapon_id: String) -> String:
 
 ## "Iron Sword (45)" -- or "Taker's Iron Sword (45)" once it has marks (see Provenance).
 func describe(entry: Dictionary) -> String:
+	if is_unbreakable(entry["weapon_id"]):
+		return Provenance.name_of(entry)
 	return "%s (%d)" % [Provenance.name_of(entry), entry["uses"]]
+
+## weapons.effect "unbreakable": it never spends a use (Ricberta's hammer; Nick, story ledger Q385).
+func is_unbreakable(weapon_id: String) -> bool:
+	return str(weapon_row(weapon_id).get("effect", "")) == "unbreakable"
 
 ## The arts a unit is proficient in: their class's primary and secondary art
 ## (the secondary column holds a movement type for order-tier classes, which
@@ -153,6 +159,8 @@ func spend_use(unit_id: String, count: int = 1) -> Dictionary:
 	if i < 0 or count <= 0:
 		return {}
 	var inv := inventory(unit_id)
+	if is_unbreakable(inv[i]["weapon_id"]):
+		return {}
 	inv[i]["uses"] = maxi(0, int(inv[i]["uses"]) - count)
 	if inv[i]["uses"] > 0:
 		return {}

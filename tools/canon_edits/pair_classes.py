@@ -2,7 +2,8 @@
 axe is Battlemage, tome + sword is Spellblade, tome + bow is Sagittarian"; "gauntlet + rite is
 Monk, sword + lance is chevalier"; "make the Chevalier mounted; Sword + Gauntlet is Cestus; Sword + Axe is a Huscarl; Lance +
 Gauntlet is Guardian; Axe + Bow is Warden; Bow + Gauntlet is Kyudoka", then
-"nevermind about the Huscarl"; "sword and axe can be vanguard". Lance + bow and gauntlet + tome keep the Immortal
+"nevermind about the Huscarl"; "sword and axe can be vanguard"; "lance and rite is
+Astrata". Lance + bow and gauntlet + tome keep the Immortal
 and the Ash Ascetic: "no need to overwrite if we already have something". Re-runnable.
 DRAFTED: hybrid tier, on foot like every hybrid (the Chevalier rides: Nick), grown from the weapon's Trained class, no signature skill. They open after the
 Sarn chapter (map_r16), standing in for Al-San's class crests (Q380) until the shop is built.
@@ -14,7 +15,8 @@ NEW = [('cls_spellblade', 'Spellblade', 'sword'), ('cls_arcane_knight', 'Arcane 
        ('cls_chevalier', 'Chevalier', 'sword', 'lance'), ('cls_monk', 'Monk', 'brawl', 'faith'),
        ('cls_cestus', 'Cestus', 'brawl', 'sword'),
        ('cls_guardian', 'Guardian', 'lance', 'brawl'), ('cls_warden', 'Warden', 'axe', 'bow'),
-       ('cls_kyudoka', 'Kyudoka', 'bow', 'brawl'), ('cls_vanguard', 'Vanguard', 'axe', 'sword')]
+       ('cls_kyudoka', 'Kyudoka', 'bow', 'brawl'), ('cls_vanguard', 'Vanguard', 'axe', 'sword'),
+       ('cls_astrata', 'Astrata', 'lance', 'faith')]
 RIDES = {'cls_chevalier'}
 wb = openpyxl.load_workbook('canon.xlsx')
 ws = wb['classes']
