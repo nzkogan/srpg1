@@ -43,5 +43,4 @@ away there are more enemies in a later map". Built because Nick decided it, thou
 - **If he got away** he is "at the Stranded Harbour, he's working for the Tigers now" (Q374): on `map_d07`'s seize tile, with
   two men. `encounter_spawns.only_if` (`flag_id=value`) puts a row on the map only then; `arrival_line` shows as it opens.
   Drafted: the two men, where they stand, the same stats as before, and that he doesn't run a second time or drop the card.
-- **Not built:** the secret shop, which "holds unique weapons, tomes, and items, and is run by a Sarnian named Al-San" (Q375).
-  It is in Sarn, in chapter 18 (Q376). It needs a stock list and prices. The game has no shop of any kind yet. Until then the card does nothing.
+- **Not built:** the secret shop the card opens; see `SHOP_DESIGN.md`. Until then the card does nothing.

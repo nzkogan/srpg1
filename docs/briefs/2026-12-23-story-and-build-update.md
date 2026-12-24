@@ -85,7 +85,7 @@ Chapter 1's opening is now written, in Nick's words: `game/dialogue/sc_d01_pre.t
   smuggle rare metals for weapons, and coffee, over the mountains.
 - Bandits hired by the Tigers wait on the grain road in chapter 3. Jost joins
   there, because they never paid his gang. The Avatar talks Jost round mid-battle.
-  What happens when the company shows Al-San the member card? (Q377)
+  What is on Al-San's shelves that the company can't get anywhere else? (Q378)
 - What does the family at the weighbridge in chapter 2 give whoever reaches them? (Q354; a Steel Lance stands in)
 - TK: what do Tyra, Orion, Bijou, Anjuli and the old monk look like?
 - Is chapter 1's building on the map the tally house, or the granary?

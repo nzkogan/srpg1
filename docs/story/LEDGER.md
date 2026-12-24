@@ -11,10 +11,10 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 378. Move a question to "Answers" when Nick answers it.
+Next number: 379. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
-- **Q377.** What happens when the company shows Al-San the member card?
+- **Q378.** What is on Al-San's shelves that the company can't get anywhere else?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -1538,3 +1538,10 @@ River Kingdoms, so that is where Cyrgus goes. It isn't one of the southern four 
 *No chapter was set in Sarn. Offered: move chapter 18, The Toll League, from Lade to Sarn, with Al-San's shop there.*
 
 > Move chapter 18 to Sarn
+
+### Q377: showing Al-San the card (2026-12-24)
+
+*Q377: What happens when the company shows Al-San the member card?*
+
+> Al-San says 'well friends, you either have interesting allies or interesting enemies. Right this way.' And then you get
+> the enhanced shopping menu
