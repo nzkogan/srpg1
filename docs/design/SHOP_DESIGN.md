@@ -1,6 +1,6 @@
 # Al-San's shop
 
-Not built. This page collects what Nick has decided (story ledger, Q373 to Q380, 2026-12-24), so it can be built in one go.
+Not built. This page collects what Nick has decided (story ledger, Q373 to Q381, 2026-12-24), so it can be built in one go.
 
 ## Decided
 
@@ -17,7 +17,7 @@ Not built. This page collects what Nick has decided (story ledger, Q373 to Q380,
 - **Accessories** (Q379): "named after demons enhancing each main stat type, we'll research the demon associated with each".
 - **Who made them** (Q380): "acolytes of the demons made the accessories".
 - **Class upgrade items are class crests** (Q380): "Al-San sells class crests that open up weapon possibilities".
-- **The shuriken** (Q380) "are the go-to weapon of the Tigers".
+- **The shuriken** (Q380) "are the go-to weapon of the Tigers". Al-San has them by "resale, Al-San knows lots of people" (Q381).
 
 ## Research: a demon for each stat (2026-12-24)
 
