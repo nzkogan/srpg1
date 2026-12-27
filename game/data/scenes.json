@@ -451,6 +451,17 @@
     "word_count": "30"
   },
   {
+    "scene_id": "sc_p_karkadann_home",
+    "chapter_id": "ch_p_karkadann",
+    "type": "post-battle",
+    "speaker_ids": "u_ricberta|npc_ricberta_mother",
+    "depends_on_flags": null,
+    "depends_on_units": "u_ricberta",
+    "summary": "Ricberta brings the silkroot home, and her mother is cured.",
+    "status": "drafted",
+    "word_count": "20"
+  },
+  {
     "scene_id": "sc_m21_pre",
     "chapter_id": "ch_m21",
     "type": "pre-battle",

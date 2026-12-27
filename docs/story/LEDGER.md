@@ -11,11 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 431. Move a question to "Answers" when Nick answers it.
+Next number: 433. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q430.** What happens when Ricberta brings the silkroot home to her mother?
+- **Q431.** If silkroot cures the plague, why hasn't it ended the plague?
+- **Q432.** What does Ricberta's mother say when she's well?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -36,7 +37,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who were the arms dealers who killed Hector Braso, and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
-- Does silkroot cure the plague (Q426) or treat it (Q418)? And who in the company can prepare it?
+- Who in the company can prepare the silkroot?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
@@ -1966,7 +1967,7 @@ chose. He ruled out local legend as "a bit cliche".
 > I cant be certain, but I believe I know what herb may help. In my travels I have seen successful application of silkroot,
 > with the right preparation can cure the plague.
 
-*Note:* Hedron says "cure"; Q418 said "treats". Which is true isn't settled.
+*Note:* Hedron says "cure"; Q418 said "treats". Q430 settles it: it cured Ricberta's mother.
 
 ### Q426, continued: the Avatar answers Hedron (2026-12-27)
 
@@ -1995,3 +1996,9 @@ chose. He ruled out local legend as "a bit cliche".
 *What does Ricberta say when she hears about the beast?*
 
 > Nothing will intimidate me now. How far to this beast of yours?
+
+### Q430: silkroot works (2026-12-27)
+
+*What happens when Ricberta brings the silkroot home to her mother?*
+
+> Her mother is cured

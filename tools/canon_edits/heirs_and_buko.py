@@ -1,9 +1,10 @@
 """The signs of an heir, Jost's and Maren's pasts, the war, Buko and the Dove Colony. 2026-12-27, Nick (story ledger,
-Q386 to Q429). Re-runnable: text is added once.
+Q386 to Q430). Re-runnable: text is added once.
 - units.history for Jost, Maren, Ricberta and the Avatar; notes on the sword, the two eras' public facts, Pintra, the towns.
-- set_buko; npc_ricberta_mother; two scenes for ch_p_karkadann (Buko, only with Ricberta; Jost's words, only with Jost).
+- set_buko; npc_ricberta_mother; three scenes for ch_p_karkadann (Buko and the way home, only with Ricberta; Jost's words, only
+  with Jost).
 - The Venerated's wound and hiding place are NOT here: TRUTH.md keeps those answers out of the game's data.
-Reverse: take out the text marked "NICK, ledger Q386" to "Q429", and delete the settlement, the npc and the two scenes."""
+Reverse: take out the text marked "NICK, ledger Q386" to "Q430", and delete the settlement, the npc and the three scenes."""
 import os
 import re
 
@@ -102,9 +103,10 @@ if POINT not in ids(claim):
 
 # ---- the Dove Colony
 put('chapters', {'chapter_id': 'ch_p_karkadann', 'story_job': (
-    'NICK (ledger Q417 to Q429): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
+    'NICK (ledger Q417 to Q430): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
     'traveling merchant brings the news; the paralogue "starts from checking in on her mom". Jost faces the beast he fled as '
-    'a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). OPEN: who does when either is missing.')})
+    'a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). Silkroot works: "Her mother is cured" (Q430). OPEN: who knows when either is missing; why it '
+    'hasn\'t ended the plague (Q431).')})
 put('scenes', {'scene_id': 'sc_p_karkadann_buko', 'chapter_id': 'ch_p_karkadann', 'type': 'pre-battle',
                'speaker_ids': 'u_ricberta|npc_ricberta_mother|u_hedron|u_avatar|u_jost', 'depends_on_units': 'u_ricberta',
                'summary': 'A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who '
@@ -113,8 +115,12 @@ put('scenes', {'scene_id': 'sc_p_karkadann_jost', 'chapter_id': 'ch_p_karkadann'
                'speaker_ids': 'u_jost', 'depends_on_units': 'u_jost',
                'summary': 'Jost, who fled the Karkadann as a child, speaks to it.', 'status': 'drafted'},
     after='sc_p_karkadann_pre')
+put('scenes', {'scene_id': 'sc_p_karkadann_home', 'chapter_id': 'ch_p_karkadann', 'type': 'post-battle',
+               'speaker_ids': 'u_ricberta|npc_ricberta_mother', 'depends_on_units': 'u_ricberta',
+               'summary': 'Ricberta brings the silkroot home, and her mother is cured.', 'status': 'drafted'},
+    after='sc_p_karkadann_jost')
 put('scenes', {'scene_id': 'sc_p_karkadann_pre', 'speaker_ids': 'u_avatar|u_tancred'})
-for sid in ('sc_p_karkadann_buko', 'sc_p_karkadann_pre', 'sc_p_karkadann_jost'):
+for sid in ('sc_p_karkadann_buko', 'sc_p_karkadann_pre', 'sc_p_karkadann_jost', 'sc_p_karkadann_home'):
     path = f'game/dialogue/{sid}.txt'
     if os.path.exists(path):
         body = [l for l in open(path, encoding='utf-8').read().split('\n') if l.strip() and not l.startswith('#')]

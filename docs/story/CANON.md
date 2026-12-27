@@ -384,9 +384,11 @@ Does anyone know what it looks like or where we can find it?” (Q426) Jost answ
 it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as” the Glass Flats
 “on a cloudy day, and soft as a kitten's belly. But where you find it….he shuddered” (Q427). Then he finishes: “It grows in a
 beautiful place…guarded closely by a staggering beast” (Q428). Ricberta says: “Nothing will intimidate me now. How far to this beast
-of yours?” (Q429) *Open: whether it truly cures.* *Open: who tells them if
+of yours?” (Q429) *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
+
+Ricberta brings the silkroot home, and “Her mother is cured” (Q430). *Open: why silkroot hasn't ended the plague.*
 
 ## Kindra
 
@@ -480,7 +482,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q430.** What happens when Ricberta brings the silkroot home to her mother?
+- **Q431.** If silkroot cures the plague, why hasn't it ended the plague?
+- **Q432.** What does Ricberta's mother say when she's well?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -501,7 +504,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who were the arms dealers who killed Hector Braso, and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
-- Does silkroot cure the plague (Q426) or treat it (Q418)? And who in the company can prepare it?
+- Who in the company can prepare the silkroot?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
