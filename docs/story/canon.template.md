@@ -373,7 +373,9 @@ a tough time for the village, and I'm afraid… And you're afraid of what mother
 two parts, “Hedron then Jost” (Q425): Hedron knows the herb, silkroot, and Jost knows where to find it.
 Hedron says: “In my travels I have seen successful application of silkroot, with the right preparation can cure the
 plague” (Q426). “The Avatar arches an eyebrow. Your travels? Well that's a start.
-Does anyone know what it looks like or where we can find it?” (Q426) *Open: whether it truly cures.* *Open: who tells them if
+Does anyone know what it looks like or where we can find it?” (Q426) Jost answers: “I…I think I know,
+it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as the glass plains on a cloudy day,
+and soft as a kitten's belly. But where you find it….he shuddered” (Q427). *Open: whether it truly cures.* *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 

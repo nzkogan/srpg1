@@ -380,7 +380,9 @@ a tough time for the village, and I'm afraid… And you're afraid of what mother
 two parts, “Hedron then Jost” (Q425): Hedron knows the herb, silkroot, and Jost knows where to find it.
 Hedron says: “In my travels I have seen successful application of silkroot, with the right preparation can cure the
 plague” (Q426). “The Avatar arches an eyebrow. Your travels? Well that's a start.
-Does anyone know what it looks like or where we can find it?” (Q426) *Open: whether it truly cures.* *Open: who tells them if
+Does anyone know what it looks like or where we can find it?” (Q426) Jost answers: “I…I think I know,
+it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as the glass plains on a cloudy day,
+and soft as a kitten's belly. But where you find it….he shuddered” (Q427). *Open: whether it truly cures.* *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 
@@ -476,7 +478,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q427.** What does Jost say when he realizes he knows where silkroot grows?
+- **Q428.** How does Jost finish the sentence "But where you find it"?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?

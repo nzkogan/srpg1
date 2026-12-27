@@ -421,12 +421,12 @@
     "scene_id": "sc_p_karkadann_buko",
     "chapter_id": "ch_p_karkadann",
     "type": "pre-battle",
-    "speaker_ids": "u_ricberta|npc_ricberta_mother|u_hedron|u_avatar",
+    "speaker_ids": "u_ricberta|npc_ricberta_mother|u_hedron|u_avatar|u_jost",
     "depends_on_flags": null,
     "depends_on_units": "u_ricberta",
     "summary": "A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who is sick too.",
     "status": "drafted",
-    "word_count": "183"
+    "word_count": "213"
   },
   {
     "scene_id": "sc_p_karkadann_pre",

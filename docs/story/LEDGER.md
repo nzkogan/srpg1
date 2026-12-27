@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 428. Move a question to "Answers" when Nick answers it.
+Next number: 429. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q427.** What does Jost say when he realizes he knows where silkroot grows?
+- **Q428.** How does Jost finish the sentence "But where you find it"?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1974,3 +1974,13 @@ chose. He ruled out local legend as "a bit cliche".
 
 > The Avatar arches an eyebrow. Your travels? Well that's a start. Does anyone know what it looks like or where we can
 > find it?
+
+### Q427: what Jost says about silkroot (2026-12-27)
+
+*What does Jost say when he realizes he knows where silkroot grows?*
+
+> I…I think I know, it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as the glass
+> plains on a cloudy day, and soft as a kitten's belly. But where you find it….he shuddered
+
+*Note:* "the glass plains" is read as the workbook's Glass Flats, next to the Ashland; he hasn't confirmed it. Jost stops before
+saying where.
