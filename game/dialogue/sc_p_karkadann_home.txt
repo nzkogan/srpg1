@@ -1,4 +1,5 @@
-# sc_p_karkadann_home -- the narration retells NICK's answer (2026-12-27, story ledger Q430). It needs lines.
+# sc_p_karkadann_home -- the narration retells NICK's answers (2026-12-27, story ledger Q430, Q431). It needs lines.
 # A TK line is a gap for Nick to write: don't fill it.
 > Buko. Ricberta brings the silkroot home, and her mother is cured.
+> The Avatar pockets extra.
 > TK: What does Ricberta's mother say when she's well?
