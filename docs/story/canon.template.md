@@ -369,8 +369,9 @@ big city”, and Ricberta says “she's heard bad things about her hometown” (
 a tough time for the village, and I'm afraid… And you're afraid of what mother? I'm afraid I'm having a tough time too.”
 (Q424)
 
-“An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. *Open: how the
-company learns of it.* It's the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
+“An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. They learn of it in
+two parts, “Hedron then Jost” (Q425): Hedron knows of the herb, and Jost knows where to find it. *Open: who tells them if
+either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 
 ## Kindra

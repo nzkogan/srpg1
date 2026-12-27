@@ -376,8 +376,9 @@ big city”, and Ricberta says “she's heard bad things about her hometown” (
 a tough time for the village, and I'm afraid… And you're afraid of what mother? I'm afraid I'm having a tough time too.”
 (Q424)
 
-“An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. *Open: how the
-company learns of it.* It's the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
+“An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. They learn of it in
+two parts, “Hedron then Jost” (Q425): Hedron knows of the herb, and Jost knows where to find it. *Open: who tells them if
+either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 
 ## Kindra
@@ -472,7 +473,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q425.** How does the company learn about the herb at the dove colony?
+- **Q426.** What does Hedron say when he tells them about the herb?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -493,5 +494,6 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who were the arms dealers who killed Hector Braso, and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
+- Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.

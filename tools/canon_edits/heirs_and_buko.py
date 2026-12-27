@@ -1,9 +1,9 @@
 """The signs of an heir, Jost's and Maren's pasts, the war, Buko and the Dove Colony. 2026-12-27, Nick (story ledger,
-Q386 to Q424). Re-runnable: text is added once.
+Q386 to Q425). Re-runnable: text is added once.
 - units.history for Jost, Maren, Ricberta and the Avatar; notes on the sword, the two eras' public facts, Pintra, the towns.
 - set_buko; npc_ricberta_mother; two scenes for ch_p_karkadann (Buko, only with Ricberta; Jost's words, only with Jost).
 - The Venerated's wound and hiding place are NOT here: TRUTH.md keeps those answers out of the game's data.
-Reverse: take out the text marked "NICK, ledger Q386" to "Q424", and delete the settlement, the npc and the two scenes."""
+Reverse: take out the text marked "NICK, ledger Q386" to "Q425", and delete the settlement, the npc and the two scenes."""
 import os
 import re
 
@@ -102,9 +102,9 @@ if POINT not in ids(claim):
 
 # ---- the Dove Colony
 put('chapters', {'chapter_id': 'ch_p_karkadann', 'story_job': (
-    'NICK (ledger Q417 to Q424): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
+    'NICK (ledger Q417 to Q425): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
     'traveling merchant brings the news; the paralogue "starts from checking in on her mom". Jost faces the beast he fled as '
-    'a child. OPEN (Q425): how the company learns about the herb.')})
+    'a child. Hedron knows of the herb, then Jost knows where it grows (Q425). OPEN: who does when either is missing.')})
 put('scenes', {'scene_id': 'sc_p_karkadann_buko', 'chapter_id': 'ch_p_karkadann', 'type': 'pre-battle',
                'speaker_ids': 'u_ricberta|npc_ricberta_mother', 'depends_on_units': 'u_ricberta',
                'summary': 'A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who '
