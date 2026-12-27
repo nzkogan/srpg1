@@ -376,7 +376,8 @@ plague” (Q426). “The Avatar arches an eyebrow. Your travels? Well that's a s
 Does anyone know what it looks like or where we can find it?” (Q426) Jost answers: “I…I think I know,
 it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as” the Glass Flats
 “on a cloudy day, and soft as a kitten's belly. But where you find it….he shuddered” (Q427). Then he finishes: “It grows in a
-beautiful place…guarded closely by a staggering beast” (Q428). *Open: whether it truly cures.* *Open: who tells them if
+beautiful place…guarded closely by a staggering beast” (Q428). Ricberta says: “Nothing will intimidate me now. How far to this beast
+of yours?” (Q429) *Open: whether it truly cures.* *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 

@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 430. Move a question to "Answers" when Nick answers it.
+Next number: 431. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q429.** What does Ricberta say when she hears about the beast?
+- **Q430.** What happens when Ricberta brings the silkroot home to her mother?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1989,3 +1989,9 @@ chose. He ruled out local legend as "a bit cliche".
 *How does Jost finish the sentence "But where you find it"?*
 
 > It is Glass Flats. "It grows in a beautiful place…guarded closely by a staggering beast."
+
+### Q429: Ricberta and the beast (2026-12-27)
+
+*What does Ricberta say when she hears about the beast?*
+
+> Nothing will intimidate me now. How far to this beast of yours?

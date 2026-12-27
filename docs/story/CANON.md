@@ -383,7 +383,8 @@ plague” (Q426). “The Avatar arches an eyebrow. Your travels? Well that's a s
 Does anyone know what it looks like or where we can find it?” (Q426) Jost answers: “I…I think I know,
 it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as” the Glass Flats
 “on a cloudy day, and soft as a kitten's belly. But where you find it….he shuddered” (Q427). Then he finishes: “It grows in a
-beautiful place…guarded closely by a staggering beast” (Q428). *Open: whether it truly cures.* *Open: who tells them if
+beautiful place…guarded closely by a staggering beast” (Q428). Ricberta says: “Nothing will intimidate me now. How far to this beast
+of yours?” (Q429) *Open: whether it truly cures.* *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 
@@ -479,7 +480,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q429.** What does Ricberta say when she hears about the beast?
+- **Q430.** What happens when Ricberta brings the silkroot home to her mother?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
