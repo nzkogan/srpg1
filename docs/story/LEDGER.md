@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 435. Move a question to "Answers" when Nick answers it.
+Next number: 436. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q434.** What happens to the Karkadann once the company has the silkroot?
+- **Q435.** What happens to the doves if the company kills the Karkadann?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -2018,3 +2018,12 @@ chose. He ruled out local legend as "a bit cliche".
 *What does Ricberta's mother say when she's well?*
 
 > I can't do enough to repay all of you, and I am so grateful that my Ricberta has all of you looking after her.
+
+### Q434: how the Dove Colony ends (2026-12-27)
+
+*What happens to the Karkadann once the company has the silkroot?*
+
+> Depends on whether they kill it or not, the map ends once they get the root and the Avatar and Ricberta escape or the
+> monster is slain
+
+*Note:* not built. The map is still won by reaching the middle of the clearing, where the Karkadann stands.
