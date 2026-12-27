@@ -507,7 +507,7 @@
     "teaches_system": "a guardian whose terms are simple and absolute",
     "location_id": "loc_dove_colony",
     "unlock_after": "ch_a03|ch_d03",
-    "story_job": "NICK (ledger Q417 to Q431): the company comes for \"An herb that treats the plague\", for Ricberta's mother in Buko. A traveling merchant brings the news; the paralogue \"starts from checking in on her mom\". Jost faces the beast he fled as a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). Silkroot works: \"Her mother is cured\" (Q430). OPEN: who knows when either is missing. \"The plague will be cured by synthetic replication, the Avatar pockets extra\" (Q431); OPEN: who works out how (Q433)."
+    "story_job": "NICK (ledger Q417 to Q432): the company comes for \"An herb that treats the plague\", for Ricberta's mother in Buko. A traveling merchant brings the news; the paralogue \"starts from checking in on her mom\". Jost faces the beast he fled as a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). Silkroot works: \"Her mother is cured\" (Q430). OPEN: who knows when either is missing. \"The plague will be cured by synthetic replication, the Avatar pockets extra\" (Q431); OPEN: who works out how (Q433)."
   },
   {
     "chapter_id": "ch_p_anzu",

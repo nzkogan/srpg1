@@ -381,7 +381,8 @@ of yours?” (Q429) *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 
-Ricberta brings the silkroot home, and “Her mother is cured” (Q430). It can't end the plague by itself:
+Ricberta brings the silkroot home, and “Her mother is cured” (Q430). She tells the company: “I can't do enough to repay all of
+you, and I am so grateful that my Ricberta has all of you looking after her.” (Q432) It can't end the plague by itself:
 “the last person to successfully procure it was rumored to be the venerated one” (Q431). But “the Avatar pockets extra”, and in
 time “The plague will be cured by synthetic replication” (Q431). *Open: who works out how, and when.*
 
