@@ -377,7 +377,9 @@ a tough time for the village, and I'm afraid… And you're afraid of what mother
 (Q424)
 
 “An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. They learn of it in
-two parts, “Hedron then Jost” (Q425): Hedron knows of the herb, and Jost knows where to find it. *Open: who tells them if
+two parts, “Hedron then Jost” (Q425): Hedron knows the herb, silkroot, and Jost knows where to find it.
+Hedron says: “In my travels I have seen successful application of silkroot, with the right preparation can cure the
+plague” (Q426). *Open: whether it truly cures.* *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 
@@ -473,7 +475,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q426.** What does Hedron say when he tells them about the herb?
+- **Q427.** What does Jost say when he realizes he knows where silkroot grows?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -494,6 +496,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who were the arms dealers who killed Hector Braso, and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
+- Does silkroot cure the plague (Q426) or treat it (Q418)? And who in the company can prepare it?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.

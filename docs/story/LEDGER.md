@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 427. Move a question to "Answers" when Nick answers it.
+Next number: 428. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q426.** What does Hedron say when he tells them about the herb?
+- **Q427.** What does Jost say when he realizes he knows where silkroot grows?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -36,6 +36,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who were the arms dealers who killed Hector Braso, and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
+- Does silkroot cure the plague (Q426) or treat it (Q418)? And who in the company can prepare it?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
@@ -1957,3 +1958,12 @@ lance + rite (Q385).*
 
 *Note:* Read as: Hedron knows the herb, and Jost knows the place, from fleeing the Karkadann (Q416). Claude suggested both; he
 chose. He ruled out local legend as "a bit cliche".
+
+### Q426: silkroot (2026-12-27)
+
+*What does Hedron say when he tells them about the herb?*
+
+> I cant be certain, but I believe I know what herb may help. In my travels I have seen successful application of silkroot,
+> with the right preparation can cure the plague.
+
+*Note:* Hedron says "cure"; Q418 said "treats". Which is true isn't settled.

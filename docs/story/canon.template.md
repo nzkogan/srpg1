@@ -370,7 +370,9 @@ a tough time for the village, and I'm afraid… And you're afraid of what mother
 (Q424)
 
 “An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. They learn of it in
-two parts, “Hedron then Jost” (Q425): Hedron knows of the herb, and Jost knows where to find it. *Open: who tells them if
+two parts, “Hedron then Jost” (Q425): Hedron knows the herb, silkroot, and Jost knows where to find it.
+Hedron says: “In my travels I have seen successful application of silkroot, with the right preparation can cure the
+plague” (Q426). *Open: whether it truly cures.* *Open: who tells them if
 either is missing.* The Karkadann is the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
 shall not flee until we have what we seek” (Q417).
 

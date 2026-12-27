@@ -1,4 +1,4 @@
-# sc_p_karkadann_buko -- the spoken lines are NICK's (2026-12-27, story ledger Q421, Q422, Q424). The narration retells Q420, Q423 and Q425.
+# sc_p_karkadann_buko -- the spoken lines are NICK's (2026-12-27, story ledger Q421, Q422, Q424, Q426). The narration retells Q420, Q423 and Q425.
 # A TK line is a gap for Nick to write: don't fill it.
 > The company runs into a traveling merchant who just passed through Buko. Many were hit by the plague there.
 > Buko, on the grain road. Ricberta checks in on her mother.
@@ -8,5 +8,6 @@ Ricberta: Oh mother it's good to see you too, I don't know that I've been gone t
 Ricberta's mother: This has been a tough time for the village, and I'm afraid…
 Ricberta: And you're afraid of what mother?
 Ricberta's mother: I'm afraid I'm having a tough time too.
-> Hedron knows of an herb that treats the plague. Jost knows where to find it.
-> TK: What does Hedron say when he tells them about the herb?
+Hedron: I can't be certain, but I believe I know what herb may help. In my travels I have seen successful application of silkroot, with the right preparation can cure the plague.
+> Jost knows where to find it.
+> TK: What does Jost say when he realizes he knows where silkroot grows?
