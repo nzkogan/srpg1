@@ -1967,3 +1967,10 @@ chose. He ruled out local legend as "a bit cliche".
 > with the right preparation can cure the plague.
 
 *Note:* Hedron says "cure"; Q418 said "treats". Which is true isn't settled.
+
+### Q426, continued: the Avatar answers Hedron (2026-12-27)
+
+*(His own addition, between Hedron's line and Jost's.)*
+
+> The Avatar arches an eyebrow. Your travels? Well that's a start. Does anyone know what it looks like or where we can
+> find it?

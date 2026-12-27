@@ -106,7 +106,7 @@ put('chapters', {'chapter_id': 'ch_p_karkadann', 'story_job': (
     'traveling merchant brings the news; the paralogue "starts from checking in on her mom". Jost faces the beast he fled as '
     'a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). OPEN: who does when either is missing.')})
 put('scenes', {'scene_id': 'sc_p_karkadann_buko', 'chapter_id': 'ch_p_karkadann', 'type': 'pre-battle',
-               'speaker_ids': 'u_ricberta|npc_ricberta_mother|u_hedron', 'depends_on_units': 'u_ricberta',
+               'speaker_ids': 'u_ricberta|npc_ricberta_mother|u_hedron|u_avatar', 'depends_on_units': 'u_ricberta',
                'summary': 'A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who '
                           'is sick too.', 'status': 'drafted'}, after='sc_d03_post')
 put('scenes', {'scene_id': 'sc_p_karkadann_jost', 'chapter_id': 'ch_p_karkadann', 'type': 'pre-battle',

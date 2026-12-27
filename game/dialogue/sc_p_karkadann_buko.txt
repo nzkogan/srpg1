@@ -9,5 +9,7 @@ Ricberta's mother: This has been a tough time for the village, and I'm afraid…
 Ricberta: And you're afraid of what mother?
 Ricberta's mother: I'm afraid I'm having a tough time too.
 Hedron: I can't be certain, but I believe I know what herb may help. In my travels I have seen successful application of silkroot, with the right preparation can cure the plague.
+> The Avatar arches an eyebrow.
+Avatar: Your travels? Well that's a start. Does anyone know what it looks like or where we can find it?
 > Jost knows where to find it.
 > TK: What does Jost say when he realizes he knows where silkroot grows?
