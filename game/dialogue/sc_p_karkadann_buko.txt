@@ -1,4 +1,4 @@
-# sc_p_karkadann_buko -- the spoken lines are NICK's (2026-12-27, story ledger Q421, Q422, Q424, Q426, Q427). The narration retells Q420, Q423 and Q425.
+# sc_p_karkadann_buko -- the spoken lines are NICK's (2026-12-27, story ledger Q421, Q422, Q424, Q426 to Q428). The narration retells Q420, Q423 and Q425.
 # A TK line is a gap for Nick to write: don't fill it.
 > The company runs into a traveling merchant who just passed through Buko. Many were hit by the plague there.
 > Buko, on the grain road. Ricberta checks in on her mother.
@@ -11,6 +11,7 @@ Ricberta's mother: I'm afraid I'm having a tough time too.
 Hedron: I can't be certain, but I believe I know what herb may help. In my travels I have seen successful application of silkroot, with the right preparation can cure the plague.
 > The Avatar arches an eyebrow.
 Avatar: Your travels? Well that's a start. Does anyone know what it looks like or where we can find it?
-Jost: I… I think I know, it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as the glass plains on a cloudy day, and soft as a kitten's belly. But where you find it…
+Jost: I… I think I know, it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as the Glass Flats on a cloudy day, and soft as a kitten's belly. But where you find it…
 > Jost shudders.
-> TK: How does Jost finish the sentence?
+Jost: It grows in a beautiful place… guarded closely by a staggering beast.
+> TK: What does Ricberta say when she hears about the beast?

@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 429. Move a question to "Answers" when Nick answers it.
+Next number: 430. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q428.** How does Jost finish the sentence "But where you find it"?
+- **Q429.** What does Ricberta say when she hears about the beast?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1982,5 +1982,10 @@ chose. He ruled out local legend as "a bit cliche".
 > I…I think I know, it's unmistakable if you ever touch it, though I've only touched it once. It's as silver as the glass
 > plains on a cloudy day, and soft as a kitten's belly. But where you find it….he shuddered
 
-*Note:* "the glass plains" is read as the workbook's Glass Flats, next to the Ashland; he hasn't confirmed it. Jost stops before
-saying where.
+*Note:* "the glass plains" is the Glass Flats, corrected by Q428; the script says "the Glass Flats". Jost stops before saying where.
+
+### Q428: where silkroot grows (2026-12-27)
+
+*How does Jost finish the sentence "But where you find it"?*
+
+> It is Glass Flats. "It grows in a beautiful place…guarded closely by a staggering beast."

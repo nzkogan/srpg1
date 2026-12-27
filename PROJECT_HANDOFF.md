@@ -4,7 +4,7 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 
 ## Handoff, 2026-12-27
 
-**State.** Q386 to Q427 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
+**State.** Q386 to Q428 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
 `main`; the online docs and pages stop at Q385.
 
 **Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
@@ -12,7 +12,7 @@ Venerated and why he hid, Hector Braso and the war, Jost's and Maren's pasts, th
 Ricberta's mother is sick in Buko, and the company goes for an herb.
 
 **To follow up**
-- Q428: how Jost finishes saying where silkroot, the herb, grows. It is a `TK` line in `sc_p_karkadann_buko`. That scene names Hedron and Jost even when
+- Q429: what Ricberta says when she hears about the beast. It is a `TK` line in `sc_p_karkadann_buko`. That scene names Hedron and Jost even when
   one is missing; Nick hasn't said who speaks then.
 - Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
 - The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.

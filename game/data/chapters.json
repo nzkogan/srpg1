@@ -507,7 +507,7 @@
     "teaches_system": "a guardian whose terms are simple and absolute",
     "location_id": "loc_dove_colony",
     "unlock_after": "ch_a03|ch_d03",
-    "story_job": "NICK (ledger Q417 to Q427): the company comes for \"An herb that treats the plague\", for Ricberta's mother in Buko. A traveling merchant brings the news; the paralogue \"starts from checking in on her mom\". Jost faces the beast he fled as a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). OPEN: who does when either is missing."
+    "story_job": "NICK (ledger Q417 to Q428): the company comes for \"An herb that treats the plague\", for Ricberta's mother in Buko. A traveling merchant brings the news; the paralogue \"starts from checking in on her mom\". Jost faces the beast he fled as a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). OPEN: who does when either is missing."
   },
   {
     "chapter_id": "ch_p_anzu",
