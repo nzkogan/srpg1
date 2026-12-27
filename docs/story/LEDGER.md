@@ -11,11 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 387. Move a question to "Answers" when Nick answers it.
+Next number: 426. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q386.** Whose relic is in the hilt of the Exarch's Reliquary Sword?
+- **Q425.** How does the company learn about the herb at the dove colony?
+- **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -26,6 +27,15 @@ Next number: 387. Move a question to "Answers" when Nick answers it.
 - **Q107.** Are the runes at the end of part 1 the Enlightened One's ascension? What do they do there?
 - **Q223.** What is the pact ending called?
 - **Q180.** Should The chapterhouse be eased, or is the Assembly route meant to be this hard?
+
+Gaps the latest answers opened, not asked yet (no numbers):
+
+- Why does the Duke of Nikaia want Jost dead?
+- The signs of an heir (Q392): Jost's amulet, vision and stars; Maren's beast, amulet, vision and stars. The holy land.
+- Whose temple took Maren in?
+- Who were the arms dealers who killed Hector Braso, and what is his son's name?
+- What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
+- Who is the traveling merchant?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
 
@@ -1633,3 +1643,305 @@ lance + rite (Q385).*
 > make the hammer unbreakable, lance and rite is Astrata
 
 > her mother kept it, she refused to sell it
+
+*Q386 to Q416 were answered between 2026-12-24 and 2026-12-27 and recorded together; those questions are given in short.*
+
+### Q386: the relic in the Reliquary Sword (recorded 2026-12-27)
+
+*What is the relic in the hilt of the Exarch's Reliquary Sword?*
+
+> it is the crystallized form of blood taken from the Venerated, transformed by the enlightened one
+
+*Note:* Whether the sword is the Exarch's alone is still open.
+
+### Q387: how the blood was taken (recorded 2026-12-27)
+
+*How was the blood taken from the Venerated?*
+
+> the Venerated supposedly slashed his wrist to use his blood to save a disciple, the blood was taken at that time
+
+*Note:* "supposedly" is his: the story is told, not confirmed. The Venerated is "he" from here on.
+
+### Q388: the disciple (recorded 2026-12-27)
+
+*Who was the disciple?*
+
+> The disciple was sainted by one of our factions, we need some research on early Christian factions again
+
+> Pintra of the Continuing Word
+
+### Q389: how the blood reached the Enlightened One (recorded 2026-12-27)
+
+*How did the blood get from the Continuing Word to the Enlightened One?*
+
+> An apostle I think, unless that is unlikely with the historical analogue
+
+*Note:* Claude checked the history afterwards and it holds up. The apostle has no name yet.
+
+### Q390: why the apostle gave it (recorded 2026-12-27)
+
+*Why did the apostle give the blood to the Enlightened One?*
+
+> The apostle thought the Enlightened One was the rightful heir to the Venerated One, Mohammad style
+
+*Note:* Read as a dispute over the succession, like the one after Muhammad.
+
+### Q391: what convinced the apostle (recorded 2026-12-27)
+
+*What convinced the apostle?*
+
+> The Venerated One gave 'signs of an heir' in one of their gospels before disappearing, the Enlightened One has those
+> signs
+
+### Q392: the signs of an heir (recorded 2026-12-27)
+
+*What are the signs?*
+
+> Noble birth but owns no land; survived an encounter with an invincible beast as a child; was provided a sacred
+> amulet; received a vision from the holy land; eyes that know the stars
+
+### Q393: who else has them (recorded 2026-12-27)
+
+*Who else carries the signs?*
+
+> The Avatar and the other folks we've indicated, we gotta enrich some backstories
+
+*Note:* Claude's reading: the others are Jost and Maren, the workbook's two `venerated_candidate` rows. He hasn't confirmed it.
+
+### Q394: Jost's past (recorded 2026-12-27)
+
+*How did a noble's child end up a landless bandit?*
+
+> Jost is a bastard whose mother died when he was a teenager, he fell in with a street gang to survive
+
+*Note:* So Jost is he.
+
+### Q395: Jost's father (recorded 2026-12-27)
+
+*Who is Jost's father?*
+
+> Duke Ebon Landish of Nikala
+
+*Note:* Corrected by Q396: Duke Ebon Landic, of Nikaia.
+
+### Q396: the Duke and Jost (recorded 2026-12-27)
+
+*What does the Duke know about Jost?*
+
+> The Duke wants him dead once he learns he's still alive, let's sub Landish for Landic, and I did mean Nikaia; Jost
+> had a crush on Maren
+
+### Q397: how Jost and Maren met (recorded 2026-12-27)
+
+*How did Jost and Maren know each other?*
+
+> Jost was caught stealing and Maren's gang distracted the constable so he could get away; Maren forgot but Jost did
+> not
+
+*Note:* The drafted Jost and Maren supports treat them as strangers and need rewriting.
+
+### Q398: Maren, from the gang to healing (recorded 2026-12-27)
+
+*How did Maren go from a street gang to healing?*
+
+> The rest of her gang was hanged and she was sent to live at a temple so she could avoid a life of prostitution
+
+*Note:* So Maren is she. Which faith's temple isn't said.
+
+### Q399: why Maren was spared (recorded 2026-12-27)
+
+*Why was Maren spared?*
+
+> Her grandfather was the disgraced baron of Anthe, Lord Denzer Jocun
+
+*Note:* Renamed by Q406: Lord Linzer Jocun.
+
+### Q400: the baron's disgrace (recorded 2026-12-27)
+
+*What did Lord Jocun do to be disgraced?*
+
+> Disagreed with the Kaisiarean king about the Venerated One
+
+### Q401: what the baron believed (recorded 2026-12-27)
+
+*What did Lord Jocun believe about the Venerated?*
+
+> Jocun believed in theocracy, that the Venerated One should rule heaven and earth and that kings should vacate the
+> thrones
+
+### Q402: the Venerated's answer (recorded 2026-12-27)
+
+*What did the Venerated say to the people who wanted him to rule?*
+
+> 'My kingdom is known to true believers'
+
+### Q403: why the Venerated disappeared (recorded 2026-12-27)
+
+*Why did the Venerated disappear?*
+
+> He was struck by a near mortal blow and did not want to appear in a weakened state; close allies hid him in the
+> Scattered Islands.
+
+*Note:* The workbook calls them the scattered isles, held by the Isles.
+
+### Q404: who struck him (recorded 2026-12-27)
+
+*Who struck the Venerated?*
+
+> Dendrick Kizen of Sardels
+
+*Note:* Sardels is Sardeis (Q407).
+
+### Q405: why Kizen did it (recorded 2026-12-27)
+
+*Why did Dendrick Kizen strike the Venerated?*
+
+> To stop the war
+
+### Q406: why that would stop the war (recorded 2026-12-27)
+
+*Why did Kizen think the Venerated's death would stop the war?*
+
+> Many were arguing that the Venerated should rule all, Dendrick thought this would maintain the status quo. Rename
+> Denzer to Linzer
+
+### Q407: what happened to Kizen (recorded 2026-12-27)
+
+*What happened to Kizen after the attack?*
+
+> He was killed and Sardeis was destroyed
+
+### Q408: who destroyed Sardeis (recorded 2026-12-27)
+
+*Who destroyed Sardeis?*
+
+> An alliance of religious members of the diadem and the assembly
+
+### Q409: what broke the alliance (recorded 2026-12-27)
+
+*What broke the alliance apart?*
+
+> The assembly wanted to elect the victorious military leader to run the state, the diadem wanted the status quo
+
+### Q410: the victorious leader (recorded 2026-12-27)
+
+*Who was the victorious military leader?*
+
+> Victor Braso
+
+> Change Victor to Hector
+
+*Note:* So: Hector Braso.
+
+### Q411: what became of Braso (recorded 2026-12-27)
+
+*What became of Hector Braso?*
+
+> He united various areas under his banner and fought to a stalemate and signed a treaty
+
+> Braso wanted to sign a treaty halfway through the war; he was assasinated by motivated arms dealers and his fail son
+> continued the war for another 20 years
+
+*Note:* The second answer is the one that stands where they differ: he wanted a treaty and didn't live to sign it.
+
+### Q412: the Avatar's amulet (recorded 2026-12-27)
+
+*How does the Avatar come to have a sacred amulet?*
+
+> The sacred amulet is a ring he wears that was a nose ring in a small statue of Haagenti; he found it in the
+> monastery as a teen
+
+*Note:* The player still chooses the Avatar's gender; game text stays neutral.
+
+### Q413: the old monk and the ring (recorded 2026-12-27)
+
+*What did the old monk say when he first saw the ring?*
+
+> He simply smiled and said 'it suits you'
+
+### Q414: eyes that know the stars (recorded 2026-12-27)
+
+*What does the Avatar see in the stars that others don't?*
+
+> That simply believing things is powerful, irrespective of their truth, self-fulfilling zodiac style
+
+### Q415: the beast Jost survived (recorded 2026-12-27)
+
+*What invincible beast did Jost survive as a child?*
+
+> It was an encounter with one of our paralogue beasts, whichever was closest
+
+*Note:* Settled by Q416.
+
+### Q416: which beast, and how (recorded 2026-12-27)
+
+*Which beast was it, and how did Jost survive?*
+
+> The Karkadann, Jost flees
+
+### Q417: Jost meets the Karkadann again (2026-12-27)
+
+*What does Jost say when he sees the Karkadann again?*
+
+> Hear me mighty one, my aim is true and I shall not flee until we have what we seek
+
+### Q418: what the company seeks (2026-12-27)
+
+*What is the company seeking at the dove colony?*
+
+> An herb that treats the plague
+
+### Q419: who it's for (2026-12-27)
+
+*Who is the company trying to save with the herb?*
+
+> Yeah Ricberta's mother is good
+
+*Note:* Claude suggested her from a list; he chose her.
+
+### Q419, continued: Buko (2026-12-27)
+
+*Do we have a general region noted for Ricberta's origin? (His own question; there was none.)*
+
+> Let's create a village on the grain road Buko
+
+*Note:* Read as Ricberta's home and her mother's.
+
+### Q420: how Ricberta finds out (2026-12-27)
+
+*How does Ricberta find out that her mother is sick?*
+
+> The party runs into a traveling merchant who just passed through there, noted that many were hit by the plague
+> there; paralogue starts from checking in on her mom
+
+*Note:* Who the merchant is isn't said.
+
+### Q421: at the door (2026-12-27)
+
+*What does Ricberta's mother say when she sees her daughter at the door?*
+
+> Oh honey, I wasn't sure I'd ever see you again
+
+### Q422: what Ricberta says back (2026-12-27)
+
+*What does Ricberta say back to her mother?*
+
+> Oh mother it's good to see you too, I don't know that I've been gone thaaaat long
+
+### Q423: the talk turns (2026-12-27)
+
+*What makes Ricberta realize that her mother is sick?*
+
+> Her mother asked why she chose to take a break from her job and the big city, Ricberta says she's heard bad things
+> about her hometown
+
+*Note:* A summary, not finished lines. "The big city" is read as Kaisareia; he hasn't confirmed it.
+
+### Q424: her mother tells her (2026-12-27)
+
+*What does her mother say when Ricberta brings up the bad things she's heard?*
+
+> This has been a tough time for the village, and I'm afraid… And you're afraid of what mother? I'm afraid I'm having
+> a tough time too.
+
+*Note:* Read as three lines: her mother, Ricberta, her mother.

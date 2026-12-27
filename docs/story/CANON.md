@@ -43,11 +43,36 @@ turn. When it's done, the scribe writes down the god's name with a hand across t
 lying. *Open: about what.*
 
 **Ninety years ago** came the Venerated, who taught “that everyone has a divine purpose and that free will in any form
-is the execution of that purpose.” (Q81) Then the Venerated was gone. Did they die? Where is the tomb? When were they
-even born? People have been fighting over it ever since. The truth, which the game keeps back until late, is that “The
-Venerated is alive.” (Q230) *Open: what they did.*
+is the execution of that purpose.” (Q81) Many wanted him to be more than a teacher. They
+“were arguing that the Venerated should rule all” (Q406). He told them: “My kingdom is known to true believers” (Q402).
+Then he was gone. Did he die? Where is the tomb? When was he even born? People have been fighting over it ever since.
 
-**Forty years ago** the realm split over who should rule. The war ended last year because everyone was exhausted.
+The truth, which the game keeps back until late, is that “The Venerated is alive.” (Q230) Dendrick Kizen of Sardeis struck
+him down “To stop the war” (Q405), thinking his death “would maintain the status quo” (Q406). It was “a near mortal blow”,
+and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403)
+
+Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
+(Q408). The alliance broke over what came next: “The assembly wanted to elect the victorious military leader to run the
+state, the diadem wanted the status quo” (Q409). That leader was Hector Braso (Q410).
+
+**Forty years ago** the realm split over who should rule. Braso “united various areas under his banner” (Q411) and
+“wanted to sign a treaty halfway through the war; he was assasinated by motivated arms dealers and his fail son continued
+the war for another 20 years” (Q411). It ended last year because everyone was exhausted. *Open: who the arms dealers were,
+and the son's name.*
+
+### The signs of an heir
+
+Before he disappeared, the Venerated left “'signs of an heir' in one of their gospels” (Q391): “Noble birth but owns no
+land; survived an encounter with an invincible beast as a child; was provided a sacred amulet; received a vision from the
+holy land; eyes that know the stars” (Q392).
+
+The Enlightened One has them (Q391). An apostle was convinced he was “the rightful heir to the Venerated One” (Q390), and brought
+him a relic: blood from the day the Venerated “supposedly slashed his wrist to use his blood to save a disciple” (Q387).
+The disciple was “Pintra of the Continuing Word” (Q388), now a saint. The Enlightened One turned the blood to crystal, and
+it sits in the hilt of the Reliquary Sword (Q386). *Open: whether the sword is the Exarch's alone.*
+
+He isn't the only one. “The Avatar and the other folks we've indicated” (Q393) carry signs too. The likeliest reading is
+Jost and Maren. *Open: most of theirs.*
 
 ## The world you walk into
 
@@ -128,6 +153,11 @@ and in the end it doesn't matter much: “the journey and the people involved ar
 
 What keeps them awake is “complexity and scope and being fair and just” (Q246), and after that, whether they give up too
 much of themselves, and “what is the right balance” (Q246).
+
+As a teenager in the monastery they found the ring they still wear. It “was a nose ring in a small statue of Haagenti”
+(Q412). When the old monk first saw it, “He simply smiled and said 'it suits you'” (Q413). It's their sacred amulet, one of
+the signs of an heir. Another is in the stars, where they see “That simply believing things is powerful, irrespective of
+their truth, self-fulfilling zodiac style” (Q414).
 
 Before the game begins they had the chance to take something. They learned of “an inheritance due someone else he could
 access easily but decided to notify the children impacted first” (Q247). They needed the money: they had “spent all his savings finding work” and were “on the edge of
@@ -268,7 +298,7 @@ proves somebody right.
 ## The company
 
 - **Ricberta** is a levy sergeant who can read and hides it. She saw “comrades in arms forced to do war crimes, and
-  her family was pushed by taxes to live in poverty, and her father died.” (Q234) She's “a little rigid” and, on the likeliest reading of
+  her family was pushed by taxes to live in poverty, and her father died.” (Q234) Home is Buko, “a village on the grain road” (Q419). She's “a little rigid” and, on the likeliest reading of
   the sentence, “pure of heart” (the support answer).
 - **Sigrun** is a courier who shares Ricberta's values and “playfully nudges her to open up” (the support answer).
   They fall for each other, and it's easy: “sometimes people vibe” (Q237). If the war puts them on different sides, “both
@@ -278,11 +308,19 @@ proves somebody right.
 - **Hedron** is a smuggler who says everyone owes him and hardly ever collects.
 - **Rinsa** has taken hundreds of strangers down to the dead, and belongs to none of them.
 - **Waldrada** is an Assembly flier in Diadem service, until she can't bear it.
-- **Jost** is a bandit who sleeps through anything unless somebody is in danger.
+- **Jost** is a bandit who sleeps through anything unless somebody is in danger. He's “a bastard whose mother died
+  when he was a teenager, he fell in with a street gang to survive” (Q394). His father is Ebon Landic, Duke of Nikaia, who
+  “wants him dead once he learns he's still alive” (Q396). Once, he “was caught stealing and Maren's gang distracted the
+  constable so he could get away; Maren forgot but Jost did not” (Q397). He “had a crush on Maren” (Q396). As a child he
+  met the Karkadann, and fled (Q416).
 - **Tancred** is a village recruit on the way to joining an order that forgives.
 - **Emmerich** is an anxious young official with one thing they know they're good at.
 - **Dietmar** is an old paladin wondering whether the last brave thing is strategy or vanity.
-- **Maren** is a healer born in the plague, who is tired of speeches.
+- **Maren** is a healer born in the plague, who is tired of speeches. She ran with a street gang. “The rest of her
+  gang was hanged and she was sent to live at a temple so she could avoid a life of prostitution” (Q398). She was spared
+  because of her grandfather, Lord Linzer Jocun, “the disgraced baron of Anthe” (Q399). He lost his standing because he
+  believed “that the Venerated One should rule heaven and earth and that kings should vacate the thrones” (Q401).
+  *Open: whose temple it was.*
 - **Brandt** guards the city gate at Vetch. He grew up beside the drowned lake. He's “very nostalgic for
   fishing, sailing and drinking. He's a good time.” (Q259) He's also “an alcoholic womanizer with a
   child out of a wedlock, he was pressured to leave” (Q260). When he sees the child again
@@ -327,6 +365,20 @@ Eight optional chapters follow hermits who won't tell you what to believe, and o
 - The Interior of the Flats
 - The Open Road
 - The Buried Works
+
+### *The Dove Colony*
+
+It opens after the grain road. The company “runs into a traveling merchant who just passed through there” (Q420), from
+Buko, who says “many were hit by the plague”. It “starts from checking in on her mom” (Q420). Ricberta's mother opens
+the door: “Oh honey, I wasn't sure I'd ever see you again” (Q421). Ricberta teases her: “Oh mother it's good to see you too, I
+don't know that I've been gone thaaaat long” (Q422). Her mother asks “why she chose to take a break from her job and the
+big city”, and Ricberta says “she's heard bad things about her hometown” (Q423). Then her mother tells her: “This has been
+a tough time for the village, and I'm afraid… And you're afraid of what mother? I'm afraid I'm having a tough time too.”
+(Q424)
+
+“An herb that treats the plague” (Q418) grows at the dove colony, in the Ashland, where the Karkadann guards the doves. *Open: how the
+company learns of it.* It's the beast Jost fled as a child. This time he says: “Hear me mighty one, my aim is true and I
+shall not flee until we have what we seek” (Q417).
 
 ## Kindra
 
@@ -420,7 +472,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q386.** Whose relic is in the hilt of the Exarch's Reliquary Sword?
+- **Q425.** How does the company learn about the herb at the dove colony?
+- **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
 - **Q245.** On The Idol, how does the party find out the ascension was a scam?
@@ -431,5 +484,14 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 - **Q107.** Are the runes at the end of part 1 the Enlightened One's ascension? What do they do there?
 - **Q223.** What is the pact ending called?
 - **Q180.** Should The chapterhouse be eased, or is the Assembly route meant to be this hard?
+
+Gaps the latest answers opened, not asked yet (no numbers):
+
+- Why does the Duke of Nikaia want Jost dead?
+- The signs of an heir (Q392): Jost's amulet, vision and stars; Maren's beast, amulet, vision and stars. The holy land.
+- Whose temple took Maren in?
+- Who were the arms dealers who killed Hector Braso, and what is his son's name?
+- What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
+- Who is the traveling merchant?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.

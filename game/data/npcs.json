@@ -128,5 +128,15 @@
     "act3": "no",
     "canon_dependent": "no",
     "notes": "a Sarnian who runs the secret shop in Sarn: unique weapons, tomes and items, for whoever holds the member card (NICK, ledger Q373, Q375, Q376)"
+  },
+  {
+    "npc_id": "npc_ricberta_mother",
+    "name": "Ricberta's mother",
+    "role": "Ricberta's family",
+    "act1": "yes",
+    "act2": "no",
+    "act3": "no",
+    "canon_dependent": "no",
+    "notes": "a blacksmith's widow in Buko, sick with the plague (NICK, ledger Q385, Q419 to Q424). No name yet."
   }
 ]

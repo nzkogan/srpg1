@@ -34,7 +34,10 @@ Answer (Nick's words, 2026-12-19; see docs/story/LEDGER.md):
 
 - "The Venerated preaches that everyone has a divine purpose and that free will in any form is the execution of that purpose." (Q81)
 - "The Venerated is alive." "The Venerated will appear on screen as an NPC, though only a chapter or two before sanctification." (Q225, Q230)
-- Still open: what actually happened 90-40 years before, what the oracle knows, and which sect is closest.
+- "Many were arguing that the Venerated should rule all" (Q406). His answer: "'My kingdom is known to true believers'" (Q402)
+- Dendrick Kizen of Sardeis struck him "To stop the war" (Q404, Q405, Q407).
+- "He was struck by a near mortal blow and did not want to appear in a weakened state; close allies hid him in the Scattered Islands." (Q403)
+- Still open: what else he did, what the oracle knows, and which sect is closest.
 
 
 ## 3. What the church of the Long Reign was lying about
@@ -62,7 +65,10 @@ share chapter numbers 31-36. Canon never says whether a run plays one road or bo
 - One road per run, or both? If one, what chooses it?
 - The Enlightened One's name, history and belief. The Hierophant's name and history.
 
-Answer:
+Answer (Nick's words, 2026-12-27; see docs/story/LEDGER.md), in part:
+
+- An apostle "thought the Enlightened One was the rightful heir to the Venerated One", because he has the "signs of an heir" (Q390 to Q392).
+- Still open: everything else above.
 
 ## The historians (optional)
 

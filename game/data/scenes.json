@@ -418,15 +418,37 @@
     "word_count": "27"
   },
   {
+    "scene_id": "sc_p_karkadann_buko",
+    "chapter_id": "ch_p_karkadann",
+    "type": "pre-battle",
+    "speaker_ids": "u_ricberta|npc_ricberta_mother",
+    "depends_on_flags": null,
+    "depends_on_units": "u_ricberta",
+    "summary": "A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who is sick too.",
+    "status": "drafted",
+    "word_count": "122"
+  },
+  {
     "scene_id": "sc_p_karkadann_pre",
     "chapter_id": "ch_p_karkadann",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|u_jost|u_tancred",
+    "speaker_ids": "u_avatar|u_tancred",
     "depends_on_flags": null,
     "depends_on_units": null,
     "summary": "The ash field and the clearing in it, full of doves, and the Karkadann standing over them. Nothing about it is a riddle: it guards what it has decided to guard.",
     "status": "drafted",
-    "word_count": "127"
+    "word_count": "54"
+  },
+  {
+    "scene_id": "sc_p_karkadann_jost",
+    "chapter_id": "ch_p_karkadann",
+    "type": "pre-battle",
+    "speaker_ids": "u_jost",
+    "depends_on_flags": null,
+    "depends_on_units": "u_jost",
+    "summary": "Jost, who fled the Karkadann as a child, speaks to it.",
+    "status": "drafted",
+    "word_count": "30"
   },
   {
     "scene_id": "sc_m21_pre",

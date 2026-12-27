@@ -2,6 +2,22 @@
 
 Last rewritten 2026-11-17, after a whole-project review. This replaces the September handoff, which predated the code.
 
+## Handoff, 2026-12-27
+
+**State.** Q386 to Q424 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
+`main`; the online docs and pages stop at Q385.
+
+**Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
+Venerated and why he hid, Hector Braso and the war, Jost's and Maren's pasts, the Avatar's ring, and the Dove Colony's story:
+Ricberta's mother is sick in Buko, and the company goes for an herb.
+
+**To follow up**
+- Q425: how the company learns about the herb. It is a `TK` line in `sc_p_karkadann_buko`.
+- Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
+- The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.
+- `sc_p_karkadann`, after the battle, is still the old draft and doesn't mention the herb.
+- Buko isn't on the world map yet.
+
 ## Handoff, 2026-12-24
 
 **State.** Work is on `claude/friendly-carson-vmktmw`. `main` and the two online canon docs were brought up to date through

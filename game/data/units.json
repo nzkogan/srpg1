@@ -13,7 +13,7 @@
     "notes": "level 1 administrator; squishy; voiced and argumentative",
     "birth_sign": "sgn_scorpion",
     "birth_day": 4,
-    "history": "NICK (story ledger): \"The avatar's family was killed by zealous bandits.\" (Q154) \"was taken in by monks, taught to read, and sent to the city at 16 when monastery life didn't suit them.\" (Q154) \"descendant of Sargath, but no powers, just his family targeted.\" (Q168) \"The Avatar thinks about complexity and scope and being fair and just; secondarily wondering if he sacrifices too much of themselves and what is the right balance\" (Q246) \"The avatar learned of an inheritance due someone else he could access easily but decided to notify the children impacted first\" (Q247) \"As an orphan in a large city he spent all his savings finding work, he's on the edge of poverty, the arc of the story is him gaining authority, influence, and ability and trying to use that fairly as a tactician under difficult circumstances\" (Q248) \"The Avatar uses his training from the monks to fend off several attackers, Sigrun and Dietmar join to help asking 'what's going on?' essentially.\" (Q249) \"His style is akin to drunken monkey\" (style) \"the monks thought the zealous bandits were the drowned men and proactively reached the avatar's village and saw his parents slain\" (Q252) \"The old monk told the avatar the raiders wanted to steal their chartreuse, but they were actually trying to find an old tome showing the rites necessary to revive the dead.\" (Q253) \"They suspected Sargath's heirs, as the family were the last to be known in possession of it; they gave it away long ago.\" (after Q253) \"The killers were an extremist band seeking to revive the venerated.\" (Q254) \"The Continuing Word, and they don't know\" (Q256)"
+    "history": "NICK (story ledger): \"The avatar's family was killed by zealous bandits.\" (Q154) \"was taken in by monks, taught to read, and sent to the city at 16 when monastery life didn't suit them.\" (Q154) \"descendant of Sargath, but no powers, just his family targeted.\" (Q168) \"The Avatar thinks about complexity and scope and being fair and just; secondarily wondering if he sacrifices too much of themselves and what is the right balance\" (Q246) \"The avatar learned of an inheritance due someone else he could access easily but decided to notify the children impacted first\" (Q247) \"As an orphan in a large city he spent all his savings finding work, he's on the edge of poverty, the arc of the story is him gaining authority, influence, and ability and trying to use that fairly as a tactician under difficult circumstances\" (Q248) \"The Avatar uses his training from the monks to fend off several attackers, Sigrun and Dietmar join to help asking 'what's going on?' essentially.\" (Q249) \"His style is akin to drunken monkey\" (style) \"the monks thought the zealous bandits were the drowned men and proactively reached the avatar's village and saw his parents slain\" (Q252) \"The old monk told the avatar the raiders wanted to steal their chartreuse, but they were actually trying to find an old tome showing the rites necessary to revive the dead.\" (Q253) \"They suspected Sargath's heirs, as the family were the last to be known in possession of it; they gave it away long ago.\" (after Q253) \"The killers were an extremist band seeking to revive the venerated.\" (Q254) \"The Continuing Word, and they don't know\" (Q256) \"The sacred amulet is a ring he wears that was a nose ring in a small statue of Haagenti; he found it in the monastery as a teen\" (Q412). The old monk \"simply smiled and said 'it suits you'\" (Q413). In the stars the Avatar sees \"That simply believing things is powerful, irrespective of their truth, self-fulfilling zodiac style\" (Q414)."
   },
   {
     "unit_id": "u_jost",
@@ -29,7 +29,7 @@
     "notes": "ford bandit; lucky sleeper",
     "birth_sign": "sgn_ram",
     "birth_day": 6,
-    "history": null
+    "history": "NICK (story ledger): \"Jost is a bastard whose mother died when he was a teenager, he fell in with a street gang to survive\" (Q394). His father is Duke Ebon Landic of Nikaia (Q395, Q396). \"The Duke wants him dead once he learns he's still alive\"; \"Jost had a crush on Maren\" (Q396). \"Jost was caught stealing and Maren's gang distracted the constable so he could get away; Maren forgot but Jost did not\" (Q397). As a child he met \"The Karkadann, Jost flees\" (Q416)."
   },
   {
     "unit_id": "u_ricberta",
@@ -45,7 +45,7 @@
     "notes": "levy sergeant; secretly literate (Baron cross option); literacy is a deputy tiebreak",
     "birth_sign": "sgn_crab",
     "birth_day": 24,
-    "history": null
+    "history": "NICK (story ledger): \"Ricberta saw comrades in arms forced to do war crimes, and her family was pushed by taxes to live in poverty, and her father died\" (Q234). He was a blacksmith (Q384); her mother kept his hammer, \"she refused to sell it\" (Q385). Home is Buko, a village on the grain road, where her mother is sick with the plague (Q419, Q420, Q424)."
   },
   {
     "unit_id": "u_emmerich",
@@ -125,7 +125,7 @@
     "notes": "winter-dole healer; Miasma Warden destination",
     "birth_sign": "sgn_crab",
     "birth_day": 12,
-    "history": null
+    "history": "NICK (story ledger): \"The rest of her gang was hanged and she was sent to live at a temple so she could avoid a life of prostitution\" (Q398). \"Her grandfather was the disgraced baron of Anthe\" (Q399), Lord Linzer Jocun (renamed, Q406), who \"Disagreed with the Kaisiarean king about the Venerated One\" (Q400)."
   },
   {
     "unit_id": "u_brandt",
