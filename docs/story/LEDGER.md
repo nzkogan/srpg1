@@ -2026,4 +2026,5 @@ chose. He ruled out local legend as "a bit cliche".
 > Depends on whether they kill it or not, the map ends once they get the root and the Avatar and Ricberta escape or the
 > monster is slain
 
-*Note:* not built. The map is still won by reaching the middle of the clearing, where the Karkadann stands.
+*Note:* built 2026-12-28 with his yes (`docs/design/RETRIEVE_DESIGN.md`). If Ricberta isn't there, the Avatar alone is enough (Claude's
+guess).

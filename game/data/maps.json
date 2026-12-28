@@ -31,7 +31,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_d02",
@@ -65,7 +68,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": "1,14:wpn_lance_mid"
+    "visits": "1,14:wpn_lance_mid",
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_d03",
@@ -99,7 +105,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_a01",
@@ -133,7 +142,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_a02",
@@ -167,7 +179,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_a03",
@@ -201,7 +216,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_x11",
@@ -235,7 +253,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_b15",
@@ -269,7 +290,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_d05",
@@ -303,7 +327,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_f00",
@@ -337,7 +364,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_v21",
@@ -371,7 +401,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_v22",
@@ -405,7 +438,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_c21",
@@ -439,7 +475,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_m21",
@@ -473,7 +512,10 @@
     "template": "no",
     "must_live_ids": "u_brandt",
     "start_tiles": "u_brandt:7,9|cargo_m21_orion:7,10|cargo_m21_tyra:7,8",
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_m22",
@@ -507,7 +549,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_r16",
@@ -541,7 +586,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_e31",
@@ -575,7 +623,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_e32_sanctified",
@@ -609,7 +660,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_e32_perverse",
@@ -643,7 +697,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_h31",
@@ -677,7 +734,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_h33_mercy",
@@ -711,7 +771,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_h34_war1",
@@ -745,7 +808,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_h34_war2",
@@ -779,7 +845,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_h34_war3",
@@ -813,7 +882,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_poemen",
@@ -847,7 +919,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_pambo",
@@ -881,7 +956,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_shadhavar",
@@ -915,7 +993,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_simurgh",
@@ -949,18 +1030,21 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_karkadann",
     "title": "The Dove Colony",
     "width": 16,
     "height": 12,
-    "objective_verb": "seize",
+    "objective_verb": "retrieve",
     "turn_limit": 0,
     "terrain": "the Ashland's volcanic ash field, miasma throughout, ringing a clear central clearing -- the dove colony the Karkadann guards",
     "chapter_id": "ch_p_karkadann",
-    "design_note": "New (2026-09-24). Grounded in locations.loc_dove_colony and regions.rgn_ashland's own scar/texture ('a volcanic field; spectacular soil, bad air' / 'miasma tiles live here and stop being generic fog'). Terrain reuses ter_miasma ('m', hazard_dmg=2, all movement types affected including flying, per its own existing cost row) for the ash field blanketing the region, with a clear central clearing (the dove colony itself, safe ground) players must cross the hazard to reach, and a clean foothold at the deploy edge so the encounter doesn't start with damage already ticking. objective_verb='seize' is a placeholder default, same as every other paralogue map. ea_karkadann (enemy_archetypes) stands in for the creature as a fightable capstone, same pattern as the other three Named stand-ins this session -- its real charge mechanic (bonus vs mounted units, stuck one turn after) is NOT modeled in map_grid.gd, which has no type-effectiveness or stun-after-attack system.",
+    "design_note": "New (2026-09-24). Grounded in locations.loc_dove_colony and regions.rgn_ashland's own scar/texture ('a volcanic field; spectacular soil, bad air' / 'miasma tiles live here and stop being generic fog'). Terrain reuses ter_miasma ('m', hazard_dmg=2, all movement types affected including flying, per its own existing cost row) for the ash field blanketing the region, with a clear central clearing (the dove colony itself, safe ground) players must cross the hazard to reach, and a clean foothold at the deploy edge so the encounter doesn't start with damage already ticking. objective_verb='seize' is a placeholder default, same as every other paralogue map. ea_karkadann (enemy_archetypes) stands in for the creature as a fightable capstone, same pattern as the other three Named stand-ins this session -- its real charge mechanic (bonus vs mounted units, stuck one turn after) is NOT modeled in map_grid.gd, which has no type-effectiveness or stun-after-attack system. ADDENDUM (2026-12-28): objective_verb is now 'retrieve' (NICK, ledger Q434): take the silkroot and get the Avatar and Ricberta out, or slay the Karkadann. DRAFTED: the tiles, and that the beast leaves its post once the root is taken.",
     "reuse_in_act3": "no",
     "reinforcement_source": "none",
     "den_capturable": "no",
@@ -968,7 +1052,7 @@
     "boss_gated_until_turn": 0,
     "boss_gate_reason": null,
     "forced_deploy_ids": null,
-    "deploy_slots": 6,
+    "deploy_slots": 7,
     "approaches": "the clearing (foot, riding, safe)|the ash field (all movement, 2 HP/turn hazard)",
     "cargo_needed": null,
     "enemy_polity_id": null,
@@ -983,7 +1067,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": "3,8",
+    "retrieve_item": "the silkroot",
+    "must_escape_ids": "u_avatar|u_ricberta"
   },
   {
     "map_id": "map_p_anzu",
@@ -1017,7 +1104,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_huma",
@@ -1051,7 +1141,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_p_buried_works",
@@ -1085,7 +1178,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_d07",
@@ -1119,7 +1215,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_d10",
@@ -1153,7 +1252,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_a07",
@@ -1187,7 +1289,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_a09",
@@ -1221,7 +1326,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_a10",
@@ -1255,7 +1363,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_k21",
@@ -1289,7 +1400,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_k22",
@@ -1323,7 +1437,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_ct19",
@@ -1357,7 +1474,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_tp19",
@@ -1391,7 +1511,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_rf20",
@@ -1425,7 +1548,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_f01",
@@ -1459,7 +1585,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_f02",
@@ -1493,7 +1622,10 @@
     "template": "no",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_forest",
@@ -1527,7 +1659,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_town",
@@ -1561,7 +1696,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_castle",
@@ -1595,7 +1733,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_gorge",
@@ -1629,7 +1770,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_port",
@@ -1663,7 +1807,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_medina",
@@ -1697,7 +1844,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_kasbah",
@@ -1731,7 +1881,10 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   },
   {
     "map_id": "map_t_cave",
@@ -1765,6 +1918,9 @@
     "template": "yes",
     "must_live_ids": null,
     "start_tiles": null,
-    "visits": null
+    "visits": null,
+    "retrieve_tile": null,
+    "retrieve_item": null,
+    "must_escape_ids": null
   }
 ]

@@ -4,16 +4,16 @@
 # throughout, ringing the guarded clearing at its center. Deploy edge is
 # kept clear so the encounter doesn't start with hazard damage ticking.
 #   m ash field / miasma (hazard, all movement types)   . the clearing (safe)
-#   * seize tile (the colony's heart)
+#   E the way out. The silkroot is beside the Karkadann (maps.retrieve_tile), who stands at row 4, col 8.
 mmmmmmmmmmmmmmmm
 mmmmmmmmmmmmmmmm
 mmmm........mmmm
 mmmm........mmmm
-mmmm....*...mmmm
 mmmm........mmmm
 mmmm........mmmm
+mmmm........mmmm
 mmmmmmmmmmmmmmmm
 mmmmmmmmmmmmmmmm
 mmmmmmmmmmmmmmmm
 mmmmmmmmmmmmmmmm
-................
+...............E

@@ -439,6 +439,13 @@ def main():
                 fail("c07", "blocking", f"maps.{mid}", f"start_tiles '{part}' is not a known person on a tile inside the map (id:row,col)")
     weapon_ids = {w["weapon_id"] for w in tabs["weapons"]}
     for mid, m in maps_by_id.items():
+        if m.get("objective_verb") == "retrieve":
+            at = str(m.get("retrieve_tile") or "").split(",")
+            if len(at) != 2 or not all(x.strip().isdigit() for x in at) or int(at[0]) >= int(m["height"]) or int(at[1]) >= int(m["width"]):
+                fail("c07", "blocking", f"maps.{mid}", f"retrieve_tile '{m.get('retrieve_tile')}' is not a tile inside the map (row,col)")
+            who = [x for x in str(m.get("must_escape_ids") or "").split("|") if x]
+            if not who or any(x not in ids["units"] for x in who):
+                fail("c07", "blocking", f"maps.{mid}", f"must_escape_ids '{m.get('must_escape_ids')}' must name known units")
         for part in str(m.get("visits") or "").split("|"):
             if not part:
                 continue

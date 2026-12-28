@@ -12,7 +12,7 @@ extends Node2D
 ##
 ## map_f00 keeps its own bespoke mechanics (wall/statue destruction, the Sargath-only seize) gated behind
 ## `_is_flashback()` / map_id checks -- they were never general systems. Objective handling branches on
-## maps.objective_verb (seize, defend, survive, escape, escort, rout ...).
+## maps.objective_verb (seize, defend, survive, escape, escort, rout, retrieve ...).
 ##
 ## Known simplification carried over unchanged: units don't block each
 ## other's (or enemies') movement -- no collision in the pathfinding.
@@ -109,6 +109,9 @@ var seize_pos: Vector2i = Vector2i(-1, -1)
 var defend_pos: Vector2i = Vector2i(-1, -1)
 var escape_pos: Vector2i = Vector2i(-1, -1)
 var escaped_count := 0
+var retrieve_pos: Vector2i = Vector2i(-1, -1)   # a 'retrieve' map's prize (maps.retrieve_tile)
+var retrieved := false                          # ...and whether someone has picked it up
+var escaped_ids: Array[String] = []             # ...and who has got out since
 
 var weapons_by_id: Dictionary = {} # weapon_id -> weapons row
 var enemy_archetypes_by_id: Dictionary = {} # enemy_id -> enemy_archetypes row
@@ -254,6 +257,7 @@ func _ready() -> void:
 	_find_seize_tile()
 	_find_defend_tile()
 	_find_escape_tile()
+	_find_retrieve_tile()
 
 	view = MapViewScript.new()
 	view.setup(self)
@@ -271,6 +275,8 @@ func _ready() -> void:
 	_place_surveyor()
 	for tile in _open_visits():
 		view.add_visit(tile)
+	if retrieve_pos != Vector2i(-1, -1) and not bool(snap.get("retrieved", false)):
+		view.add_visit(retrieve_pos)
 	if snap.is_empty():
 		_spawn_encounter()
 	else:
@@ -477,6 +483,11 @@ func _find_defend_tile() -> void:
 
 func _find_escape_tile() -> void:
 	escape_pos = _find_symbol("E")
+
+func _find_retrieve_tile() -> void:
+	if map_row.get("objective_verb") == "retrieve":
+		var at := str(map_row.get("retrieve_tile")).split(",")
+		retrieve_pos = Vector2i(int(at[1]), int(at[0]))
 
 func _find_symbol(symbol: String) -> Vector2i:
 	for row in grid.size():
@@ -896,6 +907,8 @@ func _try_move_to(pos: Vector2i) -> void:
 		if pos == escape_pos and _is_cargo(pid):
 			_deliver(pid)
 			return
+	elif verb == "retrieve" and _retrieve_step(pid, str(unit.get("name")), pos):
+		return
 	elif (verb == "escape" or verb == "escort") and pos == escape_pos:
 		_credit_objective(pid)
 		unit_positions.erase(pid)
@@ -912,6 +925,50 @@ func _try_move_to(pos: Vector2i) -> void:
 
 	_visit(unit, pos)
 	_update_status_label()
+
+# A 'retrieve' map (docs/design/RETRIEVE_DESIGN.md; Nick, 2026-12-27, ledger Q434) is won two ways: pick up the prize and get
+# everyone in maps.must_escape_ids out, or bring down its guardian (the boss; see _boss_resolved). The way out opens
+# once the prize is taken, and from then on the guardian leaves its post.
+
+func _prize() -> String:
+	return str(map_row.get("retrieve_item", "the prize"))
+
+## Those who must get out and are still on the map. Someone who never came, or has fallen, is not waited for.
+func _still_to_escape() -> Array[String]:
+	var out: Array[String] = []
+	for pid in str(map_row.get("must_escape_ids", "")).split("|", false):
+		if unit_positions.has(pid):
+			out.append(pid)
+	return out
+
+## A unit stopping on the prize or the way out. Returns whether the step was one of those.
+func _retrieve_step(pid: String, uname: String, pos: Vector2i) -> bool:
+	if pos == retrieve_pos and not retrieved:
+		retrieved = true
+		_credit_objective(pid)
+		if view != null:
+			view.remove_visit(pos)
+		info_text = "%s has %s. The way out is open." % [uname, _prize()]
+		_update_status_label()
+		return true
+	if pos != escape_pos or not retrieved:
+		return false
+	_credit_objective(pid)
+	unit_positions.erase(pid)
+	escaped_ids.append(pid)
+	if view != null:
+		view.remove_unit_token(pid)
+	info_text = "%s gets out." % uname
+	_check_retrieved()
+	_update_status_label()
+	return true
+
+func _check_retrieved() -> void:
+	if map_won or map_lost or not retrieved or escaped_ids.is_empty() or not _still_to_escape().is_empty():
+		return
+	map_won = true
+	status_text = "AWAY. The company has %s." % _prize()
+	info_text = "Victory."
 
 ## The doors on this map still worth knocking on: tile -> weapon id (maps.visits, "row,col:weapon_id|..."). A unit that
 ## stops on one is given the weapon, into the convoy, once a playthrough.
@@ -1456,6 +1513,10 @@ func _capture_enemy() -> void:
 	var more := _award_exp(unit, target, true, rng)
 	more.append_array(_capture_deed(pid, unit.get("name")))
 	info_text += "\n" + " ".join(more)
+	if map_row.get("objective_verb") == "retrieve":
+		var told := info_text
+		_boss_resolved(target, "is taken")
+		info_text = told
 	_update_status_label()
 	_update_forecast()
 
@@ -2957,20 +3018,20 @@ func _take_material_notes() -> Array[String]:
 	_material_notes.clear()
 	return out
 
-## A boss leaving the fight, however it ends (falls, yields), wins a 'defend' map.
+## A boss leaving the fight, however it ends (falls, yields), wins a 'defend' map, and a 'retrieve' map it guards.
 func _boss_resolved(inst: Dictionary, how: String) -> void:
-	if inst.kind == "boss" and map_row.get("objective_verb") == "defend" and not map_won:
+	if inst.kind == "boss" and map_row.get("objective_verb") in ["defend", "retrieve"] and not map_won:
 		if _last_actor != "":
 			_credit_objective(_last_actor)
 		map_won = true
-		status_text = "The %s %s. Threat neutralized." % [inst.archetype.get("name"), how]
+		status_text = "The %s %s. Threat neutralized." % [str(inst.archetype.get("name")).trim_prefix("The "), how]
 		info_text = "Victory."
 
 # ------------------------------------------------------------------ enemy phase
 #
 # After each played turn every living enemy acts once, in spawn order:
 #   - a boss holds its tile (it guards something) and strikes only what is in
-#     reach from where it stands;
+#     reach from where it stands (on a 'retrieve' map, until its prize is taken);
 #   - everyone else looks at every tile it can reach this turn and every player
 #     unit it could hit from there, and takes the best trade (expected damage
 #     dealt, plus a bonus for a kill, less half the expected counter damage --
@@ -3059,7 +3120,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 	if weapon.is_empty() or unit_positions.is_empty():
 		return
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
-	var budget := 0 if inst.kind == "boss" else int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5))
+	var budget := 0 if inst.kind == "boss" and not retrieved else int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5))
 	var reach := _compute_reachable(inst.pos, budget, mtype)
 	var occupied := {}
 	for pid in unit_positions:
@@ -3416,7 +3477,7 @@ func capture_state() -> Dictionary:
 		"struck": struck_units.duplicate(), "fought": fought_units.duplicate(), "hold": hold,
 		"enemies": enemy_rows, "dens": den_rows, "enemy_log": enemy_log.duplicate(),
 		"bribed": bribed_count, "charge_stuck": charge_stuck.duplicate(), "move_cost": move_cost.duplicate(), "morphs": morphs.duplicate(true), "morph_tried": morph_tried.duplicate(), "horses": horses_captured, "provoked": provoked_by, "miracle": miracle_used.keys(), "sapper_used": sapper_used, "breached": breached.keys().map(func(p): return _v2a(p)),
-		"mines": mines.keys().map(func(p): return {"at": _v2a(p), "by": mines[p]["by"]}), "escaped": escaped_count, "delivered": delivered.duplicate(),
+		"mines": mines.keys().map(func(p): return {"at": _v2a(p), "by": mines[p]["by"]}), "escaped": escaped_count, "retrieved": retrieved, "escaped_ids": escaped_ids.duplicate(), "delivered": delivered.duplicate(),
 	}
 
 ## Whether a snapshot looks usable for this scene (right map, right version, the keys we read).
@@ -3497,6 +3558,8 @@ func _restore_progress(snap: Dictionary) -> void:
 	for pid in snap.get("miracle", []):
 		miracle_used[str(pid)] = true
 	escaped_count = int(snap.get("escaped", 0))
+	retrieved = bool(snap.get("retrieved", false))
+	escaped_ids.assign(snap.get("escaped_ids", []))
 	delivered.clear()
 	for id in snap.get("delivered", []):
 		delivered.append(str(id))
@@ -3811,6 +3874,7 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	unit_positions.erase(pid)
 	_check_cargo_lost()
 	_check_avatar_fallen(pid)
+	_check_retrieved()                       # the last one still to get out may be the one who fell
 	if _is_cargo(pid) and not _must_survive().is_empty() and not map_won and not map_lost and _cargo_done():
 		_win_escort([])                      # the last one still on the map fell after Orion was across
 
@@ -3946,6 +4010,11 @@ func _update_status_label() -> void:
 				header += " -- %s must live" % (", ".join(must.slice(0, -1)) + " and " + must[-1] if must.size() > 1 else must[0])
 		else:
 			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
+	if retrieve_pos != Vector2i(-1, -1):
+		if retrieved:
+			header += " -- Get out: %s (or slay the guardian)" % " and ".join(_still_to_escape().map(_unit_name))
+		else:
+			header += " -- Take %s (the gold frame), or slay its guardian" % _prize()
 	if not _open_visits().is_empty():
 		header += " -- A family to reach (the gold door)"
 	lines.append(header)

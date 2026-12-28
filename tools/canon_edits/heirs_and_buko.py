@@ -106,7 +106,7 @@ put('chapters', {'chapter_id': 'ch_p_karkadann', 'story_job': (
     'NICK (ledger Q417 to Q434): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
     'traveling merchant brings the news; the paralogue "starts from checking in on her mom". Jost faces the beast he fled as '
     'a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). Silkroot works: "Her mother is cured" (Q430). OPEN: who knows when either is missing. "The '
-    'plague will be cured by synthetic replication, the Avatar pockets extra" (Q431); OPEN: who works out how (Q433). NOT BUILT: "the '
+    'plague will be cured by synthetic replication, the Avatar pockets extra" (Q431); OPEN: who works out how (Q433). "the '
     'map ends once they get the root and the Avatar and Ricberta escape or the monster is slain" (Q434).')})
 put('scenes', {'scene_id': 'sc_p_karkadann_buko', 'chapter_id': 'ch_p_karkadann', 'type': 'pre-battle',
                'speaker_ids': 'u_ricberta|npc_ricberta_mother|u_hedron|u_avatar|u_jost', 'depends_on_units': 'u_ricberta',

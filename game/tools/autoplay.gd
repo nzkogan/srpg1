@@ -12,6 +12,7 @@ const IMPASSABLE := 99
 const CombatRules := preload("res://scripts/combat.gd")
 
 var m: Node
+var sneak := false     # on a 'retrieve' map: go for the prize and the way out instead of the guardian
 
 func play(map: Node, seed: int = 1, max_turns: int = 40) -> Dictionary:
 	m = map
@@ -96,6 +97,11 @@ func _act(unit: Dictionary, pid: String) -> void:
 	if m.can_heal(unit) and _heal_someone(pid, reach, occupied):
 		return
 
+	# 5b. sneaking: nobody who still has somewhere to be stops to fight
+	if sneak and verb == "retrieve" and goal != Vector2i(-1, -1):
+		_step_toward(goal, unit, reach, occupied)
+		return
+
 	# 6. fight: the best tile from which an enemy is in reach
 	var weapon: Dictionary = m._weapon_for_unit(unit)
 	if not weapon.is_empty():
@@ -136,6 +142,10 @@ func _goal_for(unit: Dictionary, pid: String, verb: String) -> Vector2i:
 			return m.seize_pos
 		"escape", "escort":
 			return m.escape_pos
+		"retrieve":
+			if not m.retrieved:
+				return m.retrieve_pos
+			return m.escape_pos if m._still_to_escape().has(pid) else Vector2i(-1, -1)
 	return Vector2i(-1, -1)
 
 func _goal_takes_unit(unit: Dictionary, pid: String, verb: String) -> bool:

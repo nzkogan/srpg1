@@ -1,6 +1,6 @@
 extends SceneTree
 ## Runs the auto-player over maps and prints how each went, over several seeds.
-##   godot --headless --path game --script res://tools/autoplay_run.gd -- map_d01 map_d02 [--seeds=10] [--turns=40] [--without=u_dietmar]
+##   godot --headless --path game --script res://tools/autoplay_run.gd -- map_d01 map_d02 [--seeds=10] [--turns=40] [--without=u_dietmar] [--sneak]
 ## Each map uses its scene's own deploy roster at base stats (a first-time player's party).
 
 const Autoplay := preload("res://tools/autoplay.gd")
@@ -11,11 +11,14 @@ func _initialize() -> void:
 	var seeds := 10
 	var max_turns := 40
 	var without: Array = []
+	var sneak := false
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--seeds="):
 			seeds = int(a.trim_prefix("--seeds="))
 		elif a.begins_with("--without="):
 			without = a.trim_prefix("--without=").split(",")
+		elif a == "--sneak":
+			sneak = true
 		elif a.begins_with("--turns="):
 			max_turns = int(a.trim_prefix("--turns="))
 		else:
@@ -35,7 +38,9 @@ func _initialize() -> void:
 				m.deploy_unit_ids = ids
 			root.add_child(m)
 			await process_frame
-			var r: Dictionary = Autoplay.new().play(m, s + 1, max_turns)
+			var ap := Autoplay.new()
+			ap.sneak = sneak
+			var r: Dictionary = ap.play(m, s + 1, max_turns)
 			if r["won"]:
 				wins += 1
 				turns += int(r["turns"])

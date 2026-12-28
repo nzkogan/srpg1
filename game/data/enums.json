@@ -336,6 +336,10 @@
     "value": "none"
   },
   {
+    "category": "objective_verb",
+    "value": "retrieve"
+  },
+  {
     "category": "deed_category",
     "value": "unseen_clear"
   },
