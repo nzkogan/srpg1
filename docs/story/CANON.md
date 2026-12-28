@@ -49,7 +49,8 @@ Then he was gone. Did he die? Where is the tomb? When was he even born? People h
 
 The truth, which the game keeps back until late, is that “The Venerated is alive.” (Q230) Dendrick Kizen of Sardeis struck
 him down “To stop the war” (Q405), thinking his death “would maintain the status quo” (Q406). It was “a near mortal blow”,
-and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403)
+and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403) He is still there. He and the hermit Pambo
+are “one and the same” (Q438). *Open: how the company finds out.*
 
 Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
 (Q408). The alliance broke over what came next: “The assembly wanted to elect the victorious military leader to run the
@@ -391,7 +392,7 @@ shall not flee until we have what we seek” (Q417).
 What becomes of the beast “Depends on whether they kill it or not” (Q434). The battle ends “once they get the root and the Avatar
 and Ricberta escape or the monster is slain” (Q434). If the company slays it, “the doves unite into one brilliant shining bird and
 flies away” (Q435). Off screen, “it flies to the scattered islands” (Q436), where the Venerated was hidden, and
-“reaches its nest near that mysterious hermit” (Q437), Pambo. *Open: who Pambo is to the Venerated.*
+“reaches its nest near that mysterious hermit” (Q437): Pambo, who is the Venerated (Q438).
 
 Ricberta brings the silkroot home, and “Her mother is cured” (Q430). She tells the company: “I can't do enough to repay all of
 you, and I am so grateful that my Ricberta has all of you looking after her.” (Q432) It can't end the plague by itself:
@@ -490,7 +491,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q438.** Who is the hermit, Pambo, to the Venerated?
+- **Q439.** How does the company find out that Pambo is the Venerated?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -512,6 +513,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who were the arms dealers who killed Hector Braso, and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
+- How old is the Venerated? Ninety years ago he was already teaching, so Pambo is well past a hundred.
 - Who in the company can prepare the silkroot?
 - Where did Hedron see silkroot used (Q426), if the Venerated was the last to get any (Q431)?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?

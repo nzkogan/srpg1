@@ -49,7 +49,8 @@ Then he was gone. Did he die? Where is the tomb? When was he even born? People h
 
 The truth, which the game keeps back until late, is that “The Venerated is alive.” (Q230) Dendrick Kizen of Sardeis struck
 him down “To stop the war” (Q405), thinking his death “would maintain the status quo” (Q406). It was “a near mortal blow”,
-and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403)
+and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403) He is still there. He and the hermit Pambo
+are “one and the same” (Q438). *Open: how the company finds out.*
 
 Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
 (Q408). The alliance broke over what came next: “The assembly wanted to elect the victorious military leader to run the
@@ -384,7 +385,7 @@ shall not flee until we have what we seek” (Q417).
 What becomes of the beast “Depends on whether they kill it or not” (Q434). The battle ends “once they get the root and the Avatar
 and Ricberta escape or the monster is slain” (Q434). If the company slays it, “the doves unite into one brilliant shining bird and
 flies away” (Q435). Off screen, “it flies to the scattered islands” (Q436), where the Venerated was hidden, and
-“reaches its nest near that mysterious hermit” (Q437), Pambo. *Open: who Pambo is to the Venerated.*
+“reaches its nest near that mysterious hermit” (Q437): Pambo, who is the Venerated (Q438).
 
 Ricberta brings the silkroot home, and “Her mother is cured” (Q430). She tells the company: “I can't do enough to repay all of
 you, and I am so grateful that my Ricberta has all of you looking after her.” (Q432) It can't end the plague by itself:

@@ -37,7 +37,8 @@ Answer (Nick's words, 2026-12-19; see docs/story/LEDGER.md):
 - "Many were arguing that the Venerated should rule all" (Q406). His answer: "'My kingdom is known to true believers'" (Q402)
 - Dendrick Kizen of Sardeis struck him "To stop the war" (Q404, Q405, Q407).
 - "He was struck by a near mortal blow and did not want to appear in a weakened state; close allies hid him in the Scattered Islands." (Q403)
-- If the company slays the Karkadann, the doves become one shining bird, and "it flies to the scattered islands" (Q436) and "reaches its nest near that mysterious hermit" (Q437, read as Pambo). Who Pambo is to the Venerated is open.
+- If the company slays the Karkadann, the doves become one shining bird, and "it flies to the scattered islands" (Q436) and "reaches its nest near that mysterious hermit" (Q437, read as Pambo).
+- Pambo, the hermit of the Isles, and the Venerated are "one and the same" (Q438). How the company finds out is open.
 - Still open: what else he did, what the oracle knows, and which sect is closest.
 
 
