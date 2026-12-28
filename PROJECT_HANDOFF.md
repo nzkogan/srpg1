@@ -4,7 +4,7 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 
 ## Handoff, 2026-12-27
 
-**State.** Q386 to Q435 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
+**State.** Q386 to Q436 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
 `main`; the online docs and pages stop at Q385.
 
 **Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
@@ -15,7 +15,8 @@ Ricberta's mother is sick in Buko, and the company goes for an herb.
 - Q433: who works out how to make more silkroot; the Avatar kept some (Q431).
 - Q434 is built (2026-12-28, an exception to the freeze Nick approved): the Dove Colony is won by getting the silkroot, the Avatar and
   Ricberta out, or by slaying the beast. Guesses to confirm are in `docs/design/RETRIEVE_DESIGN.md`.
-- Q435: slay the beast and the doves become one shining bird (`sc_p_karkadann_bird`). Q436: where it goes. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
+- Q435: slay the beast and the doves become one shining bird (`sc_p_karkadann_bird`). It flies to the Scattered
+  Islands (Q436), which stays out of the game's data because the Venerated was hidden there. Q437: what happens when it arrives. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
   one is missing; Nick hasn't said who speaks then.
 - Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
 - The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.
