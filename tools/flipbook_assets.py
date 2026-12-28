@@ -1,4 +1,4 @@
-"""Shared CSS, JS engine and SVG drawing for the class and weapon flipbooks."""
+"""Shared CSS, JS engine and weapon drawing for the class and weapon flipbooks (figures: flipbook_figures.py)."""
 
 CSS = r"""
 /* Layout: a bound book on a desk. One spread at a time (figure leaf left, ledger leaf right); stacks to one leaf on a phone. */
@@ -159,73 +159,6 @@ function Flip(cfg){
 """
 
 # --------------------------------------------------------------------------- drawing
-JS_FIGURES = r"""
-function propSvg(art,x,y,s,extra){
-  const H=HUE[art]||HUE.none; let d="";
-  const steel='fill="var(--m-steel)" class="ink"';
-  if(art==="sword") d='<path d="M-3 0 L-3 -64 L0 -76 L3 -64 L3 0Z" '+steel+'/><rect x="-11" y="-3" width="22" height="5" rx="1" fill="'+H+'" class="ink"/><rect x="-2.2" y="2" width="4.4" height="13" fill="'+H+'" class="ink"/>';
-  else if(art==="lance") d='<path d="M0 44 L0 -100" class="ink" fill="none" stroke-width="3.4"/><path d="M0 -118 L7 -96 L-7 -96Z" '+steel+'/><path d="M0 -94 L18 -89 L0 -82Z" fill="'+H+'" class="ink"/>';
-  else if(art==="axe") d='<path d="M0 34 L0 -72" class="ink" fill="none" stroke-width="4"/><path d="M0 -74 Q24 -76 24 -52 Q24 -38 0 -34 Q9 -54 0 -74Z" '+steel+'/>';
-  else if(art==="bow") d='<path d="M2 -66 Q40 0 2 66" class="ink" fill="none" stroke-width="3.6" stroke="'+H+'"/><path d="M2 -66 L2 66" fill="none" stroke="var(--ink)" stroke-width="1"/>';
-  else if(art==="brawl") d='<rect x="-10" y="-12" width="20" height="17" rx="5" fill="'+H+'" class="ink"/><path d="M-6 -12 L-6 -4 M0 -12 L0 -4 M6 -12 L6 -4" class="ink" fill="none" stroke-width="1.1"/>';
-  else if(art==="reason") d='<rect x="-15" y="-26" width="30" height="26" rx="2" fill="'+H+'" class="ink"/><path d="M-9 -26 L-9 0" class="ink" fill="none" stroke-width="1.2"/><path d="M4 -17 l2 4 4 .5 -3 3 .8 4 -3.8-2 -3.8 2 .8-4 -3-3 4-.5z" fill="var(--leaf)" stroke="none"/>';
-  else if(art==="faith") d='<path d="M0 0 L0 -26" class="ink" fill="none" stroke-width="1.5"/><circle cx="0" cy="-36" r="10" fill="'+H+'" class="ink"/><path d="M-5 -36 h10 M0 -41 v10" class="ink" fill="none" stroke-width="1"/><path d="M0 -50 q-7 -8 0 -15 q7 -8 0 -16" fill="none" stroke="var(--muted)" stroke-width="1.6" stroke-linecap="round"/>';
-  else if(art==="authority") d='<rect x="-18" y="-10" width="36" height="12" rx="6" fill="var(--leaf)" class="ink"/><path d="M-12 -4 h24" class="ink" fill="none" stroke-width="1"/>';
-  else d='<path d="M0 36 L0 -58" class="ink" fill="none" stroke-width="3" stroke="var(--m-worn)"/>';
-  return '<g transform="translate('+x+' '+y+') scale('+s+')">'+d+'</g>';
-}
-function figureSvg(c){
-  const mv=c.movement, tier=c.tier, arts=c.arts||[], a1=arts[0]||null, a2=arts[1]||null;
-  const raw2=c.art2raw, H=a1?HUE[a1]:HUE.none;
-  const body='color-mix(in oklab, '+H+' 58%, var(--leaf))';
-  const trim='var(--gold)';
-  let s='<svg class="fig" viewBox="0 0 200 240" role="img" aria-label="'+esc(c.name)+', a '+esc(mv)+' figure">';
-  const rider=mv==="riding", fly=mv==="flying", arm=mv==="armor";
-  const lift=fly?-20:0;
-  s+='<ellipse class="shadow" cx="100" cy="'+(fly?224:216)+'" rx="'+(rider?66:fly?30:44)+'" ry="'+(fly?4:6)+'"/>';
-  s+='<g transform="translate(0 '+lift+')">';
-  if(fly){
-    s+='<path d="M92 112 Q26 56 6 124 Q42 104 66 150Z" fill="'+body+'" class="ink"/><path d="M108 112 Q174 56 194 124 Q158 104 134 150Z" fill="'+body+'" class="ink"/>';
-    s+='<path d="M30 96 Q40 112 54 126 M170 96 Q160 112 146 126" fill="none" class="ink" stroke-width="1"/>';
-  }
-  if(tier==="order"||tier==="paragon"||tier==="hybrid"||tier==="shadow") s+='<path d="M80 92 Q54 150 60 206 L96 176Z" fill="color-mix(in oklab, '+(tier==="shadow"?'var(--ink)':'var(--accent)')+' 62%, var(--leaf))" class="ink"/>';
-  if(rider){
-    s+='<g class="ink" fill="color-mix(in oklab, var(--m-worn) 70%, var(--leaf))"><ellipse cx="96" cy="172" rx="52" ry="23"/><path d="M134 160 L154 118 L170 124 L156 172Z"/><path d="M154 118 L186 134 L178 150 L158 140Z"/><path d="M46 164 Q22 176 30 206 Q40 186 50 180Z"/></g>';
-    s+='<path d="M60 190 L58 214 M80 192 L80 214 M112 192 L114 214 M132 188 L136 214" class="ink" fill="none" stroke-width="6"/>';
-    s+='<path d="M84 150 L72 184 M104 150 L116 182" class="ink" fill="none" stroke-width="7" stroke="var(--ink)"/>';
-  } else {
-    s+='<path d="M91 152 L88 '+(fly?196:208)+' M109 152 L112 '+(fly?196:208)+'" class="ink" fill="none" stroke-width="'+(arm?11:8)+'"/>';
-  }
-  const ty=rider?-10:0;
-  s+='<g transform="translate(0 '+ty+')">';
-  if(arm) s+='<path d="M72 92 Q100 82 128 92 L134 156 L66 156Z" fill="'+body+'" class="ink"/><circle cx="70" cy="98" r="13" fill="color-mix(in oklab, '+H+' 40%, var(--m-iron))" class="ink"/><circle cx="130" cy="98" r="13" fill="color-mix(in oklab, '+H+' 40%, var(--m-iron))" class="ink"/>';
-  else s+='<path d="M84 92 Q100 85 116 92 L121 154 L79 154Z" fill="'+body+'" class="ink"/>';
-  if(tier==="trained") s+='<path d="M84 94 L118 152" class="ink" fill="none" stroke="'+trim+'" stroke-width="4"/>';
-  if(tier==="commoner") s+='<path d="M92 128 h16 v12 h-16z" fill="var(--leaf)" class="ink"/>';
-  if(tier==="order"||tier==="paragon") s+='<circle cx="116" cy="100" r="4.5" fill="'+trim+'" class="ink"/>';
-  if(tier==="hybrid"){ s+='<circle cx="94" cy="100" r="4.5" fill="'+HUE[arts[0]||"none"]+'" class="ink"/><circle cx="106" cy="100" r="4.5" fill="'+HUE[arts[1]||arts[0]||"none"]+'" class="ink"/>'; }
-  if(tier==="personal") s+='<circle cx="100" cy="124" r="8" fill="none" stroke="'+trim+'" stroke-width="2"/><path d="M100 116 L103 124 L100 132 L97 124Z" fill="'+trim+'"/>';
-  s+='<path d="M'+(arm?70:84)+' 98 L72 130" class="ink" fill="none" stroke-width="7"/><path d="M'+(arm?130:116)+' 98 L128 118" class="ink" fill="none" stroke-width="7"/>';
-  // head
-  if(tier==="shadow") s+='<circle cx="100" cy="72" r="13" fill="var(--ink)" class="ink"/><path d="M84 78 Q100 38 116 78 Q100 64 84 78Z" fill="var(--ink)" class="ink"/>';
-  else if(arm) s+='<circle cx="100" cy="72" r="14" fill="var(--m-iron)" class="ink"/><rect x="90" y="68" width="20" height="5" fill="var(--ink)"/>';
-  else s+='<circle cx="100" cy="72" r="13" fill="var(--skin)" class="ink"/><path d="M87 70 Q100 52 113 70 Q100 62 87 70Z" fill="color-mix(in oklab, var(--ink) 80%, var(--leaf))"/>';
-  if(tier==="paragon") s+='<circle cx="100" cy="68" r="27" fill="none" stroke="'+trim+'" stroke-width="2.6"/><path d="M100 30 l3 7 7 .8 -5.4 4.6 1.8 7 -6.4 -3.8 -6.4 3.8 1.8 -7 -5.4 -4.6 7 -.8z" fill="'+trim+'" class="ink" stroke-width="1"/>';
-  s+='</g>';
-  // weapons
-  const hx=rider?132:arm?134:130, hy=rider?112:arm?116:118;
-  if(a1==="bow") s+=propSvg("bow",hx+6,hy,1,0);
-  else if(a1==="brawl"){ s+=propSvg("brawl",hx,hy,1); s+=propSvg("brawl",rider?66:arm?66:72,rider?128:130,1); }
-  else if(a1) s+=propSvg(a1,hx,hy,1);
-  else if(raw2==="authority") s+=propSvg("authority",hx,hy,1);
-  else s+=propSvg("none",hx,hy+6,1);
-  if(a2 && a1!=="brawl") s+=propSvg(a2,rider?64:70,rider?124:130,.72);
-  else if(raw2==="authority" && a1) s+=propSvg("authority",64,134,.8);
-  s+='</g></svg>';
-  return s;
-}
-"""
-
 JS_WEAPONS = r"""
 function weaponSvg(w){
   const A=w.art, T=w.tier, id=w.id;
@@ -234,7 +167,9 @@ function weaponSvg(w){
   const ink='class="ink"';
   let d="", glow="", nicks="";
   if(T==="worn") nicks='<path d="M120 74 l5 4 -5 3 M176 86 l-5 -4 5 -3" fill="none" stroke="var(--ink)" stroke-width="1.4"/>';
-  if(id==="wpn_feather_blade") d='<rect x="20" y="75" width="40" height="10" rx="3" fill="'+H+'" '+ink+'/><circle cx="16" cy="80" r="8" fill="'+G+'" '+ink+'/><rect x="60" y="62" width="9" height="36" rx="2" fill="'+G+'" '+ink+'/><path d="M69 80 Q150 40 292 80 Q150 120 69 80Z" fill="color-mix(in oklab, var(--h-lance) 50%, var(--m-silver))" '+ink+'/><path d="M80 80 L282 80" stroke="var(--ink)" stroke-width="1.2"/><path d="M110 70 l-10 -14 M140 64 l-8 -16 M170 62 l-6 -16 M110 90 l-10 14 M140 96 l-8 16 M170 98 l-6 16" stroke="'+G+'" stroke-width="2" stroke-linecap="round"/>';
+  const held=HELD[id];
+  if(held) d='<g transform="translate(160 80) rotate('+(held.hangs?9:90)+') scale('+held.zoom+') translate(0 '+(-held.mid)+')">'+held.d(H)+'</g>';
+  else if(id==="wpn_feather_blade") d='<rect x="20" y="75" width="40" height="10" rx="3" fill="'+H+'" '+ink+'/><circle cx="16" cy="80" r="8" fill="'+G+'" '+ink+'/><rect x="60" y="62" width="9" height="36" rx="2" fill="'+G+'" '+ink+'/><path d="M69 80 Q150 40 292 80 Q150 120 69 80Z" fill="color-mix(in oklab, var(--h-lance) 50%, var(--m-silver))" '+ink+'/><path d="M80 80 L282 80" stroke="var(--ink)" stroke-width="1.2"/><path d="M110 70 l-10 -14 M140 64 l-8 -16 M170 62 l-6 -16 M110 90 l-10 14 M140 96 l-8 16 M170 98 l-6 16" stroke="'+G+'" stroke-width="2" stroke-linecap="round"/>';
   else if(id==="wpn_anzu_edge") d='<rect x="20" y="75" width="40" height="10" rx="3" fill="'+H+'" '+ink+'/><circle cx="16" cy="80" r="8" fill="'+G+'" '+ink+'/><rect x="60" y="62" width="9" height="36" rx="2" fill="'+G+'" '+ink+'/><path d="M69 74 L120 74 L136 62 L150 74 L176 72 L192 60 L206 73 L240 72 L296 80 L240 88 L69 86Z" fill="var(--m-silver)" '+ink+'/><path d="M80 80 L280 80" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="14 5"/>';
   else if(id==="wpn_karkadann_lance") d='<rect x="14" y="77" width="206" height="7" rx="2" fill="'+H+'" '+ink+'/><circle cx="12" cy="80" r="6" fill="'+G+'" '+ink+'/><path d="M214 66 L304 80 L214 94 Q226 80 214 66Z" fill="var(--m-silver)" '+ink+'/><path d="M226 72 Q250 66 262 76 M226 80 Q256 74 276 80 M226 88 Q252 90 270 84" fill="none" stroke="'+G+'" stroke-width="1.8"/><path d="M200 80 L170 56 L170 104Z" fill="'+H+'" '+ink+'/>';
   else if(id==="wpn_shadhavar_bow") d='<path d="M130 8 Q262 80 130 152 Q238 80 130 8Z" fill="color-mix(in oklab, var(--m-silver) 80%, var(--h-bow))" '+ink+'/><circle cx="196" cy="48" r="3.5" fill="var(--ink)"/><circle cx="214" cy="80" r="3.5" fill="var(--ink)"/><circle cx="196" cy="112" r="3.5" fill="var(--ink)"/><path d="M130 8 L130 152" stroke="var(--ink)" stroke-width="1.2"/><path d="M92 52 q-14 28 0 56 M70 40 q-22 40 0 80" fill="none" stroke="'+G+'" stroke-width="1.8" stroke-linecap="round"/>';
@@ -254,13 +189,10 @@ function weaponSvg(w){
   else if(id==="wpn_lemegeton") d='<rect x="78" y="14" width="164" height="132" rx="8" fill="color-mix(in oklab, var(--h-reason) 35%, var(--ink))" '+ink+'/><rect x="90" y="26" width="140" height="108" rx="3" fill="none" stroke="'+G+'" stroke-width="2.6"/><path d="M78 14 v132" stroke="var(--ink)" stroke-width="2.4"/><circle cx="160" cy="80" r="36" fill="none" stroke="'+G+'" stroke-width="2.4"/><path d="M160 46 L190 98 L130 98Z M160 114 L130 62 L190 62Z" fill="none" stroke="'+G+'" stroke-width="2.4" stroke-linejoin="round"/><rect x="236" y="68" width="14" height="24" rx="3" fill="'+G+'" '+ink+'/>';
   else if(A==="sword") d='<rect x="20" y="75" width="38" height="10" rx="3" fill="'+H+'" '+ink+'/><circle cx="16" cy="80" r="7" fill="'+(T==="high"?G:mat)+'" '+ink+'/><rect x="58" y="64" width="8" height="32" rx="2" fill="'+(T==="high"?G:H)+'" '+ink+'/><path d="M66 73 L252 73 L286 80 L252 87 L66 87Z" fill="'+mat+'" '+ink+'/>'+(T==="worn"?"":'<path d="M74 80 L246 80" stroke="var(--ink)" stroke-width="1.2" opacity=".6"/>')+nicks+(T==="high"?'<path d="M92 76 l8 8 M112 76 l8 8 M132 76 l8 8" stroke="var(--ink)" stroke-width="1" opacity=".5"/>':"");
   else if(A==="lance") d='<rect x="14" y="77" width="232" height="7" rx="2" fill="'+H+'" '+ink+'/><circle cx="12" cy="80" r="6" fill="'+mat+'" '+ink+'/><path d="M246 68 L300 80 L246 92 Q256 80 246 68Z" fill="'+mat+'" '+ink+'/><path d="M236 80 L210 62 L210 98Z" fill="'+H+'" '+ink+'/>'+(T==="high"?'<rect x="240" y="76" width="8" height="8" fill="'+G+'" '+ink+'/>':"")+nicks;
-  else if(A==="axe"&&w.hybrid) d='<rect x="14" y="77" width="250" height="7" rx="2" fill="'+H+'" '+ink+'/><path d="M214 80 L214 36 Q262 28 272 56 Q276 80 272 100 Q262 128 214 124Z" fill="'+mat+'" '+ink+'/><path d="M264 78 L306 80 L264 82Z" fill="'+mat+'" '+ink+'/><path d="M214 124 L196 140 L214 112" fill="'+mat+'" '+ink+'/>';
-  else if(id==="wpn_maul") d='<rect x="14" y="77" width="236" height="8" rx="2" fill="'+H+'" '+ink+'/><rect x="222" y="40" width="64" height="80" rx="8" fill="'+mat+'" '+ink+'/><path d="M234 50 v60 M258 46 v68" stroke="var(--ink)" stroke-width="1.2" opacity=".5"/><circle cx="268" cy="80" r="5" fill="'+G+'" '+ink+'/>';
   else if(A==="axe") d='<rect x="14" y="77" width="232" height="7" rx="2" fill="'+H+'" '+ink+'/><path d="M206 80 L206 36 Q258 28 270 58 Q276 80 270 102 Q258 132 206 124Z" fill="'+mat+'" '+ink+'/><path d="M206 80 L240 80" stroke="var(--ink)" stroke-width="1.2" opacity=".5"/>'+(T==="high"?'<circle cx="244" cy="80" r="6" fill="'+G+'" '+ink+'/>':"")+nicks;
   else if(A==="bow") d='<path d="M130 10 Q256 80 130 150" fill="none" stroke="'+(T==="high"?G:H)+'" stroke-width="9" stroke-linecap="round" '+ink+'/><path d="M130 10 L130 150" stroke="var(--ink)" stroke-width="1.3"/><path d="M60 80 L226 80 M226 80 l-10 -6 M226 80 l-10 6 M66 80 l-8 -6 M66 80 l-8 6" stroke="var(--ink)" stroke-width="1.6" fill="none"/>'+(T==="worn"?'<path d="M130 10 L150 56" stroke="var(--ink)" stroke-width="1.6" stroke-dasharray="3 3"/>':"");
   else if(A==="brawl") d='<rect x="52" y="48" width="52" height="64" rx="6" fill="'+mat+'" '+ink+'/><rect x="100" y="42" width="112" height="76" rx="18" fill="'+mat+'" '+ink+'/><path d="M140 42 v76 M170 42 v76 M200 54 v52" stroke="var(--ink)" stroke-width="1.3" opacity=".6"/><path d="M110 118 Q92 148 128 140" fill="'+mat+'" '+ink+'/>'+[132,158,184].map(x=>'<circle cx="'+x+'" cy="58" r="4" fill="'+(T==="high"?G:H)+'" '+ink+'/>').join("")+nicks;
-  else if(A==="reason"&&!w.hybrid) d='<rect x="80" y="24" width="150" height="112" rx="8" fill="'+H+'" '+ink+'/><rect x="92" y="34" width="130" height="92" rx="3" fill="color-mix(in oklab, '+H+' 55%, '+mat+')" stroke="var(--ink)" stroke-width="1.2"/><path d="M92 24 v112" stroke="var(--ink)" stroke-width="2"/><circle cx="157" cy="80" r="26" fill="none" stroke="'+(T==="high"?G:"var(--leaf)")+'" stroke-width="2"/><path d="M157 56 l7 17 18 1 -14 11 5 18 -16 -10 -16 10 5 -18 -14 -11 18 -1z" fill="'+(T==="high"?G:"var(--leaf)")+'" stroke="none"/>'+nicks;
-  else if(id==="wpn_censer"||(A==="reason"&&w.hybrid)) d='<path d="M160 6 L160 40" stroke="var(--ink)" stroke-width="2"/><path d="M120 40 Q160 20 200 40 L190 100 Q160 120 130 100Z" fill="'+mat+'" '+ink+'/><path d="M130 62 h60 M132 80 h56" stroke="var(--ink)" stroke-width="1.2"/><circle cx="160" cy="70" r="9" fill="'+H+'" '+ink+'/><path d="M160 112 q-12 14 0 26 q12 12 0 22" fill="none" stroke="var(--muted)" stroke-width="3" stroke-linecap="round"/>';
+  else if(A==="reason") d='<rect x="80" y="24" width="150" height="112" rx="8" fill="'+H+'" '+ink+'/><rect x="92" y="34" width="130" height="92" rx="3" fill="color-mix(in oklab, '+H+' 55%, '+mat+')" stroke="var(--ink)" stroke-width="1.2"/><path d="M92 24 v112" stroke="var(--ink)" stroke-width="2"/><circle cx="157" cy="80" r="26" fill="none" stroke="'+(T==="high"?G:"var(--leaf)")+'" stroke-width="2"/><path d="M157 56 l7 17 18 1 -14 11 5 18 -16 -10 -16 10 5 -18 -14 -11 18 -1z" fill="'+(T==="high"?G:"var(--leaf)")+'" stroke="none"/>'+nicks;
   else if(A==="faith") d='<rect x="30" y="77" width="198" height="7" rx="2" fill="color-mix(in oklab, '+H+' 40%, var(--m-worn))" '+ink+'/><circle cx="256" cy="80" r="21" fill="'+mat+'" '+ink+'/><circle cx="256" cy="80" r="10" fill="'+(T==="high"?G:H)+'" '+ink+'/>'+[0,30,60,90,120,150,180,210,240,270,300,330].map(a=>'<path d="M256 '+(80-24)+' l0 -11" transform="rotate('+a+' 256 80)" stroke="'+mat+'" stroke-width="3.4" stroke-linecap="round"/>').join("")+nicks;
   if(T==="legendary"||T==="mythic") glow='<circle cx="160" cy="80" r="'+(T==="mythic"?118:92)+'" fill="url(#gl)"/>';
   const defs='<defs><radialGradient id="gl"><stop offset="0" stop-color="var(--gold)" stop-opacity=".30"/><stop offset="1" stop-color="var(--gold)" stop-opacity="0"/></radialGradient></defs>';

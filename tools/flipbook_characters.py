@@ -6,6 +6,7 @@ defections. A painted portrait in game/art/portraits/<id>.png is embedded when i
 """
 import base64
 import math
+import re
 from pathlib import Path
 
 from flipbook_data import STATS, load, pipe, trim
@@ -23,7 +24,6 @@ PROFILE_NAMES = {"gp_bruiser": "Bruiser", "gp_armor": "Armor", "gp_cavalry": "Ca
 
 def humanize(text, names, chapters):
     """Canon ids in a note become words: def_maren -> Maren's defection, ch_x11 -> its title; others go."""
-    import re
     if not text:
         return text
     text = re.sub(r"\bdef_(\w+)", lambda m: names.get("u_" + m.group(1), m.group(1).capitalize()) + "'s defection", text)
@@ -135,7 +135,7 @@ def build_characters():
         out.append({
             "id": uid, "name": u["name"], "group": u["route"] if u["status"] != "jagen" else "veteran",
             "kind": "unit", "route": u["route"], "status": u["status"],
-            "join": chapter(u.get("join_chapter_id")), "joinHow": u.get("join_condition"),
+            "join": chapter(u.get("join_chapter_id")), "joinHow": re.sub(r" on map_\w+|\s*\((?:NICK, )?ledger Q\d+\)", "", u.get("join_condition") or "") or None,
             "cls": cl, "level": int(b.get("level", 1) or 1), "stats": stats, "statTotal": sum(stats.values()),
             "growth": growth(u.get("growth_profile_id"), cl), "weapon": start_weapon(cl),
             "birth": birth(u.get("birth_sign"), u.get("birth_day")),

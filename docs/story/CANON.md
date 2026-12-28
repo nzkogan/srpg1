@@ -304,6 +304,7 @@ proves somebody right.
   presses “a pouch of gold into Tyra's hand” (Q304), kneels, and tells his son: “Be brave and stand tall, I'll be back and I
   want you to tell me everything” (Q304). Tyra's goodbye: “Don't die, you dunce” (Q270).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She isn't the only one who leaves the ground: a Dragoon “is carried by a wyvern” (Q387).
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   That story is under Kindra, below.
@@ -420,6 +421,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
+- **Q388.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it?
 - **Q386.** Whose relic is in the hilt of the Exarch's Reliquary Sword?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
