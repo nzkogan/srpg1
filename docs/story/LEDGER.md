@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 438. Move a question to "Answers" when Nick answers it.
+Next number: 439. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q437.** What happens when the shining bird reaches the Scattered Islands?
+- **Q438.** Who is the hermit, Pambo, to the Venerated?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -2044,3 +2044,11 @@ guess).
 > it flies to the scattered islands
 
 *Note:* where the Venerated was hidden (Q403), so it is in `TRUTH.md` and not in the game's data. On screen the bird only flies away.
+
+### Q437: the shining bird's nest (2026-12-28)
+
+*What happens when the shining bird reaches the Scattered Islands?*
+
+> it reaches its nest near that mysterious hermit
+
+*Note:* read as Pambo, the hermit saint of the Isles. Not in the game's data, like Q436.

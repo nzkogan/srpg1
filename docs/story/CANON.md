@@ -390,8 +390,8 @@ shall not flee until we have what we seek” (Q417).
 
 What becomes of the beast “Depends on whether they kill it or not” (Q434). The battle ends “once they get the root and the Avatar
 and Ricberta escape or the monster is slain” (Q434). If the company slays it, “the doves unite into one brilliant shining bird and
-flies away” (Q435). Off screen, “it flies to the scattered islands” (Q436), where the Venerated was hidden. *Open: what happens
-when it gets there.*
+flies away” (Q435). Off screen, “it flies to the scattered islands” (Q436), where the Venerated was hidden, and
+“reaches its nest near that mysterious hermit” (Q437), Pambo. *Open: who Pambo is to the Venerated.*
 
 Ricberta brings the silkroot home, and “Her mother is cured” (Q430). She tells the company: “I can't do enough to repay all of
 you, and I am so grateful that my Ricberta has all of you looking after her.” (Q432) It can't end the plague by itself:
@@ -490,7 +490,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q437.** What happens when the shining bird reaches the Scattered Islands?
+- **Q438.** Who is the hermit, Pambo, to the Venerated?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
