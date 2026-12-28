@@ -135,7 +135,7 @@ def build_characters():
         out.append({
             "id": uid, "name": u["name"], "group": u["route"] if u["status"] != "jagen" else "veteran",
             "kind": "unit", "route": u["route"], "status": u["status"],
-            "join": chapter(u.get("join_chapter_id")), "joinHow": u.get("join_condition"),
+            "join": chapter(u.get("join_chapter_id")), "joinHow": re.sub(r" on map_\w+|\s*\((?:NICK, )?ledger Q\d+\)", "", u.get("join_condition") or "") or None,
             "cls": cl, "level": int(b.get("level", 1) or 1), "stats": stats, "statTotal": sum(stats.values()),
             "growth": growth(u.get("growth_profile_id"), cl), "weapon": start_weapon(cl),
             "birth": birth(u.get("birth_sign"), u.get("birth_day")),
