@@ -382,7 +382,8 @@ either is missing.* The Karkadann is the beast Jost fled as a child. This time h
 shall not flee until we have what we seek” (Q417).
 
 What becomes of the beast “Depends on whether they kill it or not” (Q434). The battle ends “once they get the root and the Avatar
-and Ricberta escape or the monster is slain” (Q434).
+and Ricberta escape or the monster is slain” (Q434). If the company slays it, “the doves unite into one brilliant shining bird and
+flies away” (Q435). *Open: where it goes.*
 
 Ricberta brings the silkroot home, and “Her mother is cured” (Q430). She tells the company: “I can't do enough to repay all of
 you, and I am so grateful that my Ricberta has all of you looking after her.” (Q432) It can't end the plague by itself:

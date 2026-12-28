@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 436. Move a question to "Answers" when Nick answers it.
+Next number: 437. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q435.** What happens to the doves if the company kills the Karkadann?
+- **Q436.** Where does the shining bird go?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -2028,3 +2028,11 @@ chose. He ruled out local legend as "a bit cliche".
 
 *Note:* built 2026-12-28 with his yes (`docs/design/RETRIEVE_DESIGN.md`). If Ricberta isn't there, the Avatar alone is enough (Claude's
 guess).
+
+### Q435: the doves, if the Karkadann is slain (2026-12-28)
+
+*What happens to the doves if the company kills the Karkadann?*
+
+> the doves unite into one brilliant shining bird and flies away
+
+*Note:* plays after the battle only if the beast was slain (`sc_p_karkadann_bird`).

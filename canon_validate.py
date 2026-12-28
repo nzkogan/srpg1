@@ -171,6 +171,12 @@ def main():
                     fail("c03", "blocking", f"{tab}.{r[PRIMARY_KEYS[tab][0]]}",
                          f"{col} references unknown {target} id '{ref}'")
 
+    for r in tabs["scenes"]:
+        for cond in split_multi(r.get("depends_on_named")):
+            named, _, fate = cond.partition("=")
+            if named not in ids["named"] or fate not in ("slain", "alive"):
+                fail("c03", "blocking", f"scenes.{r['scene_id']}", f"depends_on_named '{cond}' is not a Named and slain or alive")
+
     # --- c04 chapter ordering: a unit cannot speak before they join ----------
     # Build a global sequence number per chapter so "before" is well defined.
     order = {}

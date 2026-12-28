@@ -38,7 +38,7 @@ func _run() -> void:
 	var types := {}
 	for r in _s.rows():
 		types[r["type"]] = int(types.get(r["type"], 0)) + 1
-	check(_s.rows().size() == 45 and types == {"post-battle": 31, "pre-battle": 13, "narrative": 1}, "45 scenes: 31 after the battle, 13 before (Alexia's among them), 1 narrative (%s)" % str(types))
+	check(_s.rows().size() == 46 and types == {"post-battle": 32, "pre-battle": 13, "narrative": 1}, "46 scenes: 32 after the battle, 13 before (Alexia's among them), 1 narrative (%s)" % str(types))
 	# Brandt, Tyra and Orion (story ledger Q300, Q303): only once Brandt has joined, and only while he lives
 	check(_s.pending("ch_m21", "post-battle").is_empty(), "no reunion before Brandt has joined")
 	root.get_node("Progression").ensure("u_brandt")
@@ -60,6 +60,8 @@ func _run() -> void:
 	_p.state("u_jost")
 	check(_s.pending("ch_p_karkadann", "pre-battle") == ["sc_p_karkadann_buko", "sc_p_karkadann_pre", "sc_p_karkadann_jost"], "with both: Buko, the clearing, then Jost")
 	check(_s.pending("ch_p_karkadann", "post-battle") == ["sc_p_karkadann", "sc_p_karkadann_home"], "afterwards: the clearing, then home with the silkroot")
+	_gs.named_slain.append("nmd_karkadann")
+	check(_s.pending("ch_p_karkadann", "post-battle") == ["sc_p_karkadann_bird", "sc_p_karkadann_home"], "if the Karkadann was slain: the shining bird instead, then home")
 
 	# ---- conditions
 	_gs.reset()
@@ -116,7 +118,7 @@ func _run() -> void:
 	check(_s.script("sc_x11_writ").is_empty() and _s.script("sc_nope").is_empty(), "no file, no script")
 	var memory: Array = _s.script("sc_f00_post")
 	check(memory.any(func(l): return l["speaker_id"] == "pu_nashar"), "a memory's own people speak (the prologue roster)")
-	for sid in ["sc_f00_pre", "sc_f00_post", "sc_d01_pre", "sc_d01_post", "sc_d02_pre", "sc_d02_ricberta", "sc_d02_post", "sc_d03_pre", "sc_d03_post", "sc_p_karkadann_buko", "sc_p_karkadann_pre", "sc_p_karkadann_jost", "sc_p_karkadann_home", "sc_p_karkadann"]:
+	for sid in ["sc_f00_pre", "sc_f00_post", "sc_d01_pre", "sc_d01_post", "sc_d02_pre", "sc_d02_ricberta", "sc_d02_post", "sc_d03_pre", "sc_d03_post", "sc_p_karkadann_buko", "sc_p_karkadann_pre", "sc_p_karkadann_jost", "sc_p_karkadann_home", "sc_p_karkadann", "sc_p_karkadann_bird"]:
 		var r: Dictionary = _s.row(sid)
 		var named: Array = _s.script(sid).filter(func(l): return l["name"] != "")
 		check(not r.is_empty() and named.all(func(l): return l["speaker_id"] != ""), "%s: every speaker in the script is one of the scene's speakers" % sid)

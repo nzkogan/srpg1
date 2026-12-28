@@ -23,4 +23,5 @@ slain". Built 2026-12-28 with his approval, as an exception to the systems freez
 
 ## Not built
 
-- The scene afterwards (`sc_p_karkadann`) is the same whether the beast lives or dies.
+- A scene for a captured beast. Slain, the doves become one bird (`sc_p_karkadann_bird`, ledger Q435); otherwise the old draft
+  (`sc_p_karkadann`) plays. `scenes.depends_on_named` ("nmd_karkadann=slain" or "=alive") picks between them.

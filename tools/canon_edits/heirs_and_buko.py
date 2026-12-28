@@ -1,10 +1,10 @@
 """The signs of an heir, Jost's and Maren's pasts, the war, Buko and the Dove Colony. 2026-12-27, Nick (story ledger,
-Q386 to Q434). Re-runnable: text is added once.
+Q386 to Q435). Re-runnable: text is added once.
 - units.history for Jost, Maren, Ricberta and the Avatar; notes on the sword, the two eras' public facts, Pintra, the towns.
-- set_buko; npc_ricberta_mother; three scenes for ch_p_karkadann (Buko and the way home, only with Ricberta; Jost's words, only
-  with Jost).
+- set_buko; npc_ricberta_mother; four scenes for ch_p_karkadann (Buko and the way home, only with Ricberta; Jost's words, only
+  with Jost; the shining bird, only if the beast is slain, by the new column scenes.depends_on_named).
 - The Venerated's wound and hiding place are NOT here: TRUTH.md keeps those answers out of the game's data.
-Reverse: take out the text marked "NICK, ledger Q386" to "Q434", and delete the settlement, the npc and the three scenes."""
+Reverse: take out the text marked "NICK, ledger Q386" to "Q435", and delete the settlement, the npc, the four scenes and the column."""
 import os
 import re
 
@@ -103,11 +103,19 @@ if POINT not in ids(claim):
 
 # ---- the Dove Colony
 put('chapters', {'chapter_id': 'ch_p_karkadann', 'story_job': (
-    'NICK (ledger Q417 to Q434): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
+    'NICK (ledger Q417 to Q435): the company comes for "An herb that treats the plague", for Ricberta\'s mother in Buko. A '
     'traveling merchant brings the news; the paralogue "starts from checking in on her mom". Jost faces the beast he fled as '
     'a child. Hedron knows the herb, silkroot (Q426), then Jost knows where it grows (Q425). Silkroot works: "Her mother is cured" (Q430). OPEN: who knows when either is missing. "The '
     'plague will be cured by synthetic replication, the Avatar pockets extra" (Q431); OPEN: who works out how (Q433). "the '
-    'map ends once they get the root and the Avatar and Ricberta escape or the monster is slain" (Q434).')})
+    'map ends once they get the root and the Avatar and Ricberta escape or the monster is slain" (Q434). If slain, "the doves unite into one brilliant shining bird and flies away" (Q435).')})
+ws = wb['scenes']
+if 'depends_on_named' not in head(ws):
+    ws.cell(1, len(head(ws)) + 1).value = 'depends_on_named'
+put('scenes', {'scene_id': 'sc_p_karkadann', 'depends_on_named': 'nmd_karkadann=alive'})
+put('scenes', {'scene_id': 'sc_p_karkadann_bird', 'chapter_id': 'ch_p_karkadann', 'type': 'post-battle',
+               'depends_on_named': 'nmd_karkadann=slain',
+               'summary': 'The Karkadann is slain, and the doves unite into one brilliant shining bird.', 'status': 'drafted'},
+    after='sc_p_karkadann')
 put('scenes', {'scene_id': 'sc_p_karkadann_buko', 'chapter_id': 'ch_p_karkadann', 'type': 'pre-battle',
                'speaker_ids': 'u_ricberta|npc_ricberta_mother|u_hedron|u_avatar|u_jost', 'depends_on_units': 'u_ricberta',
                'summary': 'A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who '
@@ -121,7 +129,8 @@ put('scenes', {'scene_id': 'sc_p_karkadann_home', 'chapter_id': 'ch_p_karkadann'
                'summary': 'Ricberta brings the silkroot home, and her mother is cured.', 'status': 'drafted'},
     after='sc_p_karkadann_jost')
 put('scenes', {'scene_id': 'sc_p_karkadann_pre', 'speaker_ids': 'u_avatar|u_tancred'})
-for sid in ('sc_p_karkadann_buko', 'sc_p_karkadann_pre', 'sc_p_karkadann_jost', 'sc_p_karkadann_home'):
+for sid in ('sc_p_karkadann_buko', 'sc_p_karkadann_pre', 'sc_p_karkadann_jost', 'sc_p_karkadann_home',
+            'sc_p_karkadann_bird'):
     path = f'game/dialogue/{sid}.txt'
     if os.path.exists(path):
         body = [l for l in open(path, encoding='utf-8').read().split('\n') if l.strip() and not l.startswith('#')]
