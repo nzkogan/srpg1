@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 440. Move a question to "Answers" when Nick answers it.
+Next number: 441. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q439.** How does the company find out that Pambo is the Venerated?
+- **Q440.** What does one of the villagers in Pelagos say about Pambo that turns out to be a clue?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -38,6 +38,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
 - How old is the Venerated? Ninety years ago he was already teaching, so Pambo is well past a hundred.
+- If the company never goes to the islands ("His Lake" is optional), does anyone find out about Pambo?
 - Who in the company can prepare the silkroot?
 - Where did Hedron see silkroot used (Q426), if the Venerated was the last to get any (Q431)?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
@@ -2062,3 +2063,12 @@ guess).
 
 *Note:* so he isn't the "net new character" of Q224. Q225 has him on screen only late, but "His Lake" can open after chapter 7: read as the
 company meeting him early without knowing it. In `TRUTH.md`, not in the game's data.
+
+### Q439: how the company finds out (2026-12-28)
+
+*How does the company find out that Pambo is the Venerated?*
+
+> they only put it together after they leave the islands and the sanctification is about to occur; you talk to the
+> various villagers to get the clues that he checks all of the boxes
+
+*Note:* Claude reads "all of the boxes" as the five signs in Q392. He hasn't confirmed it. Not built.

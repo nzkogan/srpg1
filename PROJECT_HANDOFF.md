@@ -4,7 +4,7 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 
 ## Handoff, 2026-12-27
 
-**State.** Q386 to Q438 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
+**State.** Q386 to Q439 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
 `main`; the online docs and pages stop at Q385.
 
 **Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
@@ -17,8 +17,9 @@ Ricberta's mother is sick in Buko, and the company goes for an herb.
   Ricberta out, or by slaying the beast. Guesses to confirm are in `docs/design/RETRIEVE_DESIGN.md`.
 - Q435: slay the beast and the doves become one shining bird (`sc_p_karkadann_bird`). It flies to the Scattered
   Islands (Q436), which stays out of the game's data because the Venerated was hidden there. Its nest is
-  near the hermit, read as Pambo (Q437). Pambo is the Venerated (Q438): keep that
-  out of the game's data until Nick says how it comes out (Q439). `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
+  near the hermit, read as Pambo (Q437). Pambo is the Venerated (Q438), and the
+  company works it out just before Sanctification, from clues the villagers of Pelagos gave them (Q439). Nothing in the game's data
+  should say so before then. Not built: the villagers' talk (Q440) and the moment they realize. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
   one is missing; Nick hasn't said who speaks then.
 - Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
 - The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.

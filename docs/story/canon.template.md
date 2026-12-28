@@ -50,7 +50,9 @@ Then he was gone. Did he die? Where is the tomb? When was he even born? People h
 The truth, which the game keeps back until late, is that “The Venerated is alive.” (Q230) Dendrick Kizen of Sardeis struck
 him down “To stop the war” (Q405), thinking his death “would maintain the status quo” (Q406). It was “a near mortal blow”,
 and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403) He is still there. He and the hermit Pambo
-are “one and the same” (Q438). *Open: how the company finds out.*
+are “one and the same” (Q438). On the islands “you talk to the various villagers to get the clues that he checks all of the boxes”, but
+the company only puts it together “after they leave the islands and the sanctification is about to occur” (Q439). *Open: what the
+villagers say, and what happens if the company never goes there.*
 
 Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
 (Q408). The alliance broke over what came next: “The assembly wanted to elect the victorious military leader to run the
