@@ -18,9 +18,10 @@ extends Node2D
 ## other's (or enemies') movement -- no collision in the pathfinding.
 ##
 ## Controls:
-##   1-9 = select a unit (shows their range from their current tile)
+##   1-9, or a click on them = select a unit (shows their range from their current tile)
 ##   click a highlighted tile = move the selected unit there (once/turn)
-##   A   = selected unit attacks the statue (map_f00 only)
+##   click an enemy in range = show the forecast; click them again = attack
+##   A   = selected unit attacks the statue, from a tile beside it (map_f00 only; so does a click on it)
 ##   F   = selected unit attacks the targeted enemy in weapon range (the
 ##         forecast panel shows damage / hit / crit / speed first; Tab or a
 ##         click on an enemy chooses the target)
@@ -63,8 +64,8 @@ const IMPASSABLE := 90 # terrain_costs uses 99 as its impassable sentinel
 ## Only 4 tiles are orthogonally adjacent to any single tile, the statue's
 ## included -- prologue_tuning's own note: "only 4 orthogonal tiles touch
 ## the image, so 7 combatants cannot all swing in the same turn -- the
-## warband has to ROTATE through it." Real positions exist now, but there's
-## still no pathing-to-adjacency check, so this cap stands in for it.
+## warband has to ROTATE through it." A striker must stand on one of them (see
+## _attack_statue); the cap keeps units from taking turns on the same tile.
 const MAX_STATUE_ATTACKERS_PER_TURN := 4
 
 ## Non-prologue units have no per-unit move-tiles stat anywhere in canon.xlsx
@@ -666,7 +667,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		open_action_menu(true)
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT and view != null:
-		var tile: Vector2i = view.tile_under_mouse()
+		var tile: Vector2i = view.tile_of_event(event)
 		if _talk_mode:
 			_talk_click(tile)
 		elif _bribe_mode:
@@ -682,8 +683,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif _heal_mode:
 			_heal_click(tile)
 		elif tile.y >= 0 and tile.y < grid.size() and tile.x >= 0 and tile.x < grid[0].length():
-			if not _try_target_click(tile):
-				_try_move_to(tile)
+			_battle_click(tile)
 	elif event is InputEventKey and event.pressed:
 		var key_event := event as InputEventKey
 		if _talk_mode:
@@ -758,6 +758,43 @@ func _unhandled_input(event: InputEvent) -> void:
 			if idx >= 0 and idx < units.size():
 				_select_unit(idx)
 
+## A plain left click on a tile: one of your own units selects them; an enemy in range shows the forecast, and a second click
+## on the same enemy attacks; the prologue's statue is struck; anything else is a move.
+func _battle_click(tile: Vector2i) -> void:
+	var armed: Dictionary = _click_target
+	_click_target = {}
+	var own := _unit_index_on(tile)
+	if own >= 0:
+		if own != selected_unit_index:
+			_select_unit(own)
+			_update_status_label()
+		return
+	if _try_target_click(tile):
+		var pid: String = units[selected_unit_index].get("punit_id", "")
+		if attacked_this_turn.has(pid):
+			info_text = "%s has already acted this turn." % units[selected_unit_index].get("name")
+		elif not armed.is_empty() and is_same(armed, _targets[_target_idx]):
+			_attack_enemy()
+		else:
+			_click_target = _targets[_target_idx]
+			info_text = "%s: click again (or press F) to attack." % _enemy_label(_click_target)
+		return
+	if map_id == "map_f00" and _effective_symbol(tile) == "S":
+		_attack_statue()
+		return
+	_try_move_to(tile)
+
+var _click_target: Dictionary = {}     # the enemy the last click picked out; clicking them again attacks
+
+## The index of the player unit standing on a tile (-1 if none).
+func _unit_index_on(tile: Vector2i) -> int:
+	if not units.is_empty() and unit_positions.get(units[selected_unit_index].get("punit_id", "")) == tile:
+		return selected_unit_index
+	for i in units.size():
+		if unit_positions.get(units[i].get("punit_id", "")) == tile:
+			return i
+	return -1
+
 # ----------------------------------------------------------------- the action menu
 
 ## What the selected unit can do right now, as [{"label", "key"}]: the menu's entries. Each key is the hotkey that already runs
@@ -830,6 +867,7 @@ func _press(keycode: int) -> void:
 ## Selecting a unit shows their movement range from wherever they currently
 ## are (not their static deploy tile -- they may have already moved).
 func _select_unit(idx: int) -> void:
+	_click_target = {}
 	var previous := selected_unit_index
 	selected_unit_index = idx
 	_refresh_token_color(previous)     # (after the switch, so the last selected token loses its highlight)
@@ -1261,9 +1299,8 @@ func _check_defend_win() -> void:
 		status_text = "SURVIVED. Turn %d reached." % turn
 		info_text = "Victory."
 
-## Attacking is deliberately not gated on real adjacency to the statue --
-## there's no pathing-to-adjacency check yet, only the movement_type check
-## below and MAX_STATUE_ATTACKERS_PER_TURN standing in for "who can reach it".
+## The striker must stand on a tile orthogonally beside the statue, as in the 3D prologue
+## (f00_board.gd), and no more than MAX_STATUE_ATTACKERS_PER_TURN may strike in a turn.
 ## map_f00-only (the only map with a statue).
 func _attack_statue() -> void:
 	if units.is_empty():
@@ -1290,6 +1327,10 @@ func _attack_statue() -> void:
 		info_text = "%s has already acted this turn." % unit.get("name")
 		return
 
+	if not _beside_statue(unit_positions.get(pid, Vector2i(-1, -1))):
+		info_text = "%s must stand beside the statue to strike it." % unit.get("name")
+		return
+
 	if attacked_this_turn.size() >= MAX_STATUE_ATTACKERS_PER_TURN:
 		info_text = "Only %d units can reach the statue's 4 orthogonal tiles at once -- press N for next turn." % MAX_STATUE_ATTACKERS_PER_TURN
 		return
@@ -1307,6 +1348,13 @@ func _attack_statue() -> void:
 		info_text = "The statue is rubble. It goes still."
 
 	_update_status_label()
+
+func _beside_statue(pos: Vector2i) -> bool:
+	for row in grid.size():
+		var col: int = grid[row].find("S")
+		if col >= 0 and _distance(pos, Vector2i(col, row)) == 1:
+			return true
+	return false
 
 ## Attacks the enemy the forecast panel is showing (nearest in weapon range
 ## unless Tab or a click picked another). Resolved through Combat.resolve_exchange:

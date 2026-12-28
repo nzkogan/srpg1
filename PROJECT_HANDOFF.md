@@ -34,6 +34,15 @@ Q387 on 2026-12-28. Validator 0 blocking / 19 warning / 13 info; 58 tests and a 
 2. Slice scenes still waiting for Nick's words: `sc_d02_ricberta`, `sc_d03_pre` and Kest's.
 3. The regenerated world map, when it arrives: check it against `docs/briefs/2026-12-24-world-map-prompt.md`.
 
+**Mouse controls, 2026-12-28** (branch `claude/project-thread-co3cjh`)
+- Clicks now reach the battle maps and the world map: decorative rectangles were swallowing them. Anything new drawn over
+  the tiles needs `mouse_filter = IGNORE`; `test_mouse` pushes real clicks and fails if something blocks them.
+- 2D battles: click a unit to select, a blue tile to move, an enemy in range for the forecast and again to attack. The
+  prologue's statue must be struck from beside it, as in the 3D version.
+- 3D prologue (`f00_diorama.gd` only; `f00_unit_visual.gd`, where Antigravity's models go, is untouched): characters are
+  clickable on their bodies, the info panels are shorter, and the opening camera keeps every tile clear of them.
+- Not built: the 3D prologue still isn't joined to the world map, has no story scenes, and stays on its board after the win.
+
 ## Where things stand
 
 - **Canon:** `canon.xlsx`, about 50 tabs, validated by `canon_validate.py` (0 blocking). Story questions that canon

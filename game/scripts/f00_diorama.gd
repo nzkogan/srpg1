@@ -10,6 +10,11 @@ const DEFAULT_TARGET := Vector3(12.0, 1.4, 8.2)
 const DEFAULT_YAW := 0.0
 const DEFAULT_PITCH := 0.62
 const DEFAULT_DIST := 23.0
+const MAX_DIST := 44.0
+
+## Where a character is clickable: a box around the figure, standing on its tile (it doesn't care how the figure is drawn).
+## Narrower than a tile, so the ground on either side of someone still answers to a click.
+const BODY_SIZE := Vector3(0.46, 1.0, 0.3)
 
 @onready var blockout: Node3D = $Blockout
 @onready var camera: Camera3D = $Camera3D
@@ -53,6 +58,8 @@ var toast_label: Label
 var btn_attack: Button
 var btn_seize: Button
 var btn_next_turn: Button
+var hud_panels: Array[Panel] = []
+var camera_touched := false      # the player has moved the camera, so a resize leaves it alone
 var tile_quad_mesh: PlaneMesh
 
 func _ready() -> void:
@@ -74,7 +81,8 @@ func _ready() -> void:
 	_spawn_enemies()
 	_setup_hud()
 	_select_unit(0)
-	_update_camera()
+	_frame_map()
+	get_viewport().size_changed.connect(_on_window_resized)
 	_show_toast("Turn 0 — Lv45 warband ready (inventory locked). Press [N] for Turn 1 so Enmet breaches the wall.")
 
 # --- Environment & Diorama Setup --------------------------------------------
@@ -700,6 +708,7 @@ func _setup_hud() -> void:
 
 	var top_panel := _make_hud_panel(Vector2(14, 14), Vector2(455, 98))
 	layer.add_child(top_panel)
+	hud_panels.append(top_panel)
 	var top_vbox := VBoxContainer.new()
 	top_vbox.set_anchors_preset(Control.PRESET_FULL_RECT)
 	top_vbox.offset_left = 10
@@ -719,12 +728,13 @@ func _setup_hud() -> void:
 	hp_bar.custom_minimum_size = Vector2(0, 18)
 	top_vbox.add_child(hp_bar)
 
-	var unit_panel := _make_hud_panel(Vector2(14, 0), Vector2(470, 144))
+	var unit_panel := _make_hud_panel(Vector2(14, 0), Vector2(600, 100))
 	unit_panel.anchor_top = 1.0
 	unit_panel.anchor_bottom = 1.0
-	unit_panel.offset_top = -158
+	unit_panel.offset_top = -114
 	unit_panel.offset_bottom = -14
 	layer.add_child(unit_panel)
+	hud_panels.append(unit_panel)
 
 	unit_label = Label.new()
 	unit_label.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -736,16 +746,17 @@ func _setup_hud() -> void:
 	unit_label.add_theme_font_size_override("font_size", 13)
 	unit_panel.add_child(unit_label)
 
-	var act_panel := _make_hud_panel(Vector2(0, 0), Vector2(440, 158))
+	var act_panel := _make_hud_panel(Vector2(0, 0), Vector2(500, 100))
 	act_panel.anchor_left = 1.0
 	act_panel.anchor_right = 1.0
 	act_panel.anchor_top = 1.0
 	act_panel.anchor_bottom = 1.0
-	act_panel.offset_left = -454
+	act_panel.offset_left = -514
 	act_panel.offset_right = -14
-	act_panel.offset_top = -172
+	act_panel.offset_top = -114
 	act_panel.offset_bottom = -14
 	layer.add_child(act_panel)
+	hud_panels.append(act_panel)
 
 	var act_vbox := VBoxContainer.new()
 	act_vbox.set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -788,10 +799,10 @@ func _setup_hud() -> void:
 	act_vbox.add_child(hint)
 
 	toast_label = Label.new()
-	toast_label.anchor_left = 0.5
-	toast_label.anchor_right = 0.5
-	toast_label.offset_left = -360
-	toast_label.offset_right = 360
+	toast_label.anchor_left = 0.0
+	toast_label.anchor_right = 1.0
+	toast_label.offset_left = 484
+	toast_label.offset_right = -14
 	toast_label.offset_top = 18
 	toast_label.offset_bottom = 58
 	toast_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
@@ -891,6 +902,27 @@ func _refresh_hud() -> void:
 
 # --- Mouse Ray-Picking & Camera Input ---------------------------------------
 
+## The character drawn under the mouse, as the tile they stand on ((-1,-1) if none).
+func _pick_character(ray_o: Vector3, ray_d: Vector3) -> Vector2i:
+	var best_t := INF
+	var best_tile := Vector2i(-1, -1)
+	var tiles: Array[Vector2i] = []
+	for pid in board.unit_positions:
+		tiles.append(board.unit_positions[pid])
+	for eid in board.enemy_positions:
+		if board.enemy_alive.get(eid, false):
+			tiles.append(board.enemy_positions[eid])
+	for tile in tiles:
+		if not board.in_bounds(tile):
+			continue
+		var feet := board.tile_world_center(tile)
+		var body := AABB(feet - Vector3(BODY_SIZE.x * 0.5, 0.0, BODY_SIZE.z * 0.5), BODY_SIZE)
+		var hit = body.intersects_ray(ray_o, ray_d)
+		if hit != null and ray_o.distance_to(hit) < best_t:
+			best_t = ray_o.distance_to(hit)
+			best_tile = tile
+	return best_tile
+
 func _pick_tile_under_mouse(screen_pos: Vector2) -> Vector2i:
 	if camera == null:
 		return Vector2i(-1, -1)
@@ -898,6 +930,10 @@ func _pick_tile_under_mouse(screen_pos: Vector2) -> Vector2i:
 	var ray_d := camera.project_ray_normal(screen_pos)
 	if abs(ray_d.y) < 1e-5:
 		return Vector2i(-1, -1)
+
+	var character := _pick_character(ray_o, ray_d)
+	if character != Vector2i(-1, -1):
+		return character
 
 	var best_t := INF
 	var best_tile := Vector2i(-1, -1)
@@ -958,6 +994,7 @@ func _process(delta: float) -> void:
 		dirty = true
 
 	if dirty:
+		camera_touched = true
 		_update_camera()
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -970,6 +1007,7 @@ func _unhandled_input(event: InputEvent) -> void:
 			cam_target += (-right * mm.relative.x + forward * mm.relative.y) * scale_pan
 			cam_target.x = clamp(cam_target.x, 0.0, 24.0)
 			cam_target.z = clamp(cam_target.z, 0.0, 16.0)
+			camera_touched = true
 			_update_camera()
 		else:
 			var tile := _pick_tile_under_mouse(event.position)
@@ -990,9 +1028,11 @@ func _unhandled_input(event: InputEvent) -> void:
 			dragging_pan = mb.pressed
 		elif mb.pressed and mb.button_index == MOUSE_BUTTON_WHEEL_UP:
 			cam_dist = max(7.0, cam_dist - 1.5)
+			camera_touched = true
 			_update_camera()
 		elif mb.pressed and mb.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			cam_dist = min(34.0, cam_dist + 1.5)
+			cam_dist = min(MAX_DIST, cam_dist + 1.5)
+			camera_touched = true
 			_update_camera()
 		elif mb.pressed and mb.button_index == MOUSE_BUTTON_LEFT:
 			var tile := _pick_tile_under_mouse(mb.position)
@@ -1004,11 +1044,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	elif event is InputEventKey and event.pressed and not event.echo:
 		var key := event as InputEventKey
 		if key.keycode == KEY_R:
-			cam_target = DEFAULT_TARGET
-			cam_yaw = DEFAULT_YAW
-			cam_pitch = DEFAULT_PITCH
-			cam_dist = DEFAULT_DIST
-			_update_camera()
+			_frame_map()
 		elif key.keycode == KEY_G and grid_layer:
 			grid_layer.visible = not grid_layer.visible
 		elif key.keycode == KEY_A:
@@ -1023,6 +1059,44 @@ func _unhandled_input(event: InputEvent) -> void:
 			var idx := key.keycode - KEY_1
 			if idx >= 0 and idx < board.units.size():
 				_select_unit(idx)
+
+func _on_window_resized() -> void:
+	if not camera_touched:
+		_frame_map()
+
+## The opening view: as close as the camera can come with every tile that can be stood on clear of the info panels.
+func _frame_map() -> void:
+	camera_touched = false
+	cam_target = DEFAULT_TARGET
+	cam_yaw = DEFAULT_YAW
+	cam_pitch = DEFAULT_PITCH
+	cam_dist = DEFAULT_DIST
+	while cam_dist < MAX_DIST:
+		for step in 17:
+			cam_target.z = DEFAULT_TARGET.z + step * 0.4
+			_update_camera()
+			if _map_is_clear():
+				return
+		cam_dist += 1.0
+	cam_target = DEFAULT_TARGET          # a window too small to fit it all: the plain view
+	cam_dist = DEFAULT_DIST
+	_update_camera()
+
+func _map_is_clear() -> bool:
+	var view := get_viewport().get_visible_rect().grow(-4.0)
+	for row in board.height:
+		for col in board.width:
+			var tile := Vector2i(col, row)
+			if board.raw_symbol(tile) in ["x", "c"]:
+				continue
+			for up in [0.0, BODY_SIZE.y]:
+				var p := camera.unproject_position(board.tile_world_center(tile, up))
+				if not view.has_point(p):
+					return false
+				for panel in hud_panels:
+					if panel.get_global_rect().has_point(p):
+						return false
+	return true
 
 func _update_camera() -> void:
 	if camera == null:

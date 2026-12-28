@@ -96,7 +96,7 @@ func build_ground() -> void:
 	for row in grid.size():
 		var line: String = grid[row]
 		for col in line.length():
-			var rect := ColorRect.new()
+			var rect := _flat_rect()
 			rect.color = LEGEND.get(line[col], Color.MAGENTA)     # magenta = unmapped symbol, should never show
 			rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
 			rect.position = Vector2(col * CELL_SIZE, row * CELL_SIZE)
@@ -113,6 +113,13 @@ func build_ground() -> void:
 	add_child(shadow_layer)
 	highlight_layer = Node2D.new()
 	add_child(highlight_layer)
+
+## A plain coloured rectangle the mouse passes through. A ColorRect takes clicks by default, so without this the tints and
+## tokens would swallow every click meant for the tile under them.
+func _flat_rect() -> ColorRect:
+	var rect := ColorRect.new()
+	rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	return rect
 
 func _build_image() -> void:
 	var stage = map.map_row.get("image_stage")
@@ -151,6 +158,7 @@ func build_hud() -> void:
 	forecast_label = RichTextLabel.new()
 	forecast_label.bbcode_enabled = true
 	forecast_label.scroll_active = false
+	forecast_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	forecast_label.position = Vector2(grid[0].length() * CELL_SIZE + FORECAST_X_GAP, 0)
 	forecast_label.size = Vector2(maxf(300.0, 1152.0 - MAP_MARGIN - forecast_label.position.x - 8.0), 440)
 	forecast_label.visible = false
@@ -216,7 +224,7 @@ func show_reachable() -> void:
 	for child in highlight_layer.get_children():
 		child.queue_free()
 	for pos in map.current_reachable:
-		var rect := ColorRect.new()
+		var rect := _flat_rect()
 		rect.color = ORIGIN_TINT if pos == map.origin else REACHABLE_TINT
 		rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
 		rect.position = _tile_px(pos)
@@ -229,14 +237,14 @@ func show_shadow(tiles: Array) -> void:
 	for child in shadow_layer.get_children():
 		child.queue_free()
 	for tile in tiles:
-		var rect := ColorRect.new()
+		var rect := _flat_rect()
 		rect.color = SHADOW_TINT
 		rect.size = Vector2(CELL_SIZE - 1, CELL_SIZE - 1)
 		rect.position = _tile_px(tile)
 		shadow_layer.add_child(rect)
 
 func add_mine(tile: Vector2i) -> void:
-	var marker := ColorRect.new()
+	var marker := _flat_rect()
 	marker.color = MINE_COLOR
 	marker.size = Vector2(12, 12)
 	marker.position = Vector2(tile.x * CELL_SIZE + (CELL_SIZE - 12) / 2.0, tile.y * CELL_SIZE + (CELL_SIZE - 12) / 2.0)
@@ -272,7 +280,7 @@ func remove_visit(tile: Vector2i) -> void:
 
 ## The crown's surveyor at the camp (writ maps).
 func add_surveyor(tile: Vector2i) -> void:
-	var mark := ColorRect.new()
+	var mark := _flat_rect()
 	mark.size = Vector2(10, 10)
 	mark.position = Vector2(tile.x * CELL_SIZE + CELL_SIZE - 14, tile.y * CELL_SIZE + 4)
 	mark.color = SURVEYOR_COLOR
@@ -358,7 +366,7 @@ func _token(tile: Vector2i, name: String, color: Color) -> Dictionary:
 	var container := Node2D.new()
 	container.position = _tile_px(tile)
 	add_child(container)
-	var bg := ColorRect.new()
+	var bg := _flat_rect()
 	bg.size = Vector2(CELL_SIZE - 6, CELL_SIZE - 6)
 	bg.position = Vector2(3, 3)
 	bg.color = color
@@ -378,7 +386,13 @@ func _token(tile: Vector2i, name: String, color: Color) -> Dictionary:
 
 ## The tile under the mouse (may be off the map; the battle checks).
 func tile_under_mouse() -> Vector2i:
-	var local := get_local_mouse_position()
+	return tile_at(get_local_mouse_position())
+
+## The tile a mouse event landed on.
+func tile_of_event(event: InputEventMouse) -> Vector2i:
+	return tile_at((make_input_local(event) as InputEventMouse).position)
+
+func tile_at(local: Vector2) -> Vector2i:
 	return Vector2i(int(floor(local.x / CELL_SIZE)), int(floor(local.y / CELL_SIZE)))
 
 func menu_is_open() -> bool:

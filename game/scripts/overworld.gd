@@ -512,6 +512,7 @@ func _draw_flashback_frame() -> void:
 func _draw_memory_frame(lid: String) -> void:
 	var p: Vector2 = locations[lid]["pos"]
 	var frame := ColorRect.new()
+	frame.mouse_filter = Control.MOUSE_FILTER_IGNORE      # or it takes the clicks meant for the place inside it
 	frame.size = Vector2(120, 78)
 	frame.position = p - Vector2(60, 28)
 	frame.color = Color(0.45, 0.4, 0.6, 0.18)
@@ -537,6 +538,7 @@ func _draw_edges() -> void:
 func _draw_nodes() -> void:
 	for lid in locations:
 		var rect := ColorRect.new()
+		rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		rect.size = Vector2(NODE_SIZE, NODE_SIZE)
 		rect.position = locations[lid]["pos"] - rect.size * 0.5
 		add_child(rect)
@@ -707,7 +709,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		enter_location()
 		return
 	if event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
-		click_at(get_local_mouse_position())
+		click_at((make_input_local(event) as InputEventMouse).position)
 
 ## A click on the map: the location under it (if any) -- walk there, or play it if the
 ## party is already standing on it.
