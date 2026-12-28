@@ -222,6 +222,7 @@ const WIDE=["wpn_labrys","wpn_maul","wpn_hammer","wpn_bayonet"];   // held a lit
 const OFFHAND={cls_cestus:"wpn_tiger_shuriken"};
 // Drafted: what each flying class rides, and the two paragons who wear their own wings.
 const MOUNT={cls_falcon_knight:"pegasus",cls_sky_archer:"pegasus",cls_seraph_knight:"pegasus",cls_wyvern_lord:"wyvern",cls_dragoon:"wyvern"};
+const MOUNT_SETTLED=["cls_dragoon","cls_wyvern_lord"];   // Dragoon: Nick, ledger Q387
 const WINGS={cls_eagle_knight:"eagle",cls_tzitzimitl:"star"};
 const mountOf=c=>c.movement==="riding"?"horse":c.movement==="flying"?(WINGS[c.id]?null:MOUNT[c.id]||"pegasus"):null;
 
@@ -368,7 +369,7 @@ function classLeft(c,n,total){
     '<span class="tier">'+esc(TIERN[c.tier])+' · '+esc(TIERBLURB[c.tier])+'</span>'+
     '<div class="meta"><span class="tag">'+esc(c.movement)+' movement</span>'+(mount?'<span class="tag">'+mount+'</span>':'')+(arts||'<span class="tag">no art</span>')+(c.art2raw==="authority"?'<span class="tag">authority</span>':'')+'</div>'+
     (inHand.length?'<p class="small">In hand: '+inHand.map(esc).join(" and ")+'.</p>':'')+
-    '<p class="hint">A generic rendering: build from movement type, weapon in hand from its art, trim from its tier.'+(c.movement==="flying"?' '+(mount?'The '+mount:'Its wings')+' '+(mount?'is':'are')+' a drafted guess.':'')+'</p>';
+    '<p class="hint">A generic rendering: build from movement type, weapon in hand from its art, trim from its tier.'+(c.movement==="flying"&&!MOUNT_SETTLED.includes(c.id)?' '+(mount?'The '+mount:'Its wings')+' '+(mount?'is':'are')+' a drafted guess.':'')+'</p>';
 }
 function growthBlock(c){
   const g=c.growth, out=[];

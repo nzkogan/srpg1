@@ -4,7 +4,7 @@ JS_HELD   one drawing per pair weapon (canon's req_arts weapons), used in a clas
 JS_FIGURES the people and their mounts. figureSvg(c) needs name, tier, movement, arts, art2raw and, for a class's own
           weapon and mount, id (cls_*).
 
-Drafted guesses (canon names only Solveig's pegasus, and the Wyvern lord by its title): the MOUNT and WINGS tables.
+The wyverns are settled (Dragoon: ledger Q387). The rest of the MOUNT and WINGS tables are drafted guesses.
 """
 
 JS_HELD = r"""
@@ -61,6 +61,7 @@ const WIDE=["wpn_labrys","wpn_maul","wpn_hammer","wpn_bayonet"];   // held a lit
 const OFFHAND={cls_cestus:"wpn_tiger_shuriken"};
 // Drafted: what each flying class rides, and the two paragons who wear their own wings.
 const MOUNT={cls_falcon_knight:"pegasus",cls_sky_archer:"pegasus",cls_seraph_knight:"pegasus",cls_wyvern_lord:"wyvern",cls_dragoon:"wyvern"};
+const MOUNT_SETTLED=["cls_dragoon","cls_wyvern_lord"];   // Dragoon: Nick, ledger Q387
 const WINGS={cls_eagle_knight:"eagle",cls_tzitzimitl:"star"};
 const mountOf=c=>c.movement==="riding"?"horse":c.movement==="flying"?(WINGS[c.id]?null:MOUNT[c.id]||"pegasus"):null;
 

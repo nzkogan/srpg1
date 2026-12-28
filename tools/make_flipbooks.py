@@ -53,7 +53,7 @@ function classLeft(c,n,total){
     '<span class="tier">'+esc(TIERN[c.tier])+' · '+esc(TIERBLURB[c.tier])+'</span>'+
     '<div class="meta"><span class="tag">'+esc(c.movement)+' movement</span>'+(mount?'<span class="tag">'+mount+'</span>':'')+(arts||'<span class="tag">no art</span>')+(c.art2raw==="authority"?'<span class="tag">authority</span>':'')+'</div>'+
     (inHand.length?'<p class="small">In hand: '+inHand.map(esc).join(" and ")+'.</p>':'')+
-    '<p class="hint">A generic rendering: build from movement type, weapon in hand from its art, trim from its tier.'+(c.movement==="flying"?' '+(mount?'The '+mount:'Its wings')+' '+(mount?'is':'are')+' a drafted guess.':'')+'</p>';
+    '<p class="hint">A generic rendering: build from movement type, weapon in hand from its art, trim from its tier.'+(c.movement==="flying"&&!MOUNT_SETTLED.includes(c.id)?' '+(mount?'The '+mount:'Its wings')+' '+(mount?'is':'are')+' a drafted guess.':'')+'</p>';
 }
 function growthBlock(c){
   const g=c.growth, out=[];

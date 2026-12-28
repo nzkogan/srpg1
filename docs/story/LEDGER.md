@@ -11,10 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 387. Move a question to "Answers" when Nick answers it.
+Next number: 389. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
+- **Q388.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it?
 - **Q386.** Whose relic is in the hilt of the Exarch's Reliquary Sword?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
 - **Q255.** Who did Sargath's heirs give the tome to, and why did they let it go?
@@ -1633,3 +1634,9 @@ lance + rite (Q385).*
 > make the hammer unbreakable, lance and rite is Astrata
 
 > her mother kept it, she refused to sell it
+
+### Q387: the Dragoon's mount (2026-12-28)
+
+*Q387: When a Dragoon leaves the ground, what is carrying them?*
+
+> dragoon is carried by a wyvern
