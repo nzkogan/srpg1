@@ -14,6 +14,8 @@ var has_acted := false
 var is_moving := false
 
 var sprite: Sprite3D
+var model_root: Node3D
+var anim_player: AnimationPlayer
 var name_label: Label3D
 var shadow_mesh: MeshInstance3D
 var ring_mesh: MeshInstance3D
@@ -38,7 +40,8 @@ func setup(unit: Dictionary, world_pos: Vector3, idx: int) -> void:
 	is_boss = false
 	punit_id = String(unit.get("punit_id", ""))
 	unit_name = String(unit.get("name", "?"))
-	_build_common(world_pos, idx, _build_ally_texture(punit_id), unit_name, 0.024)
+	var glb_name := punit_id.trim_prefix("pu_")
+	_build_common(world_pos, idx, _build_ally_texture(punit_id), unit_name, 0.024, "res://assets/chars/%s.glb" % glb_name)
 
 func setup_enemy(enemy: Dictionary, world_pos: Vector3, idx: int) -> void:
 	is_enemy = true
@@ -50,7 +53,8 @@ func setup_enemy(enemy: Dictionary, world_pos: Vector3, idx: int) -> void:
 	var label_txt := ("BOSS %d/%d" % [hp, max_hp]) if is_boss else ("%d/%d" % [hp, max_hp])
 	var wtype := String(enemy.get("weapon_type", "lance"))
 	var psize := 0.026 if is_boss else 0.022
-	_build_common(world_pos, idx, _build_enemy_texture(wtype, is_boss), label_txt, psize)
+	var glb_path := "res://assets/chars/cleric_boss.glb" if is_boss else "res://assets/chars/garrison_guard.glb"
+	_build_common(world_pos, idx, _build_enemy_texture(wtype, is_boss), label_txt, psize, glb_path)
 	if ring_mat:
 		ring_mat.albedo_color = Color(0.92, 0.48, 0.96, 0.85) if is_boss else Color(0.88, 0.24, 0.22, 0.65)
 	if name_label:
@@ -60,7 +64,7 @@ func update_enemy_hp(hp: int, max_hp: int) -> void:
 	if name_label:
 		name_label.text = ("BOSS %d/%d" % [hp, max_hp]) if is_boss else ("%d/%d" % [hp, max_hp])
 
-func _build_common(world_pos: Vector3, idx: int, tex: ImageTexture, label_txt: String, pixel_size: float) -> void:
+func _build_common(world_pos: Vector3, idx: int, tex: ImageTexture, label_txt: String, pixel_size: float, glb_path: String = "") -> void:
 	bob_phase = float(idx) * 0.85
 	position = world_pos
 
@@ -94,14 +98,28 @@ func _build_common(world_pos: Vector3, idx: int, tex: ImageTexture, label_txt: S
 	ring_mesh.scale = Vector3(1.0, 0.2, 1.0)
 	add_child(ring_mesh)
 
-	sprite = Sprite3D.new()
-	sprite.texture = tex
-	sprite.pixel_size = pixel_size
-	sprite.billboard = BaseMaterial3D.BILLBOARD_FIXED_Y
-	sprite.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST
-	sprite.alpha_cut = SpriteBase3D.ALPHA_CUT_OPAQUE_PREPASS
-	sprite.position = Vector3(0.0, 0.62, 0.0)
-	add_child(sprite)
+	if glb_path != "" and ResourceLoader.exists(glb_path):
+		var packed := load(glb_path) as PackedScene
+		if packed != null:
+			model_root = packed.instantiate() as Node3D
+			model_root.scale = Vector3(1.15, 1.15, 1.15)
+			if is_enemy:
+				model_root.rotation.y = PI
+			add_child(model_root)
+			anim_player = model_root.find_child("AnimationPlayer", true, false) as AnimationPlayer
+			if anim_player != null:
+				var anims := anim_player.get_animation_list()
+				if anims.size() > 0:
+					anim_player.play(anims[0])
+	if model_root == null:
+		sprite = Sprite3D.new()
+		sprite.texture = tex
+		sprite.pixel_size = pixel_size
+		sprite.billboard = BaseMaterial3D.BILLBOARD_FIXED_Y
+		sprite.texture_filter = BaseMaterial3D.TEXTURE_FILTER_NEAREST
+		sprite.alpha_cut = SpriteBase3D.ALPHA_CUT_OPAQUE_PREPASS
+		sprite.position = Vector3(0.0, 0.62, 0.0)
+		add_child(sprite)
 
 	name_label = Label3D.new()
 	name_label.text = label_txt
