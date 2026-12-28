@@ -86,7 +86,7 @@ const cmtBtn=label=>'<button class="cmt" type="button" data-label="'+esc(label)+
 function blk(id,title,inner,label){return '<section class="blk" data-comment-target data-blk="'+id+'"><h3>'+esc(title)+'</h3>'+cmtBtn(label)+inner+'</section>';}
 function portraitHtml(c){
   const inner=c.portrait?'<img src="'+c.portrait+'" alt="Portrait of '+esc(c.name)+'">'
-    :figureSvg({name:c.name,movement:c.cls.movement,tier:c.cls.tier,arts:c.cls.arts,art2raw:c.cls.art2raw})+'<span class="slot">Portrait slot · art/portraits/'+esc(c.id)+'.png</span>';
+    :figureSvg({id:c.cls.id,name:c.name,movement:c.cls.movement,tier:c.cls.tier,arts:c.cls.arts,art2raw:c.cls.art2raw})+'<span class="slot">Portrait slot · art/portraits/'+esc(c.id)+'.png</span>';
   return '<div class="portrait">'+inner+'</div>';
 }
 function brief(c){

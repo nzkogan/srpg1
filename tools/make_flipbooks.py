@@ -11,7 +11,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from flipbook_data import build  # noqa: E402
-from flipbook_assets import CSS, JS_ENGINE, JS_FIGURES, JS_WEAPONS  # noqa: E402
+from flipbook_assets import CSS, JS_ENGINE, JS_WEAPONS  # noqa: E402
+from flipbook_figures import JS_FIGURES, JS_HELD  # noqa: E402
 from flipbook_characters import build_characters  # noqa: E402
 from flipbook_characters_page import CHAR_CSS, CHAR_JS, CHAR_PAGE  # noqa: E402
 
@@ -47,10 +48,12 @@ const TIERBLURB={commoner:"Untrained",trained:"One art",order:"Certified",hybrid
 const WT=["worn","basic","mid","high","legendary","mythic"];
 function classLeft(c,n,total){
   const arts=c.arts.map(a=>'<span class="tag art" style="color:'+HUE[a]+'">'+esc(a)+'</span>').join("");
+  const mount=mountOf(c), inHand=[GEAR[c.id],OFFHAND[c.id]].filter(Boolean).map(id=>(c.weapons.find(w=>w.id===id)||{}).name).filter(Boolean);
   return '<div class="plate">Plate '+n+' of '+total+'</div>'+figureSvg(c)+'<h2>'+esc(c.name)+'</h2>'+
     '<span class="tier">'+esc(TIERN[c.tier])+' · '+esc(TIERBLURB[c.tier])+'</span>'+
-    '<div class="meta"><span class="tag">'+esc(c.movement)+' movement</span>'+(arts||'<span class="tag">no art</span>')+(c.art2raw==="authority"?'<span class="tag">authority</span>':'')+'</div>'+
-    '<p class="hint">A generic rendering: build from movement type, weapon in hand from its art, trim from its tier.</p>';
+    '<div class="meta"><span class="tag">'+esc(c.movement)+' movement</span>'+(mount?'<span class="tag">'+mount+'</span>':'')+(arts||'<span class="tag">no art</span>')+(c.art2raw==="authority"?'<span class="tag">authority</span>':'')+'</div>'+
+    (inHand.length?'<p class="small">In hand: '+inHand.map(esc).join(" and ")+'.</p>':'')+
+    '<p class="hint">A generic rendering: build from movement type, weapon in hand from its art, trim from its tier.'+(c.movement==="flying"?' '+(mount?'The '+mount:'Its wings')+' '+(mount?'is':'are')+' a drafted guess.':'')+'</p>';
 }
 function growthBlock(c){
   const g=c.growth, out=[];
@@ -127,7 +130,7 @@ function wRight(w){
      '<li>'+names.length+' of the classes can wield it'+(names.length?': '+esc(shown)+'.':'. No class has the pair yet.')+'</li></ul></section>';
   const sp=[];
   if(w.effective.length) sp.push('<li>Effective against '+w.effective.map(esc).join(", ")+' movement (double might).</li>');
-  if(w.effect) sp.push('<li>'+({heal_allies:"Heals each ally beside the wielder on a hit.",unmake:"Wears the foe’s weapon one step down on a hit.",pull:"Drags a hit foe a tile toward the wielder.",res_strike:"Strikes at the foe’s RES instead of its DEF: armor is no shelter.",renew:"The wielder recovers 5 HP with every blow that lands.",drain:"Returns half the damage it deals to the wielder as health.",recoil:"Costs the wielder 3 HP each time they fight with it, never the last of it."})[w.effect]+'</li>');
+  if(w.effect) sp.push('<li>'+({heal_allies:"Heals each ally beside the wielder on a hit.",unmake:"Wears the foe’s weapon one step down on a hit.",pull:"Drags a hit foe a tile toward the wielder.",res_strike:"Strikes at the foe’s RES instead of its DEF: armor is no shelter.",renew:"The wielder recovers 5 HP with every blow that lands.",drain:"Returns half the damage it deals to the wielder as health.",unbreakable:"Never wears out.",recoil:"Costs the wielder 3 HP each time they fight with it, never the last of it."})[w.effect]+'</li>');
   if(sp.length) h+='<section class="blk"><h3>Special</h3><ul class="plain">'+sp.join("")+'</ul></section>';
   if(w.note) h+='<p class="note">'+esc(w.note)+'</p>';
   return h;
@@ -148,15 +151,15 @@ def main():
     d = build()
     render("classes.html", "Class Flipbook",
            "Every class in canon: what it asks, what it can wield, how it grows.", "Contents jumps to any class.",
-           {"classes": d["classes"], "stats": d["stats"]}, JS_FIGURES, CLASSES_JS)
+           {"classes": d["classes"], "stats": d["stats"]}, JS_HELD + JS_FIGURES, CLASSES_JS)
     render("weapons.html", "Weapon Flipbook",
            "Every weapon in canon: its numbers, what it asks of the wielder, and the first chapter you can hold it.", "Contents jumps to any weapon.",
-           {"weapons": d["weapons"]}, JS_WEAPONS, WEAPONS_JS)
+           {"weapons": d["weapons"]}, JS_HELD + JS_WEAPONS, WEAPONS_JS)
     render("characters.html", "Character Flipbook",
            "Every playable unit, guest and prologue figure: starting class, stats and growths, weapon, birth sign, "
            "and the blessing and curse their patron carries.",
            "Arrow keys turn the page. All pages lays every spread down the page. Comment on any block to review it.",
-           {"characters": build_characters(), "stats": d["stats"]}, JS_FIGURES, CHAR_JS, page=CHAR_PAGE, css=CSS + CHAR_CSS)
+           {"characters": build_characters(), "stats": d["stats"]}, JS_HELD + JS_FIGURES, CHAR_JS, page=CHAR_PAGE, css=CSS + CHAR_CSS)
 
 
 if __name__ == "__main__":
