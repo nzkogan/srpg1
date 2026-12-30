@@ -40,6 +40,7 @@ Answer (Nick's words, 2026-12-19; see docs/story/LEDGER.md):
 - If the company slays the Karkadann, the doves become one shining bird, and "it flies to the scattered islands" (Q436) and "reaches its nest near that mysterious hermit" (Q437, read as Pambo).
 - Pambo, the hermit of the Isles, and the Venerated are "one and the same" (Q438).
 - The company works it out late: "they only put it together after they leave the islands and the sanctification is about to occur; you talk to the various villagers to get the clues that he checks all of the boxes" (Q439).
+- The clues are in Q440: covered wrists and throat, there longer than almost anyone remembers, not a native, riddles, animals charmed by him, a "vaguely narcotic" presence. What the throat hides is open.
 - Still open: what else he did, what the oracle knows, and which sect is closest.
 
 

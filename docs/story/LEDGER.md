@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 441. Move a question to "Answers" when Nick answers it.
+Next number: 442. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q440.** What does one of the villagers in Pelagos say about Pambo that turns out to be a clue?
+- **Q441.** What riddle does Pambo put to the Avatar?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -2071,4 +2071,15 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > they only put it together after they leave the islands and the sanctification is about to occur; you talk to the
 > various villagers to get the clues that he checks all of the boxes
 
-*Note:* Claude reads "all of the boxes" as the five signs in Q392. He hasn't confirmed it. Not built.
+*Note:* not built. Claude read "all of the boxes" as the five signs in Q392; his clues in Q440 are marks of the man instead.
+
+### Q440: the clues about Pambo (2026-12-29)
+
+*What does one of the villagers in Pelagos say about Pambo that turns out to be a clue?*
+
+> Ok, he always wears long sleaves covering his wrists and throat, even in a seemingly tropical environment; very few in
+> the village remember a time before his presence, but he clearly doesn't resemble the native inhabitants; he speaks in
+> riddles, always encouraging people to take their own thoughts to the furthest possible 'logical' conclusion; animals seem
+> oddly charmed by him, and his presence feels vaguely narcotic to the party
+
+*Note:* the villagers' actual lines aren't written yet. The game's lake map is painted in the Balkan style, not tropical.

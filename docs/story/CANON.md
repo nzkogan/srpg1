@@ -51,8 +51,11 @@ The truth, which the game keeps back until late, is that “The Venerated is ali
 him down “To stop the war” (Q405), thinking his death “would maintain the status quo” (Q406). It was “a near mortal blow”,
 and he “did not want to appear in a weakened state; close allies hid him in the Scattered Islands.” (Q403) He is still there. He and the hermit Pambo
 are “one and the same” (Q438). On the islands “you talk to the various villagers to get the clues that he checks all of the boxes”, but
-the company only puts it together “after they leave the islands and the sanctification is about to occur” (Q439). *Open: what the
-villagers say, and what happens if the company never goes there.*
+the company only puts it together “after they leave the islands and the sanctification is about to occur” (Q439). The clues: “he always
+wears long sleaves covering his wrists and throat, even in a seemingly tropical environment”. “very few in the village remember a
+time before his presence, but he clearly doesn't resemble the native inhabitants”. “he speaks in riddles, always encouraging people
+to take their own thoughts to the furthest possible 'logical' conclusion”. “animals seem oddly charmed by him, and his presence
+feels vaguely narcotic to the party” (Q440). *Open: what happens if the company never goes there.*
 
 Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
 (Q408). The alliance broke over what came next: “The assembly wanted to elect the victorious military leader to run the
@@ -493,7 +496,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q440.** What does one of the villagers in Pelagos say about Pambo that turns out to be a clue?
+- **Q441.** What riddle does Pambo put to the Avatar?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
