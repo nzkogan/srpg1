@@ -208,6 +208,7 @@ They leave the capital together. “The Avatar has a contract to execute the aud
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
 allies” (Q349). In {{ch_d02}} they find “Soldiers loading a family's grain while the steward
 pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
+Reach the family during the fight and they give you “1-2 range throwing knives usable by sword weilders” (Q354).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351): “She saw the captain leave his tent with a torch” (Q356).
 She says: “I could not see everything from my tent, but I heard a rustling and horse's hooves, and the captain light a small torch. He
 spoke with a man on the other side of the clearing. The day before we were told we were marching south, and today we completely

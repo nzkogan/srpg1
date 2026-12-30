@@ -15,7 +15,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_sword_mid",
@@ -33,7 +34,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_sword_high",
@@ -51,7 +53,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_lance_basic",
@@ -69,7 +72,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_lance_mid",
@@ -87,7 +91,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_lance_high",
@@ -105,7 +110,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_axe_basic",
@@ -123,7 +129,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_axe_mid",
@@ -141,7 +148,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_axe_high",
@@ -159,7 +167,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bow_basic",
@@ -177,7 +186,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bow_mid",
@@ -195,7 +205,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bow_high",
@@ -213,7 +224,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_brawl_basic",
@@ -231,7 +243,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_brawl_mid",
@@ -249,7 +262,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_brawl_high",
@@ -267,7 +281,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_reason_basic",
@@ -285,7 +300,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_reason_mid",
@@ -303,7 +319,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_reason_high",
@@ -321,7 +338,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_faith_basic",
@@ -339,7 +357,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_faith_mid",
@@ -357,7 +376,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 1,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_faith_high",
@@ -375,7 +395,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_sword_worn",
@@ -393,7 +414,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_lance_worn",
@@ -411,7 +433,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_axe_worn",
@@ -429,7 +452,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bow_worn",
@@ -447,7 +471,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_brawl_worn",
@@ -465,7 +490,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_reason_worn",
@@ -483,7 +509,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_faith_worn",
@@ -501,7 +528,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_halberd",
@@ -519,7 +547,8 @@
     "req_arts": "axe|lance",
     "effective_vs": "riding",
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_maul",
@@ -537,7 +566,8 @@
     "req_arts": "axe|brawl",
     "effective_vs": "armor",
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_censer",
@@ -555,7 +585,8 @@
     "req_arts": "reason|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_feather_blade",
@@ -573,7 +604,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "heal_allies"
+    "effect": "heal_allies",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_karkadann_lance",
@@ -591,7 +623,8 @@
     "req_arts": null,
     "effective_vs": "riding",
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_anzu_edge",
@@ -609,7 +642,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "unmake"
+    "effect": "unmake",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_shadhavar_bow",
@@ -627,7 +661,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "pull"
+    "effect": "pull",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_perun_brand",
@@ -645,7 +680,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "res_strike"
+    "effect": "res_strike",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_morningstar",
@@ -663,7 +699,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_vila_moonbow",
@@ -681,7 +718,8 @@
     "req_arts": null,
     "effective_vs": "flying",
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_neith_bow",
@@ -699,7 +737,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_miroslav_gospel",
@@ -717,7 +756,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "renew"
+    "effect": "renew",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_zographos_codex",
@@ -735,7 +775,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_astaroth_goetia",
@@ -753,7 +794,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "drain"
+    "effect": "drain",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_lemegeton",
@@ -771,7 +813,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "recoil"
+    "effect": "recoil",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_marko_claymore",
@@ -789,7 +832,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_stgeorge_spear",
@@ -807,7 +851,8 @@
     "req_arts": null,
     "effective_vs": "flying",
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_svarog_cleaver",
@@ -825,7 +870,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_rostam_bow",
@@ -843,7 +889,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_svyatogor_grip",
@@ -861,7 +908,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_slavonic_enoch",
@@ -879,7 +927,8 @@
     "req_arts": null,
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "heal_allies"
+    "effect": "heal_allies",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_tiger_shuriken",
@@ -897,7 +946,8 @@
     "req_arts": "brawl|sword",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bardiche",
@@ -915,7 +965,8 @@
     "req_arts": "axe|sword",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_slingshot",
@@ -933,7 +984,8 @@
     "req_arts": "brawl|bow",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_glaive",
@@ -951,7 +1003,8 @@
     "req_arts": "sword|lance",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_pata",
@@ -969,7 +1022,8 @@
     "req_arts": "brawl|sword",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bow_blade",
@@ -987,7 +1041,8 @@
     "req_arts": "sword|bow",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_bayonet",
@@ -1005,7 +1060,8 @@
     "req_arts": "axe|bow",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_katar",
@@ -1023,7 +1079,8 @@
     "req_arts": "lance|brawl",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_hammer",
@@ -1041,7 +1098,8 @@
     "req_arts": "axe|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": "unbreakable"
+    "effect": "unbreakable",
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_athame",
@@ -1059,7 +1117,8 @@
     "req_arts": "sword|reason",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_lamin",
@@ -1077,7 +1136,8 @@
     "req_arts": "brawl|reason",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_vajra",
@@ -1095,7 +1155,8 @@
     "req_arts": "brawl|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_astrolabe",
@@ -1113,7 +1174,8 @@
     "req_arts": "bow|reason",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_indulgence",
@@ -1131,7 +1193,8 @@
     "req_arts": "bow|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_labrys",
@@ -1149,7 +1212,8 @@
     "req_arts": "axe|reason",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_vesper",
@@ -1167,7 +1231,8 @@
     "req_arts": "lance|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_reliquary_sword",
@@ -1185,7 +1250,8 @@
     "req_arts": "sword|faith",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
   },
   {
     "weapon_id": "wpn_atlatl",
@@ -1203,6 +1269,26 @@
     "req_arts": "lance|bow",
     "effective_vs": null,
     "convoy_qty": 0,
-    "effect": null
+    "effect": null,
+    "not_forged": null
+  },
+  {
+    "weapon_id": "wpn_throwing_knives",
+    "name": "Throwing Knives",
+    "art": "sword",
+    "tier": "basic",
+    "might": 4,
+    "hit": 80,
+    "crit": 5,
+    "weight": 3,
+    "uses": 20,
+    "range_min": 1,
+    "range_max": 2,
+    "notes": "What the family at the weighbridge gives (NICK, ledger Q354: \"1-2 range throwing knives usable by sword weilders\"). Numbers DRAFTED.",
+    "req_arts": null,
+    "effective_vs": null,
+    "convoy_qty": 0,
+    "effect": null,
+    "not_forged": "yes"
   }
 ]

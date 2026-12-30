@@ -991,7 +991,7 @@ func _visit(unit: Dictionary, tile: Vector2i) -> void:
 	var given := Equipment.claim_drop(_visit_id(tile), visits[tile])
 	if given == "":
 		return
-	info_text = "The family gives %s a %s (in the convoy)." % [unit.get("name"), given]
+	info_text = "The family gives %s %s%s (in the convoy)." % [unit.get("name"), "" if given.ends_with("s") else "a ", given]
 	if view != null:
 		view.remove_visit(tile)
 

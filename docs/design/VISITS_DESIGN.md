@@ -12,9 +12,11 @@ the weighbridge (`map_d02`) has one.
 - **Code:** `map_grid.gd` (`_open_visits`, `_visit`), `map_view.gd` (`add_visit`, `remove_visit`). Tests:
   `game/tests/test_visits.gd`.
 
+The family gives Throwing Knives: "1-2 range throwing knives usable by sword weilders" (Q354).
+
 ## Drafted guesses to confirm
 
-- What the family gives: a Steel Lance (Q354).
+- The knives' numbers: might 4, hit 80, crit 5, weight 3, 20 uses. Forges don't make them (`weapons.not_forged`).
 - Where the house is: the far corner from the captain, so reaching it is a detour.
 - Losing the map after a visit doesn't take the item back.
 

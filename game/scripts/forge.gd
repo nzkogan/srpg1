@@ -256,12 +256,13 @@ func standard_forge_for(location_id: String) -> String:
 	return "frg_standard_a"
 
 ## What a standard forge will make: [{weapon_id, name, art, tier, cost}], cheapest tier first. Basic and
-## mid weapons always; silver only at requisition tier 3. One-art weapons only (no overlap weapons).
+## mid weapons always; silver only at requisition tier 3. One-art weapons only (no overlap weapons), and
+## none marked weapons.not_forged (a gift, not something you can order).
 func catalogue(forge_id: String) -> Array:
 	var out: Array = []
 	var house := str(forge_row(forge_id).get("house_arts", "")).split("|", false)
 	for w in Canon.get_table("weapons"):
-		if not str(w.get("weapon_id", "")).begins_with("wpn_") or w.get("req_arts") != null:
+		if not str(w.get("weapon_id", "")).begins_with("wpn_") or w.get("req_arts") != null or w.get("not_forged") == "yes":
 			continue
 		var tier := str(w.get("tier", ""))
 		if not (tier in ["basic", "mid", "high"]) or w.get("effect") != null or (tier == "high" and requisition_tier() < 3):

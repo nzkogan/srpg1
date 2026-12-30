@@ -208,6 +208,7 @@ They leave the capital together. “The Avatar has a contract to execute the aud
 cash; Hedron is traveling that way anyway to try and figure out what's going on with grain supplies with his trading
 allies” (Q349). In *The weighbridge* they find “Soldiers loading a family's grain while the steward
 pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
+Reach the family during the fight and they give you “1-2 range throwing knives usable by sword weilders” (Q354).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351): “She saw the captain leave his tent with a torch” (Q356).
 She says: “I could not see everything from my tent, but I heard a rustling and horse's hooves, and the captain light a small torch. He
 spoke with a man on the other side of the clearing. The day before we were told we were marching south, and today we completely
@@ -498,7 +499,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
+- **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
+  (`sc_d02_post`, still Claude's draft)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?

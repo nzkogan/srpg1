@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 446. Move a question to "Answers" when Nick answers it.
+Next number: 447. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
+- **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
+  (`sc_d02_post`, still Claude's draft)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -2122,3 +2123,11 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > company.
 
 *Note:* in the game as `sc_d02_ricberta`. The man is Yngis (Q357).
+
+### Q354: what the family gives (2026-12-29)
+
+*What does the family at the weighbridge give whoever reaches them?*
+
+> 1-2 range throwing knives usable by sword weilders
+
+*Note:* built (`docs/design/VISITS_DESIGN.md`). The numbers are Claude's draft.

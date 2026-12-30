@@ -7,9 +7,10 @@ bribe before they reached the area".
   be talked down (the retainers' line was about the steward). The conscript levies stay: they are the army's now.
 - The troop is the Diadem's: Ricberta is a Diadem sergeant (Q233, Q235) and it is her captain she turns on.
 - maps gets visits: "row,col:weapon_id". Stopping on that tile puts the weapon in the convoy, once a playthrough.
-  DRAFTED: the tile, and the Steel Lance (what the family gives is ledger Q354).
+  They give Throwing Knives: "1-2 range throwing knives usable by sword weilders" (2026-12-29, Q354). DRAFTED: the tile, the numbers,
+  and that forges don't make them (the new column weapons.not_forged).
 - A new scene after the battle, sc_d02_ricberta, before Kest's. The scripts mark what Nick hasn't written with TK.
-Reverse: restore the rows from git, and delete the visits column, npc_weighbridge_steward and sc_d02_ricberta."""
+Reverse: restore the rows from git, and delete the visits and not_forged columns, wpn_throwing_knives, npc_weighbridge_steward and sc_d02_ricberta."""
 import re
 import openpyxl
 
@@ -51,7 +52,21 @@ for sid, note in (('spn_d02_boss', 'DRAFTED: the captain, on the weighbridge (th
 ws = wb['maps']
 if 'visits' not in cols(ws):
     ws.cell(1, max(cols(ws).values()) + 1).value = 'visits'
-put(ws, row_of(ws, 'map_d02'), {'visits': '1,14:wpn_lance_mid', 'enemy_polity_id': 'pol_diadem'})
+put(ws, row_of(ws, 'map_d02'), {'visits': '1,14:wpn_throwing_knives', 'enemy_polity_id': 'pol_diadem'})
+
+ws = wb['weapons']
+if 'not_forged' not in cols(ws):
+    ws.cell(1, max(cols(ws).values()) + 1).value = 'not_forged'
+if not row_of(ws, 'wpn_throwing_knives'):
+    r = max(r for r in range(2, ws.max_row + 1) if str(ws.cell(r, 1).value or '').startswith('wpn_')) + 1
+    ws.insert_rows(r)
+    for k in range(1, ws.max_column + 1):
+        ws.cell(r, k)._style = ws.cell(r - 1, k)._style
+    ws.cell(r, 1).value = 'wpn_throwing_knives'
+put(ws, row_of(ws, 'wpn_throwing_knives'), {
+    'name': 'Throwing Knives', 'art': 'sword', 'tier': 'basic', 'might': 4, 'hit': 80, 'crit': 5, 'weight': 3, 'uses': 20, 'range_min': 1,
+    'range_max': 2, 'convoy_qty': 0, 'not_forged': 'yes',
+    'notes': 'What the family at the weighbridge gives (NICK, ledger Q354: "1-2 range throwing knives usable by sword weilders"). Numbers DRAFTED.'})
 
 
 def words(sid):
