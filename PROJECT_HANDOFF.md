@@ -12,6 +12,7 @@ Venerated and why he hid, Hector Braso and the war, Jost's and Maren's pasts, th
 Ricberta's mother is sick in Buko, and the company goes for an herb.
 
 **To follow up**
+- Nick wants questions in the order the game is played (2026-12-29). Q445, Ricberta at the weighbridge, is next.
 - Q433: who works out how to make more silkroot; the Avatar kept some (Q431).
 - Q434 is built (2026-12-28, an exception to the freeze Nick approved): the Dove Colony is won by getting the silkroot, the Avatar and
   Ricberta out, or by slaying the beast. Guesses to confirm are in `docs/design/RETRIEVE_DESIGN.md`.
@@ -20,7 +21,7 @@ Ricberta's mother is sick in Buko, and the company goes for an herb.
   near the hermit, read as Pambo (Q437). Pambo is the Venerated (Q438), and the
   company works it out just before Sanctification, from clues the villagers of Pelagos gave them (Q439). Nothing in the game's data
   should say so before then. Not built: the villagers' lines (his clues are in
-  Q440), `sc_p_pambo` (the exchange so far is Q441 to Q443; Q444 is next) and the moment they realize. The lake map's palette is `balkan`, but he calls the place tropical. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
+  Q440), `sc_p_pambo` (the exchange so far is Q441 to Q443; Q444 is parked) and the moment they realize. The lake map's palette is `balkan`, but he calls the place tropical. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
   one is missing; Nick hasn't said who speaks then.
 - Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
 - The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.

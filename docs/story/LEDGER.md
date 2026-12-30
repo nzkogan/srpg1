@@ -11,11 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 445. Move a question to "Answers" when Nick answers it.
+Next number: 446. Move a question to "Answers" when Nick answers it.
 
+Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
+tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
+
+- **Q445.** At the weighbridge, what does Ricberta say when she tells the company about the captain? (`sc_d02_ricberta`)
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q444.** What does the Avatar tell Pambo they'll do next?
+- **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
