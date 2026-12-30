@@ -4,7 +4,7 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 
 ## Handoff, 2026-12-27
 
-**State.** Q386 to Q440 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
+**State.** Q386 to Q441 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
 `main`; the online docs and pages stop at Q385.
 
 **Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
@@ -20,7 +20,7 @@ Ricberta's mother is sick in Buko, and the company goes for an herb.
   near the hermit, read as Pambo (Q437). Pambo is the Venerated (Q438), and the
   company works it out just before Sanctification, from clues the villagers of Pelagos gave them (Q439). Nothing in the game's data
   should say so before then. Not built: the villagers' lines (his clues are in
-  Q440), Pambo's riddle (Q441) and the moment they realize. The lake map's palette is `balkan`, but he calls the place tropical. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
+  Q440), `sc_p_pambo` (Pambo's question is Q441; the Avatar's reply is Q442) and the moment they realize. The lake map's palette is `balkan`, but he calls the place tropical. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
   one is missing; Nick hasn't said who speaks then.
 - Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
 - The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.

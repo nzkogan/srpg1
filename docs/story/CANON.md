@@ -55,7 +55,7 @@ the company only puts it together “after they leave the islands and the sancti
 wears long sleaves covering his wrists and throat, even in a seemingly tropical environment”. “very few in the village remember a
 time before his presence, but he clearly doesn't resemble the native inhabitants”. “he speaks in riddles, always encouraging people
 to take their own thoughts to the furthest possible 'logical' conclusion”. “animals seem oddly charmed by him, and his presence
-feels vaguely narcotic to the party” (Q440). *Open: what happens if the company never goes there.*
+feels vaguely narcotic to the party” (Q440). He asks the Avatar: “Does your journey follow what you actually seek?” (Q441) *Open: what happens if the company never goes there.*
 
 Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
 (Q408). The alliance broke over what came next: “The assembly wanted to elect the victorious military leader to run the
@@ -496,7 +496,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q441.** What riddle does Pambo put to the Avatar?
+- **Q442.** What does the Avatar say back to Pambo?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?

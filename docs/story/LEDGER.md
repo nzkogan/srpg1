@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 442. Move a question to "Answers" when Nick answers it.
+Next number: 443. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q441.** What riddle does Pambo put to the Avatar?
+- **Q442.** What does the Avatar say back to Pambo?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -2083,3 +2083,11 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > oddly charmed by him, and his presence feels vaguely narcotic to the party
 
 *Note:* the villagers' actual lines aren't written yet. The game's lake map is painted in the Balkan style, not tropical.
+
+### Q441: Pambo's riddle (2026-12-29)
+
+*What riddle does Pambo put to the Avatar?*
+
+> Does your journey follow what you actually seek?
+
+*Note:* for `sc_p_pambo`, which has no script yet.
