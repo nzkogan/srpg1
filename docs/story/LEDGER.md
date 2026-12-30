@@ -11,11 +11,11 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 443. Move a question to "Answers" when Nick answers it.
+Next number: 444. Move a question to "Answers" when Nick answers it.
 
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q442.** What does the Avatar say back to Pambo?
+- **Q443.** What does Pambo say when the Avatar says they're seeking him?
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -38,6 +38,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
 - How old is the Venerated? Ninety years ago he was already teaching, so Pambo is well past a hundred.
+- Why does the company go looking for Pambo (Q442)?
 - If the company never goes to the islands ("His Lake" is optional), does anyone find out about Pambo?
 - Who in the company can prepare the silkroot?
 - Where did Hedron see silkroot used (Q426), if the Venerated was the last to get any (Q431)?
@@ -2091,3 +2092,11 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > Does your journey follow what you actually seek?
 
 *Note:* for `sc_p_pambo`, which has no script yet.
+
+### Q442: the Avatar answers Pambo (2026-12-29)
+
+*What does the Avatar say back to Pambo?*
+
+> "well, right now as best as I can tell I'm seeking you"
+
+*Note:* for `sc_p_pambo`, after Q441.
