@@ -1,5 +1,5 @@
-# sc_d02_ricberta -- after the battle, from NICK's answer (2026-12-24, story ledger Q351, Q356).
-# A TK line is a gap for Nick to write: don't fill it.
-> After the battle, Ricberta discloses that the boss of the troop likely took a bribe before they reached the area.
-> She saw the captain leave his tent with a torch.
-> TK: What does Ricberta say as she tells them?
+# sc_d02_ricberta -- after the battle. What Ricberta says is NICK's, word for word (2026-12-29, story ledger Q445), split into beats.
+> After the battle, Ricberta tells the company about the captain.
+Ricberta: I could not see everything from my tent, but I heard a rustling and horse's hooves, and the captain light a small torch. He spoke with a man on the other side of the clearing.
+Ricberta: The day before we were told we were marching south, and today we completely pivoted.
+Ricberta: I don't know if money or information exchanged hands, but whatever it did changed the course of my company.

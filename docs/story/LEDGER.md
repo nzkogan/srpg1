@@ -16,7 +16,6 @@ Next number: 446. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q445.** At the weighbridge, what does Ricberta say when she tells the company about the captain? (`sc_d02_ricberta`)
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
@@ -2112,3 +2111,14 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > "then surely you have succeeded. What shall you do next?"
 
 *Note:* for `sc_p_pambo`, after Q442.
+
+### Q445: what Ricberta tells them about the captain (2026-12-29)
+
+*At the weighbridge, what does Ricberta say when she tells the company about the captain?*
+
+> I could not see everything from my tent, but I heard a rustling and horse's hooves, and the captain light a small torch.
+> He spoke with a man on the other side of the clearing. The day before we were told we were marching south, and today we
+> completely pivoted. I don't know if money or information exchanged hands, but whatever it did changed the course of my
+> company.
+
+*Note:* in the game as `sc_d02_ricberta`. The man is Yngis (Q357).

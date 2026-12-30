@@ -209,6 +209,9 @@ cash; Hedron is traveling that way anyway to try and figure out what's going on 
 allies” (Q349). In *The weighbridge* they find “Soldiers loading a family's grain while the steward
 pleads” (Q350): “The mother is pregnant, they don't have enough for the lot to survive” (Q355). The company fights the soldiers, and “Ricberta switches sides when the steward pleads” (Q351): “This isn't what I signed up for” (Q353).
 Afterwards she tells them that the boss of the troop “likely took a bribe before they reached the area” (Q351): “She saw the captain leave his tent with a torch” (Q356).
+She says: “I could not see everything from my tent, but I heard a rustling and horse's hooves, and the captain light a small torch. He
+spoke with a man on the other side of the clearing. The day before we were told we were marching south, and today we completely
+pivoted. I don't know if money or information exchanged hands, but whatever it did changed the course of my company.” (Q445)
 She doesn't know who he met. It was “Yngis of Nirash” (Q357), “the deputy commander of the
 Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). Behind that, “they want a trade monopoly, they are going to invade Anbar and consolidate power, and they run a smuggling operation through the southeastern edge of the monsoon coast through the mountains” (Q360): “rare earth metals for weapons, coffee” (Q362). Anbar is the seat of all twelve river cities. It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
@@ -495,7 +498,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q445.** At the weighbridge, what does Ricberta say when she tells the company about the captain? (`sc_d02_ricberta`)
 - **Q354.** What does the family at the weighbridge give whoever reaches them? (A Steel Lance stands in.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
