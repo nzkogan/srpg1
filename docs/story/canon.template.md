@@ -55,7 +55,7 @@ the company only puts it together “after they leave the islands and the sancti
 wears long sleaves covering his wrists and throat, even in a seemingly tropical environment”. “very few in the village remember a
 time before his presence, but he clearly doesn't resemble the native inhabitants”. “he speaks in riddles, always encouraging people
 to take their own thoughts to the furthest possible 'logical' conclusion”. “animals seem oddly charmed by him, and his presence
-feels vaguely narcotic to the party” (Q440). He asks the Avatar: “Does your journey follow what you actually seek?” (Q441) The Avatar says: “well, right now as best as I can tell I'm seeking you” (Q442). *Open: why the
+feels vaguely narcotic to the party” (Q440). He asks the Avatar: “Does your journey follow what you actually seek?” (Q441) The Avatar says: “well, right now as best as I can tell I'm seeking you” (Q442). He says: “then surely you have succeeded. What shall you do next?” (Q443) *Open: why the
 company went looking for him.* *Open: what happens if the company never goes there.*
 
 Kizen “was killed and Sardeis was destroyed” (Q407), by “An alliance of religious members of the diadem and the assembly”
