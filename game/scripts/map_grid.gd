@@ -1329,6 +1329,10 @@ func _settle_rewards() -> String:
 		if attach > 0:
 			GameState.gold += attach
 			parts.append("Column B's supply attachment: +%d gold." % attach)
+	if gold > 0 and not _cargo_pay().is_empty():       # first win only, on top of the map's own income
+		var pay: int = _cargo_pay()[delivered.size()]
+		GameState.gold += pay
+		parts.append("Wagons: %d of %d arrived, %s." % [delivered.size(), _cargo_total(), "+%d gold" % pay if pay > 0 else "no pay"])
 	if Deputy.supply_withheld() and Deputy.supply_attachment_gold(map_id) == 0 and _is_column_b():
 		parts.append("Column B's supply attachment is withheld (you contested the crown's deputy).")
 	if first_win:
@@ -3931,13 +3935,33 @@ func _cargo_is_people() -> bool:
 func _must_survive() -> Array:
 	return units.filter(func(u): return bool(u.get("must_survive", false)))
 
-## Whether the escort is finished. With someone who must survive: they are across and nobody is left behind on the
+## maps.cargo_pay: the gold for 0, 1, 2... cargo units across ([] on most maps). The grain road's wagons (Nick, 2026-12-31, ledger
+## Q492). A crown being one gold is a guess.
+func _cargo_pay() -> Array:
+	var pay = map_row.get("cargo_pay")
+	return Array(str(pay).split("|", false)).map(func(p): return int(p)) if pay != null else []
+
+## Whether every cargo unit still on the map has to cross before it is won: someone must survive, or each one across is paid for.
+func _cargo_all_cross() -> bool:
+	return not _must_survive().is_empty() or not _cargo_pay().is_empty()
+
+## What is at stake, for the goal line: "3 saved: 2000 gold, 2: 1000, 1: nothing", from the most that can still be saved.
+func _cargo_pay_text() -> String:
+	var pay := _cargo_pay()
+	var parts: Array[String] = []
+	for n in range(delivered.size() + _cargo_remaining(), 0, -1):
+		if n < delivered.size():
+			break
+		parts.append("%d%s: %s" % [n, " saved" if parts.is_empty() else "", "%d%s" % [pay[n], " gold" if parts.is_empty() else ""] if pay[n] > 0 else "nothing"])
+	return ", ".join(parts)
+
+## Whether the escort is finished. Where all must cross: whoever must survive is across, and nobody is left behind on the
 ## map. Otherwise maps.cargo_needed deliveries.
 func _cargo_done() -> bool:
 	var key := _must_survive()
-	if key.is_empty():
+	if not _cargo_all_cross():
 		return delivered.size() >= _cargo_needed()
-	return _cargo_remaining() == 0 and key.all(func(u): return delivered.has(str(u["punit_id"])))
+	return _cargo_remaining() == 0 and delivered.size() >= _cargo_needed() and key.all(func(u): return delivered.has(str(u["punit_id"])))
 
 func _cargo_total() -> int:
 	return units.filter(func(u): return bool(u.get("cargo", false))).size()
@@ -3977,7 +4001,7 @@ func _deliver(pid: String) -> void:
 	if _cargo_is_people():
 		lines.append("%s is safe (%d of %d)." % [cargo_name, delivered.size(), _cargo_total()])
 	else:
-		lines.append("%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_needed()])
+		lines.append("%s is delivered (%d of %d)." % [cargo_name, delivered.size(), _cargo_total() if _cargo_all_cross() else _cargo_needed()])
 	var radius := int(Progression.param("delivery_radius"))
 	for other in unit_positions.keys():
 		if _is_cargo(other) or not Progression.is_known_unit(other) or _distance(unit_positions[other], escape_pos) > radius:
@@ -3996,7 +4020,7 @@ func _win_escort(lines: Array[String]) -> void:
 	if _cargo_is_people():
 		status_text = "SAFE. %d of %d civilians reached the far side." % [delivered.size(), _cargo_total()]
 	else:
-		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_needed()]
+		status_text = "DELIVERED. %d of %d reached the goal." % [delivered.size(), _cargo_total() if _cargo_all_cross() else _cargo_needed()]
 	info_text = ("Victory. " + " ".join(lines)).strip_edges()
 
 ## Cargo lost: someone who must survive is dead, or the cargo still on the map plus what was delivered can no longer reach
@@ -4014,7 +4038,7 @@ func _check_cargo_lost() -> void:
 			return
 	if delivered.size() + _cargo_remaining() < _cargo_needed():
 		map_lost = true
-		status_text = "DEFEAT. Too much of the cargo is lost."
+		status_text = "DEFEAT. %s of the cargo is lost." % ("All" if _cargo_needed() == 1 and _cargo_total() > 1 else "Too much")
 		info_text = "Defeat. Press Escape to leave."
 		_update_forecast()
 
@@ -4029,8 +4053,8 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	_check_cargo_lost()
 	_check_avatar_fallen(pid)
 	_check_retrieved()                       # the last one still to get out may be the one who fell
-	if _is_cargo(pid) and not _must_survive().is_empty() and not map_won and not map_lost and _cargo_done():
-		_win_escort([])                      # the last one still on the map fell after Orion was across
+	if _is_cargo(pid) and _cargo_all_cross() and not map_won and not map_lost and _cargo_done():
+		_win_escort([])                      # the last one still on the map fell after the others were across
 
 ## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177), except in the battle to protect the Enlightened One's
 ## ascension, chapter 35, where his death is game over instead (ledger Q179, Q244; he is in that map's must_live_ids).
@@ -4188,7 +4212,11 @@ func _update_status_label() -> void:
 			if not must.is_empty():
 				header += " -- %s must live" % (", ".join(must.slice(0, -1)) + " and " + must[-1] if must.size() > 1 else must[0])
 		else:
-			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
+			if _cargo_pay().is_empty():
+				header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
+			else:
+				var lost := _cargo_total() - delivered.size() - _cargo_remaining()
+				header += " -- Wagons: %d across, %d to go%s (%s)" % [delivered.size(), _cargo_remaining(), ", %d lost" % lost if lost > 0 else "", _cargo_pay_text()]
 	if retrieve_pos != Vector2i(-1, -1):
 		if retrieved:
 			header += " -- Get out: %s%s" % [" and ".join(_still_to_escape().map(_unit_name)), " (or slay the guardian)" if _guardian_wins() else ""]

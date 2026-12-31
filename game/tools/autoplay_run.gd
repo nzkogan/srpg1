@@ -37,6 +37,7 @@ func _initialize() -> void:
 		var fallen := 0
 		var hp_lost := 0
 		var notes: Dictionary = {}
+		var across: Dictionary = {}         # cargo units delivered -> how many wins
 		for s in seeds:
 			root.get_node("GameState").reset()
 			var m: Node = load("res://scenes/%s.tscn" % map_id).instantiate()
@@ -55,6 +56,7 @@ func _initialize() -> void:
 			if r["won"]:
 				wins += 1
 				turns += int(r["turns"])
+				across[m.delivered.size()] = int(across.get(m.delivered.size(), 0)) + 1
 			fallen += r["fallen"].size()
 			hp_lost += int(r["hp_lost_pct"])
 			for p in r["fallen"]:
@@ -63,6 +65,8 @@ func _initialize() -> void:
 			await process_frame
 		print("%s: won %d/%d, avg turns to win %s, avg HP lost %d%%, units lost %d (%s)" % [map_id, wins, seeds,
 			("%.1f" % (float(turns) / wins)) if wins > 0 else "-", hp_lost / seeds, fallen, ", ".join(notes.keys().map(func(k): return "%s x%d" % [k, notes[k]]))])
+		if across.keys() != [0] and not across.is_empty():
+			print("  cargo delivered: %s" % ", ".join(across.keys().map(func(k): return "%d in %d wins" % [k, across[k]])))
 	quit()
 
 func _raise(uid: String, level: int, sword: String) -> void:

@@ -33,13 +33,13 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q492:** whether the company ever gets the "2 thousand crowns" Nisu agrees to (Q487 to Q491 are in; nothing pays it yet). After that,
-  the road before the chapter 3 battle. "Good sir" in his second line needs a word that doesn't assume
+- **Asked next, Q493:** how the bandits show themselves on the road before the chapter 3 battle. The battle pays 2,000, 1,000 or nothing for three, two or
+  one wagon across (Q492, `maps.cargo_pay`). "Good sir" in his second line needs a word that doesn't assume
   the Avatar's gender. He's immune to the plague because Filus gave him silkroot, which Filus had by
   "extortion from the royal family" (Q485, Q486). Don't put silkroot in Nisu's scene until Nick says so: the company first hears of it in Buko (Q426). They meet Nisu in Minix, the
   new city between the weighbridge and the grain road, where people are "reticent to speak to outsiders" (Q483, Q484). There Nisu hands
   them the job of guarding the chapter 3 wagons (Q481, Q482). The grain is Filus's, a merchant whose own soldiers are away on the southern border
-  (Q468, Q477 to Q480). `sc_d03_minix` is the scene, written apart from how they meet Nisu. `sc_d03_pre` waits on all this; its lines that
+  (Q468, Q477 to Q480). `sc_d03_minix` is the scene, written apart from how they meet Nisu and who says the terms. `sc_d03_pre` waits on all this; its lines that
   contradict Q468 are marked out of date.
 - The prologue's two scenes are still all Claude's drafts.
 - Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the

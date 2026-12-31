@@ -477,6 +477,9 @@ def main():
             continue
         if not isinstance(need, int) or need < 1 or need > cargo_by_map.get(mid, 0):
             fail("c07", "blocking", f"maps.{mid}", f"cargo_needed {need} but the map has {cargo_by_map.get(mid, 0)} cargo units")
+        pay = str(m.get("cargo_pay") or "").split("|")
+        if pay != [""] and (len(pay) != cargo_by_map.get(mid, 0) + 1 or not all(p.isdigit() for p in pay)):
+            fail("c07", "blocking", f"maps.{mid}", f"cargo_pay '{m.get('cargo_pay')}' must be a whole number for each count, 0 to {cargo_by_map.get(mid, 0)}")
 
     # --- c07l enemy behaviours: a flee threshold is a sane percent; a talkable enemy has a
     #     number for how receptive it is and something to say

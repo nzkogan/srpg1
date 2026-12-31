@@ -5,7 +5,7 @@
 # Nisu's line is Nick's, word for word (Q487), "survive" included, until he says whether it should be "survived".
 # The Avatar's line is Nick's too (Q488). The Avatar calls Nisu by name, so the player has to learn it earlier.
 # So is Nisu's second (Q489). "Good sir" assumes the Avatar is a man, and the player chooses: it stays until Nick says what Nisu calls them.
-# The Avatar's second line and Nisu's last are Nick's (Q490, Q491). Nothing in the game pays the 2,000 crowns yet.
+# The Avatar's second line and Nisu's last are Nick's (Q490, Q491). Winning the battle pays it (maps.cargo_pay).
 # Read as: Nisu had the job of guarding the wagons and hands it over. A TK line is a gap for Nick to write: don't fill it.
 > Minix. People are reticent to speak to outsiders.
 > TK: They meet Nisu and learn his name. He has the job of guarding three wagons of grain. What does the Avatar say about the thieves and the poison?
@@ -13,4 +13,5 @@ Nisu: Ah, that's terrible news, yes quite awful indeed…But you lot seem quite 
 Avatar: Nisu, speak plainly, the road is long and full of tediums already.
 Nisu: I see good sir, we, ahem, share a benefactor who needs three wagons of grain delivered to the capital, and our country's current conditions have placed a terrible burden on him. If you could do this service, he will pay handsomely, and you will help nourish the countryside! All you need is my signature on this document, what do you say?
 Avatar: We're all rooting for the countryside, aren't we? Guarantee 2 thousand crowns and your best lodging for the night and you have a deal.
+> TK: Who says the terms? 2,000 for all three wagons, 1,000 for two, nothing for one (Q492).
 Nisu: You have a deal!

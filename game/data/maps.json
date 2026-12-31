@@ -36,7 +36,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 3,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_d02",
@@ -75,7 +76,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 5,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_d03",
@@ -86,7 +88,7 @@
     "turn_limit": 0,
     "terrain": "bridge choke + southern foot-only ford",
     "chapter_id": "ch_d03",
-    "design_note": "escort 2 of 3 wagons, move 4; turn 8 NE reinforcements ADDENDUM (2026-11-18, vertical slice): enemy roster rebuilt and, for d01/d02, the layout redrawn; tuned with game/tools/autoplay.gd. DRAFTED.",
+    "design_note": "escort 2 of 3 wagons, move 4; turn 8 NE reinforcements ADDENDUM (2026-11-18, vertical slice): enemy roster rebuilt and, for d01/d02, the layout redrawn; tuned with game/tools/autoplay.gd. DRAFTED. ADDENDUM (2026-12-31): no longer 2 of 3. NICK (ledger Q492): 2,000 \"if they protect all three, 1000 if they protect 2, 0 if they protect 1\". The battle goes on until every wagon left is across; losing all three loses it.",
     "reuse_in_act3": "yes",
     "reinforcement_source": "den",
     "den_capturable": "yes",
@@ -96,7 +98,7 @@
     "forced_deploy_ids": null,
     "deploy_slots": 10,
     "approaches": "bridge choke|southern ford (foot only)|north bank escort line",
-    "cargo_needed": 2,
+    "cargo_needed": 1,
     "enemy_polity_id": "pol_assembly",
     "breach_symbols": null,
     "image_stage": null,
@@ -114,7 +116,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 6,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": "0|0|1000|2000"
   },
   {
     "map_id": "map_a01",
@@ -153,7 +156,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 3,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_a02",
@@ -192,7 +196,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 5,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_a03",
@@ -231,7 +236,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 7,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_x11",
@@ -270,7 +276,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 15,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_b15",
@@ -309,7 +316,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 23,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_d05",
@@ -348,7 +356,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 9,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_f00",
@@ -387,7 +396,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_v21",
@@ -426,7 +436,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 17,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_v22",
@@ -465,7 +476,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 19,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_c21",
@@ -504,7 +516,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 21,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_m21",
@@ -543,7 +556,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 17,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_m22",
@@ -582,7 +596,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 19,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_r16",
@@ -621,7 +636,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 24,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_e31",
@@ -660,7 +676,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 35,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_e32_sanctified",
@@ -699,7 +716,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 43,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_e32_perverse",
@@ -738,7 +756,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 43,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_h31",
@@ -777,7 +796,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 35,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_h33_mercy",
@@ -816,7 +836,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 37,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_h34_war1",
@@ -855,7 +876,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 39,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_h34_war2",
@@ -894,7 +916,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 41,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_h34_war3",
@@ -933,7 +956,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 43,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_poemen",
@@ -972,7 +996,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 10,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_pambo",
@@ -1011,7 +1036,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 12,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_shadhavar",
@@ -1050,7 +1076,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 12,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_simurgh",
@@ -1089,7 +1116,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 10,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_karkadann",
@@ -1128,7 +1156,8 @@
     "retrieve_item": "the silkroot",
     "must_escape_ids": "u_avatar|u_ricberta",
     "party_level": 8,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_anzu",
@@ -1167,7 +1196,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 16,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_huma",
@@ -1206,7 +1236,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 16,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_p_buried_works",
@@ -1245,7 +1276,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 15,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_d07",
@@ -1284,7 +1316,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 11,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_d10",
@@ -1323,7 +1356,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 13,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_a07",
@@ -1362,7 +1396,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 9,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_a09",
@@ -1401,7 +1436,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 11,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_a10",
@@ -1440,7 +1476,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 13,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_k21",
@@ -1479,7 +1516,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 30,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_k22",
@@ -1518,7 +1556,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 32,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_ct19",
@@ -1557,7 +1596,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 25,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_tp19",
@@ -1596,7 +1636,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 25,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_rf20",
@@ -1635,7 +1676,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 27,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_f01",
@@ -1674,7 +1716,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_f02",
@@ -1713,7 +1756,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_forest",
@@ -1752,7 +1796,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_town",
@@ -1791,7 +1836,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_castle",
@@ -1830,7 +1876,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_gorge",
@@ -1869,7 +1916,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_port",
@@ -1908,7 +1956,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_medina",
@@ -1947,7 +1996,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_kasbah",
@@ -1986,7 +2036,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_t_cave",
@@ -2025,7 +2076,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": null,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_e32",
@@ -2064,7 +2116,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 36,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_e33",
@@ -2103,7 +2156,8 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 38,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   },
   {
     "map_id": "map_e34",
@@ -2142,7 +2196,8 @@
     "retrieve_item": "the rune stone",
     "must_escape_ids": "u_avatar|u_ricberta",
     "party_level": 40,
-    "guardian_wins": "no"
+    "guardian_wins": "no",
+    "cargo_pay": null
   },
   {
     "map_id": "map_e35",
@@ -2181,6 +2236,7 @@
     "retrieve_item": null,
     "must_escape_ids": null,
     "party_level": 41,
-    "guardian_wins": null
+    "guardian_wins": null,
+    "cargo_pay": null
   }
 ]

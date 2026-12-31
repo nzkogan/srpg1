@@ -265,7 +265,7 @@ func _run() -> void:
 	_gs.battle = snap2
 	m2 = await _map("map_d03")
 	check(m2.delivered == ["cargo_d03_wagon1"] and m2.unit_positions.has("cargo_d03_wagon2") and not m2.unit_positions.has("cargo_d03_wagon1") and not m2.unit_positions.has("cargo_d03_wagon3"), "the delivered and lost wagons stay gone; the last is still on the road")
-	check(m2.status_label.text.contains("Cargo: 1/2 delivered"), "the cargo tally reads right (%s)" % m2.status_label.text.get_slice("\n", 0))
+	check(m2.status_label.text.contains("Wagons: 1 across, 1 to go, 1 lost"), "the cargo tally reads right (%s)" % m2.status_label.text.get_slice("\n", 0))
 	m2.queue_free()
 	await process_frame
 

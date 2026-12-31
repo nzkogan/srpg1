@@ -108,7 +108,7 @@ func _run() -> void:
 	for mrow in _canon.get_table("maps"):
 		if mrow.get("cargo_needed") != null:
 			needs[mrow["map_id"]] = int(mrow["cargo_needed"])
-	check(needs == {"map_d03": 2, "map_a01": 1, "map_f01": 3, "map_m21": 1}, "d03 needs 2 of its 3 delivered, a01 needs its 1, the copyists 3 of 4 (%s)" % str(needs))
+	check(needs == {"map_d03": 1, "map_a01": 1, "map_f01": 3, "map_m21": 1}, "d03 needs 1 of its 3 delivered, a01 needs its 1, the copyists 3 of 4 (%s)" % str(needs))
 
 	# ---- miasma
 	_reset()
@@ -166,7 +166,7 @@ func _run() -> void:
 	# ---- cargo: the setup
 	_reset()
 	m = await _setup("map_d03", ["u_dietmar", "u_hedron", "u_avatar"], [Vector2i(10, 4), Vector2i(10, 8), Vector2i(2, 12)], [{"arch": _arch("Far"), "pos": Vector2i(19, 0)}])
-	check(m._cargo_needed() == 2 and m.units.size() == 6, "d03 has its three wagons on top of the roster")
+	check(m._cargo_needed() == 1 and m.units.size() == 6, "d03 has its three wagons on top of the roster")
 	var spots: Dictionary = {}
 	for u in m.units:
 		if u.get("cargo", false):
@@ -180,7 +180,7 @@ func _run() -> void:
 	check(m._terrain_cost(Vector2i(16, 6), "armor") >= m.IMPASSABLE and m._terrain_cost(Vector2i(4, 6), "armor") >= 0 and m._terrain_cost(Vector2i(16, 6), "infantry") < m.IMPASSABLE,
 		"the ford is foot-only, so a wagon (armor) must use the bridge")
 	m._update_status_label()
-	check(m.status_label.text.contains("Cargo: 0/2 delivered") and m.status_label.text.contains("[W] cargo"), "the status line tracks deliveries and lists [W] (%s)" % m.status_label.text.get_slice("\n", 0))
+	check(m.status_label.text.contains("Wagons: 0 across, 3 to go (3 saved: 2000 gold, 2: 1000, 1: nothing)") and m.status_label.text.contains("[W] cargo"), "the status line tracks deliveries and lists [W] (%s)" % m.status_label.text.get_slice("\n", 0))
 	m.selected_unit_index = _idx(m, "cargo_d03_wagon1")
 	m._attack_enemy()
 	check(m.info_label.text.contains("cannot fight"), "a wagon can't attack")
@@ -202,15 +202,17 @@ func _run() -> void:
 	_move(m, "cargo_d03_wagon1", Vector2i(10, 3), Vector2i(10, 2))
 	check(not m.unit_positions.has("cargo_d03_wagon1") and m.delivered == ["cargo_d03_wagon1"], "a wagon on the goal leaves the map, delivered")
 	check(not m.unit_tokens.has("cargo_d03_wagon1"), "its token goes too")
-	check(m.info_label.text.contains("Grain wagon (north) is delivered (1 of 2)."), "the map says so (%s)" % m.info_label.text)
+	check(m.info_label.text.contains("Grain wagon (north) is delivered (1 of 3)."), "the map says so (%s)" % m.info_label.text)
 	check(_p.has_deed("u_dietmar", "ep_delivery") and m.info_label.text.contains("Dietmar earns a deed: delivery ('Carter')."), "a unit two tiles from the goal escorted it, and is told (%s)" % m.info_label.text)
 	check(_p.has_deed("u_avatar", "ep_delivery"), "so did one standing on the goal itself, one tile away")
 	check(not _p.has_deed("u_hedron", "ep_delivery"), "a unit six tiles off didn't")
-	check(not m.map_won and m.escaped_count == 0, "one of two isn't a win")
+	check(not m.map_won and m.escaped_count == 0, "one of three isn't a win while the others are on the road")
 	m._update_status_label()
-	check(m.status_label.text.contains("Cargo: 1/2 delivered"), "the status line updates")
+	check(m.status_label.text.contains("Wagons: 1 across, 2 to go (3 saved: 2000 gold, 2: 1000, 1: nothing)"), "the status line updates")
 	_move(m, "cargo_d03_wagon2", Vector2i(9, 2), Vector2i(10, 2))
-	check(m.map_won and m.status_label.text.contains("DELIVERED. 2 of 2 reached the goal."), "the second wins the map (%s)" % m.status_label.text)
+	check(not m.map_won, "nor are two of three")
+	_move(m, "cargo_d03_wagon3", Vector2i(9, 2), Vector2i(10, 2))
+	check(m.map_won and m.status_label.text.contains("DELIVERED. 3 of 3 reached the goal."), "the last wins the map (%s)" % m.status_label.text)
 	check(m.info_label.text.begins_with("Victory."), "(%s)" % m.info_label.text)
 	m.queue_free()
 	await process_frame
@@ -238,20 +240,23 @@ func _run() -> void:
 	_reset()
 	m = await _setup("map_d03", ["u_dietmar"], [Vector2i(10, 4)])
 	m._kill_unit("cargo_d03_wagon1")
-	check(not m.map_lost, "one wagon lost of three: two left, still winnable")
+	check(not m.map_lost, "one wagon lost of three: still winnable")
 	m._kill_unit("cargo_d03_wagon2")
-	check(m.map_lost and m.status_label.text.contains("cargo is lost"), "two lost: only one can ever arrive, so the map is lost (%s)" % m.status_label.text)
+	check(not m.map_lost, "two lost: the last can still get through")
+	m._kill_unit("cargo_d03_wagon3")
+	check(m.map_lost and m.status_label.text.contains("cargo is lost"), "all three lost loses the map (%s)" % m.status_label.text)
 	m.queue_free()
 	await process_frame
 	_reset()
 	m = await _setup("map_d03", ["u_dietmar"], [Vector2i(10, 4)])
 	_move(m, "cargo_d03_wagon1", Vector2i(10, 3), Vector2i(10, 2))
 	m._kill_unit("cargo_d03_wagon2")
-	check(not m.map_lost, "one delivered and one lost: the third can still make two")
+	check(not m.map_lost, "one delivered and one lost: the third is still on the road")
 	m._kill_unit("cargo_d03_wagon3")
-	check(m.map_lost, "...but not once it goes too")
+	check(m.map_won and not m.map_lost, "once it goes too, the battle ends with the one that got through")
 	m.queue_free()
 	await process_frame
+	await _wagon_pay()
 
 	# enemies attack cargo like any unit
 	_reset()
@@ -368,3 +373,26 @@ func _run() -> void:
 	check(shown.contains("[x] miasma walked") and shown.contains("[x] delivery"), "earned ones are ticked")
 	check(not shown.contains("not recordable yet") or not shown.contains("dispersal"), "(the untracked ones aren't listed)")
 	bar.free()
+
+## What the wagons pay (Nick, story ledger Q492): 2,000 for three, 1,000 for two, nothing for one, on top of the map's income, once.
+func _wagon_pay() -> void:
+	for saved in [3, 2, 1]:
+		_reset()
+		var m = await _setup("map_d03", ["u_dietmar"], [Vector2i(10, 4)])
+		for i in range(saved + 1, 4):
+			m._kill_unit("cargo_d03_wagon%d" % i)
+		m._update_status_label()
+		if saved == 2:
+			check(m.status_label.text.contains("Wagons: 0 across, 2 to go, 1 lost (2 saved: 1000 gold, 1: nothing)"), "the goal line follows a loss (%s)" % m.status_label.text.get_slice("\n", 0))
+		for i in range(1, saved + 1):
+			_move(m, "cargo_d03_wagon%d" % i, Vector2i(10, 3), Vector2i(10, 2))
+		check(m.map_won, "%d across, and nobody left: won" % saved)
+		var income := int(round(_p.map_income(0, false, 0, 0, 0, _p.map_level("map_d03"))))
+		var pay: int = {3: 2000, 2: 1000, 1: 0}[saved]
+		var gs: Node = root.get_node("GameState")
+		check(gs.gold == income + pay, "%d wagons pay %d on top of %d (%d)" % [saved, pay, income, gs.gold])
+		check(m._reward_text.contains("Wagons: %d of 3 arrived, %s." % [saved, "+%d gold" % pay if pay > 0 else "no pay"]), "and the win says so (%s)" % m._reward_text)
+		m._settle_rewards()
+		check(gs.gold == income + pay, "once only")
+		m.queue_free()
+		await process_frame
