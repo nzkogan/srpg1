@@ -11,13 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 484. Move a question to "Answers" when Nick answers it.
+Next number: 485. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q483.** Which city is "the next city" (Q481)? The map has none between the weighbridge and the grain road.
-- **A scene to write:** the stop in that city, before the grain road battle (Q481). Nothing is in the game for it yet.
+- **Q484.** What does the company notice first in Minix?
+- **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, all TK). What do the Avatar and Nisu say?
+- Is the name Minix final? It is also the name of a computer operating system.
+- What does the Avatar tell Nisu if Dietmar died in chapter 1? The poison only comes up in Dietmar's scene (`sc_d01_post`), which then never plays.
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
@@ -2453,6 +2455,15 @@ but it's on the west side, off the road. Not decided which, or whether it's a ne
 
 *Note:* Nisu is new to canon, and he. Read as: Nisu had the job, and hands it to the company because he's scared. The thieves and the poison are chapter
 1's, the men at the granary and the hemsap that grazed Dietmar. Not said: whether Nisu works for Filus, or who pays the company.
+
+### Q483: the next city (2026-12-31)
+
+*Which city does this happen in?*
+
+> A new city, Minix
+
+*Note:* placed on the road between the weighbridge and the grain road. DRAFTED: exactly where, and that it is the Diadem's. `sc_d03_minix` is its scene,
+all TK.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

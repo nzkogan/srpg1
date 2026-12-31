@@ -182,5 +182,13 @@
     "status": "living",
     "region_id": "rgn_center",
     "notes": "NICK (story ledger): \"a village on the grain road\" (after Q419), Ricberta's home; \"many were hit by the plague there\" (Q420)"
+  },
+  {
+    "settlement_id": "set_minix",
+    "name": "Minix",
+    "polity_id": "pol_diadem",
+    "status": "living",
+    "region_id": "rgn_center",
+    "notes": "NICK (story ledger): \"A new city\" (Q483), \"the next city\" the company reaches after the weighbridge (Q481), where Nisu hands them the job of guarding the wagons (Q482). DRAFTED: its exact position, halfway along the road from the weighbridge to the grain road (about 585, 328 on the game's map, where it isn't drawn), and that it belongs to the Diadem."
   }
 ]

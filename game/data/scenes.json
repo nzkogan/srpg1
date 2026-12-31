@@ -456,6 +456,18 @@
     "depends_on_named": null
   },
   {
+    "scene_id": "sc_d03_minix",
+    "chapter_id": "ch_d03",
+    "type": "pre-battle",
+    "speaker_ids": "u_avatar|npc_nisu",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "In Minix, Nisu has the job of guarding three wagons of grain. The Avatar tells him about the thieves and the poison, he gets scared, and he hands the job to the company.",
+    "status": "drafted",
+    "word_count": "0",
+    "depends_on_named": null
+  },
+  {
     "scene_id": "sc_d03_pre",
     "chapter_id": "ch_d03",
     "type": "pre-battle",
