@@ -61,6 +61,11 @@ if 'patron_id' not in cols(ws):
     ws.cell(1, n).value = 'patron_id'
     ws.cell(1, n)._style = ws.cell(1, 1)._style
 
+ws = wb['maps']                              # 'no': bringing down the guardian of a 'retrieve' map doesn't win it (chapter 34)
+if 'guardian_wins' not in cols(ws):
+    n = max(cols(ws).values()) + 1
+    ws.cell(1, n).value = 'guardian_wins'
+    ws.cell(1, n)._style = ws.cell(1, 1)._style
 ws = wb['cargo_units']                       # someone the map is about can have the speed and luck not to be doubled and critted by everyone
 for name in ('spd', 'lck'):
     if name not in cols(ws):
@@ -206,9 +211,14 @@ chapter('e33', 38, named(EARTH), 'the earth demons', width=28, height=17, object
         terrain='TK: where does this happen? Halls joined by tunnels under the ground.', approaches='north and round|through the middle|east and up',
         design_note=f'{D} (DEMONS_ARC_DESIGN.md). Four out through the far opening. Five halls, three ways across, and tunnels two tiles wide that nobody can fly in.')
 chapter('e34', 40, named(AIR), 'the air demons', width=26, height=17, objective_verb='retrieve', palette='balkan', retrieve_tile='1,15',
-        retrieve_item='what they came for', must_escape_ids='u_avatar|u_ricberta',
+        retrieve_item='the rune stone', must_escape_ids='u_avatar|u_ricberta', guardian_wins='no',
         terrain='TK: where does this happen? A gorge, and bridges one tile wide.', approaches='the west bridges|the east bridges|over the water (flying)',
-        design_note=f'{D} (DEMONS_ARC_DESIGN.md). TK: what is worth fetching? Take it from the far cliff and get back over the bridges, or bring down Malphas.')
+        design_note=f'{D} (DEMONS_ARC_DESIGN.md). Take the rune stone (Nick, ledger Q455) from the far cliff and get '
+        'out by the west bank. Bringing down Malphas is not enough: the stone is what ends it.')
+upsert('scenes', 'sc_', 'sc_e34_gigas', {
+    'chapter_id': 'ch_e34', 'type': 'post-battle', 'speaker_ids': 'u_avatar', 'status': 'drafted', 'word_count': '0',
+    'summary': 'NICK (ledger Q455): "You retrieve a rune stone that can be used to summon a gigas, which detonates and destroys the demons at the end of '
+    'the battle". TK: who uses the stone, and what do they say?'})
 chapter('e35', 41, named(WATER) + CAPTAINS, 'the water demons, and three captains of the old guard religions', width=28, height=20, objective_verb='defend',
         turn_limit=10, palette='maghreb', must_live_ids='cargo_e35_enlightened',
         terrain='TK: where does he ascend? An island with a bridge on each side.', approaches='four bridges|over the water (flying)',

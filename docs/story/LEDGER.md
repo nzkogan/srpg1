@@ -11,7 +11,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 455. Move a question to "Answers" when Nick answers it.
+Next number: 457. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
@@ -52,6 +52,9 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
 - The late recruit (Q452): their name, class, and the chapter where they join.
+- What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
+- Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?
+- Are the marks on the rune stone the runes nobody can read (Q93, Q107)?
 - How did Kizen's family live through the destruction of Sardeis?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
@@ -2195,3 +2198,19 @@ to fight through the 72 demons in that arc".
 > They are the grandson of Kizen
 
 *Note:* Dendrick Kizen, who struck the Venerated (Q404). That was about forty years ago, so a grandson in their twenties or thirties fits.
+
+### Q455: what the company fetches in chapter 34 (2026-12-31)
+
+*What is worth fetching?* (Chapter 34, the sixteen air demons.)
+
+> You retrieve a rune stone that can be used to summon a gigas, which detonates and destroys the demons at the end of the battle
+
+*Note:* read as a scene after chapter 34 is won, not a rule, and as that chapter's demons only. No gigas, giant or rune stone was in canon before this.
+
+### Q456: who made the rune stone (2026-12-31)
+
+*Who made the rune stone?*
+
+> The mage in Sargath's army
+
+*Note:* read as Enmet, the only mage among the eight in the prologue, who breaks the river wall in one cast; Nick hasn't confirmed the name. Canon gives Enmet no fate and no tie to the 72.

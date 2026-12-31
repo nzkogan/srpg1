@@ -93,7 +93,8 @@ func _act(unit: Dictionary, pid: String) -> void:
 
 	# 4. badly hurt: pull back to the safest tile instead of trading blows
 	var max_hp := int(unit.get("hp", 1))
-	if int(m.unit_hp.get(pid, max_hp)) * 100 < max_hp * 40 and not m._is_cargo(pid):
+	var way_clear: bool = verb == "retrieve" and (m.retrieved or not m.enemies.any(func(e): return not e.defeated and e.kind != "boss"))
+	if int(m.unit_hp.get(pid, max_hp)) * 100 < max_hp * 40 and not m._is_cargo(pid) and not (way_clear and goal != Vector2i(-1, -1)):
 		_retreat(unit, reach, occupied)
 		return
 

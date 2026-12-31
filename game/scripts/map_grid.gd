@@ -939,7 +939,7 @@ func _try_move_to(pos: Vector2i) -> void:
 	_update_status_label()
 
 # A 'retrieve' map (docs/design/RETRIEVE_DESIGN.md; Nick, 2026-12-27, ledger Q434) is won two ways: pick up the prize and get
-# everyone in maps.must_escape_ids out, or bring down its guardian (the boss; see _boss_resolved). The way out opens
+# everyone in maps.must_escape_ids out, or (unless maps.guardian_wins is no) bring down its guardian (the boss; see _boss_resolved). The way out opens
 # once the prize is taken, and from then on the guardian leaves its post.
 
 func _prize() -> String:
@@ -3107,12 +3107,16 @@ func _take_material_notes() -> Array[String]:
 func _boss_resolved(inst: Dictionary, how: String) -> void:
 	if inst.kind == "boss":
 		_check_bosses_beaten()
-	if inst.kind == "boss" and map_row.get("objective_verb") in ["defend", "retrieve"] and not map_won:
+	if inst.kind == "boss" and (map_row.get("objective_verb") == "defend" or _guardian_wins()) and not map_won:
 		if _last_actor != "":
 			_credit_objective(_last_actor)
 		map_won = true
 		status_text = "The %s %s. Threat neutralized." % [str(inst.archetype.get("name")).trim_prefix("The "), how]
 		info_text = "Victory."
+
+## Whether bringing down the guardian wins this 'retrieve' map: yes, unless maps.guardian_wins says no (chapter 34: the stone is what ends it).
+func _guardian_wins() -> bool:
+	return map_row.get("objective_verb") == "retrieve" and str(map_row.get("guardian_wins")) != "no"
 
 func _bosses_left() -> int:
 	return enemies.filter(func(e): return e.kind == "boss" and not e.defeated).size()
@@ -4139,9 +4143,9 @@ func _update_status_label() -> void:
 			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
 	if retrieve_pos != Vector2i(-1, -1):
 		if retrieved:
-			header += " -- Get out: %s (or slay the guardian)" % " and ".join(_still_to_escape().map(_unit_name))
+			header += " -- Get out: %s%s" % [" and ".join(_still_to_escape().map(_unit_name)), " (or slay the guardian)" if _guardian_wins() else ""]
 		else:
-			header += " -- Take %s (the gold frame), or slay its guardian" % _prize()
+			header += " -- Take %s (the gold frame)%s" % [_prize(), ", or slay its guardian" if _guardian_wins() else " and get out"]
 	var goal := _goal_text()
 	if goal != "":
 		header += " -- Goal: %s" % goal

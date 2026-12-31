@@ -288,8 +288,9 @@ other 71” (Q448). It breaks while the Avatar is “Kneeling and offering servi
 is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
 The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
 dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: their name, where they
-join, and what they were raised to believe about it.* *Open: which religions join, whether they and the demons are on the same
-side, and what happens in the next three chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
+join, and what they were raised to believe about it.* In the fourth chapter “You retrieve a rune stone that can be used
+to summon a gigas, which detonates and destroys the demons at the end of the battle” (Q455). “The mage in Sargath's army” made the stone (Q456). *Open: what the mage made it for, which religions join, whether they
+and the demons are on the same side, and what happens in the second and third chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
 In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
 manner that is massively broadcast to the people” (Q243). A chapter or two before the end, the Venerated walks on screen.
@@ -541,6 +542,9 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
 - The late recruit (Q452): their name, class, and the chapter where they join.
+- What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
+- Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?
+- Are the marks on the rune stone the runes nobody can read (Q93, Q107)?
 - How did Kizen's family live through the destruction of Sardeis?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.

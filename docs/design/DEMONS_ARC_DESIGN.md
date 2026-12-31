@@ -16,8 +16,9 @@ their power".
 
 - **Chapter 33 (`map_e33`), earth: Escape.** Five halls joined by tunnels, three ways across, four people out through the far opening. Nobody can
   fly in a tunnel, so the marquises come in armor, Amon stands before the way out, and two princes have Pass.
-- **Chapter 34 (`map_e34`), air: Retrieve.** A gorge with bridges one tile wide. Five fliers and five bows. Take the prize from the far cliff and get
-  the Avatar and Ricberta back over the bridges, or bring down Malphas. TK: what is worth fetching? (The screen says "what they came for".)
+- **Chapter 34 (`map_e34`), air: Retrieve.** A gorge with bridges one tile wide. Five fliers and five bows. Take the rune stone (Q455, Q456) from the far cliff and get
+  the Avatar and Ricberta out over the west bank. That is the only way to win: beating Malphas isn't enough (`maps.guardian_wins = no`). The gigas is a
+  scene after the battle (`sc_e34_gigas`, words TK), so it also settles what becomes of any demon left standing.
 - **Chapter 35 (`map_e35`), water: Defend, ten turns.** An island with a bridge on each side. The Enlightened One stands on a terrace no horse can
   climb. He can move but not fight, and his death loses the map. **The Avatar's death does not, here only** (Nick, Q177 and Q179). Three war captains
   stand in for the old guard religions (TK: which). There is no boss, because a boss's fall ends a defence early.
@@ -26,7 +27,7 @@ their power".
 |---|---|---|---|---|---|
 | Chapter 32, Seize | 35 | 8/8 | 5 | 50% | 3.5 |
 | Chapter 33, Escape | 37 | 8/8 | 10 | 43% | 3 |
-| Chapter 34, Retrieve | 39 | 7/8 | 8 | 46% | 3 |
+| Chapter 34, Retrieve | 39 | 7/8 | 11 | 46% | 3 |
 | Chapter 35, Defend | 41 | 8/8 | 10 | 41% | 4 |
 | The nine kings | 42 | 8/8 | 8 | 42% | 3 |
 
@@ -68,7 +69,7 @@ the rest come to 16, 16, 16 and 15.
 |---|---|---|---|
 | 32 | 36 | Seize | Burning ground (hazard tiles) funnels both sides |
 | 33 | 38 | Escape | Tunnels: three ways across, one way out |
-| 34 | 40 | Retrieve | Cliffs and bridges, mostly fliers and bows. TK: what is worth fetching? |
+| 34 | 40 | Retrieve | Cliffs and bridges, mostly fliers and bows. A rune stone (Q455) |
 | 35 | 41 | Defend, long | Water on every side. The Enlightened One is a unit; his death loses the map (Q179). A few old guard captains fight here too |
 | 36 | 43 | Beat the kings | Nine kings, each holding his own ground, taken in the order the player likes |
 
