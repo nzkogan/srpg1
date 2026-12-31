@@ -33,11 +33,11 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q487:** what Nisu says when he hands over the job. He's immune to the plague because Filus gave him silkroot, which Filus had by
+- **Asked next, Q488:** what the Avatar says back to Nisu (his line is in, Q487). He's immune to the plague because Filus gave him silkroot, which Filus had by
   "extortion from the royal family" (Q485, Q486). Don't put silkroot in Nisu's scene until Nick says so: the company first hears of it in Buko (Q426). They meet Nisu in Minix, the
   new city between the weighbridge and the grain road, where people are "reticent to speak to outsiders" (Q483, Q484). There Nisu hands
   them the job of guarding the chapter 3 wagons (Q481, Q482). The grain is Filus's, a merchant whose own soldiers are away on the southern border
-  (Q468, Q477 to Q480). `sc_d03_minix` is the scene, TK after its first line. `sc_d03_pre` waits on all this; its lines that
+  (Q468, Q477 to Q480). `sc_d03_minix` is the scene, partly TK. `sc_d03_pre` waits on all this; its lines that
   contradict Q468 are marked out of date.
 - The prologue's two scenes are still all Claude's drafts.
 - Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the

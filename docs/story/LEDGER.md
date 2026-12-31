@@ -11,19 +11,21 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 488. Move a question to "Answers" when Nick answers it.
+Next number: 489. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q487.** What does Nisu say when he hands over the job?
+- **Q488.** What does the Avatar say back to Nisu?
+- **Q487, one word.** Is "to have survive such trouble" meant to be "to have survived"? The game keeps "survive" until he says.
+- When does the company learn what the job is, and that the grain is Filus's? Nisu's line says neither.
 - Parked for later chapters: where did the royal family get silkroot (Q486)? The last person to get any was "rumored to be the venerated one" (Q431).
 - Parked for later chapters: who else knew the royal family had silkroot, and what does Filus hold over them (Q486)?
 - Who are the royal family? Canon names none of them.
 - Does silkroot make everyone it cures immune, or only Nisu (Q485)? It matters for Ricberta's mother, and for the Avatar's extra (Q431).
 - Does Nisu say the word silkroot in Minix? If he does, the company hears of it before Hedron names it in Buko (Q426). Not in his scene until Nick says.
 - Why are the people of Minix reticent to speak to outsiders (Q484)? A guess from Q485: they're afraid of the plague.
-- **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, TK after its first line). What do the Avatar and Nisu say?
+- **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, partly TK). What does the Avatar say?
 - Is the name Minix final? It is also the name of a computer operating system.
 - What does the Avatar tell Nisu if Dietmar died in chapter 1? The poison only comes up in Dietmar's scene (`sc_d01_post`), which then never plays.
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
@@ -2496,6 +2498,15 @@ Not in `sc_d03_minix` yet.
 
 *Note:* read as Filus extorting it out of the Diadem's royal family; Nick hasn't confirmed that. So the family had a cure for the plague and kept it quiet.
 Canon has a "Kaisiarean king" in the Venerated's day (Q400) and nothing else about the family, or about whether the plague reached them.
+
+### Q487: what Nisu says (2026-12-31)
+
+*What does Nisu say when he hands over the job?*
+
+> Ah, that's terrible news, yes quite awful indeed…But you lot seem quite strong to have survive such trouble, maybe you could help your countrymen in a different fashion? I feel for the suffering of our starving patriots, but no one here is…equipped to help them so to speak. Might I request your strength and courage? I promise it will be worth your while.
+
+*Note:* in the game as Nisu's line in `sc_d03_minix`. "Survive" is as he wrote it. "Your countrymen" and "our starving patriots" fit the draft that Minix is
+the Diadem's. He doesn't say what the job is, or name Filus.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
