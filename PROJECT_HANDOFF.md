@@ -29,8 +29,8 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   game's data should say so before then.
 
 **Next for Nick.** He wants questions in the order the game is played (2026-12-29).
-- Q470: what makes Kest come with the company (`sc_d02_post`). Ricberta now speaks there (Q469), even if Ricberta fell in that battle: a scene can't drop
-  one speaker's line yet. The lines after the TK there are still drafts.
+- Q470: what makes Kest come with the company (`sc_d02_post`). Ricberta speaks there (Q469); a line is skipped when its
+  speaker has fallen. The lines after the TK there are still drafts.
 - Q468: whose grain is in the three wagons in chapter 3, and why the company is guarding it. `sc_d03_pre` waits on this.
 - The prologue's two scenes are still all Claude's drafts.
 - Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the

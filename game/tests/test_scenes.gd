@@ -63,6 +63,18 @@ func _run() -> void:
 	_gs.named_slain.append("nmd_karkadann")
 	check(_s.pending("ch_p_karkadann", "post-battle") == ["sc_p_karkadann_bird", "sc_p_karkadann_home"], "if the Karkadann was slain: the shining bird instead, then home")
 
+	# ---- the fallen don't speak (Ricberta in Kest's scene, story ledger Q469)
+	_gs.reset()
+	_p.state("u_ricberta")
+	var ricbertas := func(lines: Array): return lines.filter(func(l): return l["speaker_id"] == "u_ricberta").size()
+	var kest_all: Array = _s.script("sc_d02_post")
+	check(ricbertas.call(kest_all) == 1 and "Ricberta" in _s.speakers(_s.row("sc_d02_post")), "alive, Ricberta answers Kest")
+	root.get_node("Epilogue").note_fall("u_ricberta", "map_d02", {"type": "unknown"})
+	root.get_node("Epilogue").commit()
+	var kest_without: Array = _s.script("sc_d02_post")
+	check(ricbertas.call(kest_without) == 0 and kest_without.size() == kest_all.size() - 1, "fallen, only Ricberta's line is left out")
+	check(not "Ricberta" in _s.speakers(_s.row("sc_d02_post")) and _s.pending("ch_d02", "post-battle") == ["sc_d02_post"], "the card doesn't name Ricberta, and Kest's scene still plays")
+
 	# ---- conditions
 	_gs.reset()
 	check(not _s.available(_s.row("sc_h33_mercy_subterfuge")) and _s.pending("ch_h33_mercy", "pre-battle").is_empty(), "a scene that reads the verdict waits for one")

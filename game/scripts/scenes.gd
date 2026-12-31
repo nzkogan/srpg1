@@ -74,10 +74,12 @@ func stage(ids: Array, after: String) -> String:
 	next_path = after
 	return SCREEN
 
-## "Jost, the church surveyor": a scene's speakers by name.
+## "Jost, the church surveyor": a scene's speakers by name, without the fallen.
 func speakers(r: Dictionary) -> String:
 	var names: Array[String] = []
 	for sp in _list(r.get("speaker_ids")):
+		if Epilogue.is_dead(sp):
+			continue
 		var u = Canon.find_by("units", "unit_id", sp)
 		if u != null:
 			names.append(str(u.get("name")))
@@ -103,6 +105,7 @@ func has_script(r: Dictionary) -> bool:
 
 ## A scene's script as lines: [{"speaker_id", "name", "text"}] -- narration has speaker_id "" and name "".
 ## A speaker's name is matched to the scene's speaker_ids (so a portrait can be found); [] when there is no script.
+## A line whose speaker has fallen is left out.
 func script(scene_id: String) -> Array:
 	var path := DIALOGUE_DIR + scene_id + ".txt"
 	if not FileAccess.file_exists(path):
@@ -123,6 +126,8 @@ func script(scene_id: String) -> Array:
 			out.append({"speaker_id": "", "name": "", "text": line})
 			continue
 		var name := line.substr(0, colon).strip_edges()
+		if Epilogue.is_dead(str(ids.get(name, ""))):
+			continue
 		out.append({"speaker_id": str(ids.get(name, "")), "name": name, "text": line.substr(colon + 1).strip_edges()})
 	return out
 
