@@ -1,4 +1,4 @@
-"""Kest's scene (sc_d02_post): the word count, after Nick's lines went in (story ledger, Q446, Q463, Q464). 2026-12-31.
+"""Kest's scene (sc_d02_post): the word count, after Nick's lines went in (story ledger, Q446, Q463 to Q465). 2026-12-31.
 Re-runnable: run it again when the scene changes. Reverse: nothing to undo, the count follows the script."""
 import re
 

@@ -1,5 +1,6 @@
 # sc_d02_post -- DRAFTED 2026-11-18 (vertical slice), following the recruitment scene canon describes on the units tab.
-# The lines before the TK are NICK's (2026-12-31, story ledger Q446, Q463, Q464). What follows it is still a draft.
+# The lines before the TK are NICK's (2026-12-31, story ledger Q446, Q463 to Q465). What follows it is still a draft.
+# "Fairs" is as Nick wrote it; it may become "wares" once Nick says so. Nobody should remark on Kest's "we".
 # A TK line is a gap for Nick to write: don't fill it.
 # Withheld on purpose: the twin. Kest's argument must read as ordinary indecision on a first play.
 > An abandoned house past the estate. Someone inside is talking.
@@ -7,7 +8,8 @@ Kest: Is this overkill? It's not even that nice. But I WANT it.
 > A small token goes into a pocket. A decan, by the marks on it.
 Kest: And here I thought we had some privacy. Can I help you?
 Avatar: Uh…maybe? Do you know what happened here?
-> TK: What does Kest answer?
+Kest: These soldier looking fellas took down a few folks, some people were scared, we're not sure where they went to tell the truth. Thought we shouldn't let these fine fairs waste away in these troubled times.
+> TK: What does Ricberta say to that?
 Kest: Are you going to call the watch, or are you going to hire me?
 Avatar: I haven't decided.
 Kest: Neither had I. It's a good habit. Takes up most of the day.

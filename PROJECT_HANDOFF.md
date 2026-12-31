@@ -29,7 +29,7 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   game's data should say so before then.
 
 **Next for Nick.** He wants questions in the order the game is played (2026-12-29).
-- Q465: what Kest answers the Avatar (`sc_d02_post`). The lines after the TK there are still drafts.
+- Q469: what Ricberta says to Kest's answer (`sc_d02_post`), and whether "fine fairs" in Q465 is "fine wares". The lines after the TK there are still drafts.
 - Q468: whose grain is in the three wagons in chapter 3, and why the company is guarding it. `sc_d03_pre` waits on this.
 - The prologue's two scenes are still all Claude's drafts.
 - Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the
