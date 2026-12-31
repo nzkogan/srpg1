@@ -123,7 +123,7 @@ Birth days are drafted, so these can move.
    Then "He shows brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise" (Q450). The circlet is a story
    object, not an item with numbers, unless Nick says so. It comes from "Thin air as if by magic" (Q451).
    The doubter is a late
-   recruit, "the grandson of Kizen" (Q452, Q453); everyone else falls in line. He was raised by the Nullidei (Q454). He
+   recruit, Ozun (Q461), "the grandson of Kizen" (Q452, Q453); everyone else falls in line. He was raised by the Nullidei (Q454). He
    leaves at the vow: "I have failed, I must go." (Q459). **Not built.** The game already does this for Waldrada and Anselm (`DEFECTIONS_DESIGN.md`): he needs
    one row in `defections` with chapter 31 as the trigger and no way back, plus the unit himself. By that rule he takes his weapons with him. "He
    returns to his homeland, those level ups were a waste" (Q460), so `appears_map_id` stays empty: he is never met as an enemy, and nothing is refunded. On the Hierophant's road chapter 31 is another map, so he stays.
