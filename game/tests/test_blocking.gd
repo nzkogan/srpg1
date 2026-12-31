@@ -174,14 +174,15 @@ func _initialize() -> void:
 		check(not heavy.is_empty() and heavy.all(func(e): return tiles[e.pos] == 1 and m._terrain_cost(e.pos, "armor") < m.IMPASSABLE),
 			"%s starts with heavy armor on ground of its own" % ch["map_id"])
 		check(m.dens.all(func(d): return not m.has_zone(m.enemy_archetypes_by_id[d.spawn_row["enemy_id"]])), "%s sends no armor in waves" % ch["map_id"])
-		check(m._goal_text() != "" and m.status_text.contains(m._goal_text()), "%s says how it is won (%s)" % [ch["map_id"], m._goal_text()])
+		var says: String = "Take %s" % m._prize() if m.map_row["objective_verb"] == "retrieve" else m._goal_text()
+		check(says != "" and m.status_text.contains(says), "%s says how it is won (%s)" % [ch["map_id"], says])
 		# nobody can take the goal on turn 1 without a fight: it is held, or too far
 		if m.seize_pos != Vector2i(-1, -1):
 			var held: bool = m.enemies.any(func(e): return e.pos == m.seize_pos)
 			check(held or m.units.all(func(u): return not m.unit_reach(u).has(m.seize_pos)), "%s: the goal is out of reach on turn 1" % ch["map_id"])
 		m.queue_free()
 		await process_frame
-	check(seen == 14, "14 maps in the second half (%d)" % seen)     # chapter 32 is the fourteenth
+	check(seen == 17, "17 maps in the second half (%d)" % seen)     # chapters 32 to 35 included
 
 	# the rapier: a sword anyone who uses swords can carry, for armor and nothing else
 	var Combat = load("res://scripts/combat.gd")

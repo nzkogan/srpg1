@@ -87,5 +87,63 @@ func _initialize() -> void:
 	m.queue_free()
 	await process_frame
 
+	await _earth_air_water(canon)
+
 	print("%d checks, %d failures" % [_checks, _failures])
 	quit(1 if _failures > 0 else 0)
+
+## Chapters 33 to 35: the right demons, an ordinary goal each, and across the arc every one of the 72 once.
+func _earth_air_water(canon: Node) -> void:
+	var all := {}
+	for row in canon.get_table("encounter_spawns"):
+		if row["map_id"] in ["map_e32", "map_e33", "map_e34", "map_e35", "map_e32_sanctified"]:
+			var a = canon.find_by("enemy_archetypes", "enemy_id", row["enemy_id"])
+			if a.get("patron_id") != null:
+				all[a["patron_id"]] = int(all.get(a["patron_id"], 0)) + 1
+	check(all.size() == 72 and all.values().all(func(n): return n == 1), "all 72 are on the road, once each (%d)" % all.size())
+	for want in [["map_e33", "escape", "earth", 16, 16], ["map_e34", "retrieve", "air", 16, 16], ["map_e35", "defend", "water", 15, 18]]:
+		var m: Node = await _open(want[0])
+		var demons: Array = m.enemies.filter(func(e): return e.archetype.get("patron_id") != null)
+		check(m.map_row["objective_verb"] == want[1] and demons.size() == want[3] and m.enemies.size() == want[4] and m.dens.is_empty(), "%s: who is there and the goal" % want[0])
+		for e in demons:
+			var p = canon.find_by("patrons", "patron_id", e.archetype["patron_id"])
+			check(canon.find_by("signs", "sign_id", p["sign_id"])["element"] == want[2] and p["demon_rank"] != "King", "%s belongs to %s" % [e.archetype["name"], want[2]])
+		m.queue_free()
+		await process_frame
+
+	# chapter 34: both who must get out can, on foot or on the wing
+	var g: Node = await _open("map_e34")
+	check(g._terrain_cost(g.escape_pos, "infantry") == 1 and g._terrain_cost(g.escape_pos, "flying") == 1, "a flier can leave with the prize")
+	check(not g.enemies.any(func(e): return e.pos == g.retrieve_pos), "nobody stands on the prize")
+	g.queue_free()
+	await process_frame
+	g = await _open("map_e33")
+	check(g._terrain_cost(g.escape_pos, "flying") >= g.IMPASSABLE, "an escape map's way out is unchanged")
+	g.queue_free()
+	await process_frame
+
+	# chapter 35: his death is game over, the Avatar's is not (Q177, Q179)
+	var him := "cargo_e35_enlightened"
+	var m: Node = await _open("map_e35")
+	check(m.unit_positions.has(him) and m._weapon_for_unit(m.defender_row_for(him)).is_empty(), "the Enlightened One is on the map and unarmed")
+	check(m._goal_text() == "hold until turn 10 and keep the Enlightened One alive", "the status line says how: %s" % m._goal_text())
+	check(not m.enemies.any(func(e): return e.kind == "boss"), "no boss whose fall would end it early")
+	for e in m.enemies:
+		var w: Dictionary = m._enemy_weapon(e)
+		var far := int(w.get("range_max", 1))
+		check(not m.enemy_reach(e, int(m.MOVEMENT_TYPE_DEFAULT_MOVE.get(e.archetype.get("movement_type", "infantry"), 5))).keys().any(
+			func(t): return m._distance(t, m.unit_positions[him]) <= maxi(2, far)), "%s can't strike him on turn 1" % e.archetype["name"])
+	m._kill_unit("u_avatar")
+	check(not m.map_lost, "the Avatar can fall here and the battle goes on")
+	m._kill_unit("u_kest")
+	check(not m.map_lost, "so can anyone else")
+	m._kill_unit(him)
+	check(m.map_lost and str(m.status_text).contains("Enlightened One"), "his death loses it: %s" % m.status_text)
+	m.queue_free()
+	await process_frame
+	m = await _open("map_e35")
+	m.turn = 10
+	m._check_defend_win()
+	check(m.map_won, "it is won at turn 10")
+	m.queue_free()
+	await process_frame

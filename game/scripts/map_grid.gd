@@ -469,9 +469,10 @@ func _cargo_rows() -> Array:
 		rows.append({
 			"punit_id": cu["cargo_id"], "name": cu["name"], "cargo": true, "level": 1,
 			"person": cu.get("person") == "yes", "must_survive": cu.get("must_survive") == "yes",
-			"hp": int(cu["hp"]), "str": 0, "mag": 0, "dex": 0, "spd": 0, "lck": 0, "def": int(cu["def"]), "res": int(cu["res"]),
+			"hp": int(cu["hp"]), "str": 0, "mag": 0, "dex": 0,
+			"spd": int(cu["spd"]) if cu.get("spd") != null else 0, "lck": int(cu["lck"]) if cu.get("lck") != null else 0, "def": int(cu["def"]), "res": int(cu["res"]),
 			"movement_type": movement, "move": MOVEMENT_TYPE_DEFAULT_MOVE.get(movement, 4),
-			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "a civilian: cannot fight" if cu.get("person") == "yes" else "cargo -- cannot fight",
+			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "cannot fight" if _must_live_ids().has(str(cu["cargo_id"])) else ("a civilian: cannot fight" if cu.get("person") == "yes" else "cargo -- cannot fight"),
 			"deploy_row": int(cu["spawn_row"]), "deploy_col": int(cu["spawn_col"]),
 		})
 	return rows
@@ -1046,6 +1047,8 @@ func _terrain_cost(pos: Vector2i, movement_type: String) -> int:
 	var terrain: Dictionary = terrain_by_symbol.get(symbol)
 	if terrain == null:
 		return IMPASSABLE
+	if symbol == "E" and movement_type == "flying" and map_row.get("objective_verb") == "retrieve":
+		return 1                               # everyone who must get out can, on wings too
 	var base_key := "move_%s" % movement_type
 	var cost := int(terrain.get(base_key, IMPASSABLE))
 	if wet:
@@ -3977,10 +3980,10 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	if _is_cargo(pid) and not _must_survive().is_empty() and not map_won and not map_lost and _cargo_done():
 		_win_escort([])                      # the last one still on the map fell after Orion was across
 
-## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the one exception is the battle to
-## protect the Enlightened One's ascension, ch_e35 (ledger Q179, moved there by Q244), where his death is game
-## over instead. It waits on ch_e35 having a map with him as a unit on it; nothing is exempted yet.
+## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177), except in the battle to protect the Enlightened One's
+## ascension, chapter 35, where his death is game over instead (ledger Q179, Q244; he is in that map's must_live_ids).
 const AVATAR_ID := "u_avatar"
+const ASCENSION_MAP := "map_e35"
 
 ## maps.must_live_ids: company members whose death also loses this map, e.g. Brandt beside his son on The Drowned
 ## March (Nick, 2026-12-22, ledger Q264). If one isn't on the map, nothing changes.
@@ -3995,7 +3998,7 @@ func _unit_name(pid: String) -> String:
 	return pid
 
 func _check_avatar_fallen(pid: String) -> void:
-	if map_won or map_lost or not (pid == AVATAR_ID or _must_live_ids().has(pid)):
+	if map_won or map_lost or not ((pid == AVATAR_ID and map_id != ASCENSION_MAP) or _must_live_ids().has(pid)):
 		return
 	map_lost = true
 	status_text = "DEFEAT. The Avatar has fallen." if pid == AVATAR_ID else "DEFEAT. %s has fallen." % _unit_name(pid)
@@ -4099,7 +4102,8 @@ func _goal_text() -> String:
 			var bosses := enemies.filter(func(e): return e.kind == "boss" and not e.defeated)
 			if not bosses.is_empty():
 				ways.append("bring down the boss (%s)" % str(bosses[0].archetype.get("name")) if bosses.size() == 1 else "bring down a boss")
-			return " or ".join(ways)
+			var keep: Array = units.filter(func(u): return bool(u.get("cargo", false)) and _must_live_ids().has(str(u["punit_id"])))
+			return " or ".join(ways) + ("" if keep.is_empty() else " and keep %s alive" % str(keep[0]["name"]).replace("The ", "the "))
 	return ""
 
 func _update_status_label() -> void:

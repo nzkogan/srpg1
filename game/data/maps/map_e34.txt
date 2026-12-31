@@ -1,0 +1,20 @@
+# map_e34 -- chapter 34, the sixteen air demons   26 x 17
+# Reads top to bottom (row0 = top). DRAFTED 2026-12-31 (DEMONS_ARC_DESIGN.md).
+#   c the gorge (fliers cross)   a a bridge   x cliff (fliers cross)   E the way out. The prize is at row 1, col 15 (maps.retrieve_tile).
+xxxxxxxx..........xxxxxxxx
+xxxxxx..............xxxxxx
+xxxxx................xxxxx
+cxxxx................xxxxc
+ccxxxxx............xxxxxcc
+cccccccacccccccccacccccccc
+cccccccacccccccccacccccccc
+ccc.......ccccccc.......cc
+cc.f......aaaaaaa......f.c
+ccc.......ccccccc.......cc
+cccccacccccccccccccacccccc
+cccccacccccccccccccacccccc
+......ff..........f.......
+.f......................f.
+E.........................
+....ff..............ff....
+..........................

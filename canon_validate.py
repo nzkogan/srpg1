@@ -432,7 +432,8 @@ def main():
         if m is None:
             continue
         chap_act = next((c.get("act") for c in tabs["chapters"] if c.get("chapter_id") == m.get("chapter_id")), None)
-        if m.get("objective_verb") not in ("escort", "escape") and not (chap_act == "flashback" and m.get("objective_verb") == "defend"):
+        if m.get("objective_verb") not in ("escort", "escape") and not (chap_act == "flashback" and m.get("objective_verb") == "defend") \
+                and not (m.get("objective_verb") == "defend" and cid in str(m.get("must_live_ids") or "").split("|")):   # someone to protect, not to deliver
             fail("c07", "blocking", f"cargo_units.{cid}", f"is on {cu['map_id']}, which is a '{m.get('objective_verb')}' map, not an escort")
         r, c = cu.get("spawn_row"), cu.get("spawn_col")
         if not (isinstance(r, int) and isinstance(c, int) and 0 <= r < m["height"] and 0 <= c < m["width"]):

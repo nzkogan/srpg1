@@ -1,0 +1,20 @@
+# map_e33 -- chapter 33, the sixteen earth demons   28 x 17
+# Reads top to bottom (row0 = top). DRAFTED 2026-12-31 (DEMONS_ARC_DESIGN.md).
+#   . a hall   i a tunnel (no fliers)   x rock   E the way out
+xxxxxxxxxxxxxxxxxxxxxxxxEExx
+xxxxxxxxxxxxxxxxxxxxxxxxiixx
+xxx......xxxxxxxxxx.......xx
+xx.......iiiiiiiiii.......xx
+xx.......iiiiiiiiii.......xx
+xxx.....xxxxxxxxxxx......xxx
+xxxxiixxxxxxxxxxxxxxxiixxxxx
+xxxxiixxxxxx.....xxxxiixxxxx
+xxxxiixxxii.......iixiixxxxx
+xxxxiiiiiii.......iiiiixxxxx
+xxxxiixxxxx.......xxxiixxxxx
+xxxxiixxxxxxiixxxxxxxiixxxxx
+x........xxxiixxxxx......xxx
+x........iiiiiiiiii.......xx
+x........iiiiiiiiii.......xx
+x..........xxxxxxxx.......xx
+x...........xxxxxxxx.....xxx

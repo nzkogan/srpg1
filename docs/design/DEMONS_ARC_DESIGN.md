@@ -1,6 +1,6 @@
 # The 72 demons on the Enlightened One's road
 
-2026-12-31. **Chapter 32 and the nine kings are built; chapters 33 to 35 are a plan. Everything but the kings' goal is DRAFTED.** Nick: "So the Enlightened One scenario is missing fights; I think
+2026-12-31. **The whole arc is built: chapters 32 to 35 and the nine kings, all 72 once each. Everything but the kings' goal is DRAFTED.** Building 33 to 35 was the coordinator's call, not Nick's. Nick: "So the Enlightened One scenario is missing fights; I think
 that we have to fight through the 72 demons in that arc". Why they fight (Q447): "The demons see an authentic monotheist god as a dead end to
 their power".
 
@@ -9,23 +9,36 @@ their power".
 - **A new goal, `beat_bosses`.** Nick: "Yes add beat every boss for the nine kings". The map is won when no boss is left, in any order and however
   each one left (felled, talked down, taken alive). It can't be waited out. Approved for the kings only; an exception to the systems freeze.
 - **The kings (`map_e32_sanctified`).** Nine kings in three courts of three: a grove, a terrace no horse can climb, an island with two bridges.
-  A king holds his ground, so each has 26 more HP than the class he fights as. Replaces 12 soldiers and the drafted "hold until turn 10".
+  A king holds his ground, so each has 40 more HP than the class he fights as. Replaces 12 soldiers and the drafted "hold until turn 10".
 - **Chapter 32 (`map_e32`), the size test.** The sixteen fire demons who aren't kings. Furcas holds the middle of the road and Vassago stands on
   the goal. Ordinary Seize.
 - **A demon is himself** (`enemy_archetypes.patron_id`): his own name, blessing, curse and seal, on the demon's side.
 
+- **Chapter 33 (`map_e33`), earth: Escape.** Five halls joined by tunnels, three ways across, four people out through the far opening. Nobody can
+  fly in a tunnel, so the marquises come in armor, Amon stands before the way out, and two princes have Pass.
+- **Chapter 34 (`map_e34`), air: Retrieve.** A gorge with bridges one tile wide. Five fliers and five bows. Take the prize from the far cliff and get
+  the Avatar and Ricberta back over the bridges, or bring down Malphas. TK: what is worth fetching? (The screen says "what they came for".)
+- **Chapter 35 (`map_e35`), water: Defend, ten turns.** An island with a bridge on each side. The Enlightened One stands on a terrace no horse can
+  climb. He can move but not fight, and his death loses the map. **The Avatar's death does not, here only** (Nick, Q177 and Q179). Three war captains
+  stand in for the old guard religions (TK: which). There is no boss, because a boss's fall ends a defence early.
+
 | Map | Company on arrival | Won first try | Turns | HP lost | Falls |
 |---|---|---|---|---|---|
-| Chapter 32 | 35 | 8/8 | 5 | 50% | 3.5 |
-| The nine kings | 37 | 8/8 | 9 | 52% | 3.5 |
+| Chapter 32, Seize | 35 | 8/8 | 5 | 50% | 3.5 |
+| Chapter 33, Escape | 37 | 8/8 | 10 | 43% | 3 |
+| Chapter 34, Retrieve | 39 | 7/8 | 8 | 46% | 3 |
+| Chapter 35, Defend | 41 | 8/8 | 10 | 41% | 4 |
+| The nine kings | 42 | 8/8 | 8 | 42% | 3 |
 
-Eight whole campaigns by the auto-player (`campaign_run.gd --end=sanctified --runs=4 --no-paralogues`, both routes). **Sixteen at once is fine**: The Capture
-costs 51% and the War's fronts about 70%. With chapters 33 to 35 built the company would reach the kings at about 41, so they'd want another look.
+Eight whole campaigns by the auto-player (`campaign_run.gd --end=sanctified --runs=4 --no-paralogues`, both routes). **The company finishes at 43**, inside
+Nick's 40 to 45; it was 38 before the arc had maps. The Idol road finishes at 44 (7/8 first try). The kings were raised two levels and 14 HP each, because the
+company now reaches them five levels higher.
 
 Data: `tools/canon_edits/demons_arc.py`. Tests: `game/tests/test_demons_arc.gd`, `canon_validate.py` c07.
 
-**Known limits.** Burning ground is painted as miasma and costs 2 HP, which is little at this level: Antigravity's to paint. Chapter 32's title,
-place and scenes are TK. Both maps field a stand-in squad that mixes the two routes, as every late map does.
+**Known limits.** Burning ground is painted as miasma and costs 2 HP, which is little at this level: Antigravity's to paint. The titles, places
+and scenes of chapters 32 to 35 are TK. In chapter 33 a flier can cross rock between halls but not enter a tunnel or leave by the way out, as on
+every escape map. All the maps field a stand-in squad that mixes the two routes, as every late map does.
 
 ## What canon already fixes
 
@@ -51,10 +64,10 @@ the rest come to 16, 16, 16 and 15.
 
 63 + 9 = 72, each on the field once. Everyone is on the map from the start: no reinforcements.
 
-| Chapter | Map's level | Goal (32 to 35 exist already) | What makes it different |
+| Chapter | Map's level | Goal | What makes it different |
 |---|---|---|---|
 | 32 | 36 | Seize | Burning ground (hazard tiles) funnels both sides |
-| 33 | 38 | Escape | Tunnels: short sight lines, two ways out, spirits between you and both |
+| 33 | 38 | Escape | Tunnels: three ways across, one way out |
 | 34 | 40 | Retrieve | Cliffs and bridges, mostly fliers and bows. TK: what is worth fetching? |
 | 35 | 41 | Defend, long | Water on every side. The Enlightened One is a unit; his death loses the map (Q179). A few old guard captains fight here too |
 | 36 | 43 | Beat the kings | Nine kings, each holding his own ground, taken in the order the player likes |

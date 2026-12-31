@@ -103,7 +103,7 @@ NUMERIC = {
     "units": {"birth_day"},
     "named": {"birth_day"},
     "deputy_ledger": {"weight"},
-    "cargo_units": {"hp", "def", "res", "spawn_row", "spawn_col"},
+    "cargo_units": {"hp", "def", "res", "spd", "lck", "spawn_row", "spawn_col"},
 }
 
 # explicit foreign keys: (table, column) -> (ref_table, ref_column)

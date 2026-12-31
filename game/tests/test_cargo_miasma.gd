@@ -103,7 +103,7 @@ func _run() -> void:
 	var by_map := {}
 	for c in cargo:
 		by_map[c["map_id"]] = int(by_map.get(c["map_id"], 0)) + 1
-	check(by_map == {"map_d03": 3, "map_a01": 1, "map_f01": 4, "map_m21": 7}, "canon has three wagons on d03, the cart on a01, seven civilians on m21 and four copyists in the scribes' quarter (%s)" % str(by_map))
+	check(by_map == {"map_d03": 3, "map_a01": 1, "map_f01": 4, "map_m21": 7, "map_e35": 1}, "canon has three wagons on d03, the cart on a01, seven civilians on m21, the Enlightened One on e35 and four copyists in the scribes' quarter (%s)" % str(by_map))
 	var needs := {}
 	for mrow in _canon.get_table("maps"):
 		if mrow.get("cargo_needed") != null:

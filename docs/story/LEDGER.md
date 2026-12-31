@@ -64,7 +64,7 @@ Each needs his go-ahead before the workbook changes.
   included (Q218, Q222), and the hidden signals follow the workbook.
 - It has no row for the pact ending (Q217, Q219).
 - It has no chapter for the Hierophant's soul trial (Q181).
-- The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) isn't built.
+- The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) is built on chapter 35's map (2026-12-31).
 
 ## Answers
 
