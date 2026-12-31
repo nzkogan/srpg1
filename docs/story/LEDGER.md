@@ -11,7 +11,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 447. Move a question to "Answers" when Nick answers it.
+Next number: 450 (Q447 to Q449 are on branch `claude/project-thread-i622zg`). Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
