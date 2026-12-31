@@ -55,7 +55,8 @@ func sign_of(unit_id: String) -> String:
 			return str(r["sign_a"])
 		if r.get("unit_b_id") == unit_id and r.get("sign_b") != null:
 			return str(r["sign_b"])
-	return ""
+	var u = Canon.find_by("units", "unit_id", unit_id)      # someone with no support talks yet has the sign they were born under
+	return str(u["birth_sign"]) if u != null and u.get("birth_sign") != null else ""
 
 func named_sign(named_id: String) -> String:
 	var n = Canon.find_by("named", "named_id", named_id)

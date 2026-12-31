@@ -40,6 +40,7 @@ stats and growths.
 - [Ricberta](u_ricberta.md) · Trained (lance) · *Look not filled in*
 - [Hedron](u_hedron.md) · Factor · *Look not filled in*
 - [Rinsa](u_rinsa.md) · Sapper · *Look not filled in*
+- [Ozun](u_ozun.md) · Axe knight · *Look not filled in*
 
 ### Veterans
 - [Dietmar](u_dietmar.md) · Paladin · *Look not filled in*

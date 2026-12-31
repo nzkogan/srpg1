@@ -286,5 +286,21 @@
     "birth_sign": "sgn_twins",
     "birth_day": 2,
     "history": null
+  },
+  {
+    "unit_id": "u_ozun",
+    "name": "Ozun",
+    "status": "recruitable",
+    "route": "both",
+    "join_chapter_id": "ch_rf20",
+    "join_condition": "start (DRAFTED 2026-12-31)",
+    "base_class_id": "cls_axe_knight",
+    "growth_profile_id": "gp_cavalry",
+    "venerated_candidate": "no",
+    "deputy_candidate": "no",
+    "notes": "Rides, and fights \"primarily with an axe\" (ledger Q462). DRAFTED 2026-12-31: the chapter he joins, his numbers, his birthday. TK: what does he say when he joins? TK: his support talks.",
+    "birth_sign": "sgn_bull",
+    "birth_day": 22,
+    "history": "NICK (story ledger): \"They are the grandson of Kizen\" (Q453) \"The Nullidei raised him\" (Q454) \"The end of religion\" is what they want (Q457) \"He believes the avatar is powerful and hopes to convince him to join his cause\" (Q458) \"I have failed, I must go.\" (Q459) \"He returns to his homeland\" (Q460)"
   }
 ]

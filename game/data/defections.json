@@ -43,5 +43,20 @@
     "trigger_unless_map_id": "map_ct19",
     "return_map_id": "map_ct19",
     "appears_map_id": "map_tp19"
+  },
+  {
+    "defection_id": "def_ozun",
+    "unit_id": "u_ozun",
+    "route": "both",
+    "kind": "scripted",
+    "act": "act 3",
+    "why_they_were_contingent": "joined to win the Avatar to the end of religion, and the Avatar kneels to a god (ledger Q457 to Q459)",
+    "trigger": "\"I have failed, I must go.\"",
+    "recruitable_back": "no",
+    "signposting": "TK: what shows his doubts before he goes?",
+    "trigger_map_id": "map_e31",
+    "trigger_unless_map_id": null,
+    "return_map_id": null,
+    "appears_map_id": null
   }
 ]
