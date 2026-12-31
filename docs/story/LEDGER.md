@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 480. Move a question to "Answers" when Nick answers it.
+Next number: 481. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q479.** Does Filus have soldiers of his own?
+- **Q480.** Why aren't Filus's own soldiers guarding the wagons?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
 - How did the company come to be guarding the wagons, and where are they going? (`sc_d03_pre`, all Claude's draft; four lines are marked out of
@@ -2413,6 +2413,14 @@ of the lenders above.
 
 *Note:* so Filus is he. It puts him against the Tigers, who "want a trade monopoly" (Q360) and hired the bandits who attack his wagons (Q366). In the
 workbook's drafts the Green Ports have the best merchant ships and sell grain to both sides, and Anbar's lending houses pay for other people's ships.
+
+### Q479: Filus's soldiers (2026-12-31)
+
+*Does Filus have soldiers of his own?*
+
+> Yes
+
+*Note:* not said: who they are, how many, or whether Kest's "soldier looking fellas" (Q465) have anything to do with him. Don't connect the two.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
