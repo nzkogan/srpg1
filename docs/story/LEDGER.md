@@ -50,6 +50,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
 - On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
 - Are the 72 and the old guard religions (Q243) on the same side?
+- How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
 
