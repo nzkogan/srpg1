@@ -83,7 +83,10 @@ Birth days are drafted, so these can move.
 1. **Haagenti (48): settled.** "Haagenti's amulet shatters and he stands among the other 71" (Q448). So all 72 are opponents, and the numbers put
    him in chapter 35. The amulet is the ring the Avatar wears (Q412), one of the signs of an heir (Q392). It isn't an item in the game, so
    nothing breaks with it. The pact ending rests on being Sargath's heir (Q217), not on the ring, and Soul Induction stays: "what he
-   taught can't be taken back" (Q292). Open: what the Avatar is doing when it shatters (Q449).
+   taught can't be taken back" (Q292). It
+   shatters while the Avatar is "Kneeling and offering service to the Enlightened One" (Q449). Drafted placement: after the battle in chapter 31,
+   which is before any demon is on a map, so the layout doesn't move. Haagenti can be seen among the 72 from then and is fought in 35.
+   Open: what the Enlightened One does when he sees it break (Q450).
 2. **The Idol.** They fear an "authentic" god, and on The Idol he's a scam. If they stay away, the player knows by chapter 32. If they come, they
    were wrong about him too. In this layout the kings appear only on Sanctification; why is TK.
 3. **The old guard religions** want him dead as well (Q243). Are they and the spirits on the same side in chapter 35?
