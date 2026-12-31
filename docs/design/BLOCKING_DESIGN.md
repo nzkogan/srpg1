@@ -11,8 +11,9 @@ freeze, at Nick's request.
   walk through your own side, and nobody can stop on a taken tile.
 - **Pass.** Grappler, Cestus, Monk, Ash Ascetic, Toa, Thief, Assassin, Trickster and Jaguar knight walk through enemies and
   ignore zones. War monk, Guardian and Kyudoka don't have it.
-- **Zone of control.** Entering one of the four tiles beside an opposing armored unit ends the move there. Starting beside
-  one, you may walk away freely.
+- **Zone of control.** Entering one of the four tiles beside an opposing armored unit stops the walk there, for both armies. The
+  turn goes on: whoever is stopped can still attack or act. Nick, 2026-12-31: "I don’t think it should end the turn, just
+  prevent further movement." Starting beside one, you may walk away freely.
 - **Data:** `classes.movement_skill` = `pass` or `zone` (`tools/canon_edits/movement_skills.py`; `canon_validate.py` checks it). It goes
   by class, not by movement type, because wagons move as armor too. A defector who comes back as a lieutenant keeps the
   skill of the class they left with.
@@ -23,7 +24,7 @@ freeze, at Nick's request.
 
 ## Drafted guesses to confirm
 
-- That a zone stops the move, and that Pass ignores zones.
+- That Pass ignores zones.
 - The armored classes: Sentinel, General, Housecarl, Pavisier, War monk, Baron, Great shield, Immortal.
 - Fliers are blocked and stopped like anyone else.
 - A bribed enemy blocks nobody. Someone waiting to be talked round (Jost) still blocks.

@@ -101,8 +101,35 @@ func _initialize() -> void:
 	er = m.enemy_reach(foe, 9, {pid: at.call(4)})
 	check(er.has(Vector2i(3, 1)) and m.unit_positions[pid] == at.call(2), "asking about another tile answers for it and moves nobody")
 
+	# the zone ends the walk, not the turn (Nick, 2026-12-31): whoever is stopped can still attack, on either side
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 1
+	m.rng_override = rng
+	unit["movement_skill"] = null
+	foe.archetype["movement_skill"] = "zone"
+	foe.archetype["weapon_art"] = "sword"
+	foe.archetype["weapon_id"] = null
+	foe.hp = 500
+	foe.max_hp = 500
+	foe.pos = Vector2i(3, 1)
+	m.unit_hp[pid] = 500
+	m.unit_positions[pid] = at.call(0)
+	m.attacked_this_turn.clear()
+	m._select_unit(0)
+	m._try_move_to(Vector2i(2, 1))
+	check(m.unit_positions[pid] == Vector2i(2, 1) and not m.attacked_this_turn.has(pid), "a unit stopped by the zone still has its action")
+	m._attack_enemy()
+	check(m.attacked_this_turn.has(pid) and m.info_text.contains(str(unit["name"])), "...and attacks from there: %s" % m.info_text)
+	unit["movement_skill"] = "zone"
+	foe.archetype["movement_skill"] = null
+	m.unit_positions[pid] = Vector2i(3, 1)
+	foe.pos = at.call(0)
+	m._enemy_phase()
+	check(m._distance(foe.pos, Vector2i(3, 1)) == 1 and m._phase_targets.has(pid), "an enemy stopped by the company's armor still strikes: at %s" % foe.pos)
+
 	# the range shown follows the board: a foe that falls opens the way at once
 	unit["movement_skill"] = null
+	m.moved_this_turn.clear()
 	m.grid.assign([".....", "#####"])
 	m.unit_positions[pid] = at.call(0)
 	foe.pos = at.call(1)
