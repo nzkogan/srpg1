@@ -11,14 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 492. Move a question to "Answers" when Nick answers it.
+Next number: 493. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q491.** What does Nisu say to the price?
+- **Q492.** Does the company ever get the 2,000 crowns (Q490, Q491)?
 - Are crowns (Q490) the same as the game's gold (Kest asks for "200 gold", Q471)? Canon had no coin called a crown.
-- Does winning chapter 3 really pay the 2,000 (Q490)? Nothing in the game does yet.
 - **Q489, two words.** What does Nisu call the Avatar instead of "good sir"? The player chooses the Avatar's gender, and the game can't swap a word by it.
 - "We share a benefactor" (Q489): is Filus behind the Avatar's audit contract too (Q349)? Canon never says who gave the Avatar that contract.
 - How do the company and Nisu meet, and how do they learn his name? The Avatar uses it (Q488).
@@ -36,7 +35,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
-- The wagons go to the capital (Q489). What else is said before the battle? (`sc_d03_pre`, all Claude's draft; four lines are marked out of
+- **Next in play order:** the road before the battle. How do the bandits show themselves, and what is said? The wagons go to the capital (Q489). (`sc_d03_pre`, all Claude's draft; four lines are marked out of
   date since Q468.)
 - Does the camp scene end on Kest's pork line (Q476)? A guess: Hedron doesn't answer.
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
@@ -2538,6 +2537,14 @@ benefactor too; how isn't said. "Good sir" is as he wrote it, against Q159 (the 
 
 *Note:* in the game as the Avatar's second line in `sc_d03_minix`. New here: crowns as money. Winning chapter 3 pays about 560 gold today, 840 with Hedron
 on the map, and 2,000 on top isn't built.
+
+### Q491: Nisu agrees (2026-12-31)
+
+*What does Nisu say to the price?*
+
+> You have a deal!
+
+*Note:* in the game as the last line of `sc_d03_minix`. He agrees at once, without haggling.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
