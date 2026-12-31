@@ -547,7 +547,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Where are the Nullidei (Q454), are they still around, and how did they come to raise Kizen's grandson?
 - What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
 - Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?
-- Are the marks on the rune stone the runes nobody can read (Q93, Q107)?
+- Are the marks on the rune stone the runes nobody can read (Q93, Q107), or the zealots' "strange runic markings" (Q317)?
 - How did Kizen's family live through the destruction of Sardeis?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
