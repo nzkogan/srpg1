@@ -18,7 +18,8 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q454.** What was the late recruit, Kizen's grandson, raised to believe about what Kizen did? (Asked 2026-12-31; Nick raised this arc himself.)
+- **Q454, which reading.** Did the Nullidei raise the recruit to believe Kizen saved the world, or does the family believe Kizen saved it from the
+  Nullidei? (Asked 2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -52,6 +53,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
 - The late recruit (Q452): their name, class, and the chapter where they join.
+- Who are the Nullidei (Q454), where are they, and are they still around?
 - What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
 - Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?
 - Are the marks on the rune stone the runes nobody can read (Q93, Q107)?
@@ -2214,3 +2216,11 @@ to fight through the 72 demons in that arc".
 > The mage in Sargath's army
 
 *Note:* read as Enmet, the only mage among the eight in the prologue, who breaks the river wall in one cast; Nick hasn't confirmed the name. Canon gives Enmet no fate and no tie to the 72.
+
+### Q454: what the late recruit was raised to believe (2026-12-31)
+
+*What were they raised to believe about what Kizen did?*
+
+> Saved the world from damnation by an absolutist group the Nullidei
+
+*Note:* reads two ways, not settled: the Nullidei raised the recruit to believe it, or Kizen saved the world from the Nullidei. The name is new to canon.

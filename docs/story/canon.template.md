@@ -287,8 +287,9 @@ monotheist god as a dead end to their power” (Q447). Haagenti is no exception:
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
 is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
 The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
-dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: their name, where they
-join, and what they were raised to believe about it.* In the fourth chapter “You retrieve a rune stone that can be used
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: their name, and where
+they join.* They were raised to believe that he “Saved the world from damnation by an absolutist group the Nullidei” (Q454). *Open: whether the
+Nullidei are who taught them that, or who he saved it from.* In the fourth chapter “You retrieve a rune stone that can be used
 to summon a gigas, which detonates and destroys the demons at the end of the battle” (Q455). “The mage in Sargath's army” made the stone (Q456). *Open: what the mage made it for, which religions join, whether they
 and the demons are on the same side, and what happens in the second and third chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
