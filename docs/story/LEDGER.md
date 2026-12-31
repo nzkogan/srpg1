@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 458. Move a question to "Answers" when Nick answers it.
+Next number: 459. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q457.** What do the Nullidei want? (Asked 2026-12-31, from Q454.)
+- **Q458.** Why does the late recruit, raised by the Nullidei, join the Avatar's company? (Asked 2026-12-31, from Q457.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -2227,3 +2227,11 @@ Asked whether the Nullidei raised the recruit, or are who Kizen saved the world 
 > The Nullidei raised him
 
 *Note:* so the recruit is he. The Nullidei are new to canon.
+
+### Q457: what the Nullidei want (2026-12-31)
+
+*What do the Nullidei want?*
+
+> The end of religion
+
+*Note:* no ending gets the world there. A god nobody believes in sleeps and can be woken (Q27), and a fading heaven forces its souls into the trial (Q57).
