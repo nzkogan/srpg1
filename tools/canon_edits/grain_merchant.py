@@ -1,4 +1,4 @@
-"""Whose grain is in the three wagons. 2026-12-31, Nick (story ledger, Q468, Q477). Re-runnable; run after slice_scenes.py.
+"""Whose grain is in the three wagons. 2026-12-31, Nick (story ledger, Q468, Q477, Q478). Re-runnable; run after slice_scenes.py.
 - sc_d03_pre's summary stops calling it the weighbridge's grain. The drafted lines it contradicts are marked in the script file.
 - ch_d03's story_job gets Nick's answer.
 - npcs gets npc_filus, the merchant.
@@ -30,6 +30,7 @@ if r is None:
     for c in range(1, len(h) + 1):
         ws.cell(r, c)._style = ws.cell(r - 1, c)._style
 for k, v in {'npc_id': 'npc_filus', 'name': 'Filus', 'role': 'merchant who lends to the crown',
-             'notes': 'a powerful merchant who frequently lends money to the crown, and paid for the grain in the chapter 3 wagons (NICK, ledger Q468, Q477)'}.items():
+             'notes': 'a powerful merchant who frequently lends money to the crown, and paid for the grain in the chapter 3 wagons (NICK, ledger Q468, Q477). '
+                      'He wants "Ongoing favorable treatment in his attempts at trade expansionism, a Dutch East India company style arrangement" (NICK, Q478)'}.items():
     ws.cell(r, h.index(k) + 1).value = v
 wb.save('canon.xlsx')

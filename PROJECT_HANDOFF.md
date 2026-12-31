@@ -33,7 +33,7 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q478:** what Filus, the merchant whose grain the chapter 3 wagons carry (Q468, Q477), wants from the crown; then why the company is guarding it. `sc_d03_pre` waits on
+- **Asked next, Q479:** whether Filus, the merchant whose grain the chapter 3 wagons carry (Q468, Q477, Q478), has soldiers of his own; then why the company is guarding it. `sc_d03_pre` waits on
   this; its lines that contradict Q468 are marked out of date.
 - The prologue's two scenes are still all Claude's drafts.
 - Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the
