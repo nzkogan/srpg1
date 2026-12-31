@@ -287,8 +287,8 @@ monotheist god as a dead end to their power” (Q447). Haagenti is no exception:
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
 is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
 The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
-dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. His name is “Ozun” (Q461). *Open: where
-he joins.* “The Nullidei raised him”, “an absolutist group” who taught him that his grandfather “Saved the world from damnation” (Q454). What they want is
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. His name is Ozun (Q461). He fights “On horseback, primarily with an
+axe” (Q462). *Open: where he joins.* “The Nullidei raised him”, “an absolutist group” who taught him that his grandfather “Saved the world from damnation” (Q454). What they want is
 “The end of religion” (Q457). He joins you because he “believes the avatar is powerful and hopes to convince him to join his cause” (Q458). When the circlet appears he says “I have failed, I must go.” (Q459) “He returns to his homeland” (Q460). *Open: where that is.* In the fourth chapter “You retrieve a rune stone that can be used
 to summon a gigas, which detonates and destroys the demons at the end of the battle” (Q455). “The mage in Sargath's army” made the stone (Q456). *Open: what the mage made it for, which religions join, whether they
 and the demons are on the same side, and what happens in the second and third chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
@@ -509,7 +509,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q462.** How does Ozun fight? (Asked 2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -543,7 +542,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
 - Is Ozun's homeland (Q460) the ruins of Sardeis, or wherever the Nullidei raised him?
-- Ozun (Q461), the late recruit: the chapter where he joins.
+- Ozun (Q461): is chapter 20 where he joins, what does he say when he does, and what are his support talks?
 - Where are the Nullidei (Q454), are they still around, and how did they come to raise Kizen's grandson?
 - What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
 - Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?

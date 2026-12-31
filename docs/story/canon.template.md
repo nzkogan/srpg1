@@ -287,7 +287,7 @@ monotheist god as a dead end to their power” (Q447). Haagenti is no exception:
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
 is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
 The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
-dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. His name is “Ozun” (Q461). He fights “On horseback, primarily with an
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. His name is {{u_ozun}} (Q461). He fights “On horseback, primarily with an
 axe” (Q462). *Open: where he joins.* “The Nullidei raised him”, “an absolutist group” who taught him that his grandfather “Saved the world from damnation” (Q454). What they want is
 “The end of religion” (Q457). He joins you because he “believes the avatar is powerful and hopes to convince him to join his cause” (Q458). When the circlet appears he says “I have failed, I must go.” (Q459) “He returns to his homeland” (Q460). *Open: where that is.* In the fourth chapter “You retrieve a rune stone that can be used
 to summon a gigas, which detonates and destroys the demons at the end of the battle” (Q455). “The mage in Sargath's army” made the stone (Q456). *Open: what the mage made it for, which religions join, whether they
