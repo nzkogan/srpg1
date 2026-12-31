@@ -232,5 +232,18 @@
     "lck": 9,
     "def": 3,
     "res": 4
+  },
+  {
+    "unit_id": "u_ozun",
+    "level": 15,
+    "tier": "order",
+    "hp": 31,
+    "str": 13,
+    "mag": 9,
+    "dex": 15,
+    "spd": 14,
+    "lck": 11,
+    "def": 12,
+    "res": 10
   }
 ]

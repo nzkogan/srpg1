@@ -34,6 +34,12 @@ trigger map is won. Maren's is conditional: do Column A first and she never goes
 - **Maren's way back**: winning the Cinder Track while she is gone (and alive) brings her home with the weapons she took. A
   returned Maren no longer appears as a lieutenant.
 
+## Ozun, who goes home (2026-12-31)
+
+He leaves for good when The Ledger Comes Due (`map_e31`) is won, saying "I have failed, I must go." (Q459), and takes his weapons. "He returns to his
+homeland" (Q460), so his `appears_map_id` is empty: he is never a lieutenant. On the Hierophant's road that map isn't played, and he stays. The scene where it
+happens, the vow and the circlet (Q449 to Q451), isn't built, so today his line shows on the win screen.
+
 ## Alexia, the guest
 
 Canon's guest covers the faith niche the departures could zero out, without bending anyone's arc to protect roster math:

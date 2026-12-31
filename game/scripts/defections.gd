@@ -2,6 +2,7 @@ extends Node
 ## Autoload singleton: defections and the guest unit (canon's defections and guest_units
 ## tabs). Register after Progression, Equipment and Forge.
 ##
+## Ozun leaves for good in Act 3, when chapter 31 is won, and is never met again (ledger Q459, Q460).
 ## Three units can leave the company in Act 2: Waldrada (diadem, scripted), Anselm
 ## (assembly, scripted) and Maren (assembly, conditional, recoverable). A defection fires
 ## when its trigger map is first won (Maren's only if her `trigger_unless` map has NOT been
@@ -111,6 +112,8 @@ func _defect(r: Dictionary) -> String:
 		"state": "gone", "map": r.get("trigger_map_id"), "class_id": Progression.class_id_of(uid), "level": Progression.level(uid),
 		"stats": stats, "titles": titles_for(uid), "carried": carried, "fallen": false}
 	var line := "%s leaves the company: %s." % [_unit_name(uid), str(r.get("trigger", "")).strip_edges()]
+	if line.ends_with(".\"."):
+		line = line.trim_suffix(".")      # they go with words of their own
 	if r.get("recruitable_back") == "yes":
 		line += " It is not final: %s can be won back by working %s." % [_unit_name(uid), _map_title(str(r.get("return_map_id")))]
 	return line

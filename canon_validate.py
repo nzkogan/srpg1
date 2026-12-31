@@ -545,6 +545,8 @@ def main():
         if d.get("unit_id") not in unit_known:
             fail("c07", "blocking", f"defections.{did}", f"unit '{d.get('unit_id')}' is not a unit")
         for col in ("trigger_map_id", "appears_map_id"):
+            if col == "appears_map_id" and d.get(col) in (None, "") and not d.get("recruitable_back") == "yes":
+                continue                    # goes home and is never met again (Ozun, ledger Q460)
             if d.get(col) not in maps_known:
                 fail("c07", "blocking", f"defections.{did}", f"{col} '{d.get(col)}' is not a map")
         recoverable = d.get("recruitable_back") == "yes"
@@ -800,8 +802,8 @@ def main():
         if sp.get("sign_a"): unit_signs.add(sp.get("unit_a_id"))
         if sp.get("sign_b"): unit_signs.add(sp.get("unit_b_id"))
     for u in tabs["units"]:
-        if u.get("status") == "recruitable" and u["unit_id"] not in unit_signs:
-            fail("c07", "warning", f"units.{u['unit_id']}", "no sign in any support chain, so no day favours them")
+        if u.get("status") == "recruitable" and u["unit_id"] not in unit_signs and not u.get("birth_sign"):
+            fail("c07", "warning", f"units.{u['unit_id']}", "no sign in any support chain and no birth_sign, so no day favours them")
 
     # --- c07p patrons: 72 pairs, five days each, twelve signs of thirty days; effects, births and locations resolve
     effects = {x["effect_id"]: x for x in tabs["patron_effects"]}

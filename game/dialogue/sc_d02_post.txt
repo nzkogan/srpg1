@@ -1,11 +1,13 @@
 # sc_d02_post -- DRAFTED 2026-11-18 (vertical slice), following the recruitment scene canon describes on the units tab.
-# Kest's first two lines are NICK's (2026-12-31, story ledger Q446, Q463). What follows them is still a draft.
+# The lines before the TK are NICK's (2026-12-31, story ledger Q446, Q463, Q464). What follows it is still a draft.
+# A TK line is a gap for Nick to write: don't fill it.
 # Withheld on purpose: the twin. Kest's argument must read as ordinary indecision on a first play.
 > An abandoned house past the estate. Someone inside is talking.
 Kest: Is this overkill? It's not even that nice. But I WANT it.
 > A small token goes into a pocket. A decan, by the marks on it.
 Kest: And here I thought we had some privacy. Can I help you?
-Avatar: Who were you talking to?
-Kest: Nobody. Are you going to call the watch, or are you going to hire me?
+Avatar: Uh…maybe? Do you know what happened here?
+> TK: What does Kest answer?
+Kest: Are you going to call the watch, or are you going to hire me?
 Avatar: I haven't decided.
 Kest: Neither had I. It's a good habit. Takes up most of the day.

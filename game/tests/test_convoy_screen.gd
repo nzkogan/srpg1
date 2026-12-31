@@ -35,7 +35,7 @@ func _initialize() -> void:
 	await process_frame
 
 	# --- structure
-	check(s.unit_ids.size() == 18 and s._units_list.item_count == 18, "18 units listed")
+	check(s.unit_ids.size() == 19 and s._units_list.item_count == 19, "19 units listed")
 	check(s._convoy_list.item_count == 7, "the convoy shows its 7 starting weapons")
 	check(s.selected_unit() == s.unit_ids[0] and s._inv_list.item_count == 1, "the first unit and their starting weapon show")
 	check(s._inv_list.get_item_text(0) == "* Iron Gauntlet (45)", "the equipped weapon is starred: '%s'" % s._inv_list.get_item_text(0))
@@ -47,7 +47,7 @@ func _initialize() -> void:
 	s._unhandled_input(_key(KEY_DOWN))
 	check(s._unit_index == 1 and s.selected_unit() == s.unit_ids[1], "Down moves to the next unit")
 	s._unhandled_input(_key(KEY_UP)); s._unhandled_input(_key(KEY_UP))
-	check(s._unit_index == 17, "Up from the first unit wraps")
+	check(s._unit_index == 18, "Up from the first unit wraps")
 	s._unit_index = s.unit_ids.find("u_jost")
 	s._refresh_all()
 	s._unhandled_input(_key(KEY_RIGHT))
@@ -145,7 +145,7 @@ func _initialize() -> void:
 		s._on_clicked(0, i)
 		if s._detail.text == "" or s._title.text == "":
 			ok = false
-	check(ok, "all 18 units render")
+	check(ok, "all 19 units render")
 	s.queue_free()
 	await process_frame
 	_reset()

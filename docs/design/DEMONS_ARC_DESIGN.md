@@ -124,9 +124,10 @@ Birth days are drafted, so these can move.
    object, not an item with numbers, unless Nick says so. It comes from "Thin air as if by magic" (Q451).
    The doubter is a late
    recruit, Ozun (Q461), "the grandson of Kizen" (Q452, Q453); everyone else falls in line. He was raised by the Nullidei (Q454). He
-   leaves at the vow: "I have failed, I must go." (Q459). **Not built.** The game already does this for Waldrada and Anselm (`DEFECTIONS_DESIGN.md`): he needs
-   one row in `defections` with chapter 31 as the trigger and no way back, plus the unit himself. By that rule he takes his weapons with him. "He
-   returns to his homeland, those level ups were a waste" (Q460), so `appears_map_id` stays empty: he is never met as an enemy, and nothing is refunded. On the Hierophant's road chapter 31 is another map, so he stays.
+   leaves at the vow: "I have failed, I must go." (Q459). Built 2026-12-31, DRAFTED
+   (`tools/canon_edits/ozun.py`, `DEFECTIONS_DESIGN.md`): an Axe knight ("On horseback, primarily with an axe", Q462) who joins in The Reunion (chapter 20) and
+   is fielded through 31 here, or to the end on the Hierophant's road. No faith, no second weapon. His joining lines and support talks are TK; he has no support
+   rows, so nothing can be earned or shown. Over 24 auto-played campaigns, chapters 20 to 31 were won first try 94 times in 96, against 95 without him.
 2. **The Idol.** They fear an "authentic" god, and on The Idol he's a scam. If they stay away, the player knows by chapter 32. If they come, they
    were wrong about him too. In this layout the kings appear only on Sanctification; why is TK.
 3. **The old guard religions** want him dead as well (Q243). Are they and the spirits on the same side in chapter 35?

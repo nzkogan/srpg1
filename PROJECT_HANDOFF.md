@@ -4,7 +4,7 @@ Last rewritten 2026-11-17, after a whole-project review. This replaces the Septe
 
 ## Handoff, 2026-12-27
 
-**State.** Q386 to Q443, Q445, Q354, Q446 and Q463 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
+**State.** Q386 to Q443, Q445, Q354, Q446, Q463 and Q464 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
 `main`; the online docs and pages stop at Q385.
 
 **Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
@@ -13,7 +13,7 @@ Ricberta's mother is sick in Buko, and the company goes for an herb.
 
 **To follow up**
 - Nick wants questions in the order the game is played (2026-12-29). Q445 finished `sc_d02_ricberta`; the family's gift is built (Q354); Kest's scene
-  (`sc_d02_post`) has her first two lines (Q446, Q463), and Q464, the Avatar's reply, is next. Its `word_count` in the workbook is out of date.
+  (`sc_d02_post`) runs as far as the Avatar's reply (Q446, Q463, Q464), and Q465, what Kest answers, is next. Its `word_count` in the workbook is out of date.
 - Q433: who works out how to make more silkroot; the Avatar kept some (Q431).
 - Q434 is built (2026-12-28, an exception to the freeze Nick approved): the Dove Colony is won by getting the silkroot, the Avatar and
   Ricberta out, or by slaying the beast. Guesses to confirm are in `docs/design/RETRIEVE_DESIGN.md`.

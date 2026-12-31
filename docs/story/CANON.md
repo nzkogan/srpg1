@@ -217,7 +217,7 @@ She doesn't know who he met. It was “Yngis of Nirash” (Q357), “the deputy 
 Tiger organization, an intelligence alliance among the four southernmost River kingdom city-states” (Q358). “They want to starve the capital and destabilize the Diadem” (Q333). Behind that, “they want a trade monopoly, they are going to invade Anbar and consolidate power, and they run a smuggling operation through the southeastern edge of the monsoon coast through the mountains” (Q360): “rare earth metals for weapons, coffee” (Q362). Anbar is the seat of all twelve river cities. It's the captain who “is marked a traitor”, and “Ricberta
 isn't really being seditious” (Q352), so she stays a Diadem sergeant. A thief
 named Kest, caught in the act, keeps one small worthless thing. “Is this overkill? It's not even that nice. But I WANT it.” (Q446) Then she notices the company: “And here I thought we had some privacy. Can I
-help you?” (Q463) In *The grain road* there are “Bandits hired by the Tigers to stop the wagons” (Q366). One of them, Jost, joins you, because “the Tigers hired his gang and stiffed them” (Q367). The “Avatar talks to him mid-battle” (Q368): “you there, you hesitate; you know this is wrong, we can protect you if you join us” (Q369). Jost answers, “the boss is a coward, flank him or he'll get away” (Q372). The boss “does try to escape”. Catch him and “he drops a member card to a secret shop later in the game”. The shop “holds unique weapons, tomes, and items, and is run by a Sarnian named Al-San” (Q375). You reach it “around mid game”, in Sarn itself, in *The Toll League* (Q376). Show the card and Al-San says, “well friends, you either have interesting allies or interesting enemies. Right this way.” (Q377). On the shelves are “Class upgrade items, rare combination weapons (requires skill in multiple weapon types), accessories, permanent stat boosts” (Q378). They include Tiger Shuriken, the bardiche and the slingshot, and “accessories named after demons enhancing each main stat type” (Q379), which “acolytes of the demons made” (Q380). The shuriken “are the go-to weapon of the Tigers” (Q380); Al-San has them by “resale, Al-San knows lots of people” (Q381). “If he gets away there are more enemies in a later map” (Q373): he is “at the Stranded Harbour, he's working for the Tigers now” (Q374). You also learn what feeding the capital costs the villages on the way.
+help you?” (Q463) The Avatar says: “Uh…maybe? Do you know what happened here?” (Q464) *Open: why the house is empty.* In *The grain road* there are “Bandits hired by the Tigers to stop the wagons” (Q366). One of them, Jost, joins you, because “the Tigers hired his gang and stiffed them” (Q367). The “Avatar talks to him mid-battle” (Q368): “you there, you hesitate; you know this is wrong, we can protect you if you join us” (Q369). Jost answers, “the boss is a coward, flank him or he'll get away” (Q372). The boss “does try to escape”. Catch him and “he drops a member card to a secret shop later in the game”. The shop “holds unique weapons, tomes, and items, and is run by a Sarnian named Al-San” (Q375). You reach it “around mid game”, in Sarn itself, in *The Toll League* (Q376). Show the card and Al-San says, “well friends, you either have interesting allies or interesting enemies. Right this way.” (Q377). On the shelves are “Class upgrade items, rare combination weapons (requires skill in multiple weapon types), accessories, permanent stat boosts” (Q378). They include Tiger Shuriken, the bardiche and the slingshot, and “accessories named after demons enhancing each main stat type” (Q379), which “acolytes of the demons made” (Q380). The shuriken “are the go-to weapon of the Tigers” (Q380); Al-San has them by “resale, Al-San knows lots of people” (Q381). “If he gets away there are more enemies in a later map” (Q373): he is “at the Stranded Harbour, he's working for the Tigers now” (Q374). You also learn what feeding the capital costs the villages on the way.
 *The grain fleet* takes you across the sea to buy grain on borrowed money. *The Stranded Harbour* is a first sight of the silent, living
 in a ruin and explaining nothing. The act ends at *Vashti Gate*, before a door that won't open.
 
@@ -288,8 +288,8 @@ monotheist god as a dead end to their power” (Q447). Haagenti is no exception:
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
 is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
 The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
-dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. His name is “Ozun” (Q461). *Open: where
-he joins.* “The Nullidei raised him”, “an absolutist group” who taught him that his grandfather “Saved the world from damnation” (Q454). What they want is
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. His name is Ozun (Q461). He fights “On horseback, primarily with an
+axe” (Q462). *Open: where he joins.* “The Nullidei raised him”, “an absolutist group” who taught him that his grandfather “Saved the world from damnation” (Q454). What they want is
 “The end of religion” (Q457). He joins you because he “believes the avatar is powerful and hopes to convince him to join his cause” (Q458). When the circlet appears he says “I have failed, I must go.” (Q459) “He returns to his homeland” (Q460). *Open: where that is.* In the fourth chapter “You retrieve a rune stone that can be used
 to summon a gigas, which detonates and destroys the demons at the end of the battle” (Q455). “The mage in Sargath's army” made the stone (Q456). *Open: what the mage made it for, which religions join, whether they
 and the demons are on the same side, and what happens in the second and third chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
@@ -508,9 +508,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q464.** In the abandoned house, what does the Avatar say back to Kest? (`sc_d02_post`; the lines after hers are still Claude's
-  draft)
-- **Q462.** How does Ozun fight? (Asked 2026-12-31.)
+- **Q465.** In the abandoned house, what does Kest answer the Avatar? (`sc_d02_post`)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -544,7 +542,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
 - Is Ozun's homeland (Q460) the ruins of Sardeis, or wherever the Nullidei raised him?
-- Ozun (Q461), the late recruit: the chapter where he joins.
+- Ozun (Q461): is chapter 20 where he joins, what does he say when he does, and what are his support talks?
 - Where are the Nullidei (Q454), are they still around, and how did they come to raise Kizen's grandson?
 - What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
 - Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?

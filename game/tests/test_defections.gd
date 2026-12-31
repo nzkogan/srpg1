@@ -56,7 +56,7 @@ func _map(scene: String, deploy: Array, positions: Array = []) -> Node:
 func _run() -> void:
 	# ---- canon
 	var rows: Array = _d.rows()
-	check(rows.size() == 3 and rows.map(func(r): return r["defection_id"]) == ["def_waldrada", "def_anselm", "def_maren"], "three defections")
+	check(rows.size() == 4 and rows.map(func(r): return r["defection_id"]) == ["def_waldrada", "def_anselm", "def_maren", "def_ozun"], "four defections")
 	var mar: Dictionary = _d.row("def_maren")
 	check(mar["trigger_map_id"] == "map_b15" and mar["trigger_unless_map_id"] == "map_ct19" and mar["return_map_id"] == "map_ct19" and mar["appears_map_id"] == "map_tp19", "Maren leaves at the going rate unless the Cinder Track was worked, and returns through it")
 	check(_d.row("def_waldrada")["return_map_id"] == null and _d.row("def_anselm")["return_map_id"] == null, "the scripted two have no way back")
