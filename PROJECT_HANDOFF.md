@@ -29,8 +29,8 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   game's data should say so before then.
 
 **Next for Nick.** He wants questions in the order the game is played (2026-12-29).
-- Q475: whether Hedron tells the Avatar he caught Kest robbing the camp (`sc_d02_camp`; his line is in, Q474), whether his offer is the
-  penance of Q472, and who catches Kest if Hedron has fallen. It plays only if the player won't pay Kest's 200 gold at the end of
+- Q476: what Kest says back to Hedron in `sc_d02_camp`, if anything. Hedron doesn't tell the Avatar (Q475), so nothing else may mention the
+  robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open: whether Hedron's offer (Q474) is the penance of Q472, and who catches Kest if Hedron has fallen. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
 - Q468: whose grain is in the three wagons in chapter 3, and why the company is guarding it. `sc_d03_pre` waits on this.
 - The prologue's two scenes are still all Claude's drafts.

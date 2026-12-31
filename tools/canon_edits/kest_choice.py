@@ -31,6 +31,6 @@ put('canon_flags', 'flag_d03_boss', {
 put('scenes', 'sc_d02_post', {
     'scene_id': 'sc_d02_camp', 'chapter_id': 'ch_d02', 'type': 'post-battle', 'speaker_ids': 'u_hedron|u_kest',
     'depends_on_flags': 'flag_kest_terms=refused',
-    'summary': "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and has to fight as penance.",
+    'summary': "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and Kest has to fight as penance.",
     'status': 'drafted', 'word_count': 46})
 wb.save('canon.xlsx')

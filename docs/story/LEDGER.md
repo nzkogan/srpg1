@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 476. Move a question to "Answers" when Nick answers it.
+Next number: 477. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q475.** Does Hedron tell the Avatar what Kest did? (`sc_d02_camp`.)
+- **Q476.** What does Kest say back to Hedron, if anything? (`sc_d02_camp`.)
+- Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
+  pay (`flag_kest_terms` = `refused`). As drafted they never mention it, and supports can't read that answer yet. Nick's to write.
 - Is Kest's penance (Q472: "she has to fight as penance") the same thing as Hedron's offer (Q474: be useful or be gone by sunrise)?
 - Who catches Kest when Hedron has already fallen? For now the scene plays without his line.
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
@@ -2364,7 +2366,15 @@ Then, on "fairs" (2026-12-31):
 > Look lass, you're not long for this life if this is how you work, better thieves have a bit more honor…and hide their tracks better. I won't warn you again. Take breakfast with us tomorrow and make yourself useful or be two leagues along by sunrise.
 
 *Note:* in the game as Hedron's line in `sc_d02_camp`. Q472 has Kest made to fight as penance; here Hedron lets her choose to stay or go.
-Not settled which it is, or whether the Avatar hears of it (Q475).
+Not settled which it is.
+
+### Q475: does Hedron tell the Avatar (2026-12-31)
+
+*Does Hedron tell the Avatar what Kest did?*
+
+> No, it'll come up in Hedron and Kest's supports
+
+*Note:* so nobody else in the game may mention the robbery. Checked on 2026-12-31: nothing does.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

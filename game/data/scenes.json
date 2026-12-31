@@ -450,7 +450,7 @@
     "speaker_ids": "u_hedron|u_kest",
     "depends_on_flags": "flag_kest_terms=refused",
     "depends_on_units": null,
-    "summary": "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and has to fight as penance.",
+    "summary": "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and Kest has to fight as penance.",
     "status": "drafted",
     "word_count": "46",
     "depends_on_named": null
