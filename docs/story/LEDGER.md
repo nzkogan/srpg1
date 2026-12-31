@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 472. Move a question to "Answers" when Nick answers it.
+Next number: 473. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q471.** What does Kest say to the Avatar's offer? It closes the scene. (`sc_d02_post`)
+- **Q472.** What happens if the Avatar won't pay Kest the 200 gold? (`sc_d02_post`. Not built: whether the player really pays.)
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
 - **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
   2026-12-31.)
@@ -2329,6 +2329,14 @@ Then, on "fairs" (2026-12-31):
 > The Avatar says, 'Look I'm not here to judge, I just want to find out what's going on, and I need more hands. Do you know the area well? If you can hold a weapon and hold a shift I can offer square meals.'
 
 *Note:* in the game as `sc_d02_post`, in place of the drafted lines about calling the watch.
+
+### Q471: Kest names a price (2026-12-31)
+
+*What does Kest say to the Avatar's offer?*
+
+> I can carry a weapon just fine. If you front me 200 gold I'll protect your back.
+
+*Note:* in the game as `sc_d02_post`. Whether the player really pays isn't settled, and nothing charges gold for it.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

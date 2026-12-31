@@ -1,5 +1,5 @@
 # sc_d02_post -- DRAFTED 2026-11-18 (vertical slice), following the recruitment scene canon describes on the units tab.
-# Every spoken line is NICK's (2026-12-31, story ledger Q446, Q463 to Q465, Q469, Q470). The narration is still a draft.
+# Every spoken line is NICK's (2026-12-31, story ledger Q446, Q463 to Q465, Q469 to Q471). The narration is still a draft.
 # "Besides the point" is as Nick wrote it, until Nick says otherwise. Nobody should remark on Kest's "we".
 # A TK line is a gap for Nick to write: don't fill it.
 # Withheld on purpose: the twin. Kest's argument must read as ordinary indecision on a first play.
@@ -11,4 +11,5 @@ Avatar: Uh…maybe? Do you know what happened here?
 Kest: These soldier looking fellas took down a few folks, some people were scared, we're not sure where they went to tell the truth. Thought we shouldn't let these fine wares waste away in these troubled times.
 Ricberta: Mind your manners, we were soldiers, if…it's besides the point, I'm not on trial here.
 Avatar: Look I'm not here to judge, I just want to find out what's going on, and I need more hands. Do you know the area well? If you can hold a weapon and hold a shift I can offer square meals.
-> TK: What does Kest say to the offer?
+Kest: I can carry a weapon just fine. If you front me 200 gold I'll protect your back.
+> TK: What happens if the Avatar won't pay?

@@ -29,7 +29,7 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   game's data should say so before then.
 
 **Next for Nick.** He wants questions in the order the game is played (2026-12-29).
-- Q471: what Kest says to the Avatar's offer, which closes `sc_d02_post`. Ricberta speaks there (Q469); a line is skipped when its
+- Q472: what happens if the Avatar won't pay Kest's 200 gold (`sc_d02_post`). Don't build a payment until Nick says the player pays. Ricberta speaks there (Q469); a line is skipped when its
   speaker has fallen.
 - Q468: whose grain is in the three wagons in chapter 3, and why the company is guarding it. `sc_d03_pre` waits on this.
 - The prologue's two scenes are still all Claude's drafts.

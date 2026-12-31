@@ -1,4 +1,4 @@
-"""Kest's scene (sc_d02_post): Ricberta as a speaker, and the word count, after Nick's lines went in (story ledger, Q446, Q463 to Q465, Q469, Q470). 2026-12-31.
+"""Kest's scene (sc_d02_post): Ricberta as a speaker, and the word count, after Nick's lines went in (story ledger, Q446, Q463 to Q465, Q469 to Q471). 2026-12-31.
 Re-runnable: run it again when the scene changes. Reverse: speaker_ids was u_avatar|u_kest; the count follows the script."""
 import re
 
