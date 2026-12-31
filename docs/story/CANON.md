@@ -509,8 +509,9 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q494.** Who shot the arrow (Q493)? No enemy in this battle has a bow: seven bandits, Jost among them, fight with axes and one levy has a lance.
-  Tancred, who joins in this chapter, is an archer.
+- **Q495.** Who speaks first after the arrow lands, and what do they say?
+- Should the bandits' boss carry a bow (Q494)? He has an axe in the game. Tested: a bow changes nothing in the battle. Waiting for Nick's yes.
+- Should the bandits go after the wagons? The auto-player saves all three in 29 of 30 tries (Q492). Waiting for Nick.
 - Nobody in Minix says the terms: 2,000 for three wagons, 1,000 for two, nothing for one (Q492). Who does? (A TK in `sc_d03_minix`.)
 - What happens if all three wagons are lost (Q492)? For now the battle is lost, as before.
 - Are crowns (Q490) the same as the game's gold (Kest asks for "200 gold", Q471)? Canon had no coin called a crown. The game counts them the same for now, which is a guess.
