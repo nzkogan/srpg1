@@ -87,7 +87,8 @@ Birth days are drafted, so these can move.
    shatters while the Avatar is "Kneeling and offering service to the Enlightened One" (Q449). Drafted placement: after the battle in chapter 31,
    which is before any demon is on a map, so the layout doesn't move. Haagenti can be seen among the 72 from then and is fought in 35.
    Then "He shows brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise" (Q450). The circlet is a story
-   object, not an item with numbers, unless Nick says so. Open: where it comes from (Q451).
+   object, not an item with numbers, unless Nick says so. It comes from "Thin air as if by magic" (Q451).
+   Open: who in the company sees it and doesn't believe it (Q452).
 2. **The Idol.** They fear an "authentic" god, and on The Idol he's a scam. If they stay away, the player knows by chapter 32. If they come, they
    were wrong about him too. In this layout the kings appear only on Sanctification; why is TK.
 3. **The old guard religions** want him dead as well (Q243). Are they and the spirits on the same side in chapter 35?

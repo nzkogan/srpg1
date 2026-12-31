@@ -285,7 +285,7 @@ His road runs six chapters. *The Ledger Comes Due* looks back at what your choic
 religions merges to confront and kill the enlightened one” (Q243). The 72 demons come for him too: they “see an authentic
 monotheist god as a dead end to their power” (Q447). Haagenti is no exception: his “amulet shatters and he stands among the
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
-is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). *Open: where the circlet comes from.* *Open: which religions join, whether they and the demons are on the same
+is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451). *Open: which religions join, whether they and the demons are on the same
 side, and what happens in the next three chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
 In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
@@ -504,7 +504,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q451.** Where does the circlet come from? (Asked 2026-12-31; Nick raised this arc himself.)
+- **Q452.** Who in the company sees the circlet appear and doesn't believe it? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?

@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 452. Move a question to "Answers" when Nick answers it.
+Next number: 453. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q451.** Where does the circlet come from? (Asked 2026-12-31; Nick raised this arc himself.)
+- **Q452.** Who in the company sees the circlet appear and doesn't believe it? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -2167,3 +2167,11 @@ to fight through the 72 demons in that arc".
 > He shows brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise.
 
 *Note:* read as the Avatar feeling the sadness and receiving the circlet; Nick hasn't confirmed that. No circlet existed in canon before this.
+
+### Q451: where the circlet comes from (2026-12-31)
+
+*Where does the circlet come from?*
+
+> Thin air as if by magic
+
+*Note:* magic in Q26 moves the elements with words and gestures; making an object from nothing goes past that. Left open: a god's power, or a trick.
