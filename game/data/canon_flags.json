@@ -19,5 +19,12 @@
     "allowed_values": "caught | escaped",
     "affects": "caught: the company holds the member card to Al-San's secret shop in Sarn, chapter 18 (ledger Q373, Q375, Q376; not built yet). escaped: he and two men are at the Stranded Harbour, working for the Tigers (ledger Q373, Q374).",
     "severity": "info"
+  },
+  {
+    "flag_id": "flag_kest_terms",
+    "question": "In the abandoned house after the weighbridge, did the Avatar pay Kest's 200 gold?",
+    "allowed_values": "paid | refused",
+    "affects": "refused: Kest is caught trying to rob the camp and fights as penance (ledger Q472, sc_d02_camp). Kest joins either way.",
+    "severity": "info"
   }
 ]

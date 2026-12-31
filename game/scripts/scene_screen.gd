@@ -2,7 +2,8 @@ extends Control
 ## The scene screen (canon scenes tab): the scenes the Scenes autoload has queued, then on to wherever it was told (the
 ## chapter's map, or back to the overworld). A scene with a script (game/dialogue/<scene_id>.txt) plays line by line,
 ## each with its speaker's name and portrait; a scene without one shows its summary as a card. Enter, Space or a click
-## goes on; Escape skips what is left. A scene is marked seen when it is shown, so it plays once.
+## goes on; Escape skips what is left, but never past a choice (Scenes.CHOICES), which waits for an answer: click a button,
+## press its number, or pick with the arrows and Enter. A scene is marked seen when it is shown, so it plays once.
 
 const PortraitScript := preload("res://scripts/portrait.gd")
 const BACKDROP_DIR := "res://art/backdrops/"       # <chapter_id>.png (or .jpg / .webp): the painted scene behind the dialogue
@@ -19,6 +20,9 @@ var _footer: Label
 var _portrait: Control
 var _name: Label
 var _backdrop: TextureRect
+var _choices: HBoxContainer
+var _choosing: Dictionary = {}   # the choice being asked, {} when none is
+var _picked := -1                # the option the arrows are on; none at first, so a hurried Enter answers nothing
 
 func _ready() -> void:
 	set_anchors_preset(Control.PRESET_FULL_RECT)
@@ -82,10 +86,17 @@ func _ready() -> void:
 	_body.add_theme_font_size_override("normal_font_size", 17)
 	_body.add_theme_font_size_override("italics_font_size", 17)
 	col.add_child(_body)
+	_choices = HBoxContainer.new()
+	_choices.add_theme_constant_override("separation", 12)
+	_choices.visible = false
+	page.add_child(_choices)
 	_footer = Label.new()
 	_footer.add_theme_font_size_override("font_size", 12)
 	_footer.modulate = Color(0.6, 0.6, 0.62)
 	page.add_child(_footer)
+	mouse_filter = Control.MOUSE_FILTER_IGNORE       # or the panels swallow the click that goes on; the choice buttons come later
+	for c in find_children("*", "Control", true, false):
+		c.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_open_scene()
 
 ## Starts the scene at _index (or finishes when there are none left).
@@ -128,17 +139,79 @@ static func backdrop_for(chapter_id: String) -> Texture2D:
 
 ## The next line, or the next scene, or on to the next screen. Returns true when everything has been shown.
 func advance() -> bool:
+	if not _choosing.is_empty():
+		return false
 	if not _lines.is_empty() and _line + 1 < _lines.size():
 		_line += 1
 		_show()
+		return false
+	if _ask():
 		return false
 	_index += 1
 	_open_scene()
 	return _index >= _ids.size()
 
+## Shows the current scene's choice, if it has one to ask. Returns whether it does.
+func _ask() -> bool:
+	_choosing = Scenes.open_choice(_ids[_index])
+	if _choosing.is_empty():
+		return false
+	_picked = -1
+	for i in _choosing["options"].size():
+		var b := Button.new()
+		b.text = "%d. %s" % [i + 1, _choosing["options"][i]["label"]]
+		b.disabled = not Scenes.can_afford(_choosing["options"][i])
+		b.focus_mode = Control.FOCUS_NONE
+		b.custom_minimum_size = Vector2(0, 44)
+		b.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		b.pressed.connect(choose.bind(i))
+		_choices.add_child(b)
+	_choices.visible = true
+	_footer.text = "You have %d gold.    Click, press a number, or use the arrows and Enter" % GameState.gold
+	return true
+
+## Answers the choice and goes on: to any scene the answer has opened, then whatever was next.
+func choose(i: int) -> bool:
+	if _choosing.is_empty() or i < 0 or i >= _choosing["options"].size() or not Scenes.choose(_ids[_index], i):
+		return false
+	var flag: String = _choosing["flag"]
+	_choosing = {}
+	for b in _choices.get_children():
+		b.queue_free()
+	_choices.visible = false
+	var r := Scenes.row(_ids[_index])
+	var opened := Scenes.pending(str(r.get("chapter_id", "")), str(r.get("type", ""))).filter(func(id):
+		return not _ids.has(id) and flag in str(Scenes.row(id).get("depends_on_flags")))
+	for k in opened.size():
+		_ids.insert(_index + 1 + k, opened[k])
+	_index += 1
+	_open_scene()
+	return true
+
+func _pick(step: int) -> void:
+	var n: int = _choosing["options"].size()
+	var at := _picked if _picked >= 0 else (-1 if step > 0 else 0)
+	for k in n:
+		at = posmod(at + step, n)
+		if Scenes.can_afford(_choosing["options"][at]):
+			break
+	_picked = at
+	for k in n:
+		_choices.get_child(k).modulate = Color(1.0, 0.85, 0.45) if k == _picked else Color.WHITE
+
 func skip() -> void:
+	if not _choosing.is_empty():
+		return
 	for i in range(_index, _ids.size()):
 		Scenes.mark_seen(_ids[i])
+		if not Scenes.open_choice(_ids[i]).is_empty():
+			if i != _index:
+				_index = i
+				_open_scene()
+			_line = maxi(_lines.size() - 1, 0)
+			_show()
+			_ask()
+			return
 	_index = _ids.size()
 	finish()
 
@@ -156,7 +229,21 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 	if not (event is InputEventKey and event.pressed):
 		return
-	match (event as InputEventKey).keycode:
+	var key: int = (event as InputEventKey).keycode
+	if not _choosing.is_empty():
+		match key:
+			KEY_1, KEY_KP_1:
+				choose(0)
+			KEY_2, KEY_KP_2:
+				choose(1)
+			KEY_LEFT, KEY_UP:
+				_pick(-1)
+			KEY_RIGHT, KEY_DOWN:
+				_pick(1)
+			KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
+				choose(_picked)
+		return
+	match key:
 		KEY_ENTER, KEY_KP_ENTER, KEY_SPACE:
 			advance()
 		KEY_ESCAPE:

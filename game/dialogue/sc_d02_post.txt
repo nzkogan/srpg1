@@ -1,7 +1,7 @@
 # sc_d02_post -- DRAFTED 2026-11-18 (vertical slice), following the recruitment scene canon describes on the units tab.
 # Every spoken line is NICK's (2026-12-31, story ledger Q446, Q463 to Q465, Q469 to Q471). The narration is still a draft.
 # "Besides the point" is as Nick wrote it, until Nick says otherwise. Nobody should remark on Kest's "we".
-# A TK line is a gap for Nick to write: don't fill it.
+# After the last line the player pays the 200 gold or doesn't (Scenes.CHOICES). Not paying leads to sc_d02_camp.
 # Withheld on purpose: the twin. Kest's argument must read as ordinary indecision on a first play.
 > An abandoned house past the estate. Someone inside is talking.
 Kest: Is this overkill? It's not even that nice. But I WANT it.
@@ -12,4 +12,3 @@ Kest: These soldier looking fellas took down a few folks, some people were scare
 Ricberta: Mind your manners, we were soldiers, if…it's besides the point, I'm not on trial here.
 Avatar: Look I'm not here to judge, I just want to find out what's going on, and I need more hands. Do you know the area well? If you can hold a weapon and hold a shift I can offer square meals.
 Kest: I can carry a weapon just fine. If you front me 200 gold I'll protect your back.
-> TK: What happens if the Avatar won't pay?

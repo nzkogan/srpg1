@@ -3,8 +3,8 @@ extends Node
 ##
 ## Canon lists 36 scenes by chapter: 'pre-battle' scenes (shown before the map), 'post-battle' scenes (after
 ## the win) and one 'narrative' scene (the Kaisareia Trial, which is a screen of its own). Each has speakers, a
-## summary, and optional conditions: depends_on_flags (the flags it reads -- flag_deaths is the epilogue record,
-## always there), depends_on_named ("named_id=slain" or "named_id=alive": what became of a great beast) and depends_on_units (a scene featuring them: shown if ANY of them has joined the company and is alive -- a guest counts while with it or once gone).
+## summary, and optional conditions: depends_on_flags (the flags it reads, or "flag=value" for one answer -- flag_deaths is the
+## epilogue record, always there), depends_on_named ("named_id=slain" or "named_id=alive": what became of a great beast) and depends_on_units (a scene featuring them: shown if ANY of them has joined the company and is alive -- a guest counts while with it or once gone).
 ## A scene's SCRIPT, when it has one, is game/dialogue/<scene_id>.txt ("Name: line" for speech, "> text" for narration,
 ## "#" for notes) and the scene screen plays it line by line; a scene without one shows its canon summary as a card,
 ## and says so. A scene is shown once
@@ -13,6 +13,11 @@ extends Node
 
 const SCREEN := "res://scenes/scene_screen.tscn"
 const DIALOGUE_DIR := "res://dialogue/"
+## The one choice in a scene (Nick, 2026-12-31: an exception to the systems freeze, for this scene only; ledger Q471, Q472).
+## Asked after the scene's last line; the answer is saved in the flag. The labels are DRAFTED.
+const CHOICES := {"sc_d02_post": {"flag": "flag_kest_terms", "options": [
+	{"value": "paid", "label": "Pay the 200 gold", "cost": 200},
+	{"value": "refused", "label": "Don't pay", "cost": 0}]}}
 const OVERWORLD := "res://scenes/overworld.tscn"
 
 func rows() -> Array:
@@ -35,7 +40,8 @@ func _list(v) -> Array:
 ## Whether the scene's conditions hold: every flag it reads is set, and (if it names units) one of them has joined.
 func available(r: Dictionary) -> bool:
 	for f in _list(r.get("depends_on_flags")):
-		if f != "flag_deaths" and GameState.get_flag(f) == null:
+		var value = GameState.get_flag(f.get_slice("=", 0))
+		if f != "flag_deaths" and (value == null or ("=" in f and str(value) != f.get_slice("=", 1))):
 			return false
 	for cond in _list(r.get("depends_on_named")):
 		if GameState.named_slain.has(cond.get_slice("=", 0)) != (cond.get_slice("=", 1) == "slain"):
@@ -63,6 +69,23 @@ func pending(chapter_id: String, kind: String) -> Array:
 		if r.get("chapter_id") == chapter_id and r.get("type") == kind and not seen(r["scene_id"]) and available(r):
 			out.append(r["scene_id"])
 	return out
+
+## What a scene still has to ask: {"flag", "options"}, or {} if it asks nothing or has been answered.
+func open_choice(scene_id: String) -> Dictionary:
+	var c: Dictionary = CHOICES.get(scene_id, {})
+	return {} if c.is_empty() or GameState.has_flag(c["flag"]) else c
+
+func can_afford(option: Dictionary) -> bool:
+	return GameState.gold >= int(option["cost"])
+
+## Answers a scene's choice: takes the gold and saves the answer. False (and nothing happens) if it can't be paid or was answered.
+func choose(scene_id: String, option_index: int) -> bool:
+	var c := open_choice(scene_id)
+	if c.is_empty() or not can_afford(c["options"][option_index]):
+		return false
+	GameState.gold -= int(c["options"][option_index]["cost"])
+	GameState.set_flag(c["flag"], c["options"][option_index]["value"])
+	return true
 
 ## The scene screen's hand-off (not saved): the scene ids still to show and where to go afterwards.
 var queue: Array = []

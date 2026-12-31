@@ -440,7 +440,19 @@
     "depends_on_units": null,
     "summary": "Kest, mid-heist in an abandoned house, argues both sides of taking one small worthless thing -- a decan token -- and takes it. The Avatar notices the argument was with someone who is not there.",
     "status": "drafted",
-    "word_count": "172",
+    "word_count": "164",
+    "depends_on_named": null
+  },
+  {
+    "scene_id": "sc_d02_camp",
+    "chapter_id": "ch_d02",
+    "type": "post-battle",
+    "speaker_ids": "u_hedron|u_kest",
+    "depends_on_flags": "flag_kest_terms=refused",
+    "depends_on_units": null,
+    "summary": "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and has to fight as penance.",
+    "status": "drafted",
+    "word_count": "0",
     "depends_on_named": null
   },
   {

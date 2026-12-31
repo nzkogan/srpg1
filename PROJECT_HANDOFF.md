@@ -29,8 +29,8 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   game's data should say so before then.
 
 **Next for Nick.** He wants questions in the order the game is played (2026-12-29).
-- Q472: what happens if the Avatar won't pay Kest's 200 gold (`sc_d02_post`). Don't build a payment until Nick says the player pays. Ricberta speaks there (Q469); a line is skipped when its
-  speaker has fallen.
+- Q474: what Hedron says when he catches Kest robbing the camp (Q473; `sc_d02_camp`, all TK), and who catches Kest if Hedron has fallen. It plays only if the player won't pay Kest's 200 gold at the end of
+  `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
 - Q468: whose grain is in the three wagons in chapter 3, and why the company is guarding it. `sc_d03_pre` waits on this.
 - The prologue's two scenes are still all Claude's drafts.
 - Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the

@@ -28,6 +28,7 @@ func _initialize() -> void:
 	await _statue()
 	await _attack()
 	await _diorama()
+	await _scene_choice()
 	print("%d checks, %d failed" % [_checks, _failures])
 	quit(1 if _failures > 0 else 0)
 
@@ -156,3 +157,25 @@ func _diorama() -> void:
 
 func _body(d: Node, tile: Vector2i) -> Vector2:
 	return d.camera.unproject_position(d.board.tile_world_center(tile, 0.62))
+
+## Kest's price (the one choice in a scene): real clicks on the two buttons.
+func _scene_choice() -> void:
+	var gs: Node = root.get_node("GameState")
+	var sc: Node = root.get_node("Scenes")
+	for i in 2:
+		gs.reset()
+		gs.gold = 500
+		sc.stage(["sc_d02_post"], "res://scenes/overworld.tscn")
+		var s: Node = load("res://scenes/scene_screen.tscn").instantiate()
+		screen.add_child(s)
+		await process_frame
+		for k in sc.script("sc_d02_post").size():
+			await _click(Vector2(500, 200))
+		await process_frame
+		check(s._choices.visible, "scene: clicking through reaches the choice")
+		await _click(Vector2(500, 200))
+		check(not gs.has_flag("flag_kest_terms"), "scene: a click beside the buttons doesn't answer")
+		await _click(s._choices.get_child(i).get_global_rect().get_center())
+		check(gs.get_flag("flag_kest_terms") == ["paid", "refused"][i] and gs.gold == [300, 500][i], "scene: clicking button %d answers" % (i + 1))
+		await _free(s)
+	gs.reset()

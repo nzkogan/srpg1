@@ -21,7 +21,7 @@ This builds the vehicle so a script, once authored, has somewhere to go; until t
 
 ## Not built
 
-- The scripts themselves (authored dialogue), portraits, choices inside a scene, and scenes for the new systems (defection signposting, the memories, the mounts' leaving) -- there are no canon rows for those yet.
+- The scripts themselves (authored dialogue), portraits, and scenes for the new systems (defection signposting, the memories, the mounts' leaving) -- there are no canon rows for those yet.
 - Scenes flagged to the world map (a scene on arriving somewhere), and replaying a seen scene from a log.
 
 Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the Second Writ guard, equivalent because that chapter has no pre-battle scene).
@@ -29,6 +29,18 @@ Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the 
 - **The first scene in Nick's own words (2026-12-22):** `sc_m21_reunion`, after The Drowned March (ledger Q300, Q303), then
   `sc_m21_goodbye` (Q304), with one line before the battle (`sc_m21_pre`). A scene that needs a unit no longer plays if that unit has died.
 - **Chapter 1's opening (2026-12-23):** `sc_d01_pre` and `sc_d01_post` hold Nick's lines (ledger Q328 to Q347). The second scene needs Dietmar alive. The old placeholder, where Hedron offered grain on credit, is gone.
+
+## The one choice (2026-12-31)
+
+Nick approved a pay-or-refuse choice for Kest's scene only, as an exception to the systems freeze (ledger Q471, Q472).
+
+- `Scenes.CHOICES` holds it. After the last line of `sc_d02_post`, two buttons replace "continue". Click one, press 1 or 2, or use the
+  arrows and Enter. Nothing is picked at first, so a hurried Enter answers nothing. Escape stops at the choice instead of skipping it.
+- Paying takes 200 gold. With less than that the button is off, and refusing is always open. Kest joins either way.
+- The answer is saved in `flag_kest_terms` (`paid` or `refused`). A scene can wait for one answer with `depends_on_flags` =
+  `flag_kest_terms=refused`; `sc_d02_camp` does, and plays straight after.
+- The flag is unset on the Assembly route, in older saves, and if the player quits in the middle of the scene. Later scenes must cope with that.
+- **Drafted guesses to confirm:** the button labels.
 
 ## Scripts and the dialogue screen (2026-11-18, vertical slice)
 

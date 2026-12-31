@@ -168,6 +168,12 @@ def main():
             for t in target.split("+"):   # a speaker may be a unit or a troupe NPC
                 valid |= ids[t]
             for ref in split_multi(r.get(col)):
+                if col == "depends_on_flags" and "=" in ref:      # "flag=value": one answer to it
+                    ref, _, value = ref.partition("=")
+                    row_f = next((f for f in tabs["canon_flags"] if f["flag_id"] == ref), {})
+                    if value not in [v.strip() for v in str(row_f.get("allowed_values")).split("|")]:
+                        fail("c03", "blocking", f"{tab}.{r[PRIMARY_KEYS[tab][0]]}",
+                             f"{col}: '{value}' is not one of {ref}'s values")
                 if ref not in valid:
                     fail("c03", "blocking", f"{tab}.{r[PRIMARY_KEYS[tab][0]]}",
                          f"{col} references unknown {target} id '{ref}'")

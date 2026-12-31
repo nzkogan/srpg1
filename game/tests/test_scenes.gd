@@ -38,7 +38,7 @@ func _run() -> void:
 	var types := {}
 	for r in _s.rows():
 		types[r["type"]] = int(types.get(r["type"], 0)) + 1
-	check(_s.rows().size() == 49 and types == {"post-battle": 35, "pre-battle": 13, "narrative": 1}, "49 scenes: 35 after the battle, 13 before (Alexia's among them), 1 narrative (%s)" % str(types))
+	check(_s.rows().size() == 50 and types == {"post-battle": 36, "pre-battle": 13, "narrative": 1}, "50 scenes: 36 after the battle, 13 before (Alexia's among them), 1 narrative (%s)" % str(types))
 	# Brandt, Tyra and Orion (story ledger Q300, Q303): only once Brandt has joined, and only while he lives
 	check(_s.pending("ch_m21", "post-battle").is_empty(), "no reunion before Brandt has joined")
 	root.get_node("Progression").ensure("u_brandt")
@@ -130,7 +130,7 @@ func _run() -> void:
 	check(_s.script("sc_x11_writ").is_empty() and _s.script("sc_nope").is_empty(), "no file, no script")
 	var memory: Array = _s.script("sc_f00_post")
 	check(memory.any(func(l): return l["speaker_id"] == "pu_nashar"), "a memory's own people speak (the prologue roster)")
-	for sid in ["sc_f00_pre", "sc_f00_post", "sc_d01_pre", "sc_d01_post", "sc_d02_pre", "sc_d02_ricberta", "sc_d02_post", "sc_d03_pre", "sc_d03_post", "sc_p_karkadann_buko", "sc_p_karkadann_pre", "sc_p_karkadann_jost", "sc_p_karkadann_home", "sc_p_karkadann", "sc_p_karkadann_bird"]:
+	for sid in ["sc_f00_pre", "sc_f00_post", "sc_d01_pre", "sc_d01_post", "sc_d02_pre", "sc_d02_ricberta", "sc_d02_post", "sc_d02_camp", "sc_d03_pre", "sc_d03_post", "sc_p_karkadann_buko", "sc_p_karkadann_pre", "sc_p_karkadann_jost", "sc_p_karkadann_home", "sc_p_karkadann", "sc_p_karkadann_bird"]:
 		var r: Dictionary = _s.row(sid)
 		var named: Array = _s.script(sid).filter(func(l): return l["name"] != "")
 		check(not r.is_empty() and named.all(func(l): return l["speaker_id"] != ""), "%s: every speaker in the script is one of the scene's speakers" % sid)
@@ -152,6 +152,8 @@ func _run() -> void:
 	check(ls.advance() and _s.queue.is_empty(), "past the last line the screen is done")
 	ls.queue_free()
 	await process_frame
+
+	await _kest_choice()
 
 	# ---- the screen
 	var ids: Array = ["sc_h31_capture", "sc_x11_writ"]
@@ -225,3 +227,75 @@ func _run() -> void:
 	check(f._way_out() == "res://scenes/overworld.tscn", "a memory has no scenes")
 	f.queue_free()
 	await process_frame
+
+## Kest's scene, up to the choice.
+func _at_choice(gold: int, before: Array = []) -> Node:
+	_gs.reset()
+	_gs.gold = gold
+	_gs.won_maps["map_d02"] = true
+	_s.stage(before + ["sc_d02_post"], "res://scenes/overworld.tscn")
+	var k: Node = load("res://scenes/scene_screen.tscn").instantiate()
+	root.add_child(k)
+	await process_frame
+	for i in 40:
+		if k._choosing.is_empty():
+			k.advance()
+	return k
+
+## Pay Kest or don't (story ledger Q471, Q472): the one choice in a scene.
+func _kest_choice() -> void:
+	var joined := func(): return root.get_node("Defections").joined("u_kest")
+	var k: Node = await _at_choice(500)
+	check(k._choices.visible and k._choices.get_child_count() == 2 and k._name.text == "Kest", "after Kest's last line, two buttons")
+	check(not k.advance() and k._index == 0 and _gs.gold == 500, "a click elsewhere doesn't answer")
+	k._unhandled_input(_key(KEY_ENTER))
+	k._unhandled_input(_key(KEY_ESCAPE))
+	check(not k._choosing.is_empty() and not _gs.has_flag("flag_kest_terms"), "nor does Enter with nothing picked, nor Escape")
+	k._unhandled_input(_key(KEY_1))
+	check(_gs.gold == 300 and _gs.get_flag("flag_kest_terms") == "paid" and joined.call(), "paying takes 200 gold, and Kest is in")
+	check(_s.queue.is_empty() and not _s.seen("sc_d02_camp") and not _s.pending("ch_d02", "post-battle").has("sc_d02_camp"), "no camp scene, then or later")
+	check(not _s.choose("sc_d02_post", 0) and _gs.gold == 300, "it can't be paid twice")
+	k.queue_free()
+
+	k = await _at_choice(500)
+	k._unhandled_input(_key(KEY_RIGHT))
+	k._unhandled_input(_key(KEY_RIGHT))
+	k._unhandled_input(_key(KEY_ENTER))
+	check(_gs.gold == 500 and _gs.get_flag("flag_kest_terms") == "refused" and joined.call(), "refusing (arrows and Enter) costs nothing, and Kest is in")
+	check(k._ids == ["sc_d02_post", "sc_d02_camp"] and k._index == 1 and _s.seen("sc_d02_camp") and not k._choices.visible, "and the camp scene plays next")
+	for i in _s.script("sc_d02_camp").size():
+		k.advance()
+	check(k._index == 2 and _s.queue.is_empty(), "then on to the world map")
+	var names := func(): return _s.script("sc_d02_camp").map(func(l): return l["name"])
+	check("Hedron" in names.call(), "Hedron catches Kest (Q473)")
+	_gs.epilogue = {"deaths": {"u_hedron": {}}}
+	check(not "Hedron" in names.call() and names.call().size() > 0, "with Hedron dead the camp scene still plays, without Hedron's line")
+	_gs.epilogue = {}
+	var saved: Dictionary = _gs.to_dict()
+	_gs.reset()
+	_gs.from_dict(JSON.parse_string(JSON.stringify(saved)))
+	check(_gs.get_flag("flag_kest_terms") == "refused", "the answer is in the save")
+	k.queue_free()
+
+	k = await _at_choice(199)
+	check(k._choices.get_child(0).disabled and not k._choices.get_child(1).disabled, "with 199 gold the pay button is off")
+	k._unhandled_input(_key(KEY_1))
+	check(_gs.gold == 199 and not _gs.has_flag("flag_kest_terms"), "its number does nothing")
+	k._unhandled_input(_key(KEY_LEFT))
+	k._unhandled_input(_key(KEY_ENTER))
+	check(_gs.get_flag("flag_kest_terms") == "refused" and k._index == 1, "but refusing goes on")
+	k.queue_free()
+
+	_gs.reset()
+	_gs.gold = 200
+	_s.stage(["sc_d02_ricberta", "sc_d02_post"], "res://scenes/overworld.tscn")
+	k = load("res://scenes/scene_screen.tscn").instantiate()
+	root.add_child(k)
+	await process_frame
+	k._unhandled_input(_key(KEY_ESCAPE))
+	check(k._index == 1 and not k._choosing.is_empty() and k._choices.get_child_count() == 2, "Escape skips to the choice, not past it")
+	k._unhandled_input(_key(KEY_1))
+	check(_gs.gold == 0 and _gs.get_flag("flag_kest_terms") == "paid", "exactly 200 is enough")
+	k.queue_free()
+	await process_frame
+	_gs.reset()

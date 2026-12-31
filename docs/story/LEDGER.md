@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 473. Move a question to "Answers" when Nick answers it.
+Next number: 475. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q472.** What happens if the Avatar won't pay Kest the 200 gold? (`sc_d02_post`. Not built: whether the player really pays.)
+- **Q474.** What does Hedron say when he catches Kest? (`sc_d02_camp`, still TK.)
+- Who catches Kest when Hedron has already fallen? For now the scene plays without his line.
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
 - **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
   2026-12-31.)
@@ -2336,7 +2337,24 @@ Then, on "fairs" (2026-12-31):
 
 > I can carry a weapon just fine. If you front me 200 gold I'll protect your back.
 
-*Note:* in the game as `sc_d02_post`. Whether the player really pays isn't settled, and nothing charges gold for it.
+*Note:* in the game as `sc_d02_post`. The player pays or refuses (Q472).
+
+### Q472: if the Avatar won't pay Kest (2026-12-31)
+
+*What happens if the Avatar won't pay?*
+
+> She joins anyway after she's caught trying to rob their camp and she has to fight as penance.
+
+*Note:* so Kest joins either way. Asked whether to build a pay-or-refuse choice for this one scene, he said "Yes". Refusing plays
+`sc_d02_camp`, which is still TK.
+
+### Q473: who catches Kest (2026-12-31)
+
+*Who catches Kest robbing the camp?*
+
+> Hedron
+
+*Note:* `sc_d02_camp`. Hedron joins in chapter 1 and can have died by then; the scene then plays without his line.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
