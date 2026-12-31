@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 482. Move a question to "Answers" when Nick answers it.
+Next number: 483. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q481.** How does the Avatar end up with the job of guarding the wagons?
+- **Q482.** Who gives the company the job of guarding the wagons?
+- Which city is "the next city" (Q481)? The map has none between the weighbridge and the grain road.
+- **A scene to write:** the stop in that city, before the grain road battle (Q481). Nothing is in the game for it yet.
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
@@ -2433,6 +2435,16 @@ workbook's drafts the Green Ports have the best merchant ships and sell grain to
 Thessala, the Glass Flats, and past them the Monsoon Coast (the Green Ports). The Tigers' four cities are far to the east, across the mountains and
 the desert, but they smuggle through the Monsoon Coast (Q360). Nobody in canon guarded this border before. Ricberta's troop had been told
 it was marching south the day before the captain turned it around (Q445).
+
+### Q481: how the company gets the job (2026-12-31)
+
+*How does the Avatar end up with the job of guarding the wagons?*
+
+> They are subcontracted once they reach the next city
+
+*Note:* on top of the audit contract that has them on the road (Q349). The game's map goes straight from the weighbridge to the grain road, with no city
+between. Thessala is the next city on that road, but it comes after the grain road, in chapter 4. Nikaia is Kest's city and the Duke's (Q395, Q396),
+but it's on the west side, off the road. Not decided which, or whether it's a new city.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
