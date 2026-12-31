@@ -14,8 +14,7 @@ extends Node2D
 ## `_is_flashback()` / map_id checks -- they were never general systems. Objective handling branches on
 ## maps.objective_verb (seize, defend, survive, escape, escort, rout, retrieve ...).
 ##
-## Known simplification carried over unchanged: units don't block each
-## other's (or enemies') movement -- no collision in the pathfinding.
+## Units block the other side's movement; Pass and zone of control bend that (see "blocking" below).
 ##
 ## Controls:
 ##   1-9 = select a unit (shows their range from their current tile)
@@ -397,6 +396,7 @@ func _roster_row(unit_id: String) -> Dictionary:
 	base["movement_type"] = movement_type
 	base["move"] = MOVEMENT_TYPE_DEFAULT_MOVE.get(movement_type, 5)
 	base["weapon_art"] = art
+	base["movement_skill"] = class_row.get("movement_skill")
 	# proficient arts -- what a weapon's req_arts is checked against
 	base["arts"] = Equipment.unit_arts(unit_id)
 	if Progression.is_known_unit(unit_id):
@@ -447,6 +447,7 @@ func _guest_rows(first_slot: int) -> Array:
 		row["guest"] = true
 		row["level"] = Defections.guest_level(g)
 		row["movement_type"] = movement
+		row["movement_skill"] = cls.get("movement_skill")
 		row["move"] = MOVEMENT_TYPE_DEFAULT_MOVE.get(movement, 5)
 		row["weapon_art"] = art if art != "none" else null
 		row["arts"] = [art] if art != "none" else []
@@ -1006,14 +1007,9 @@ func _recompute_and_draw() -> void:
 
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
-	var movement_type: String = unit.get("movement_type", "infantry")
 
-	if moved_this_turn.has(pid):
-		# already acted this turn -- nothing further to show as reachable
-		current_reachable = {origin: 0}
-	else:
-		var move_budget := int(unit.get("move", 0))
-		current_reachable = _compute_reachable(origin, move_budget, movement_type)
+	# (already moved this turn: nothing further to show as reachable)
+	current_reachable = {origin: 0} if moved_this_turn.has(pid) else unit_reach(unit)
 
 	if view != null:
 		view.show_reachable()
@@ -1057,10 +1053,63 @@ func _neighbors(pos: Vector2i) -> Array[Vector2i]:
 			result.append(n)
 	return result
 
+# ------------------------------------------------------------------ blocking, Pass, zone of control
+#
+# Nick, 2026-12-31 (docs/design/BLOCKING_DESIGN.md). Every unit blocks its tile to the other side; a unit walks through its
+# own side but can't stop on anyone. Classes with movement_skill "zone" also stop the other side on the tiles beside them;
+# classes with "pass" ignore both.
+
+## `row` is a roster row or an enemy's archetype.
+func has_pass(row: Dictionary) -> bool:
+	return row.get("movement_skill") == "pass"
+
+func has_zone(row: Dictionary) -> bool:
+	return row.get("movement_skill") == "zone"
+
+## Every tile a player unit can walk to from where it stands: tile -> cost. Changes nothing.
+func unit_reach(unit: Dictionary) -> Dictionary:
+	var blocked := {}
+	var zone := {}
+	if not has_pass(unit):
+		for inst in enemies:
+			if not inst.defeated and not inst.get("neutral", false):      # someone bribed is on nobody's side
+				_hold_ground(inst.pos, inst.archetype, blocked, zone)
+	var start: Vector2i = unit_positions.get(unit.get("punit_id", ""), origin)
+	return _compute_reachable(start, int(unit.get("move", 0)), unit.get("movement_type", "infantry"), blocked, zone)
+
+## The same for an enemy with `budget` movement. `moved` (punit_id -> tile) asks "what if these units stood there instead?".
+func enemy_reach(inst: Dictionary, budget: int, moved := {}) -> Dictionary:
+	var blocked := {}
+	var zone := {}
+	if not has_pass(inst.archetype):
+		for pid in unit_positions:
+			_hold_ground(moved.get(pid, unit_positions[pid]), defender_row_for(pid), blocked, zone)
+	return _compute_reachable(inst.pos, budget, inst.archetype.get("movement_type", "infantry"), blocked, zone)
+
+func _hold_ground(at: Vector2i, row: Dictionary, blocked: Dictionary, zone: Dictionary) -> void:
+	blocked[at] = true
+	if has_zone(row):
+		for n in _neighbors(at):
+			zone[n] = true
+
+## The selected unit's reach, worked out again after the board changed under it (a foe fell, was pushed or was paid off).
+func _refresh_reach() -> void:
+	if units.is_empty() or selected_unit_index >= units.size():
+		return
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	if not unit_positions.has(pid) or moved_this_turn.has(pid):
+		return
+	var now := unit_reach(unit)
+	if now != current_reachable:
+		current_reachable = now
+		if view != null:
+			view.show_reachable()
+
 ## Dijkstra over the grid, capped at move_budget. The boards are small so a
-## plain O(n^2) extract-min is plenty fast; no need for a heap. Does NOT
-## account for other units/enemies occupying tiles -- see the file header.
-func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String) -> Dictionary:
+## plain O(n^2) extract-min is plenty fast; no need for a heap. `blocked` tiles
+## can't be entered; a walk that enters a `zone` tile ends there (leaving one is free).
+func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String, blocked := {}, zone := {}) -> Dictionary:
 	var cost_so_far := {start: 0}
 	var frontier: Array[Vector2i] = [start]
 	while frontier.size() > 0:
@@ -1071,7 +1120,11 @@ func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String
 		var current: Vector2i = frontier[min_idx]
 		frontier.remove_at(min_idx)
 		var current_cost: int = cost_so_far[current]
+		if current != start and zone.has(current):
+			continue
 		for neighbor in _neighbors(current):
+			if blocked.has(neighbor):
+				continue
 			var step_cost := _terrain_cost(neighbor, movement_type)
 			if step_cost >= IMPASSABLE:
 				continue
@@ -2935,6 +2988,7 @@ func _current_target(pos: Vector2i, weapon: Dictionary) -> Dictionary:
 	return in_range[0]
 
 func _update_forecast() -> void:
+	_refresh_reach()
 	if view == null:
 		return
 	view.show_forecast({})
@@ -3121,7 +3175,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 		return
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
 	var budget := 0 if inst.kind == "boss" and not retrieved else int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5))
-	var reach := _compute_reachable(inst.pos, budget, mtype)
+	var reach := enemy_reach(inst, budget)
 	var occupied := {}
 	for pid in unit_positions:
 		occupied[unit_positions[pid]] = true
@@ -3190,7 +3244,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 ## map-edge tile takes it off the field for good (a dispersal, not a kill).
 func _enemy_flee(inst: Dictionary) -> void:
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
-	var reach := _compute_reachable(inst.pos, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)), mtype)
+	var reach := enemy_reach(inst, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)))
 	var occupied := {}
 	for pid in unit_positions:
 		occupied[unit_positions[pid]] = true
@@ -3232,7 +3286,7 @@ func _loses_nerve(inst: Dictionary) -> bool:
 func _enemy_run_to(inst: Dictionary) -> void:
 	var goal := _a2v(inst["run_to"])
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
-	var reach := _compute_reachable(inst.pos, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)), mtype)
+	var reach := enemy_reach(inst, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)))
 	var occupied := {}
 	for pid in unit_positions:
 		occupied[unit_positions[pid]] = true

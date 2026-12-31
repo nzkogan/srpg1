@@ -78,6 +78,8 @@ releases. Run `git lfs pull` if `game/assets/*.glb` is a text pointer.
 - `GameState.PERSISTED` holds saved state (type-checked through a JSON round trip); `TRANSIENT` must stay
   `["support_focus"]`. Transient hand-offs live on autoloads (e.g. `Scenes.queue`).
 - Flashback maps (chapter act `prologue`/`flashback`) skip permadeath, forge, income, deputy ledger, suspend and patrons.
+- Units block the other side's movement. Ask `unit_reach` / `enemy_reach` in `map_grid.gd` for where someone can go, not
+  `_compute_reachable`, which only knows terrain unless told who is in the way (`docs/design/BLOCKING_DESIGN.md`).
 - The web build uses the Compatibility renderer, single-threaded (no special server headers needed).
 
 ## Git

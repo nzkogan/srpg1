@@ -154,6 +154,7 @@ func _archetype(r: Dictionary, rec: Dictionary) -> Dictionary:
 	for stat in Progression.STATS:
 		a[stat] = int(st.get(stat, 1))
 	a["weapon_id"] = null
+	a["movement_skill"] = cls.get("movement_skill") if cls != null else null
 	return a
 
 ## A defector-lieutenant has fallen (`how` is "killed" or "captured"): a kill is permanent --

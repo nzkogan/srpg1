@@ -341,6 +341,9 @@ def main():
             if act not in MAP_ACTIONS:
                 fail("c07", "blocking", f"classes.{c['class_id']}", f"map_actions '{act}' is not one of {sorted(MAP_ACTIONS)}")
     for c in tabs["classes"]:
+        if c.get("movement_skill") not in (None, "", "pass", "zone"):
+            fail("c07", "blocking", f"classes.{c['class_id']}", f"movement_skill '{c['movement_skill']}' must be pass or zone")
+    for c in tabs["classes"]:
         um = c.get("unlock_map_id")
         if um in (None, ""):
             continue
