@@ -11,12 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 487. Move a question to "Answers" when Nick answers it.
+Next number: 488. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q486.** How did Filus come to have silkroot (Q485)? The last person to get any was "rumored to be the venerated one" (Q431).
+- **Q487.** What does Nisu say when he hands over the job?
+- Parked for later chapters: where did the royal family get silkroot (Q486)? The last person to get any was "rumored to be the venerated one" (Q431).
+- Parked for later chapters: who else knew the royal family had silkroot, and what does Filus hold over them (Q486)?
+- Who are the royal family? Canon names none of them.
 - Does silkroot make everyone it cures immune, or only Nisu (Q485)? It matters for Ricberta's mother, and for the Avatar's extra (Q431).
 - Does Nisu say the word silkroot in Minix? If he does, the company hears of it before Hedron names it in Buko (Q426). Not in his scene until Nick says.
 - Why are the people of Minix reticent to speak to outsiders (Q484)? A guess from Q485: they're afraid of the plague.
@@ -2484,6 +2487,15 @@ but it's on the west side, off the road. Not decided which, or whether it's a ne
 *Note:* so Nisu and Filus know each other. New here: that silkroot leaves you immune; before, it treats (Q418) and cures (Q426, Q430). It strains Q431, where
 the last person to get any was rumored to be the Venerated, gone forty years or more. It could explain where Hedron saw it used (Q426); Nick hasn't said so.
 Not in `sc_d03_minix` yet.
+
+### Q486: how Filus got silkroot (2026-12-31)
+
+*How did Filus come to have silkroot?*
+
+> Extortion from the royal family
+
+*Note:* read as Filus extorting it out of the Diadem's royal family; Nick hasn't confirmed that. So the family had a cure for the plague and kept it quiet.
+Canon has a "Kaisiarean king" in the Venerated's day (Q400) and nothing else about the family, or about whether the plague reached them.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
