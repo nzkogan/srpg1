@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 475. Move a question to "Answers" when Nick answers it.
+Next number: 476. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q474.** What does Hedron say when he catches Kest? (`sc_d02_camp`, still TK.)
+- **Q475.** Does Hedron tell the Avatar what Kest did? (`sc_d02_camp`.)
+- Is Kest's penance (Q472: "she has to fight as penance") the same thing as Hedron's offer (Q474: be useful or be gone by sunrise)?
 - Who catches Kest when Hedron has already fallen? For now the scene plays without his line.
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
 - **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
@@ -2355,6 +2356,15 @@ Then, on "fairs" (2026-12-31):
 > Hedron
 
 *Note:* `sc_d02_camp`. Hedron joins in chapter 1 and can have died by then; the scene then plays without his line.
+
+### Q474: what Hedron says to Kest (2026-12-31)
+
+*What does Hedron say when he catches Kest?*
+
+> Look lass, you're not long for this life if this is how you work, better thieves have a bit more honor…and hide their tracks better. I won't warn you again. Take breakfast with us tomorrow and make yourself useful or be two leagues along by sunrise.
+
+*Note:* in the game as Hedron's line in `sc_d02_camp`. Q472 has Kest made to fight as penance; here Hedron lets her choose to stay or go.
+Not settled which it is, or whether the Avatar hears of it (Q475).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
