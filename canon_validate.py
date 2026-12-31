@@ -20,6 +20,7 @@ Env:      none. Requires openpyxl.
 Provenance: drafted 2026-08-03 for Nick Kogan. No approvals required, read-only.
 """
 
+import os
 import argparse
 import csv
 import re
@@ -944,6 +945,19 @@ def main():
             if tier not in ("personal", "paragon", "order", "hybrid"):
                 fail("c08", "warning", f"units.{r['unit_id']}",
                      f"base class '{base}' has no promotion target")
+
+    # --- c07y every map can be won: its goal tile is on it, or its defence has an end
+    for m in tabs["maps"]:
+        path = f"game/data/maps/{m['map_id']}.txt"
+        if not os.path.exists(path):
+            continue
+        with open(path) as f:
+            ground = "".join(l for l in f if not l.startswith("#"))
+        verb, limit = m.get("objective_verb"), m.get("turn_limit") or 0
+        boss = any(s["map_id"] == m["map_id"] and s.get("kind") == "boss" for s in tabs["encounter_spawns"])
+        if (verb == "seize" and "*" not in ground) or (verb in ("escape", "escort", "retrieve") and "E" not in ground) \
+                or (verb == "survive" and limit <= 0) or (verb == "defend" and limit <= 0 and not boss):
+            fail("c07", "blocking", f"maps.{m['map_id']}", f"can't be won: '{verb}' with no goal on the map")
 
     # --- c09 objective-verb monotony -----------------------------------------
     by_route = defaultdict(list)

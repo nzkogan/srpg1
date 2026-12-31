@@ -4033,6 +4033,28 @@ func _nearest_enemy_in_range(pos: Vector2i, weapon: Dictionary) -> Dictionary:
 			best = inst
 	return best
 
+## How this map is won, in a few words ("" where the status line already says: the prologue, cargo and 'retrieve' maps).
+func _goal_text() -> String:
+	if map_id == "map_f00" or _cargo_needed() > 0:
+		return ""
+	var limit := int(map_row.get("turn_limit", 0))
+	match str(map_row.get("objective_verb", "")):
+		"seize":
+			return "take the marked tile"
+		"escape":
+			return "%d more to the way out" % maxi(0, int(map_row.get("min_solution_units", 1)) - escaped_count)
+		"survive":
+			return "last until turn %d" % limit
+		"defend":
+			var ways: Array[String] = []
+			if limit > 0:
+				ways.append("hold until turn %d" % limit)
+			var bosses := enemies.filter(func(e): return e.kind == "boss" and not e.defeated)
+			if not bosses.is_empty():
+				ways.append("bring down the boss (%s)" % str(bosses[0].archetype.get("name")) if bosses.size() == 1 else "bring down a boss")
+			return " or ".join(ways)
+	return ""
+
 func _update_status_label() -> void:
 	if map_won:
 		return
@@ -4069,6 +4091,9 @@ func _update_status_label() -> void:
 			header += " -- Get out: %s (or slay the guardian)" % " and ".join(_still_to_escape().map(_unit_name))
 		else:
 			header += " -- Take %s (the gold frame), or slay its guardian" % _prize()
+	var goal := _goal_text()
+	if goal != "":
+		header += " -- Goal: %s" % goal
 	if not _open_visits().is_empty():
 		header += " -- A family to reach (the gold door)"
 	lines.append(header)

@@ -80,6 +80,7 @@ releases. Run `git lfs pull` if `game/assets/*.glb` is a text pointer.
 - Flashback maps (chapter act `prologue`/`flashback`) skip permadeath, forge, income, deputy ledger, suspend and patrons.
 - Units block the other side's movement. Ask `unit_reach` / `enemy_reach` in `map_grid.gd` for where someone can go, not
   `_compute_reachable`, which only knows terrain unless told who is in the way (`docs/design/BLOCKING_DESIGN.md`).
+- `autoplay_run.gd -- <map> --level=20` measures later maps with a levelled party; without it everyone is at starting stats.
 - The web build uses the Compatibility renderer, single-threaded (no special server headers needed).
 
 ## Git

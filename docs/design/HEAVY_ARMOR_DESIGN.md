@@ -15,20 +15,21 @@ the map from the start and never come in waves.
 |---|---|---|
 | The Cinder Track (`map_ct19`) | Pavisier | Holds the far bank: the straight road stops you in the miasma, under its bow. Go around by the edges. |
 | The Throat Pass (`map_tp19`) | General, Housecarl | Two hold the pass shut between the cliffs. One has to fall before anyone gets through. |
-| The Reunion (`map_rf20`) | Sentinel x2 | Two stand at the goal and close it from the south and west. Fight them or go around by the north. |
+| The Reunion (`map_rf20`) | Sentinel x2 | Two guard the other column's camp, which the company has to reach. |
 | Kaisareia, the Granary District (`map_k21`) | Great shield | Stands by the captain and heals. Cut it off first or hit the captain hard. |
 | What Feeds the Colossus (`map_k22`) | War monk | Holds the foot of the colossus, so one tile is left to reach the goal from. |
 | The Ledger Comes Due (`map_e31`) | Baron | Armor that casts, walking at your line. Your own armor is the wrong answer. |
 | Sanctification (`map_e32_sanctified`) | Immortal x2 | Two march down the road side by side, a moving wall. |
 | The Idol (`map_e32_perverse`) | Pavisier x2 | One bow on each side of the idol, so either way around it stops you in range. |
-| The Capture (`map_h31`) | General | Leads the captains at you. |
+| The Capture (`map_h31`) | General | Waits at the far end of the siege road. The battle ends when it falls. |
 | Subterfuge (`map_h33_mercy`) | Housecarl | Hunts the west side, but armor cannot enter the narrow street. The street is your shelter. |
 | The War: First Front (`map_h34_war1`) | General, Housecarl | Two come at different parts of your line, one lance and one axe. |
 | The War: Second Front (`map_h34_war2`) | Pavisier, Baron | Bow and tome behind the captains: armor that hurts you from two tiles. |
 | The War: Reckoning (`map_h34_war3`) | Immortal x2 | Two hold the slope below the warlord, a tile apart, so the middle stops you. |
 
 The ones who hold a tile are `kind = boss`, which already meant "doesn't leave its post". So they also can't be shoved, bribed or
-robbed, and never rout. A defend map is won when a boss falls, so none stand on those.
+robbed, and never rout. A defend map is won when a boss falls, so the only one there is The Capture's General,
+whose fall is the goal.
 
 ## The Rapier
 
@@ -65,7 +66,7 @@ level of most enemies there. "Base" is starting stats, the floor.
 | map_h34_war2 | 20/20, 10.0, 5% | 20/20, 10.0, 12% | 2/20, 10.0, 99% | 2/20, 10.0, 99% |
 | map_h34_war3 | 0/20, -, 16% | 0/20, -, 13% | 0/20, -, 95% | 0/20, -, 97% |
 
-What it shows:
+What it showed, **before the goals were fixed the same day** (`SECOND_HALF_GOALS_DESIGN.md` has the newer results):
 
 - **Five of these maps can't be won by anyone**, before or after: `map_e32_perverse`, `map_h31`, `map_h33_mercy` and `map_h34_war3` ask you to seize a
   tile that isn't on the map, and `map_e32_sanctified` is a defence with no turn limit and no boss. The 2026-12-17 sweep wrongly put
