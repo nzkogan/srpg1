@@ -33,7 +33,8 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q494:** who shot the stray arrow that shows the company the bandits are there (Q493). No enemy in the chapter 3 battle has a bow. The battle pays 2,000, 1,000 or nothing for three, two or
+- **Asked next, Q495:** who speaks first after the bandits' stray arrow lands (Q493), and what they say. Their boss shot it, "I guess" (Q494), but
+  carries an axe in the game; Nick hasn't said whether to change that, or whether the bandits should go after the wagons. The battle pays 2,000, 1,000 or nothing for three, two or
   one wagon across (Q492, `maps.cargo_pay`). "Good sir" in his second line needs a word that doesn't assume
   the Avatar's gender. He's immune to the plague because Filus gave him silkroot, which Filus had by
   "extortion from the royal family" (Q485, Q486). Don't put silkroot in Nisu's scene until Nick says so: the company first hears of it in Buko (Q426). They meet Nisu in Minix, the

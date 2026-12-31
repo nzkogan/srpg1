@@ -11,13 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 495. Move a question to "Answers" when Nick answers it.
+Next number: 496. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q495.** Who speaks first after the arrow lands, and what do they say?
-- Should the bandits' boss carry a bow (Q494)? He has an axe in the game. Tested: a bow changes nothing in the battle. Waiting for Nick's yes.
+- Should the bandits' boss carry a bow (Q494)? The boss has an axe in the game. Tested: with a bow, the auto-player's results barely change. Waiting for Nick's yes.
 - Should the bandits go after the wagons? The auto-player saves all three in 29 of 30 tries (Q492). Waiting for Nick.
 - Nobody in Minix says the terms: 2,000 for three wagons, 1,000 for two, nothing for one (Q492). Who does? (A TK in `sc_d03_minix`.)
 - What happens if all three wagons are lost (Q492)? For now the battle is lost, as before.
@@ -39,7 +39,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
-- What is said on the road before the battle? The wagons go to the capital (Q489). (`sc_d03_pre`, all Claude's draft; five lines are marked out of
+- What else is said on the road before the battle? The wagons go to the capital (Q489). (`sc_d03_pre`, all Claude's draft; five lines are marked out of
   date since Q468.)
 - Does the camp scene end on Kest's pork line (Q476)? A guess: Hedron doesn't answer.
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
@@ -2568,6 +2568,14 @@ across the river.
 
 *Note:* the first line of `sc_d03_pre`. GUESS: a bandit shot it, it hits nobody, and it gives the ambush away. Nobody on the bandits' side has a bow in
 the battle as built (Q494).
+
+### Q494: who shot the arrow (2026-12-31)
+
+*Who shot the arrow?*
+
+> The boss of the bandits I guess
+
+*Note:* a light decision ("I guess") that Nick may revisit. The boss carries an axe in the game, not a bow.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

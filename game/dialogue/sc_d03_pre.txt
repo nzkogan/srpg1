@@ -2,9 +2,10 @@
 # NICK (2026-12-31, story ledger Q468): "Grain duly paid for by a powerful merchant who frequently lends money to the crown".
 # The lines marked out of date call it the weighbridge's grain, or a requisition. Don't write new ones: they are Nick's.
 # So is the Avatar's last: the battle now pays for each wagon (Q492).
-# How the bandits show themselves, NICK (Q493): "Stray arrow misses team". It opens the scene. GUESS: a bandit shot it, and it gives the ambush away.
+# How the bandits show themselves, NICK (Q493): "Stray arrow misses team". It opens the scene. Their boss shot it, "I guess" (Q494).
+# GUESS: it gives the ambush away.
 > A stray arrow misses the company.
-> TK: What does the company say when the arrow lands?
+> TK: Who speaks first after the arrow lands, and what do they say?
 > [TK, out of date] The grain road. Three wagons of the weighbridge's grain, bound for the capital, and a river with one bridge a wagon can cross.
 Tancred: [TK, out of date] You're the requisition. My village gave last month. And the month before.
 Avatar: [TK, out of date] Then you know what this road costs better than I do.
