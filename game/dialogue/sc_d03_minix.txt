@@ -1,7 +1,8 @@
 # sc_d03_minix -- a shell for Nick to write. What he has decided (2026-12-31, story ledger):
 #   "They are subcontracted once they reach the next city" (Q481); "The Avatar tells Nisu about the thieves and poison and he gets
-#   scared" (Q482); "A new city, Minix" (Q483).
+#   scared" (Q482); "A new city, Minix" (Q483); "People are reticent to speak to outsiders" (Q484), used as
+#   the first line. DRAFTED: only that it opens on the city's name.
 # Read as: Nisu had the job of guarding the wagons and hands it over. A TK line is a gap for Nick to write: don't fill it.
-> TK: Minix, the next city. What does the company notice first?
+> Minix. People are reticent to speak to outsiders.
 > TK: Nisu has the job of guarding three wagons of grain. The Avatar tells him about the thieves and the poison. What do they say?
 > TK: Nisu gets scared and hands the job to the company. What does he say?

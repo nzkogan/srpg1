@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 485. Move a question to "Answers" when Nick answers it.
+Next number: 486. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q484.** What does the company notice first in Minix?
-- **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, all TK). What do the Avatar and Nisu say?
+- **Q485.** Why does Nisu talk to the company when nobody else in Minix will?
+- Why are the people of Minix reticent to speak to outsiders (Q484)?
+- **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, TK after its first line). What do the Avatar and Nisu say?
 - Is the name Minix final? It is also the name of a computer operating system.
 - What does the Avatar tell Nisu if Dietmar died in chapter 1? The poison only comes up in Dietmar's scene (`sc_d01_post`), which then never plays.
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
@@ -2462,8 +2463,15 @@ but it's on the west side, off the road. Not decided which, or whether it's a ne
 
 > A new city, Minix
 
-*Note:* placed on the road between the weighbridge and the grain road. DRAFTED: exactly where, and that it is the Diadem's. `sc_d03_minix` is its scene,
-all TK.
+*Note:* placed on the road between the weighbridge and the grain road. DRAFTED: exactly where, and that it is the Diadem's. `sc_d03_minix` is its scene.
+
+### Q484: what the company notices first in Minix (2026-12-31)
+
+*What does the company notice first in Minix?*
+
+> People are reticent to speak to outsiders
+
+*Note:* the first line of `sc_d03_minix`. He hasn't said why they are.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
