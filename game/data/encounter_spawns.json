@@ -20,7 +20,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a02_mook1",
@@ -43,7 +45,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a02_mook2",
@@ -66,7 +70,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a02_den",
@@ -89,7 +95,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a03_boss",
@@ -112,7 +120,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": "wpn_bow_mid"
   },
   {
     "spawn_id": "spn_a03_mook1",
@@ -135,7 +145,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 7,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a03_mook2",
@@ -158,7 +170,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 7,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a03_den",
@@ -181,7 +195,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 7,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f00_garrison",
@@ -204,7 +220,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_x11_captain_west",
@@ -227,7 +245,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_x11_captain_east",
@@ -250,7 +270,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_x11_mook1",
@@ -273,7 +295,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 15,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_x11_mook2",
@@ -296,7 +320,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 15,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_x11_den",
@@ -319,7 +345,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 15,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_b15_mook1",
@@ -342,7 +370,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 23,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_b15_mook2",
@@ -365,7 +395,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 23,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_a01_mook1",
@@ -388,7 +420,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a01_mook2",
@@ -411,7 +445,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d05_den_port",
@@ -434,7 +470,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d05_den_starboard",
@@ -457,7 +495,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d05_mook1",
@@ -480,7 +520,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d05_mook2",
@@ -503,7 +545,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_v21_den",
@@ -526,7 +570,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_v21_mook1",
@@ -549,15 +595,17 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_v21_mook2",
     "map_id": "map_v21",
-    "kind": "mook",
+    "kind": "boss",
     "enemy_id": "ea_hardened_veteran",
-    "row": 1,
-    "col": 14,
+    "row": 2,
+    "col": 9,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -572,7 +620,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_v22_den",
@@ -595,7 +645,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_v22_mook1",
@@ -618,7 +670,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_v22_mook2",
@@ -641,7 +695,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_c21_den",
@@ -664,7 +720,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": "wpn_sword_mid"
   },
   {
     "spawn_id": "spn_c21_mook1",
@@ -687,7 +745,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": "wpn_sword_mid"
   },
   {
     "spawn_id": "spn_c21_mook2",
@@ -710,7 +770,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": "wpn_sword_mid"
   },
   {
     "spawn_id": "spn_m21_den",
@@ -733,7 +795,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 10,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m21_mook1",
@@ -756,7 +820,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 10,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m21_mook2",
@@ -779,7 +845,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 10,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m21_mook4",
@@ -802,7 +870,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m21_mook3",
@@ -825,7 +895,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m22_den",
@@ -848,7 +920,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m22_mook1",
@@ -871,7 +945,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_m22_mook2",
@@ -894,7 +970,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_r16_mook1",
@@ -917,7 +995,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 24,
+    "weapon_id": "wpn_axe_mid"
   },
   {
     "spawn_id": "spn_r16_mook2",
@@ -940,30 +1020,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
-  },
-  {
-    "spawn_id": "spn_e31_den",
-    "map_id": "map_e31",
-    "kind": "den",
-    "enemy_id": "ea_war_captain",
-    "row": 2,
-    "col": 20,
-    "spawn_interval": 3,
-    "max_waves": 3,
-    "wave_size": 1,
-    "notes": "No named identity; ea_war_captain (generic miniboss template) reused at Act3 scale, a step up from the Act1/2 mooks used elsewhere for this sect.",
-    "drop_weapon_id": null,
-    "recruit_unit_id": null,
-    "recruit_by_id": null,
-    "recruit_reply": null,
-    "runs_within": null,
-    "run_to_row": null,
-    "run_to_col": null,
-    "keepsake": null,
-    "outcome_flag": null,
-    "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 24,
+    "weapon_id": "wpn_axe_mid"
   },
   {
     "spawn_id": "spn_e31_mook1",
@@ -986,7 +1045,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e31_mook2",
@@ -1009,7 +1070,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32s_mook1",
@@ -1032,7 +1095,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32s_mook2",
@@ -1055,7 +1120,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32s_mook3",
@@ -1078,30 +1145,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
-  },
-  {
-    "spawn_id": "spn_e32s_den",
-    "map_id": "map_e32_sanctified",
-    "kind": "den",
-    "enemy_id": "ea_war_captain",
-    "row": 1,
-    "col": 13,
-    "spawn_interval": 3,
-    "max_waves": 3,
-    "wave_size": 1,
-    "notes": "See spn_e32s_mook1.",
-    "drop_weapon_id": null,
-    "recruit_unit_id": null,
-    "recruit_by_id": null,
-    "recruit_reply": null,
-    "runs_within": null,
-    "run_to_row": null,
-    "run_to_col": null,
-    "keepsake": null,
-    "outcome_flag": null,
-    "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32p_boss",
@@ -1124,30 +1170,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
-  },
-  {
-    "spawn_id": "spn_h31_den",
-    "map_id": "map_h31",
-    "kind": "den",
-    "enemy_id": "ea_war_captain",
-    "row": 1,
-    "col": 20,
-    "spawn_interval": 3,
-    "max_waves": 3,
-    "wave_size": 1,
-    "notes": "sect_id TBD on this whole route (see ch_h31's own note) -- ea_war_captain reused as generic conquest-army muscle, no faction identity implied.",
-    "drop_weapon_id": null,
-    "recruit_unit_id": null,
-    "recruit_by_id": null,
-    "recruit_reply": null,
-    "runs_within": null,
-    "run_to_row": null,
-    "run_to_col": null,
-    "keepsake": null,
-    "outcome_flag": null,
-    "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 48,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_h31_mook1",
@@ -1170,7 +1195,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_h31_mook2",
@@ -1193,30 +1220,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
-  },
-  {
-    "spawn_id": "spn_h33_den",
-    "map_id": "map_h33_mercy",
-    "kind": "den",
-    "enemy_id": "ea_war_captain",
-    "row": 1,
-    "col": 15,
-    "spawn_interval": 3,
-    "max_waves": 3,
-    "wave_size": 1,
-    "notes": "No named identity; ea_war_captain reused, same tier as ch_h31 (the same movement, now underground).",
-    "drop_weapon_id": null,
-    "recruit_unit_id": null,
-    "recruit_by_id": null,
-    "recruit_reply": null,
-    "runs_within": null,
-    "run_to_row": null,
-    "run_to_col": null,
-    "keepsake": null,
-    "outcome_flag": null,
-    "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_h33_mook1",
@@ -1239,7 +1245,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_h33_mook2",
@@ -1262,7 +1270,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw1_den",
@@ -1285,7 +1295,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw1_mook1",
@@ -1308,7 +1320,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw1_mook2",
@@ -1331,7 +1345,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw2_den",
@@ -1354,7 +1370,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw2_mook1",
@@ -1377,7 +1395,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw2_mook2",
@@ -1400,7 +1420,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_hw3_boss",
@@ -1423,30 +1445,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
-  },
-  {
-    "spawn_id": "spn_hw3_den",
-    "map_id": "map_h34_war3",
-    "kind": "den",
-    "enemy_id": "ea_war_captain",
-    "row": 1,
-    "col": 20,
-    "spawn_interval": 3,
-    "max_waves": 3,
-    "wave_size": 1,
-    "notes": "Still attritional even at the close -- one last reinforcement den.",
-    "drop_weapon_id": null,
-    "recruit_unit_id": null,
-    "recruit_by_id": null,
-    "recruit_reply": null,
-    "runs_within": null,
-    "run_to_row": null,
-    "run_to_col": null,
-    "keepsake": null,
-    "outcome_flag": null,
-    "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 48,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_ppoemen_boss",
@@ -1454,7 +1455,7 @@
     "kind": "boss",
     "enemy_id": "ea_warlord",
     "row": 5,
-    "col": 12,
+    "col": 13,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1469,7 +1470,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": "wpn_axe_mid"
   },
   {
     "spawn_id": "spn_ppambo_boss",
@@ -1492,7 +1495,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": "wpn_axe_mid"
   },
   {
     "spawn_id": "spn_pshadhavar_boss",
@@ -1500,7 +1505,7 @@
     "kind": "boss",
     "enemy_id": "ea_shadhavar",
     "row": 4,
-    "col": 9,
+    "col": 8,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1515,7 +1520,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 16,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_psimurgh_boss",
@@ -1523,7 +1530,7 @@
     "kind": "boss",
     "enemy_id": "ea_simurgh",
     "row": 6,
-    "col": 9,
+    "col": 8,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1538,7 +1545,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 14,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_pkarkadann_boss",
@@ -1561,7 +1570,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_panzu_boss",
@@ -1569,7 +1580,7 @@
     "kind": "boss",
     "enemy_id": "ea_anzu",
     "row": 6,
-    "col": 10,
+    "col": 9,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1584,7 +1595,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 26,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_phuma_mook1",
@@ -1607,7 +1620,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 16,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_phuma_mook2",
@@ -1630,7 +1645,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 16,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_pburiedworks_boss",
@@ -1653,7 +1670,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 20,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_pburiedworks_mook",
@@ -1676,7 +1695,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 15,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d07_boss",
@@ -1699,15 +1720,17 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d10_boss",
     "map_id": "map_d10",
     "kind": "boss",
     "enemy_id": "ea_war_captain",
-    "row": 3,
-    "col": 13,
+    "row": 4,
+    "col": 15,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1722,7 +1745,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 15,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_d10_mook",
@@ -1745,7 +1770,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": "wpn_sword_basic"
   },
   {
     "spawn_id": "spn_a07_boss",
@@ -1768,15 +1795,17 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": "wpn_sword_basic"
   },
   {
     "spawn_id": "spn_a09_boss",
     "map_id": "map_a09",
     "kind": "boss",
     "enemy_id": "ea_conscript_levy",
-    "row": 3,
-    "col": 10,
+    "row": 5,
+    "col": 8,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1791,15 +1820,17 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_a10_boss",
     "map_id": "map_a10",
     "kind": "boss",
     "enemy_id": "ea_war_captain",
-    "row": 3,
-    "col": 12,
+    "row": 4,
+    "col": 15,
     "spawn_interval": null,
     "max_waves": null,
     "wave_size": 1,
@@ -1814,7 +1845,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 15,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_a10_mook",
@@ -1837,7 +1870,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": "wpn_sword_basic"
   },
   {
     "spawn_id": "spn_k21_boss",
@@ -1860,7 +1895,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_k21_mook",
@@ -1883,7 +1920,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 30,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_k22_boss",
@@ -1906,7 +1945,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 36,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_k22_mook",
@@ -1929,7 +1970,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_ct19_mook1",
@@ -1952,7 +1995,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_ct19_mook2",
@@ -1975,7 +2020,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": "wpn_lance_mid"
   },
   {
     "spawn_id": "spn_tp19_boss",
@@ -1998,7 +2045,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_rf20_boss",
@@ -2021,7 +2070,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 29,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_rf20_mook1",
@@ -2044,7 +2095,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": "wpn_axe_mid"
   },
   {
     "spawn_id": "spn_rf20_mook2",
@@ -2067,7 +2120,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": "wpn_axe_mid"
   },
   {
     "spawn_id": "spn_tp19_billman",
@@ -2090,7 +2145,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_rf20_billman",
@@ -2113,7 +2170,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_01",
@@ -2136,7 +2195,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_02",
@@ -2159,7 +2220,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_03",
@@ -2182,7 +2245,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_04",
@@ -2205,7 +2270,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_05",
@@ -2228,7 +2295,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_06",
@@ -2251,7 +2320,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_07",
@@ -2274,7 +2345,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f01_08",
@@ -2297,7 +2370,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_01",
@@ -2320,7 +2395,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_02",
@@ -2343,7 +2420,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_03",
@@ -2366,7 +2445,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_04",
@@ -2389,7 +2470,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_05",
@@ -2412,7 +2495,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_06",
@@ -2435,7 +2520,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_07",
@@ -2458,7 +2545,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_08",
@@ -2481,7 +2570,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_09",
@@ -2504,7 +2595,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_10",
@@ -2527,7 +2620,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_11",
@@ -2550,7 +2645,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_12",
@@ -2573,7 +2670,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_13",
@@ -2596,7 +2695,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_f02_14",
@@ -2619,7 +2720,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d01_boss",
@@ -2642,7 +2745,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d01_lane1",
@@ -2665,7 +2770,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d01_lane2",
@@ -2688,7 +2795,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d01_yard",
@@ -2711,7 +2820,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d01_quay1",
@@ -2734,7 +2845,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d01_quay2",
@@ -2757,7 +2870,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_boss",
@@ -2780,7 +2895,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_ret1",
@@ -2803,7 +2920,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_ret2",
@@ -2826,7 +2945,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_ret3",
@@ -2849,7 +2970,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_levy1",
@@ -2872,7 +2995,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_levy2",
@@ -2895,7 +3020,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_levy3",
@@ -2918,7 +3045,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_ret4",
@@ -2941,7 +3070,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d02_den",
@@ -2964,7 +3095,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_boss",
@@ -2987,7 +3120,9 @@
     "keepsake": "member card",
     "outcome_flag": "flag_d03_boss",
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_bridge",
@@ -3010,7 +3145,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_ford",
@@ -3033,7 +3170,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_road",
@@ -3056,7 +3195,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_north",
@@ -3079,7 +3220,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_levy",
@@ -3102,7 +3245,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_ambush1",
@@ -3125,7 +3270,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_ambush2",
@@ -3148,7 +3295,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d03_den",
@@ -3171,7 +3320,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_forest_1",
@@ -3194,7 +3345,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_forest_2",
@@ -3217,7 +3370,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_forest_3",
@@ -3240,7 +3395,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_forest_4",
@@ -3263,7 +3420,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_forest_5",
@@ -3286,7 +3445,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_forest_6",
@@ -3309,7 +3470,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_town_1",
@@ -3332,7 +3495,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_town_2",
@@ -3355,7 +3520,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_town_3",
@@ -3378,7 +3545,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_town_4",
@@ -3401,7 +3570,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_town_5",
@@ -3424,7 +3595,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_town_6",
@@ -3447,7 +3620,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_1",
@@ -3470,7 +3645,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_2",
@@ -3493,7 +3670,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_3",
@@ -3516,7 +3695,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_4",
@@ -3539,7 +3720,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_5",
@@ -3562,7 +3745,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_6",
@@ -3585,7 +3770,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_castle_7",
@@ -3608,7 +3795,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_gorge_1",
@@ -3631,7 +3820,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_gorge_2",
@@ -3654,7 +3845,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_gorge_3",
@@ -3677,7 +3870,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_gorge_4",
@@ -3700,7 +3895,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_gorge_5",
@@ -3723,7 +3920,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_port_1",
@@ -3746,7 +3945,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_port_2",
@@ -3769,7 +3970,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_port_3",
@@ -3792,7 +3995,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_port_4",
@@ -3815,7 +4020,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_port_5",
@@ -3838,7 +4045,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_medina_1",
@@ -3861,7 +4070,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_medina_2",
@@ -3884,7 +4095,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_medina_3",
@@ -3907,7 +4120,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_medina_4",
@@ -3930,7 +4145,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_medina_5",
@@ -3953,7 +4170,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_medina_6",
@@ -3976,7 +4195,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_1",
@@ -3999,7 +4220,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_2",
@@ -4022,7 +4245,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_3",
@@ -4045,7 +4270,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_4",
@@ -4068,7 +4295,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_5",
@@ -4091,7 +4320,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_kasbah_6",
@@ -4114,7 +4345,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_cave_1",
@@ -4137,7 +4370,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_cave_2",
@@ -4160,7 +4395,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_cave_3",
@@ -4183,7 +4420,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_cave_4",
@@ -4206,7 +4445,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_t_cave_5",
@@ -4229,7 +4470,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": null,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d07_captain",
@@ -4252,7 +4495,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": "flag_d03_boss=escaped",
-    "arrival_line": "The Ford captain who got away on the grain road is here. He works for the Tigers now."
+    "arrival_line": "The Ford captain who got away on the grain road is here. He works for the Tigers now.",
+    "level": 13,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d07_captain_man1",
@@ -4275,7 +4520,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": "flag_d03_boss=escaped",
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_d07_captain_man2",
@@ -4298,7 +4545,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": "flag_d03_boss=escaped",
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_ct19_armor1",
@@ -4321,7 +4570,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_tp19_armor1",
@@ -4344,7 +4595,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_tp19_armor2",
@@ -4367,7 +4620,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_rf20_armor1",
@@ -4390,7 +4645,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 29,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_rf20_armor2",
@@ -4413,7 +4670,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 29,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_k21_armor1",
@@ -4436,7 +4695,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 30,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_k22_armor1",
@@ -4459,7 +4720,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 34,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e31_armor1",
@@ -4482,7 +4745,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32_sanctified_armor1",
@@ -4505,7 +4770,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32_sanctified_armor2",
@@ -4528,7 +4795,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_e32_perverse_armor1",
@@ -4551,7 +4820,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 45,
+    "weapon_id": "wpn_bow_high"
   },
   {
     "spawn_id": "spn_e32_perverse_armor2",
@@ -4574,7 +4845,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 45,
+    "weapon_id": "wpn_bow_high"
   },
   {
     "spawn_id": "spn_h31_armor1",
@@ -4597,7 +4870,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_h33_mercy_armor1",
@@ -4620,7 +4895,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_axe_high"
   },
   {
     "spawn_id": "spn_h34_war1_armor1",
@@ -4643,7 +4920,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_lance_high"
   },
   {
     "spawn_id": "spn_h34_war1_armor2",
@@ -4666,7 +4945,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_axe_high"
   },
   {
     "spawn_id": "spn_h34_war2_armor1",
@@ -4689,7 +4970,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_bow_high"
   },
   {
     "spawn_id": "spn_h34_war2_armor2",
@@ -4712,7 +4995,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_reason_high"
   },
   {
     "spawn_id": "spn_h34_war3_armor1",
@@ -4735,7 +5020,9 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 45,
+    "weapon_id": null
   },
   {
     "spawn_id": "spn_h34_war3_armor2",
@@ -4758,6 +5045,1983 @@
     "keepsake": null,
     "outcome_flag": null,
     "only_if": null,
-    "arrival_line": null
+    "arrival_line": null,
+    "level": 45,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_d10_lv1",
+    "map_id": "map_d10",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 1,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": "wpn_bow_basic"
+  },
+  {
+    "spawn_id": "spn_d10_lv2",
+    "map_id": "map_d10",
+    "kind": "mook",
+    "enemy_id": "ea_hardened_veteran",
+    "row": 7,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": "wpn_sword_basic"
+  },
+  {
+    "spawn_id": "spn_a10_lv1",
+    "map_id": "map_a10",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 1,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": "wpn_bow_basic"
+  },
+  {
+    "spawn_id": "spn_a10_lv2",
+    "map_id": "map_a10",
+    "kind": "mook",
+    "enemy_id": "ea_hardened_veteran",
+    "row": 7,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 13,
+    "weapon_id": "wpn_sword_basic"
+  },
+  {
+    "spawn_id": "spn_a07_lv1",
+    "map_id": "map_a07",
+    "kind": "mook",
+    "enemy_id": "ea_privateer",
+    "row": 2,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_a07_lv2",
+    "map_id": "map_a07",
+    "kind": "mook",
+    "enemy_id": "ea_relic_hunter",
+    "row": 7,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 9,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_a09_lv1",
+    "map_id": "map_a09",
+    "kind": "mook",
+    "enemy_id": "ea_conscript_levy",
+    "row": 4,
+    "col": 5,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_a09_lv2",
+    "map_id": "map_a09",
+    "kind": "mook",
+    "enemy_id": "ea_relic_hunter",
+    "row": 4,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_a09_lv3",
+    "map_id": "map_a09",
+    "kind": "mook",
+    "enemy_id": "ea_conscript_levy",
+    "row": 6,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 11,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_v21_lv1",
+    "map_id": "map_v21",
+    "kind": "mook",
+    "enemy_id": "ea_swordmaster",
+    "row": 3,
+    "col": 9,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_v21_lv2",
+    "map_id": "map_v21",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 2,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 17,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_v22_lv1",
+    "map_id": "map_v22",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 1,
+    "col": 7,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_v22_lv2",
+    "map_id": "map_v22",
+    "kind": "mook",
+    "enemy_id": "ea_hardened_veteran",
+    "row": 2,
+    "col": 2,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_v22_lv3",
+    "map_id": "map_v22",
+    "kind": "mook",
+    "enemy_id": "ea_hardened_veteran",
+    "row": 3,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 19,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_c21_lv1",
+    "map_id": "map_c21",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 2,
+    "col": 9,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_c21_lv2",
+    "map_id": "map_c21",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 6,
+    "col": 1,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_c21_lv3",
+    "map_id": "map_c21",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 5,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 21,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_ct19_lv1",
+    "map_id": "map_ct19",
+    "kind": "mook",
+    "enemy_id": "ea_bow_knight",
+    "row": 5,
+    "col": 17,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_ct19_lv2",
+    "map_id": "map_ct19",
+    "kind": "mook",
+    "enemy_id": "ea_falcon_knight",
+    "row": 1,
+    "col": 14,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_tp19_lv1",
+    "map_id": "map_tp19",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 3,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_tp19_lv2",
+    "map_id": "map_tp19",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 7,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 25,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_rf20_lv1",
+    "map_id": "map_rf20",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 7,
+    "col": 15,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_rf20_lv2",
+    "map_id": "map_rf20",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 5,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 27,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k21_lv1",
+    "map_id": "map_k21",
+    "kind": "mook",
+    "enemy_id": "ea_falcon_knight",
+    "row": 2,
+    "col": 4,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 30,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k21_lv2",
+    "map_id": "map_k21",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 8,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 30,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k21_lv3",
+    "map_id": "map_k21",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 5,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 30,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k22_lv1",
+    "map_id": "map_k22",
+    "kind": "mook",
+    "enemy_id": "ea_mage_knight",
+    "row": 9,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k22_lv2",
+    "map_id": "map_k22",
+    "kind": "mook",
+    "enemy_id": "ea_wyvern_lord",
+    "row": 3,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k22_lv3",
+    "map_id": "map_k22",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 4,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k22_lv4",
+    "map_id": "map_k22",
+    "kind": "mook",
+    "enemy_id": "ea_grappler",
+    "row": 13,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k22_lv5",
+    "map_id": "map_k22",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 12,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_k22_lv6",
+    "map_id": "map_k22",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 9,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 32,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h31_lv1",
+    "map_id": "map_h31",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 5,
+    "col": 20,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h31_lv2",
+    "map_id": "map_h31",
+    "kind": "mook",
+    "enemy_id": "ea_bow_knight",
+    "row": 6,
+    "col": 17,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h31_lv3",
+    "map_id": "map_h31",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 5,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h31_lv4",
+    "map_id": "map_h31",
+    "kind": "mook",
+    "enemy_id": "ea_grappler",
+    "row": 7,
+    "col": 7,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h31_lv5",
+    "map_id": "map_h31",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 2,
+    "col": 16,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h31_lv6",
+    "map_id": "map_h31",
+    "kind": "mook",
+    "enemy_id": "ea_wyvern_lord",
+    "row": 2,
+    "col": 19,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h33_mercy_lv1",
+    "map_id": "map_h33_mercy",
+    "kind": "mook",
+    "enemy_id": "ea_swordmaster",
+    "row": 2,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_sword_high"
+  },
+  {
+    "spawn_id": "spn_h33_mercy_lv2",
+    "map_id": "map_h33_mercy",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 3,
+    "col": 9,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_bow_high"
+  },
+  {
+    "spawn_id": "spn_h33_mercy_lv3",
+    "map_id": "map_h33_mercy",
+    "kind": "mook",
+    "enemy_id": "ea_grappler",
+    "row": 7,
+    "col": 3,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_brawl_high"
+  },
+  {
+    "spawn_id": "spn_h33_mercy_lv4",
+    "map_id": "map_h33_mercy",
+    "kind": "mook",
+    "enemy_id": "ea_wyvern_lord",
+    "row": 4,
+    "col": 16,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_axe_high"
+  },
+  {
+    "spawn_id": "spn_h33_mercy_lv5",
+    "map_id": "map_h33_mercy",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 7,
+    "col": 14,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_reason_high"
+  },
+  {
+    "spawn_id": "spn_h33_mercy_lv6",
+    "map_id": "map_h33_mercy",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 1,
+    "col": 9,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 37,
+    "weapon_id": "wpn_faith_high"
+  },
+  {
+    "spawn_id": "spn_h34_war1_lv1",
+    "map_id": "map_h34_war1",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 4,
+    "col": 14,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_lance_high"
+  },
+  {
+    "spawn_id": "spn_h34_war1_lv2",
+    "map_id": "map_h34_war1",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 5,
+    "col": 17,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_lance_high"
+  },
+  {
+    "spawn_id": "spn_h34_war1_lv3",
+    "map_id": "map_h34_war1",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 5,
+    "col": 7,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_bow_high"
+  },
+  {
+    "spawn_id": "spn_h34_war1_lv4",
+    "map_id": "map_h34_war1",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 4,
+    "col": 5,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_faith_high"
+  },
+  {
+    "spawn_id": "spn_h34_war1_lv5",
+    "map_id": "map_h34_war1",
+    "kind": "mook",
+    "enemy_id": "ea_swordmaster",
+    "row": 6,
+    "col": 9,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 39,
+    "weapon_id": "wpn_sword_high"
+  },
+  {
+    "spawn_id": "spn_h34_war2_lv1",
+    "map_id": "map_h34_war2",
+    "kind": "mook",
+    "enemy_id": "ea_falcon_knight",
+    "row": 3,
+    "col": 4,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_lance_high"
+  },
+  {
+    "spawn_id": "spn_h34_war2_lv2",
+    "map_id": "map_h34_war2",
+    "kind": "mook",
+    "enemy_id": "ea_wyvern_lord",
+    "row": 3,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_axe_high"
+  },
+  {
+    "spawn_id": "spn_h34_war2_lv3",
+    "map_id": "map_h34_war2",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 5,
+    "col": 3,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_reason_high"
+  },
+  {
+    "spawn_id": "spn_h34_war2_lv4",
+    "map_id": "map_h34_war2",
+    "kind": "mook",
+    "enemy_id": "ea_mage_knight",
+    "row": 4,
+    "col": 15,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_reason_high"
+  },
+  {
+    "spawn_id": "spn_h34_war2_lv5",
+    "map_id": "map_h34_war2",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 5,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 41,
+    "weapon_id": "wpn_faith_high"
+  },
+  {
+    "spawn_id": "spn_h34_war3_lv1",
+    "map_id": "map_h34_war3",
+    "kind": "mook",
+    "enemy_id": "ea_jaguar_knight",
+    "row": 7,
+    "col": 5,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h34_war3_lv2",
+    "map_id": "map_h34_war3",
+    "kind": "mook",
+    "enemy_id": "ea_jaguar_knight",
+    "row": 7,
+    "col": 16,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_h34_war3_lv3",
+    "map_id": "map_h34_war3",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 5,
+    "col": 8,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_reason_high"
+  },
+  {
+    "spawn_id": "spn_h34_war3_lv4",
+    "map_id": "map_h34_war3",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 3,
+    "col": 12,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_bow_high"
+  },
+  {
+    "spawn_id": "spn_h34_war3_lv5",
+    "map_id": "map_h34_war3",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 3,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_faith_high"
+  },
+  {
+    "spawn_id": "spn_h34_war3_lv6",
+    "map_id": "map_h34_war3",
+    "kind": "mook",
+    "enemy_id": "ea_bow_knight",
+    "row": 8,
+    "col": 19,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_bow_high"
+  },
+  {
+    "spawn_id": "spn_e31_lv1",
+    "map_id": "map_e31",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 6,
+    "col": 14,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e31_lv2",
+    "map_id": "map_e31",
+    "kind": "mook",
+    "enemy_id": "ea_mage_knight",
+    "row": 5,
+    "col": 18,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e31_lv3",
+    "map_id": "map_e31",
+    "kind": "mook",
+    "enemy_id": "ea_grappler",
+    "row": 7,
+    "col": 3,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e31_lv4",
+    "map_id": "map_e31",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 6,
+    "col": 7,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e31_lv5",
+    "map_id": "map_e31",
+    "kind": "mook",
+    "enemy_id": "ea_falcon_knight",
+    "row": 4,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e31_lv6",
+    "map_id": "map_e31",
+    "kind": "mook",
+    "enemy_id": "ea_wyvern_lord",
+    "row": 3,
+    "col": 16,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 35,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv1",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_falcon_knight",
+    "row": 2,
+    "col": 8,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_lance_high"
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv2",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_paladin",
+    "row": 8,
+    "col": 21,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_lance_high"
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv3",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 6,
+    "col": 11,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_reason_high"
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv4",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_jaguar_knight",
+    "row": 6,
+    "col": 4,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv5",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_sniper",
+    "row": 6,
+    "col": 17,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_bow_high"
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv6",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_wyvern_lord",
+    "row": 1,
+    "col": 22,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_axe_high"
+  },
+  {
+    "spawn_id": "spn_e32_sanctified_lv7",
+    "map_id": "map_e32_sanctified",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 5,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_faith_high"
+  },
+  {
+    "spawn_id": "spn_e32_perverse_lv1",
+    "map_id": "map_e32_perverse",
+    "kind": "mook",
+    "enemy_id": "ea_swordmaster",
+    "row": 10,
+    "col": 6,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_sword_high"
+  },
+  {
+    "spawn_id": "spn_e32_perverse_lv2",
+    "map_id": "map_e32_perverse",
+    "kind": "mook",
+    "enemy_id": "ea_warlock",
+    "row": 5,
+    "col": 13,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_reason_high"
+  },
+  {
+    "spawn_id": "spn_e32_perverse_lv3",
+    "map_id": "map_e32_perverse",
+    "kind": "mook",
+    "enemy_id": "ea_jaguar_knight",
+    "row": 11,
+    "col": 17,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e32_perverse_lv4",
+    "map_id": "map_e32_perverse",
+    "kind": "mook",
+    "enemy_id": "ea_jaguar_knight",
+    "row": 11,
+    "col": 7,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": null
+  },
+  {
+    "spawn_id": "spn_e32_perverse_lv5",
+    "map_id": "map_e32_perverse",
+    "kind": "mook",
+    "enemy_id": "ea_bishop",
+    "row": 5,
+    "col": 10,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_faith_high"
+  },
+  {
+    "spawn_id": "spn_e32_perverse_lv6",
+    "map_id": "map_e32_perverse",
+    "kind": "mook",
+    "enemy_id": "ea_bow_knight",
+    "row": 5,
+    "col": 18,
+    "spawn_interval": null,
+    "max_waves": null,
+    "wave_size": 1,
+    "notes": "DRAFTED 2026-12-31: here from the start (LEVEL_CURVE_DESIGN.md).",
+    "drop_weapon_id": null,
+    "recruit_unit_id": null,
+    "recruit_by_id": null,
+    "recruit_reply": null,
+    "runs_within": null,
+    "run_to_row": null,
+    "run_to_col": null,
+    "keepsake": null,
+    "outcome_flag": null,
+    "only_if": null,
+    "arrival_line": null,
+    "level": 43,
+    "weapon_id": "wpn_bow_high"
   }
 ]

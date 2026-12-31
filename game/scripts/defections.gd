@@ -122,6 +122,7 @@ func _return(r: Dictionary) -> String:
 	if not rec.get("carried", []).is_empty():
 		GameState.inventories[uid] = (rec["carried"] as Array).duplicate(true)
 	rec["state"] = "returned"
+	Progression.catch_up(uid)              # the company went on learning without them
 	rec["carried"] = []
 	return "%s comes back to the company, weapons and all." % _unit_name(uid)
 
@@ -154,6 +155,8 @@ func _archetype(r: Dictionary, rec: Dictionary) -> Dictionary:
 	for stat in Progression.STATS:
 		a[stat] = int(st.get(stat, 1))
 	a["weapon_id"] = null
+	var urow = Canon.find_by("units", "unit_id", r["unit_id"])
+	a["growth_profile_id"] = urow.get("growth_profile_id") if urow != null else null
 	a["movement_skill"] = cls.get("movement_skill") if cls != null else null
 	return a
 

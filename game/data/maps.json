@@ -34,7 +34,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 3
   },
   {
     "map_id": "map_d02",
@@ -71,7 +72,8 @@
     "visits": "1,14:wpn_throwing_knives",
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 5
   },
   {
     "map_id": "map_d03",
@@ -108,7 +110,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 6
   },
   {
     "map_id": "map_a01",
@@ -145,7 +148,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 3
   },
   {
     "map_id": "map_a02",
@@ -182,7 +186,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 5
   },
   {
     "map_id": "map_a03",
@@ -219,7 +224,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 7
   },
   {
     "map_id": "map_x11",
@@ -256,7 +262,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 15
   },
   {
     "map_id": "map_b15",
@@ -293,7 +300,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 23
   },
   {
     "map_id": "map_d05",
@@ -330,7 +338,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 9
   },
   {
     "map_id": "map_f00",
@@ -367,7 +376,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_v21",
@@ -404,7 +414,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 17
   },
   {
     "map_id": "map_v22",
@@ -441,7 +452,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 19
   },
   {
     "map_id": "map_c21",
@@ -478,7 +490,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 21
   },
   {
     "map_id": "map_m21",
@@ -515,7 +528,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 17
   },
   {
     "map_id": "map_m22",
@@ -552,7 +566,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 19
   },
   {
     "map_id": "map_r16",
@@ -589,7 +604,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 24
   },
   {
     "map_id": "map_e31",
@@ -602,7 +618,7 @@
     "chapter_id": "ch_e31",
     "design_note": "Terrain/encounter_spawns/scene built (Act3 fleshing-out pass). Buildup chapter for the Enlightened One's ascension fork (sect_road, CANON per the_claimant). MAP LAWS' 20x25-30x20 Act 3 sizing band is aimed for loosely, not hit exactly, for a skeleton pass.",
     "reuse_in_act3": "no",
-    "reinforcement_source": "den",
+    "reinforcement_source": "none",
     "den_capturable": "yes",
     "min_solution_units": 3,
     "boss_gated_until_turn": 0,
@@ -626,7 +642,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 35
   },
   {
     "map_id": "map_e32_sanctified",
@@ -639,7 +656,7 @@
     "chapter_id": "ch_e32_sanctified",
     "design_note": "Terrain/encounter_spawns/scene built (Act3 fleshing-out pass). end_sanctified terminal: 'NOT a boss fight against him. The party fights the deposed patrons of the Hundred Cities -- the full Lesser Key roster, ranks and legions made literal and playable for the first time -- as they resist being absorbed.' No specific roster is invented here -- that's real future content (a Lesser Key enemy set), not stubbed in this pass. GOAL DRAFTED 2026-12-31: hold until turn 10. TK: what ends the fight?",
     "reuse_in_act3": "no",
-    "reinforcement_source": "den",
+    "reinforcement_source": "none",
     "den_capturable": "yes",
     "min_solution_units": 4,
     "boss_gated_until_turn": 0,
@@ -663,7 +680,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 43
   },
   {
     "map_id": "map_e32_perverse",
@@ -700,7 +718,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 43
   },
   {
     "map_id": "map_h31",
@@ -713,7 +732,7 @@
     "chapter_id": "ch_h31",
     "design_note": "Terrain/encounter_spawns/scene built (Act3 fleshing-out pass). end_hierophant's shared lead-up: 'the defense scenario is a literal conquest.' sect_id on ch_h31 is resolved to sect_march -- see the_hierophant tab. GOAL DRAFTED 2026-12-31: bring down the General at the far end of the siege road; it cannot be waited out. TK: where is the Hierophant in this battle, and who takes him alive?",
     "reuse_in_act3": "no",
-    "reinforcement_source": "den",
+    "reinforcement_source": "none",
     "den_capturable": "yes",
     "min_solution_units": 3,
     "boss_gated_until_turn": 0,
@@ -737,7 +756,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 35
   },
   {
     "map_id": "map_h33_mercy",
@@ -750,7 +770,7 @@
     "chapter_id": "ch_h33_mercy",
     "design_note": "Terrain/encounter_spawns/scene built (Act3 fleshing-out pass). end_hierophant_mercy terminal: 'the movement goes underground and finishes what got interrupted -- A SECOND, LATER BATTLE... deliberately convergent iconography with end_perverse and the Idol' -- worth a visual callback to map_e32_perverse whenever this gets built past skeleton. GOAL DRAFTED 2026-12-31: the goal is at the foot of the hidden image, inside the narrow street, so only people on foot (or in the air) can take it.",
     "reuse_in_act3": "no",
-    "reinforcement_source": "den",
+    "reinforcement_source": "none",
     "den_capturable": "yes",
     "min_solution_units": 2,
     "boss_gated_until_turn": 0,
@@ -774,7 +794,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 37
   },
   {
     "map_id": "map_h34_war1",
@@ -811,7 +832,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 39
   },
   {
     "map_id": "map_h34_war2",
@@ -848,7 +870,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 41
   },
   {
     "map_id": "map_h34_war3",
@@ -861,7 +884,7 @@
     "chapter_id": "ch_h34_war3",
     "design_note": "Terrain/encounter_spawns/scene built (Act3 fleshing-out pass). Third and closing chapter of the invented War arc -- see map_h34_war1's note. Switched to 'seize' from 'survive' for the closing chapter -- a war ends by taking the field, not just outlasting it. GOAL DRAFTED 2026-12-31: the warlord stands on the goal, on the high ground, where nobody can ride. TK: is the warlord somebody?",
     "reuse_in_act3": "no",
-    "reinforcement_source": "den",
+    "reinforcement_source": "none",
     "den_capturable": "yes",
     "min_solution_units": 3,
     "boss_gated_until_turn": 0,
@@ -885,7 +908,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 43
   },
   {
     "map_id": "map_p_poemen",
@@ -922,7 +946,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 10
   },
   {
     "map_id": "map_p_pambo",
@@ -959,7 +984,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 12
   },
   {
     "map_id": "map_p_shadhavar",
@@ -996,7 +1022,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 12
   },
   {
     "map_id": "map_p_simurgh",
@@ -1033,7 +1060,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 10
   },
   {
     "map_id": "map_p_karkadann",
@@ -1070,7 +1098,8 @@
     "visits": null,
     "retrieve_tile": "3,8",
     "retrieve_item": "the silkroot",
-    "must_escape_ids": "u_avatar|u_ricberta"
+    "must_escape_ids": "u_avatar|u_ricberta",
+    "party_level": 8
   },
   {
     "map_id": "map_p_anzu",
@@ -1107,7 +1136,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 16
   },
   {
     "map_id": "map_p_huma",
@@ -1144,7 +1174,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 16
   },
   {
     "map_id": "map_p_buried_works",
@@ -1181,7 +1212,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 15
   },
   {
     "map_id": "map_d07",
@@ -1218,7 +1250,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 11
   },
   {
     "map_id": "map_d10",
@@ -1255,7 +1288,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 13
   },
   {
     "map_id": "map_a07",
@@ -1292,7 +1326,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 9
   },
   {
     "map_id": "map_a09",
@@ -1329,7 +1364,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 11
   },
   {
     "map_id": "map_a10",
@@ -1366,7 +1402,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 13
   },
   {
     "map_id": "map_k21",
@@ -1403,7 +1440,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 30
   },
   {
     "map_id": "map_k22",
@@ -1440,7 +1478,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 32
   },
   {
     "map_id": "map_ct19",
@@ -1477,7 +1516,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 25
   },
   {
     "map_id": "map_tp19",
@@ -1514,7 +1554,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 25
   },
   {
     "map_id": "map_rf20",
@@ -1551,7 +1592,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": 27
   },
   {
     "map_id": "map_f01",
@@ -1588,7 +1630,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_f02",
@@ -1625,7 +1668,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_forest",
@@ -1662,7 +1706,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_town",
@@ -1699,7 +1744,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_castle",
@@ -1736,7 +1782,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_gorge",
@@ -1773,7 +1820,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_port",
@@ -1810,7 +1858,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_medina",
@@ -1847,7 +1896,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_kasbah",
@@ -1884,7 +1934,8 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   },
   {
     "map_id": "map_t_cave",
@@ -1921,6 +1972,7 @@
     "visits": null,
     "retrieve_tile": null,
     "retrieve_item": null,
-    "must_escape_ids": null
+    "must_escape_ids": null,
+    "party_level": null
   }
 ]

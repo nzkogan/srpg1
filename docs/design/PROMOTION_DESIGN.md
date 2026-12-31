@@ -3,6 +3,9 @@
 Status: **implemented** (first-pass numbers, all tunable in `canon.xlsx`). Drafted 2026-10-05; revised
 after the decisions below; the paragon tier and save/load added 2026-10-06; the Capture action 2026-10-07; Shove and Smite 2026-10-08; collision damage 2026-10-09; Bribe 2026-10-10; the miasma and delivery deeds 2026-10-12; the dispersal and talk deeds 2026-10-13; mid-map saves 2026-10-15; the Immortal and certified movement on the map 2026-10-16. (The forge is in FORGE_DESIGN.md.) Everything here is a design proposal, not setting canon.
 
+**2026-12-31:** a normal playthrough now ends at level 40 to 45. The EXP for winning a map, the gold and the late fees are in
+`LEVEL_CURVE_DESIGN.md`, which wins where the two differ.
+
 ## The goal
 
 In the GBA Fire Emblems promotion has a right answer you can get wrong: level resets, both classes cap at
@@ -29,10 +32,10 @@ the earliest you may *certify*, not a wall: an unpromoted unit keeps levelling f
 fight earns `clamp(10 + 3 x (enemy level - unit level), 1, 30)`, and a kill adds `clamp(30 + 5 x diff, 0, 60)`.
 Level-ups roll the unit's own growth profile (`growths`), +5 on every stat once promoted.
 
-**Certification (promotion).** Available from level 15. It costs gold: **300 at level 15, plus 100 for every
+**Certification (promotion).** Available from level 15. It costs gold: **300 at level 15, plus 50 for every
 level after.** Because levels never reset and nothing is capped, the *only* thing waiting changes is the price
 -- the earliest moment is simply the cheapest, and the barracks screen says so ("every level you wait adds
-100"). What you get, all at once:
+50"). What you get, all at once:
 
 - a flat **+25 stat jump** (HP 4, Str 3, Mag 2, Dex 4, Spd 3, Lck 2, Def 4, Res 3), calibrated from canon's own
   numbers: a trained recruit that levels 5 -> 15 totals ~97.5 stats while the order-tier baseline for the same
@@ -90,10 +93,9 @@ empty. Effects are flat hit / avoid / crit / dodge / damage / guard / attack spe
 forecast. Only passive combat effects: canon's map-action skills (Shove, Steal, Refresh, Provoke) need systems
 that don't exist.
 
-**Gold.** End-map income: **200 + 15 per enemy defeated, x1.5 with Hedron alive** (his class is canon's
-"end-map income"), once per map per playthrough. Roughly 240 a map over Acts 1-2, so ~4,800 by the end of
-Act 2 against ~3,600 to certify twelve units at 300 -- enough to certify almost everyone around level 15-17,
-not enough to do it carelessly.
+**Gold.** End-map income: **200 + 40 per level of the map + 15 per enemy defeated, x1.5 with Hedron alive** (his class is canon's
+"end-map income"), once per map per playthrough. The auto-player certifies nearly everyone by chapter 12 and has a
+third to a half of its people in paragon classes by the end.
 
 ## The paragon tier (second certification)
 
@@ -101,7 +103,7 @@ Canon's paragon classes are "lv30+, deed-gated". The same principles apply: no c
 moment is the cheapest, and nothing can be missed.
 
 - **Requirements** (the barracks shows them as a ticked checklist): already certified, **level 30**, **one deed
-  that gates paragon**, and the fee -- **1000 gold at level 30, +150 for every level after**.
+  that gates paragon**, and the fee -- **1000 gold at level 30, +75 for every level after**.
 - **Deeds** are canon's epithets whose `gates_paragon` is "yes": boss kill, solo hold, no-hit map, capture. They are
   recorded during play per unit, **kept for the whole playthrough and never expire**, and announced the first time
   a unit earns one. Recordable now (`epithets.tracked`): *boss kill* (the killing blow on a boss that only this
@@ -345,7 +347,7 @@ paused).
 | Rule set | What delaying promotion does |
 |---|---|
 | GBA-style (reset, 20/20 caps) | gains first-class levels (up to ~6 stat points) -- the 20/20 itch |
-| This design | gains nothing and costs +100 gold a level; stays free of any cap, so a deliberate solo build is still legal |
+| This design | gains nothing and costs +50 gold a level; stays free of any cap, so a deliberate solo build is still legal |
 
 A unit that waits loses nothing it can't pay for, a unit that certifies at 15 gets the +25, the movement type,
 the +5 growth and the silver weapons immediately, and nobody has to optimise a level number to feel good about it.

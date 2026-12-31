@@ -34,6 +34,6 @@ freeze, at Nick's request.
 ## Not built
 
 - Any mark on the map for Pass or zones (Antigravity's, in the battle UI brief).
-- Enemies with Pass. An enemy gets either skill from `enemy_archetypes.movement_skill`; the armored ones have zones (`HEAVY_ARMOR_DESIGN.md`).
+- Any mark for Pass matters more now: two enemies have it, the Grappler and the Jaguar knight (`LEVEL_CURVE_DESIGN.md`). An enemy gets either skill from `enemy_archetypes.movement_skill`; the armored ones have zones (`HEAVY_ARMOR_DESIGN.md`).
 - The 3D prologue, which has its own movement (`f00_board.gd`).
 - The auto-player doesn't hold a choke point or use armor as a wall on purpose.

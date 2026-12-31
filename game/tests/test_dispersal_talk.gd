@@ -350,7 +350,7 @@ func _run() -> void:
 	m.enemies[1].defeated = true; m.enemies[1]["routed"] = true
 	m.enemies[2].defeated = true; m.enemies[2]["talked"] = true
 	m._settle_rewards()
-	check(_gs.gold == 200 + 15 + 10 + 20, "the map pays each outcome at its own rate (gold %d)" % _gs.gold)
+	check(_gs.gold == 200 + 40 * _p.map_level(m.map_id) + 15 + 10 + 20, "the map pays each outcome at its own rate (gold %d)" % _gs.gold)
 	m.queue_free()
 	await process_frame
 

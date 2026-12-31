@@ -1,7 +1,8 @@
 # map_h34_war2 -- The War: Second Front   20 x 14
-# Reads top to bottom (row0 = top). Deliberately similar to map_h34_war1 --
-# grinding, near-identical fronts is the point of an attritional war arc.
+# Reads top to bottom (row0 = top). The same war as
+# map_h34_war1, on different ground: a river line.
 #   . front line (foot)   d flank road (riding)
+#   c river (flying only)   F ford (foot only)   a footbridge, one tile   d the road bridge (ground DRAFTED 2026-12-31, LEVEL_CURVE_DESIGN.md)
 
 ............dddddddd
 ............dddddddd
@@ -11,7 +12,7 @@
 ............dddddddd
 ............dddddddd
 ............dddddddd
-............dddddddd
+cccFFcccccaccccddccc
 ............dddddddd
 ............dddddddd
 ............dddddddd

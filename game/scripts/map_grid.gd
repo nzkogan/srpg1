@@ -552,7 +552,7 @@ func _spawn_encounter() -> void:
 		if row["kind"] == "den":
 			dens.append({"spawn_row": row, "waves_spawned": 0})
 			continue
-		var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
+		var archetype := _archetype_for(row)
 		if archetype.is_empty():
 			continue
 		if row.get("recruit_unit_id") != null and not _recruit_waits(str(row["recruit_unit_id"])):
@@ -561,6 +561,14 @@ func _spawn_encounter() -> void:
 		if row.get("arrival_line") != null:
 			_intro_lines.append(str(row["arrival_line"]))
 	_spawn_lieutenants(next_id)
+
+## The enemy a spawn row puts on the map: its archetype, at the row's own level and with the row's own weapon where it has them.
+func _archetype_for(row: Dictionary) -> Dictionary:
+	var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
+	if archetype.is_empty():
+		return archetype
+	var at = row.get("level")
+	return Progression.enemy_at_level(archetype, int(at) if at != null else int(archetype.get("level", 1)), row.get("weapon_id"))
 
 ## Rows with encounter_spawns.only_if ("flag_id=value") are on the map only if that is how things went earlier.
 func _spawn_applies(row: Dictionary) -> bool:
@@ -582,7 +590,9 @@ func _spawn_lieutenants(next_id: int) -> void:
 				break
 			anchor = e.pos if anchor == Vector2i(grid[0].length() / 2, grid.size() / 2) else anchor
 		var spot := _free_tile_near(anchor, str(lt["archetype"].get("movement_type", "infantry")))
-		next_id = _spawn_enemy_instance(lt["archetype"], spot, "mook", next_id)
+		# they went on fighting for the other side: never weaker than the map they stand on
+		var lt_row := Progression.enemy_at_level(lt["archetype"], maxi(int(lt["archetype"]["level"]), Progression.map_level(map_id)))
+		next_id = _spawn_enemy_instance(lt_row, spot, "mook", next_id)
 		enemies[-1]["defector"] = lt["defection_id"]
 		_intro_lines.append(Defections.intro_line(lt))
 
@@ -648,7 +658,7 @@ func _process_dens() -> void:
 		var max_waves = row.get("max_waves")
 		if max_waves != null and den.waves_spawned >= int(max_waves):
 			continue
-		var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
+		var archetype := _archetype_for(row)
 		if archetype.is_empty():
 			continue
 		var wave_size := int(row["wave_size"])
@@ -1269,6 +1279,7 @@ func _settle_rewards() -> String:
 			else:
 				kills += 1
 	var factor := unit_positions.has("u_hedron")
+	var first_win := not GameState.income_claimed.has(map_id)
 	var gold := Progression.award_income(map_id, kills, factor, captures, routs, talks)
 	var parts: Array[String] = []
 	if gold > 0:
@@ -1279,11 +1290,27 @@ func _settle_rewards() -> String:
 			parts.append("Column B's supply attachment: +%d gold." % attach)
 	if Deputy.supply_withheld() and Deputy.supply_attachment_gold(map_id) == 0 and _is_column_b():
 		parts.append("Column B's supply attachment is withheld (you contested the crown's deputy).")
+	if first_win:
+		parts.append(_settle_victory_exp())
 	parts.append_array(_no_hit_deeds())
 	var unlocked := Progression.on_map_won(map_id)
 	if not unlocked.is_empty():
 		parts.append("Class unlocked: %s." % ", ".join(unlocked))
-	return " ".join(parts)
+	return " ".join(parts.filter(func(x): return x != ""))
+
+## The whole company learns from a win, once a map (Progression.victory_exp). Returns the line to show ("" if nobody rose).
+func _settle_victory_exp() -> String:
+	var rng := rng_override
+	if rng == null:
+		rng = RandomNumberGenerator.new()
+		rng.randomize()
+	var fielded: Array = units.map(func(u): return str(u.get("punit_id", "")))
+	var rose := Progression.award_victory(Progression.map_level(map_id), fielded, rng)
+	if rose.is_empty():
+		return ""
+	var ids: Array = rose.keys()
+	ids.sort_custom(func(a, b): return rose[a] > rose[b])
+	return "Levels: %s." % ", ".join(ids.map(func(u): return "%s %d" % [_canon_name(u), rose[u]]))
 
 func _is_column_b() -> bool:
 	var chapter = Canon.find_by("chapters", "chapter_id", _chapter_id())
@@ -1854,7 +1881,7 @@ func _trip_mine(inst: Dictionary) -> void:
 	if view != null:
 		view.remove_mine(inst.pos)
 	var hp_before: int = inst.hp
-	inst.hp = maxi(0, int(inst.hp) - Progression.mine_damage())
+	inst.hp = maxi(0, int(inst.hp) - Progression.mine_damage(Progression.level(by)))
 	_note_damage(inst, by, hp_before)
 	var line := "A mine goes off under the %s (%d damage)." % [inst.archetype.get("name", "enemy"), hp_before - int(inst.hp)]
 	if inst.hp == 0:

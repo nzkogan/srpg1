@@ -875,6 +875,29 @@ def main():
             fail("c07", "blocking", f"enemy_archetypes.{r['enemy_id']}",
                  f"weapon_tier '{r.get('weapon_tier')}' is not one of {WEAPON_TIERS}")
 
+    # --- c07z the level curve: every campaign map says what level the company
+    #     should be, a spawn with a level needs an enemy that knows how to grow,
+    #     and a spawn's own weapon must suit its enemy -----------------------
+    level_of = {m["map_id"]: m.get("party_level") for m in tabs["maps"]}
+    for ch in tabs["chapters"]:
+        if ch.get("map_id") and str(ch.get("act")) in ("1", "2", "3", "paralogue") and not level_of.get(ch["map_id"]):
+            fail("c07", "blocking", f"maps.{ch['map_id']}", "is a campaign map without a party_level")
+    foes = {e["enemy_id"]: e for e in tabs["enemy_archetypes"]}
+    profiles = {g["profile_id"] for g in tabs["growths"]}
+    arms = {w["weapon_id"]: w for w in tabs["weapons"]}
+    for e in tabs["enemy_archetypes"]:
+        if e.get("growth_profile_id") and e["growth_profile_id"] not in profiles:
+            fail("c07", "blocking", f"enemy_archetypes.{e['enemy_id']}", f"growth_profile_id '{e['growth_profile_id']}' does not exist")
+    for r in tabs["encounter_spawns"]:
+        foe = foes.get(r.get("enemy_id"), {})
+        if r.get("level") not in (None, ""):
+            if not str(r["level"]).isdigit() or int(r["level"]) < 1:
+                fail("c07", "blocking", f"encounter_spawns.{r['spawn_id']}", f"level '{r['level']}' must be a whole number from 1")
+            elif not foe.get("growth_profile_id"):
+                fail("c07", "blocking", f"encounter_spawns.{r['spawn_id']}", f"has a level, but {r.get('enemy_id')} has no growth_profile_id")
+        if r.get("weapon_id") and arms.get(r["weapon_id"], {}).get("art") != foe.get("weapon_art"):
+            fail("c07", "blocking", f"encounter_spawns.{r['spawn_id']}", f"weapon_id '{r['weapon_id']}' does not exist or is not what {r.get('enemy_id')} uses")
+
     # --- c07f encounter_spawns: map_id/enemy_id must resolve, kind must be
     #     real, row/col must be within that map's width/height, den rows must
     #     carry a spawn_interval/wave_size --------------------------------

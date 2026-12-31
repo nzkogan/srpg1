@@ -1,5 +1,7 @@
 # Heavy armor and the rapier
 
+**Later the same day** the enemies here grew to each map's level (`LEVEL_CURVE_DESIGN.md`), so the results below are out of date.
+
 Nick, 2026-12-31: "We need to assign probably at least one heavy armor unit on every second half map; we probably also need a
 rapier type weapon so swordwielders can do something against armored units; rapiers are frequently OP in vanilla Fire Emblem, we
 should weaken it a little". On who they are: "Indicates their class mostly, we don’t need to overexplain enemy army composition,

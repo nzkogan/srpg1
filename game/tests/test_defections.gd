@@ -112,7 +112,8 @@ func _run() -> void:
 	var lts: Array = m.enemies.filter(func(e): return e.has("defector"))
 	check(lts.size() == 1 and lts[0].archetype["name"] == "Waldrada" and lts[0].kind == "mook" and lts[0]["defector"] == "def_waldrada", "she stands on the Vashti map as a lieutenant -- never the boss")
 	var a: Dictionary = lts[0].archetype
-	check(a["level"] == 12 and a["hp"] == stats_before["hp"] and a["str"] == stats_before["str"] and lts[0].hp == stats_before["hp"], "with the stats she left with")
+	var grown: int = _p.map_level("map_v22")
+	check(grown > 12 and a["level"] == grown and a["hp"] > stats_before["hp"] and a["str"] > stats_before["str"] and lts[0].hp == a["hp"], "with the stats she left with, grown to the map's level (12 to %d)" % grown)
 	check(m.info_label.text.contains("Waldrada stands near the seal as a lieutenant: Untouched, Taker."), "and the pre-battle line lists her titles (%s)" % m.info_label.text.get_slice("\n", 0))
 	check(m._enemy_weapon(lts[0]).get("weapon_id", "x") != "x" and not m._enemy_weapon(lts[0]).is_empty(), "she has a weapon to fight with")
 	# captured / spared doesn't end it; killed does
@@ -222,7 +223,7 @@ func _run() -> void:
 	_gs.reset()
 	check(_gs.validate(snap) == "", "a save with a defection validates")
 	_gs.from_dict(snap)
-	check(_d.is_gone("u_anselm") and _gs.defections["def_anselm"]["level"] == 10 and typeof(_gs.defections["def_anselm"]["level"]) == TYPE_INT, "and Anselm is still gone after a load, with integer levels")
+	check(_d.is_gone("u_anselm") and _gs.defections["def_anselm"]["level"] >= 10 and typeof(_gs.defections["def_anselm"]["level"]) == TYPE_INT, "and Anselm is still gone after a load, with integer levels")
 	# suspended battles keep the lieutenant
 	m = await _map("map_k21", ["u_jost"], [Vector2i(2, 14)])
 	var st: Dictionary = JSON.parse_string(JSON.stringify(m.capture_state()))

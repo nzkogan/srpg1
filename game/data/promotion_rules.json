@@ -13,7 +13,7 @@
   },
   {
     "param_id": "prm_fee_per_level",
-    "value": 100,
+    "value": 50,
     "text": null,
     "notes": "Extra gold per level past promote_min_level -- the later you certify, the dearer it is, so promoting early is simply cheapest."
   },
@@ -223,7 +223,7 @@
   },
   {
     "param_id": "prm_paragon_fee_per_level",
-    "value": 150,
+    "value": 75,
     "text": null,
     "notes": "Extra gold per level past paragon_min_level (same \"earliest is cheapest\" rule as the first tier)."
   },
@@ -856,5 +856,47 @@
     "value": 4,
     "text": null,
     "notes": "Appeasing by vigil: the unit who keeps it sits out the next chapter; this many other fielded units must remain in the company."
+  },
+  {
+    "param_id": "prm_win_exp_base",
+    "value": 130,
+    "text": null,
+    "notes": "EXP for winning a map, to the whole company, once a map: clamp(win_exp_base + win_exp_per_level x (maps.party_level - unit level), 0, win_exp_max). A unit at the map's level gains a level and a third. DRAFTED 2026-12-31."
+  },
+  {
+    "param_id": "prm_win_exp_per_level",
+    "value": 60,
+    "text": null,
+    "notes": "See win_exp_base: more for each level a unit is behind the map, less for each it is ahead. DRAFTED."
+  },
+  {
+    "param_id": "prm_win_exp_max",
+    "value": 400,
+    "text": null,
+    "notes": "See win_exp_base. DRAFTED."
+  },
+  {
+    "param_id": "prm_win_exp_bench_pct",
+    "value": 75,
+    "text": null,
+    "notes": "Percent of win_exp earned by those with the company who sat the map out. DRAFTED."
+  },
+  {
+    "param_id": "prm_enemy_growth_bonus",
+    "value": 18,
+    "text": null,
+    "notes": "Added to every growth rate (percentage points) of an enemy grown past its archetype's level. The one dial for how hard the later maps hit. DRAFTED."
+  },
+  {
+    "param_id": "prm_income_per_level",
+    "value": 40,
+    "text": null,
+    "notes": "Extra gold for winning a map, for each of its party_level: certification, paragon and silver cost far more than the opening chapters pay. DRAFTED."
+  },
+  {
+    "param_id": "prm_mine_damage_per_level",
+    "value": 0.4,
+    "text": null,
+    "notes": "Sapper: extra mine damage for each level the Sapper is past 5. DRAFTED."
   }
 ]

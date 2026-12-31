@@ -57,7 +57,7 @@ func _total(d: Dictionary) -> int:
 	return n
 
 func _params_and_state() -> void:
-	check(_p.param("promote_min_level") == 15 and _p.param("fee_base") == 300 and _p.param("fee_per_level") == 100, "promotion parameters load from canon")
+	check(_p.param("promote_min_level") == 15 and _p.param("fee_base") == 300 and _p.param("fee_per_level") == 50, "promotion parameters load from canon")
 	check(_p._shapes.keys().size() == 4 and _p._shapes["armor"]["def"] == 3 and _p._shapes["infantry"].is_empty(), "movement shapes load (infantry has none)")
 	for mv in _p._shapes:
 		var sum := 0
@@ -192,7 +192,7 @@ func _income_and_unlocks() -> void:
 	check(not _p.is_class_unlocked("cls_spellblade") and _p.on_map_won("map_r16") == ["Spellblade", "Arcane Knight", "Battlemage", "Sagittarian", "Chevalier", "Monk", "Cestus", "Guardian", "Warden", "Kyudoka", "Vanguard", "Astrata"], "the twelve classes named for the crests stay locked until Sarn")
 
 func _certification() -> void:
-	check(_p.promotion_fee(15) == 300 and _p.promotion_fee(16) == 400 and _p.promotion_fee(20) == 800, "fee: 300 at 15, +100 a level after")
+	check(_p.promotion_fee(15) == 300 and _p.promotion_fee(16) == 350 and _p.promotion_fee(20) == 550, "fee: 300 at 15, +50 a level after")
 	check(_p.promotion_fee(10) == 300, "never below the base")
 	var opts: Array = _p.promotion_options("u_jost")
 	var names: Array = []
@@ -244,7 +244,7 @@ func _certification() -> void:
 	_reset(); _gs.gold = 5000
 	_p.state("u_ricberta"); _gs.progression["u_ricberta"]["level"] = 20
 	r = _p.promote("u_ricberta", "cls_general")
-	check(r["ok"] and r["fee"] == 800 and _gs.gold == 4200, "at level 20 the fee is 800 (later costs more)")
+	check(r["ok"] and r["fee"] == 550 and _gs.gold == 4450, "at level 20 the fee is 550 (later costs more)")
 	# the unlocked hybrid becomes available
 	_reset(); _gs.gold = 5000
 	_p.state("u_jost"); _gs.progression["u_jost"]["level"] = 15
@@ -302,7 +302,7 @@ func _recertification() -> void:
 		names.append(o["name"])
 	check(names.size() == 3 and names.has("Warrior") and names.has("Housecarl") and names.has("Wyvern lord") and not names.has("Axe knight") and not names.has("Billman"),
 		"recertify: the other three order classes of the same art (%s)" % str(names))
-	check(_p.recert_fee(15) == 150 and _p.recert_fee(20) == 400, "recertifying costs half the promotion fee (150 at 15)")
+	check(_p.recert_fee(15) == 150 and _p.recert_fee(20) == 275, "recertifying costs half the promotion fee (150 at 15)")
 	var gains_before: Dictionary = _gs.progression["u_jost"]["gains"].duplicate()
 	var level_before: int = _p.level("u_jost")
 	var r: Dictionary = _p.recertify("u_jost", "cls_housecarl")   # armor

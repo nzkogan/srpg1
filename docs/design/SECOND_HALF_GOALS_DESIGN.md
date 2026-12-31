@@ -1,5 +1,7 @@
 # Goals for the second half maps
 
+**Later the same day** the enemies on these maps changed (`LEVEL_CURVE_DESIGN.md`). The goals are the same; the results below are out of date.
+
 2026-12-31. Five maps couldn't be won by anyone, and three fell on turn 1. **Every goal here is DRAFTED**: Nick hasn't chosen them. No new
 mechanics and no story; each uses a way to win the game already had.
 
