@@ -30,6 +30,9 @@ Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the 
   `sc_m21_goodbye` (Q304), with one line before the battle (`sc_m21_pre`). A scene that needs a unit no longer plays if that unit has died.
 - **Chapter 1's opening (2026-12-23):** `sc_d01_pre` and `sc_d01_post` hold Nick's lines (ledger Q328 to Q347). The second scene needs Dietmar alive. The old placeholder, where Hedron offered grain on credit, is gone.
 
+A scene that makes no sense once someone has died can have a second script, `<scene_id>.without_<unit_id>.txt`, which plays instead
+(2026-12-31; `sc_d02_camp` has one for Hedron). Otherwise the dead speaker's lines are just skipped.
+
 ## The one choice (2026-12-31)
 
 Nick approved a pay-or-refuse choice for Kest's scene only, as an exception to the systems freeze (ledger Q471, Q472).

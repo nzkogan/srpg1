@@ -136,6 +136,10 @@ func script(scene_id: String) -> Array:
 	var ids := {}
 	for sp in _list(row(scene_id).get("speaker_ids")):
 		ids[speaker_name(sp)] = sp
+		# a scene that makes no sense without someone can have a second script for when they have died
+		var without: String = DIALOGUE_DIR + scene_id + ".without_" + sp + ".txt"
+		if Epilogue.is_dead(sp) and FileAccess.file_exists(without):
+			path = without
 	var out: Array = []
 	for raw in FileAccess.get_file_as_string(path).split("\n"):
 		var line := raw.strip_edges()

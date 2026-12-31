@@ -1,8 +1,8 @@
 # sc_d02_camp -- only if the Avatar wouldn't pay Kest. NICK (2026-12-31, story ledger): "She joins anyway after she's caught
 # trying to rob their camp and she has to fight as penance." (Q472) Who catches her: "Hedron" (Q473). His line is Nick's, word for word (Q474).
 # Hedron doesn't tell the Avatar (Q475), so no other scene may mention it before Hedron and Kest's supports.
-# If Hedron has died, Hedron's line is skipped and the rest still plays; who catches Kest then is an open question.
-# A TK line is a gap for Nick to write: don't fill it.
-> TK: Kest is caught trying to rob the camp.
+# Kest's line is Nick's too (Q476). GUESS (Claude's): that the scene ends there, with no reply from Hedron.
+# If Hedron has died, sc_d02_camp.without_u_hedron.txt plays instead.
+> Hedron catches Kest trying to rob the camp.
 Hedron: Look lass, you're not long for this life if this is how you work, better thieves have a bit more honor…and hide their tracks better. I won't warn you again. Take breakfast with us tomorrow and make yourself useful or be two leagues along by sunrise.
-> TK: What does Kest say back, if anything?
+Kest: Do you carry pork at least?

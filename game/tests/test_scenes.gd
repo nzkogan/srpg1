@@ -267,9 +267,9 @@ func _kest_choice() -> void:
 		k.advance()
 	check(k._index == 2 and _s.queue.is_empty(), "then on to the world map")
 	var names := func(): return _s.script("sc_d02_camp").map(func(l): return l["name"])
-	check("Hedron" in names.call(), "Hedron catches Kest (Q473)")
+	check(names.call().slice(-2) == ["Hedron", "Kest"], "Hedron catches Kest, who has the last word (Q473, Q476)")
 	_gs.epilogue = {"deaths": {"u_hedron": {}}}
-	check(not "Hedron" in names.call() and names.call().size() > 0, "with Hedron dead the camp scene still plays, without Hedron's line")
+	check(names.call() == [""], "with Hedron dead its other script plays, and Kest doesn't answer nobody")
 	_gs.epilogue = {}
 	var saved: Dictionary = _gs.to_dict()
 	_gs.reset()

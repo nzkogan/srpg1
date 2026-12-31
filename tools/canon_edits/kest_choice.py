@@ -1,8 +1,8 @@
-"""Pay Kest or don't. 2026-12-31, Nick (story ledger, Q471 to Q474; he approved the choice as an exception to the systems freeze,
+"""Pay Kest or don't. 2026-12-31, Nick (story ledger, Q471 to Q476; he approved the choice as an exception to the systems freeze,
 for this one scene). Re-runnable. The choice itself is Scenes.CHOICES in game/scripts/scenes.gd.
 - canon_flags gets flag_kest_terms (paid | refused).
-- scenes gets sc_d02_camp, which plays only if the Avatar refused. Hedron's line is Nick's (Q474); the rest is TK.
-Reverse: delete the two rows, game/dialogue/sc_d02_camp.txt and the CHOICES entry."""
+- scenes gets sc_d02_camp, which plays only if the Avatar refused. Both spoken lines are Nick's (Q474, Q476).
+Reverse: delete the two rows, both game/dialogue/sc_d02_camp*.txt files and the CHOICES entry."""
 import openpyxl
 
 wb = openpyxl.load_workbook('canon.xlsx')
@@ -32,5 +32,5 @@ put('scenes', 'sc_d02_post', {
     'scene_id': 'sc_d02_camp', 'chapter_id': 'ch_d02', 'type': 'post-battle', 'speaker_ids': 'u_hedron|u_kest',
     'depends_on_flags': 'flag_kest_terms=refused',
     'summary': "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and Kest has to fight as penance.",
-    'status': 'drafted', 'word_count': 46})
+    'status': 'drafted', 'word_count': 52})
 wb.save('canon.xlsx')

@@ -16,14 +16,14 @@ Next number: 477. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q476.** What does Kest say back to Hedron, if anything? (`sc_d02_camp`.)
+- **Q468.** Whose grain is in the three wagons in chapter 3? Then: how did the company come to be guarding it? (`sc_d03_pre`, all Claude's
+  draft. Q388 on `main` before 2026-12-31.)
+- Does the camp scene end on Kest's pork line (Q476)? A guess: Hedron doesn't answer.
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
   pay (`flag_kest_terms` = `refused`). As drafted they never mention it, and supports can't read that answer yet. Nick's to write.
 - Is Kest's penance (Q472: "she has to fight as penance") the same thing as Hedron's offer (Q474: be useful or be gone by sunrise)?
-- Who catches Kest when Hedron has already fallen? For now the scene plays without his line.
+- Who catches Kest when Hedron has already fallen? A TK stands in (`sc_d02_camp.without_u_hedron.txt`).
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
-- **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
-  2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -2357,7 +2357,7 @@ Then, on "fairs" (2026-12-31):
 
 > Hedron
 
-*Note:* `sc_d02_camp`. Hedron joins in chapter 1 and can have died by then; the scene then plays without his line.
+*Note:* `sc_d02_camp`. Hedron joins in chapter 1 and can have died by then; a TK plays instead.
 
 ### Q474: what Hedron says to Kest (2026-12-31)
 
@@ -2375,6 +2375,14 @@ Not settled which it is.
 > No, it'll come up in Hedron and Kest's supports
 
 *Note:* so nobody else in the game may mention the robbery. Checked on 2026-12-31: nothing does.
+
+### Q476: what Kest says back (2026-12-31)
+
+*What does Kest say back to Hedron, if anything?*
+
+> Do you carry pork at least?
+
+*Note:* the camp scene ends on this line, with no reply from Hedron. The ending is a guess, not his.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
