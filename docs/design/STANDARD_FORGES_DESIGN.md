@@ -16,7 +16,7 @@ A number from 1 to 3 that rises with the war: **tier 2 once the Second Writ (map
 - **Where:** anywhere the party stands: O opens the requisitions screen (the forge screen in requisitions mode). The forge that takes the order is the **Assembly's
   (`frg_standard_b`) at a place whose chapters run on the Assembly route, the Diadem's (`frg_standard_a`) everywhere else.** Finished and in-progress orders of both forges
   always show, so moving columns loses nothing.
-- **What:** every ordinary weapon (a basic or mid one-art weapon -- the Iron and Steel of every art, plus the Morningstar -- and at tier 3 the Silver ones). Not overlap weapons,
+- **What:** every ordinary weapon (a basic or mid one-art weapon -- the Iron and Steel of every art, plus the Morningstar and the Rapier -- and at tier 3 the Silver ones). Not overlap weapons,
   relics or scavenged gear. Prices: **150** basic, **300** mid, **800** silver gold.
 - **House arts, 20% off:** the **Diadem's forge** makes sword, lance, reason and faith for less (the capital's armories and library); the **Assembly's** makes axe, bow and
   brawl for less (timber, horse country, the lake towns). Set in `forges.house_arts`.

@@ -1290,5 +1290,24 @@
     "convoy_qty": 0,
     "effect": null,
     "not_forged": "yes"
+  },
+  {
+    "weapon_id": "wpn_rapier",
+    "name": "Rapier",
+    "art": "sword",
+    "tier": "mid",
+    "might": 7,
+    "hit": 85,
+    "crit": 5,
+    "weight": 5,
+    "uses": 25,
+    "range_min": 1,
+    "range_max": 1,
+    "notes": "NICK, 2026-12-31: \"we probably also need a rapier type weapon so swordwielders can do something against armored units; rapiers are frequently OP in vanilla Fire Emblem, we should weaken it a little\". Numbers DRAFTED: might x2 against armor, nothing extra against horses, and weaker than a Steel Sword against everyone else.",
+    "req_arts": null,
+    "effective_vs": "armor",
+    "convoy_qty": 0,
+    "effect": null,
+    "not_forged": null
   }
 ]

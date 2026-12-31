@@ -12,10 +12,9 @@ extends Node2D
 ##
 ## map_f00 keeps its own bespoke mechanics (wall/statue destruction, the Sargath-only seize) gated behind
 ## `_is_flashback()` / map_id checks -- they were never general systems. Objective handling branches on
-## maps.objective_verb (seize, defend, survive, escape, escort, rout, retrieve ...).
+## maps.objective_verb (seize, defend, survive, escape, escort, rout, retrieve, beat_bosses ...).
 ##
-## Known simplification carried over unchanged: units don't block each
-## other's (or enemies') movement -- no collision in the pathfinding.
+## Units block the other side's movement; Pass and zone of control bend that (see "blocking" below).
 ##
 ## Controls:
 ##   1-9 = select a unit (shows their range from their current tile)
@@ -397,6 +396,7 @@ func _roster_row(unit_id: String) -> Dictionary:
 	base["movement_type"] = movement_type
 	base["move"] = MOVEMENT_TYPE_DEFAULT_MOVE.get(movement_type, 5)
 	base["weapon_art"] = art
+	base["movement_skill"] = class_row.get("movement_skill")
 	# proficient arts -- what a weapon's req_arts is checked against
 	base["arts"] = Equipment.unit_arts(unit_id)
 	if Progression.is_known_unit(unit_id):
@@ -447,6 +447,7 @@ func _guest_rows(first_slot: int) -> Array:
 		row["guest"] = true
 		row["level"] = Defections.guest_level(g)
 		row["movement_type"] = movement
+		row["movement_skill"] = cls.get("movement_skill")
 		row["move"] = MOVEMENT_TYPE_DEFAULT_MOVE.get(movement, 5)
 		row["weapon_art"] = art if art != "none" else null
 		row["arts"] = [art] if art != "none" else []
@@ -468,9 +469,10 @@ func _cargo_rows() -> Array:
 		rows.append({
 			"punit_id": cu["cargo_id"], "name": cu["name"], "cargo": true, "level": 1,
 			"person": cu.get("person") == "yes", "must_survive": cu.get("must_survive") == "yes",
-			"hp": int(cu["hp"]), "str": 0, "mag": 0, "dex": 0, "spd": 0, "lck": 0, "def": int(cu["def"]), "res": int(cu["res"]),
+			"hp": int(cu["hp"]), "str": 0, "mag": 0, "dex": 0,
+			"spd": int(cu["spd"]) if cu.get("spd") != null else 0, "lck": int(cu["lck"]) if cu.get("lck") != null else 0, "def": int(cu["def"]), "res": int(cu["res"]),
 			"movement_type": movement, "move": MOVEMENT_TYPE_DEFAULT_MOVE.get(movement, 4),
-			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "a civilian: cannot fight" if cu.get("person") == "yes" else "cargo -- cannot fight",
+			"weapon_art": null, "arts": [], "dmg_vs_statue": 0, "what_they_do": "cannot fight" if _must_live_ids().has(str(cu["cargo_id"])) else ("a civilian: cannot fight" if cu.get("person") == "yes" else "cargo -- cannot fight"),
 			"deploy_row": int(cu["spawn_row"]), "deploy_col": int(cu["spawn_col"]),
 		})
 	return rows
@@ -551,7 +553,7 @@ func _spawn_encounter() -> void:
 		if row["kind"] == "den":
 			dens.append({"spawn_row": row, "waves_spawned": 0})
 			continue
-		var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
+		var archetype := _archetype_for(row)
 		if archetype.is_empty():
 			continue
 		if row.get("recruit_unit_id") != null and not _recruit_waits(str(row["recruit_unit_id"])):
@@ -560,6 +562,14 @@ func _spawn_encounter() -> void:
 		if row.get("arrival_line") != null:
 			_intro_lines.append(str(row["arrival_line"]))
 	_spawn_lieutenants(next_id)
+
+## The enemy a spawn row puts on the map: its archetype, at the row's own level and with the row's own weapon where it has them.
+func _archetype_for(row: Dictionary) -> Dictionary:
+	var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
+	if archetype.is_empty():
+		return archetype
+	var at = row.get("level")
+	return Progression.enemy_at_level(archetype, int(at) if at != null else int(archetype.get("level", 1)), row.get("weapon_id"))
 
 ## Rows with encounter_spawns.only_if ("flag_id=value") are on the map only if that is how things went earlier.
 func _spawn_applies(row: Dictionary) -> bool:
@@ -581,7 +591,9 @@ func _spawn_lieutenants(next_id: int) -> void:
 				break
 			anchor = e.pos if anchor == Vector2i(grid[0].length() / 2, grid.size() / 2) else anchor
 		var spot := _free_tile_near(anchor, str(lt["archetype"].get("movement_type", "infantry")))
-		next_id = _spawn_enemy_instance(lt["archetype"], spot, "mook", next_id)
+		# they went on fighting for the other side: never weaker than the map they stand on
+		var lt_row := Progression.enemy_at_level(lt["archetype"], maxi(int(lt["archetype"]["level"]), Progression.map_level(map_id)))
+		next_id = _spawn_enemy_instance(lt_row, spot, "mook", next_id)
 		enemies[-1]["defector"] = lt["defection_id"]
 		_intro_lines.append(Defections.intro_line(lt))
 
@@ -647,7 +659,7 @@ func _process_dens() -> void:
 		var max_waves = row.get("max_waves")
 		if max_waves != null and den.waves_spawned >= int(max_waves):
 			continue
-		var archetype: Dictionary = enemy_archetypes_by_id.get(row["enemy_id"], {})
+		var archetype := _archetype_for(row)
 		if archetype.is_empty():
 			continue
 		var wave_size := int(row["wave_size"])
@@ -927,7 +939,7 @@ func _try_move_to(pos: Vector2i) -> void:
 	_update_status_label()
 
 # A 'retrieve' map (docs/design/RETRIEVE_DESIGN.md; Nick, 2026-12-27, ledger Q434) is won two ways: pick up the prize and get
-# everyone in maps.must_escape_ids out, or bring down its guardian (the boss; see _boss_resolved). The way out opens
+# everyone in maps.must_escape_ids out, or (unless maps.guardian_wins is no) bring down its guardian (the boss; see _boss_resolved). The way out opens
 # once the prize is taken, and from then on the guardian leaves its post.
 
 func _prize() -> String:
@@ -1006,14 +1018,9 @@ func _recompute_and_draw() -> void:
 
 	var unit: Dictionary = units[selected_unit_index]
 	var pid: String = unit.get("punit_id", "")
-	var movement_type: String = unit.get("movement_type", "infantry")
 
-	if moved_this_turn.has(pid):
-		# already acted this turn -- nothing further to show as reachable
-		current_reachable = {origin: 0}
-	else:
-		var move_budget := int(unit.get("move", 0))
-		current_reachable = _compute_reachable(origin, move_budget, movement_type)
+	# (already moved this turn: nothing further to show as reachable)
+	current_reachable = {origin: 0} if moved_this_turn.has(pid) else unit_reach(unit)
 
 	if view != null:
 		view.show_reachable()
@@ -1040,6 +1047,8 @@ func _terrain_cost(pos: Vector2i, movement_type: String) -> int:
 	var terrain: Dictionary = terrain_by_symbol.get(symbol)
 	if terrain == null:
 		return IMPASSABLE
+	if symbol == "E" and movement_type == "flying" and map_row.get("objective_verb") == "retrieve":
+		return 1                               # everyone who must get out can, on wings too
 	var base_key := "move_%s" % movement_type
 	var cost := int(terrain.get(base_key, IMPASSABLE))
 	if wet:
@@ -1057,10 +1066,63 @@ func _neighbors(pos: Vector2i) -> Array[Vector2i]:
 			result.append(n)
 	return result
 
+# ------------------------------------------------------------------ blocking, Pass, zone of control
+#
+# Nick, 2026-12-31 (docs/design/BLOCKING_DESIGN.md). Every unit blocks its tile to the other side; a unit walks through its
+# own side but can't stop on anyone. Classes with movement_skill "zone" also stop the other side on the tiles beside them;
+# classes with "pass" ignore both.
+
+## `row` is a roster row or an enemy's archetype.
+func has_pass(row: Dictionary) -> bool:
+	return row.get("movement_skill") == "pass"
+
+func has_zone(row: Dictionary) -> bool:
+	return row.get("movement_skill") == "zone"
+
+## Every tile a player unit can walk to from where it stands: tile -> cost. Changes nothing.
+func unit_reach(unit: Dictionary) -> Dictionary:
+	var blocked := {}
+	var zone := {}
+	if not has_pass(unit):
+		for inst in enemies:
+			if not inst.defeated and not inst.get("neutral", false):      # someone bribed is on nobody's side
+				_hold_ground(inst.pos, inst.archetype, blocked, zone)
+	var start: Vector2i = unit_positions.get(unit.get("punit_id", ""), origin)
+	return _compute_reachable(start, int(unit.get("move", 0)), unit.get("movement_type", "infantry"), blocked, zone)
+
+## The same for an enemy with `budget` movement. `moved` (punit_id -> tile) asks "what if these units stood there instead?".
+func enemy_reach(inst: Dictionary, budget: int, moved := {}) -> Dictionary:
+	var blocked := {}
+	var zone := {}
+	if not has_pass(inst.archetype):
+		for pid in unit_positions:
+			_hold_ground(moved.get(pid, unit_positions[pid]), defender_row_for(pid), blocked, zone)
+	return _compute_reachable(inst.pos, budget, inst.archetype.get("movement_type", "infantry"), blocked, zone)
+
+func _hold_ground(at: Vector2i, row: Dictionary, blocked: Dictionary, zone: Dictionary) -> void:
+	blocked[at] = true
+	if has_zone(row):
+		for n in _neighbors(at):
+			zone[n] = true
+
+## The selected unit's reach, worked out again after the board changed under it (a foe fell, was pushed or was paid off).
+func _refresh_reach() -> void:
+	if units.is_empty() or selected_unit_index >= units.size():
+		return
+	var unit: Dictionary = units[selected_unit_index]
+	var pid: String = unit.get("punit_id", "")
+	if not unit_positions.has(pid) or moved_this_turn.has(pid):
+		return
+	var now := unit_reach(unit)
+	if now != current_reachable:
+		current_reachable = now
+		if view != null:
+			view.show_reachable()
+
 ## Dijkstra over the grid, capped at move_budget. The boards are small so a
-## plain O(n^2) extract-min is plenty fast; no need for a heap. Does NOT
-## account for other units/enemies occupying tiles -- see the file header.
-func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String) -> Dictionary:
+## plain O(n^2) extract-min is plenty fast; no need for a heap. `blocked` tiles
+## can't be entered; a walk that enters a `zone` tile ends there (leaving one is free).
+func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String, blocked := {}, zone := {}) -> Dictionary:
 	var cost_so_far := {start: 0}
 	var frontier: Array[Vector2i] = [start]
 	while frontier.size() > 0:
@@ -1071,7 +1133,11 @@ func _compute_reachable(start: Vector2i, move_budget: int, movement_type: String
 		var current: Vector2i = frontier[min_idx]
 		frontier.remove_at(min_idx)
 		var current_cost: int = cost_so_far[current]
+		if current != start and zone.has(current):
+			continue
 		for neighbor in _neighbors(current):
+			if blocked.has(neighbor):
+				continue
 			var step_cost := _terrain_cost(neighbor, movement_type)
 			if step_cost >= IMPASSABLE:
 				continue
@@ -1216,6 +1282,7 @@ func _settle_rewards() -> String:
 			else:
 				kills += 1
 	var factor := unit_positions.has("u_hedron")
+	var first_win := not GameState.income_claimed.has(map_id)
 	var gold := Progression.award_income(map_id, kills, factor, captures, routs, talks)
 	var parts: Array[String] = []
 	if gold > 0:
@@ -1226,11 +1293,27 @@ func _settle_rewards() -> String:
 			parts.append("Column B's supply attachment: +%d gold." % attach)
 	if Deputy.supply_withheld() and Deputy.supply_attachment_gold(map_id) == 0 and _is_column_b():
 		parts.append("Column B's supply attachment is withheld (you contested the crown's deputy).")
+	if first_win:
+		parts.append(_settle_victory_exp())
 	parts.append_array(_no_hit_deeds())
 	var unlocked := Progression.on_map_won(map_id)
 	if not unlocked.is_empty():
 		parts.append("Class unlocked: %s." % ", ".join(unlocked))
-	return " ".join(parts)
+	return " ".join(parts.filter(func(x): return x != ""))
+
+## The whole company learns from a win, once a map (Progression.victory_exp). Returns the line to show ("" if nobody rose).
+func _settle_victory_exp() -> String:
+	var rng := rng_override
+	if rng == null:
+		rng = RandomNumberGenerator.new()
+		rng.randomize()
+	var fielded: Array = units.map(func(u): return str(u.get("punit_id", "")))
+	var rose := Progression.award_victory(Progression.map_level(map_id), fielded, rng)
+	if rose.is_empty():
+		return ""
+	var ids: Array = rose.keys()
+	ids.sort_custom(func(a, b): return rose[a] > rose[b])
+	return "Levels: %s." % ", ".join(ids.map(func(u): return "%s %d" % [_canon_name(u), rose[u]]))
 
 func _is_column_b() -> bool:
 	var chapter = Canon.find_by("chapters", "chapter_id", _chapter_id())
@@ -1284,6 +1367,7 @@ func _apply_hazard_damage() -> void:
 		if inst.hp == 0:
 			inst.defeated = true
 			_remove_enemy_token(inst)
+			_check_bosses_beaten()
 	_check_defeat()
 
 func _hazard_at(pos: Vector2i) -> int:
@@ -1513,7 +1597,7 @@ func _capture_enemy() -> void:
 	var more := _award_exp(unit, target, true, rng)
 	more.append_array(_capture_deed(pid, unit.get("name")))
 	info_text += "\n" + " ".join(more)
-	if map_row.get("objective_verb") == "retrieve":
+	if map_row.get("objective_verb") in ["retrieve", "beat_bosses"]:
 		var told := info_text
 		_boss_resolved(target, "is taken")
 		info_text = told
@@ -1588,7 +1672,7 @@ func _push_path(from: Vector2i, dir: Vector2i, dist: int, movement_type: String)
 ## An enemy as it reads mid-sentence: "the Looter", but a person by name ("Jost").
 func _enemy_label(inst: Dictionary) -> String:
 	var ename := str(inst.archetype.get("name", "enemy"))
-	return ename if inst.has("recruit") else "the %s" % ename
+	return ename if inst.has("recruit") or inst.archetype.get("patron_id") != null else "the %s" % ename   # a demon goes by name
 
 func _occupant_label(who: Dictionary) -> String:
 	if who.has("enemy"):
@@ -1801,7 +1885,7 @@ func _trip_mine(inst: Dictionary) -> void:
 	if view != null:
 		view.remove_mine(inst.pos)
 	var hp_before: int = inst.hp
-	inst.hp = maxi(0, int(inst.hp) - Progression.mine_damage())
+	inst.hp = maxi(0, int(inst.hp) - Progression.mine_damage(Progression.level(by)))
 	_note_damage(inst, by, hp_before)
 	var line := "A mine goes off under the %s (%d damage)." % [inst.archetype.get("name", "enemy"), hp_before - int(inst.hp)]
 	if inst.hp == 0:
@@ -2935,6 +3019,7 @@ func _current_target(pos: Vector2i, weapon: Dictionary) -> Dictionary:
 	return in_range[0]
 
 func _update_forecast() -> void:
+	_refresh_reach()
 	if view == null:
 		return
 	view.show_forecast({})
@@ -3020,12 +3105,32 @@ func _take_material_notes() -> Array[String]:
 
 ## A boss leaving the fight, however it ends (falls, yields), wins a 'defend' map, and a 'retrieve' map it guards.
 func _boss_resolved(inst: Dictionary, how: String) -> void:
-	if inst.kind == "boss" and map_row.get("objective_verb") in ["defend", "retrieve"] and not map_won:
+	if inst.kind == "boss":
+		_check_bosses_beaten()
+	if inst.kind == "boss" and (map_row.get("objective_verb") == "defend" or _guardian_wins()) and not map_won:
 		if _last_actor != "":
 			_credit_objective(_last_actor)
 		map_won = true
 		status_text = "The %s %s. Threat neutralized." % [str(inst.archetype.get("name")).trim_prefix("The "), how]
 		info_text = "Victory."
+
+## Whether bringing down the guardian wins this 'retrieve' map: yes, unless maps.guardian_wins says no (chapter 34: the stone is what ends it).
+func _guardian_wins() -> bool:
+	return map_row.get("objective_verb") == "retrieve" and str(map_row.get("guardian_wins")) != "no"
+
+func _bosses_left() -> int:
+	return enemies.filter(func(e): return e.kind == "boss" and not e.defeated).size()
+
+## A 'beat_bosses' map (Nick, 2026-12-31, for the nine kings; docs/design/DEMONS_ARC_DESIGN.md) is won when no boss is left on it, in any
+## order and however each one left. Anyone else still standing doesn't matter.
+func _check_bosses_beaten() -> void:
+	if map_won or map_lost or map_row.get("objective_verb") != "beat_bosses" or _bosses_left() > 0:
+		return
+	if _last_actor != "":
+		_credit_objective(_last_actor)
+	map_won = true
+	status_text = "ALL BEATEN. No boss is left on the field."
+	info_text = "Victory."
 
 # ------------------------------------------------------------------ enemy phase
 #
@@ -3121,7 +3226,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 		return
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
 	var budget := 0 if inst.kind == "boss" and not retrieved else int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5))
-	var reach := _compute_reachable(inst.pos, budget, mtype)
+	var reach := enemy_reach(inst, budget)
 	var occupied := {}
 	for pid in unit_positions:
 		occupied[unit_positions[pid]] = true
@@ -3190,7 +3295,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 ## map-edge tile takes it off the field for good (a dispersal, not a kill).
 func _enemy_flee(inst: Dictionary) -> void:
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
-	var reach := _compute_reachable(inst.pos, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)), mtype)
+	var reach := enemy_reach(inst, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)))
 	var occupied := {}
 	for pid in unit_positions:
 		occupied[unit_positions[pid]] = true
@@ -3232,7 +3337,7 @@ func _loses_nerve(inst: Dictionary) -> bool:
 func _enemy_run_to(inst: Dictionary) -> void:
 	var goal := _a2v(inst["run_to"])
 	var mtype: String = inst.archetype.get("movement_type", "infantry")
-	var reach := _compute_reachable(inst.pos, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)), mtype)
+	var reach := enemy_reach(inst, int(MOVEMENT_TYPE_DEFAULT_MOVE.get(mtype, 5)))
 	var occupied := {}
 	for pid in unit_positions:
 		occupied[unit_positions[pid]] = true
@@ -3278,6 +3383,7 @@ func _rout_off(inst: Dictionary) -> Array[String]:
 	inst.defeated = true
 	inst["routed"] = true
 	_remove_enemy_token(inst)
+	_check_bosses_beaten()
 	var lines: Array[String] = []
 	var pid: String = str(inst.get("rout_blow", ""))
 	if pid != "" and Progression.is_known_unit(pid) and not _is_flashback():
@@ -3878,10 +3984,10 @@ func _kill_unit(pid: String, killer: Dictionary = {"type": "unknown"}) -> void:
 	if _is_cargo(pid) and not _must_survive().is_empty() and not map_won and not map_lost and _cargo_done():
 		_win_escort([])                      # the last one still on the map fell after Orion was across
 
-## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177). TK: the one exception is the battle to
-## protect the Enlightened One's ascension, ch_e35 (ledger Q179, moved there by Q244), where his death is game
-## over instead. It waits on ch_e35 having a map with him as a unit on it; nothing is exempted yet.
+## The Avatar's death is game over (Nick, 2026-12-19, story ledger Q177), except in the battle to protect the Enlightened One's
+## ascension, chapter 35, where his death is game over instead (ledger Q179, Q244; he is in that map's must_live_ids).
 const AVATAR_ID := "u_avatar"
+const ASCENSION_MAP := "map_e35"
 
 ## maps.must_live_ids: company members whose death also loses this map, e.g. Brandt beside his son on The Drowned
 ## March (Nick, 2026-12-22, ledger Q264). If one isn't on the map, nothing changes.
@@ -3896,7 +4002,7 @@ func _unit_name(pid: String) -> String:
 	return pid
 
 func _check_avatar_fallen(pid: String) -> void:
-	if map_won or map_lost or not (pid == AVATAR_ID or _must_live_ids().has(pid)):
+	if map_won or map_lost or not ((pid == AVATAR_ID and map_id != ASCENSION_MAP) or _must_live_ids().has(pid)):
 		return
 	map_lost = true
 	status_text = "DEFEAT. The Avatar has fallen." if pid == AVATAR_ID else "DEFEAT. %s has fallen." % _unit_name(pid)
@@ -3979,6 +4085,31 @@ func _nearest_enemy_in_range(pos: Vector2i, weapon: Dictionary) -> Dictionary:
 			best = inst
 	return best
 
+## How this map is won, in a few words ("" where the status line already says: the prologue, cargo and 'retrieve' maps).
+func _goal_text() -> String:
+	if map_id == "map_f00" or _cargo_needed() > 0:
+		return ""
+	var limit := int(map_row.get("turn_limit", 0))
+	match str(map_row.get("objective_verb", "")):
+		"seize":
+			return "take the marked tile"
+		"escape":
+			return "%d more to the way out" % maxi(0, int(map_row.get("min_solution_units", 1)) - escaped_count)
+		"survive":
+			return "last until turn %d" % limit
+		"beat_bosses":
+			return "bring down every boss (%d left)" % _bosses_left()
+		"defend":
+			var ways: Array[String] = []
+			if limit > 0:
+				ways.append("hold until turn %d" % limit)
+			var bosses := enemies.filter(func(e): return e.kind == "boss" and not e.defeated)
+			if not bosses.is_empty():
+				ways.append("bring down the boss (%s)" % str(bosses[0].archetype.get("name")) if bosses.size() == 1 else "bring down a boss")
+			var keep: Array = units.filter(func(u): return bool(u.get("cargo", false)) and _must_live_ids().has(str(u["punit_id"])))
+			return " or ".join(ways) + ("" if keep.is_empty() else " and keep %s alive" % str(keep[0]["name"]).replace("The ", "the "))
+	return ""
+
 func _update_status_label() -> void:
 	if map_won:
 		return
@@ -4012,9 +4143,12 @@ func _update_status_label() -> void:
 			header += " -- Cargo: %d/%d delivered" % [delivered.size(), _cargo_needed()]
 	if retrieve_pos != Vector2i(-1, -1):
 		if retrieved:
-			header += " -- Get out: %s (or slay the guardian)" % " and ".join(_still_to_escape().map(_unit_name))
+			header += " -- Get out: %s%s" % [" and ".join(_still_to_escape().map(_unit_name)), " (or slay the guardian)" if _guardian_wins() else ""]
 		else:
-			header += " -- Take %s (the gold frame), or slay its guardian" % _prize()
+			header += " -- Take %s (the gold frame)%s" % [_prize(), ", or slay its guardian" if _guardian_wins() else " and get out"]
+	var goal := _goal_text()
+	if goal != "":
+		header += " -- Goal: %s" % goal
 	if not _open_visits().is_empty():
 		header += " -- A family to reach (the gold door)"
 	lines.append(header)

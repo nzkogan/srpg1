@@ -166,9 +166,9 @@ func _run() -> void:
 	m.enemies[1].defeated = true
 	m.map_won = true
 	await process_frame
-	var expect: int = _p.map_income(2, true)
-	check(_gs.gold == expect and expect == 345, "winning pays 200 + 15 x 2 kills, x1.5 with Hedron alive = %d (got %d)" % [345, _gs.gold])
-	check(m.status_label.text.contains("Income: +345 gold (Hedron's cut)."), "the status line reports it (%s)" % m.status_label.text.replace("\n", " / "))
+	var expect: int = _p.map_income(2, true, 0, 0, 0, _p.map_level("map_d05"))
+	check(_gs.gold == expect and expect == 885, "winning pays 200 + 40 x level 9 + 15 x 2 kills, x1.5 with Hedron alive = %d (got %d)" % [885, _gs.gold])
+	check(m.status_label.text.contains("Income: +885 gold (Hedron's cut)."), "the status line reports it (%s)" % m.status_label.text.replace("\n", " / "))
 	check(_gs.income_claimed.has("map_d05"), "claimed for this map")
 	m.queue_free()
 	await process_frame

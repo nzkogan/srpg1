@@ -63,6 +63,12 @@ func _act(unit: Dictionary, pid: String) -> void:
 		if here == m.escape_pos:
 			occupied.erase(here)
 
+	var ward := _ward()                    # someone who can't fight and must live (chapter 35): nobody strays far from him
+	if ward != Vector2i(-1, -1):
+		for tile in reach.keys():
+			if m._distance(tile, ward) > WARD_RADIUS and tile != here:
+				reach.erase(tile)
+
 	# 1. the objective, if this unit can take it this turn
 	var goal := _goal_for(unit, pid, verb)
 	if goal != Vector2i(-1, -1) and reach.has(goal) and not occupied.has(goal) and _goal_takes_unit(unit, pid, verb):
@@ -71,6 +77,8 @@ func _act(unit: Dictionary, pid: String) -> void:
 
 	# 2. cargo walks toward the exit; non-fighters keep back
 	if m._is_cargo(pid):
+		if m.escape_pos == Vector2i(-1, -1):
+			return                             # someone to protect (chapter 35) stays where he is
 		_step_toward(m.escape_pos, unit, reach, occupied)
 		return
 	if not _can_fight(unit):
@@ -85,7 +93,8 @@ func _act(unit: Dictionary, pid: String) -> void:
 
 	# 4. badly hurt: pull back to the safest tile instead of trading blows
 	var max_hp := int(unit.get("hp", 1))
-	if int(m.unit_hp.get(pid, max_hp)) * 100 < max_hp * 40 and not m._is_cargo(pid):
+	var way_clear: bool = verb == "retrieve" and (m.retrieved or not m.enemies.any(func(e): return not e.defeated and e.kind != "boss"))
+	if int(m.unit_hp.get(pid, max_hp)) * 100 < max_hp * 40 and not m._is_cargo(pid) and not (way_clear and goal != Vector2i(-1, -1)):
 		_retreat(unit, reach, occupied)
 		return
 
@@ -120,8 +129,19 @@ func _act(unit: Dictionary, pid: String) -> void:
 		dest = _nearest_enemy_pos(here)
 		if verb == "defend" and m.defend_pos != Vector2i(-1, -1):
 			dest = m.defend_pos
+	if ward != Vector2i(-1, -1) and m._distance(here, dest) > WARD_RADIUS:
+		dest = ward                        # nobody near enough to go and meet: stand by him
 	if dest != Vector2i(-1, -1):
 		_step_toward(dest, unit, reach, occupied)
+
+const WARD_RADIUS := 4
+
+func _ward() -> Vector2i:
+	if m.escape_pos == Vector2i(-1, -1):
+		for pid in m._must_live_ids():
+			if m._is_cargo(pid) and m.unit_positions.has(pid):
+				return m.unit_positions[pid]
+	return Vector2i(-1, -1)
 
 func _attack(target: Dictionary, weapon: Dictionary) -> void:
 	m._update_forecast()

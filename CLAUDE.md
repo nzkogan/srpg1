@@ -30,7 +30,7 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
 ## Layout
 
 - `canon.xlsx` workbook; `build_sqlite.py` -> `canon.db`; `export_canon_json.py` -> `game/data/*.json`;
-  `canon_validate.py` (rules c01-c16; baseline 0 blocking / 17 warning / 13 info).
+  `canon_validate.py` (rules c01-c16; baseline 0 blocking / 13 warning / 13 info).
 - `game/` the Godot project. Main scene `scenes/overworld.tscn`. Battle maps are `scenes/map_*.tscn` driven by
   `scripts/map_grid.gd` (the rules, the turn and input) and drawn by `scripts/map_view.gd` (every node, colour and
   pixel: tokens, tints, labels, forecast panel, action menu). The rules tell the view what changed and write
@@ -42,7 +42,8 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   Deputy, Epilogue, Provenance, Mounts, Huma, Almanac, Flashback, Scenes, Patrons, SaveGame.
 - `game/tests/test_*.gd` headless tests; `game/tools/sweep.gd` loads every map; `game/tools/autoplay.gd` plays a map to
   the end with a plain player AI (`autoplay_run.gd -- map_d01 --seeds=10 [--without=u_dietmar]` prints win rate, turns,
-  HP lost). Tune maps with it; `test_autoplay` holds the slice's difficulty floor. Before a refactor of the rules,
+  HP lost). `campaign_run.gd` plays a whole route with one company and prints its level at each chapter: retune
+  `maps.party_level` and the enemies with it (`docs/design/LEVEL_CURVE_DESIGN.md`). Tune maps with them; `test_autoplay` holds the slice's difficulty floor. Before a refactor of the rules,
   `tools/trace_maps.gd -- --out=DIR` records a turn-by-turn trace of every map; run it again after and `diff -r` the
   two (identical means no rule changed). `tools/shoot_map.gd` saves a screenshot (under `xvfb-run`).
   Latest campaign sweep: `docs/playtest/`.
@@ -78,6 +79,9 @@ releases. Run `git lfs pull` if `game/assets/*.glb` is a text pointer.
 - `GameState.PERSISTED` holds saved state (type-checked through a JSON round trip); `TRANSIENT` must stay
   `["support_focus"]`. Transient hand-offs live on autoloads (e.g. `Scenes.queue`).
 - Flashback maps (chapter act `prologue`/`flashback`) skip permadeath, forge, income, deputy ledger, suspend and patrons.
+- Units block the other side's movement. Ask `unit_reach` / `enemy_reach` in `map_grid.gd` for where someone can go, not
+  `_compute_reachable`, which only knows terrain unless told who is in the way (`docs/design/BLOCKING_DESIGN.md`).
+- `autoplay_run.gd -- <map> --level=20` measures later maps with a levelled party; without it everyone is at starting stats.
 - The web build uses the Compatibility renderer, single-threaded (no special server headers needed).
 
 ## Git

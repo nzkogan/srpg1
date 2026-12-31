@@ -77,7 +77,7 @@ func _initialize() -> void:
 	s._refresh()
 	var d: String = s.detail_text()
 	check(d.contains("Certification opens at level 15 (10 to go)"), "level 5: 'opens at level 15 (10 to go)'")
-	check(d.contains("300 gold at level 15, and 100 more for every level after"), "...and states the fee and what waiting costs")
+	check(d.contains("300 gold at level 15, and 50 more for every level after"), "...and states the fee and what waiting costs")
 	var names: Array = []
 	for o in s.options():
 		names.append(o["data"]["name"])
@@ -90,11 +90,11 @@ func _initialize() -> void:
 	_gs.progression["u_jost"]["level"] = 15
 	s._refresh()
 	d = s.detail_text()
-	check(d.contains("costs 300 gold now") and d.contains("Every level you wait adds 100") and d.contains("Short by 300 gold"), "level 15, broke: the fee, the waiting cost, and the shortfall")
+	check(d.contains("costs 300 gold now") and d.contains("Every level you wait adds 50") and d.contains("Short by 300 gold"), "level 15, broke: the fee, the waiting cost, and the shortfall")
 	check(s._units_list.get_item_text(s._unit_index).ends_with("*"), "the roster marks him ready to certify")
 	_gs.progression["u_jost"]["level"] = 18
 	s._refresh()
-	check(s.detail_text().contains("costs 600 gold now"), "level 18: the fee has risen to 600")
+	check(s.detail_text().contains("costs 450 gold now"), "level 18: the fee has risen to 450")
 	_gs.progression["u_jost"]["level"] = 15
 	s._refresh()
 	# preview of the highlighted class

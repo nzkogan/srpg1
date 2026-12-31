@@ -1,6 +1,7 @@
 # map_e31 -- The Ledger Comes Due   22 x 16
 # Reads top to bottom (row0 = top).
 #   p counting floor (crowd)   d loading yard (riding)
+#   b stacked stores (ground DRAFTED 2026-12-31, LEVEL_CURVE_DESIGN.md)
 
 pppppppppppddddddddddd
 pppppppppppddddddddddd
@@ -8,12 +9,12 @@ pppppppppppddddddddddd
 pppppppppppddddddddddd
 pppppppppppddddddddddd
 pppppppppppddddddddddd
+pppppppppppdddddddbbdd
+pppppppppppdddddddbbdd
 pppppppppppddddddddddd
 pppppppppppddddddddddd
-pppppppppppddddddddddd
-pppppppppppddddddddddd
-pppppppppppddddddddddd
-pppppppppppddddddddddd
+pppppppbbppdbbdddddddd
+pppppppbbppdbbdddddddd
 pppppppppppddddddddddd
 pppppppppppddddddddddd
 pppppppppppddddddddddd

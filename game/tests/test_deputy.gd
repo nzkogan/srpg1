@@ -266,7 +266,7 @@ func _run() -> void:
 	_gs.gold = 0
 	m = await _map("map_b15", ["u_ricberta"], [Vector2i(5, 5)])
 	m.map_won = true
-	check(_gs.gold == 200 + 100 and m._reward_text.contains("Column B's supply attachment: +100 gold."), "winning a Column B chapter pays 200 + the 100 attachment (gold %d: %s)" % [_gs.gold, m._reward_text])
+	check(_gs.gold == 200 + 40 * _p.map_level(m.map_id) + 100 and m._reward_text.contains("Column B's supply attachment: +100 gold."), "winning a Column B chapter pays its income + the 100 attachment (gold %d: %s)" % [_gs.gold, m._reward_text])
 	m.queue_free()
 	await process_frame
 	m = await _map("map_b15", ["u_ricberta"], [Vector2i(5, 5)])
@@ -281,7 +281,7 @@ func _run() -> void:
 	_gs.gold = 0
 	m = await _map("map_b15", ["u_ricberta"], [Vector2i(5, 5)])
 	m.map_won = true
-	check(_gs.gold == 200 and m._reward_text.contains("withheld"), "contested: just the 200, and the win says the attachment is withheld (%s)" % m._reward_text)
+	check(_gs.gold == 200 + 40 * _p.map_level(m.map_id) and m._reward_text.contains("withheld"), "contested: just the income, and the win says the attachment is withheld (%s)" % m._reward_text)
 	m.queue_free()
 	await process_frame
 	# winning the Second Writ settles an undecided deputy

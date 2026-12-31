@@ -86,7 +86,7 @@ func _requirements() -> void:
 	var req: Array = _p.paragon_requirements("u_jost")
 	check(req.size() == 4 and not req[0]["ok"] and not req[1]["ok"] and not req[2]["ok"] and not req[3]["ok"], "a fresh trained unit meets none of the four requirements")
 	check(req[1]["label"] == "Level 30" and req[2]["label"] == "1 deed that gates paragon", "requirement labels read well (%s / %s)" % [req[1]["label"], req[2]["label"]])
-	check(_p.paragon_fee(30) == 1000 and _p.paragon_fee(31) == 1150 and _p.paragon_fee(40) == 2500 and _p.paragon_fee(5) == 1000, "paragon fee: 1000 at 30, +150 a level after, never below base")
+	check(_p.paragon_fee(30) == 1000 and _p.paragon_fee(31) == 1075 and _p.paragon_fee(40) == 1750 and _p.paragon_fee(5) == 1000, "paragon fee: 1000 at 30, +75 a level after, never below base")
 	check(_p.paragon_options("u_jost").is_empty(), "an uncertified unit has no paragon options")
 	var r: Dictionary = _p.take_paragon("u_jost", "cls_jaguar_knight")
 	check(not r["ok"] and r["reason"] == "certify first", "uncertified: 'certify first'")
@@ -196,12 +196,12 @@ func _taking_it() -> void:
 	check(not _p.take_paragon("u_jost", "cls_jaguar_knight")["ok"] and _p.take_paragon("u_jost", "cls_jaguar_knight")["reason"] == "already paragon", "no second paragon")
 	check(_p.paragon_options("u_jost").is_empty() and _p.recertify_options("u_jost").is_empty() and _p.promotion_options("u_jost").is_empty(), "nothing further to take or switch to")
 	check(_eq.unit_arts("u_jost") == ["axe"], "an Eagle knight's arts: axe (the class has no second art)")
-	# later is dearer: level 34 pays 1600
+	# later is dearer: level 34 pays 1300
 	_reset(); _gs.gold = 5000
 	_certified("u_jost", "cls_warrior", 34)
 	_p.record_deed("u_jost", "ep_nohit"); _gs.gold = 5000
 	r = _p.take_paragon("u_jost", "cls_jaguar_knight")
-	check(r["ok"] and r["fee"] == 1600, "at level 34 the fee is 1600 (later costs more)")
+	check(r["ok"] and r["fee"] == 1300, "at level 34 the fee is 1300 (later costs more)")
 	# the Jaguar knight is axe+brawl: now he can wield a maul
 	check(_eq.unit_arts("u_jost") == ["axe", "brawl"] and _eq.can_wield("u_jost", "wpn_maul"), "a Jaguar knight knows axe AND brawl: the maul is his")
 	# Tzitzimitl once the paralogue is won

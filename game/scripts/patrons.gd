@@ -58,11 +58,15 @@ func birth_of_named(named_id: String) -> Dictionary:
 func _hash(s: String) -> int:
 	return absi(hash(s))
 
-## An enemy's birth: a Named's own, else a fixed one from its archetype and place (so the same soldier is always born under
+## An enemy's birth: a Named's own, one of the 72 itself (enemy_archetypes.patron_id: its own days, on the demon's side), else a fixed one from its archetype and place (so the same soldier is always born under
 ## the same sign, whatever the run). `key` is whatever tells two of the same archetype apart (spawn id and instance).
 func birth_of_enemy(archetype: Dictionary, key: String) -> Dictionary:
 	if archetype.get("named_id") != null:
 		return birth_of_named(str(archetype["named_id"]))
+	if archetype.get("patron_id") != null:
+		var own = Canon.find_by("patrons", "patron_id", str(archetype["patron_id"]))
+		if own != null:
+			return {"sign": str(own["sign_id"]), "day": int(own["first_day"]) + 3}
 	var signs := _sign_ids()
 	if signs.is_empty():
 		return {"sign": "", "day": 0}

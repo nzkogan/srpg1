@@ -126,7 +126,8 @@ func _run() -> void:
 	await process_frame
 	_gs.reset()
 	_join(["u_jost", "u_brandt"])
-	m = await _map("map_p_huma", ["u_jost", "u_brandt"], [Vector2i(13, 4), Vector2i(9, 4)],
+	# (Jost stands a row up: on row 4 he would block the way to Brandt)
+	m = await _map("map_p_huma", ["u_jost", "u_brandt"], [Vector2i(13, 3), Vector2i(9, 4)],
 		[{"arch": _arch("Raider", {"str": 20}), "pos": Vector2i(15, 4)}])
 	m.enemy_phase_enabled = true
 	m.unit_hp["u_jost"] = 1

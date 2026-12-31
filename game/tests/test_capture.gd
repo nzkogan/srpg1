@@ -208,7 +208,7 @@ func _run() -> void:
 	_capture(m, 0)
 	m.enemies[1].defeated = true         # one killed
 	var text: String = m._settle_rewards()
-	check(_gs.gold == int(round((200 + 15 * 1 + 25 * 1) * 1.5)), "win income: 1 defeat + 1 capture, with Hedron's cut (gold %d)" % _gs.gold)
+	check(_gs.gold == int(round((200 + 40 * _p.map_level(m.map_id) + 15 * 1 + 25 * 1) * 1.5)), "win income: 1 defeat + 1 capture, with Hedron's cut (gold %d)" % _gs.gold)
 	check(text.contains("Untouched") or text.contains("no hit map"), "a captor that was never struck earns the no-hit deed (capturing counts as fighting) (%s)" % text)
 	m.queue_free()
 	await process_frame

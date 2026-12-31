@@ -1,18 +1,19 @@
 # map_h34_war1 -- The War: First Front   20 x 14
 # Reads top to bottom (row0 = top).
 #   . front line (foot)   d flank road (riding)
+#   f woods   h hedgerow (no riders)   b a burnt farm (ground DRAFTED 2026-12-31, LEVEL_CURVE_DESIGN.md)
 
 ............dddddddd
 ............dddddddd
 ............dddddddd
+........fff.dddddddd
+........fff.dddddddd
 ............dddddddd
 ............dddddddd
+......hhhhhhdddddddd
 ............dddddddd
-............dddddddd
-............dddddddd
-............dddddddd
-............dddddddd
-............dddddddd
+..ffff......ddddbbdd
+..ffff......ddddbbdd
 ............dddddddd
 ............dddddddd
 ............dddddddd

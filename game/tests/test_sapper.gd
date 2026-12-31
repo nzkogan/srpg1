@@ -168,7 +168,7 @@ func _run() -> void:
 	var inst: Dictionary = m.enemies[-1]
 	inst.pos = Vector2i(15, 7)
 	m._enemy_move(inst, mt)
-	check(not m.mines.has(mt) and not m.mine_markers.has(mt) and inst.hp == 18 and m.enemy_log.any(func(l): return l.contains("A mine goes off under the Levy (12 damage)")), "an enemy that ends a move on it takes 12 and the charge is gone (hp %d)" % inst.hp)
+	check(not m.mines.has(mt) and not m.mine_markers.has(mt) and inst.hp == 16 and m.enemy_log.any(func(l): return l.contains("A mine goes off under the Levy (14 damage)")), "an enemy that ends a move on it takes 14 (the Sapper is level 10) and the charge is gone (hp %d)" % inst.hp)
 	check(inst.has("hit_by") and inst["hit_by"].has("u_rinsa"), "the damage is the Sapper's (a boss it touches is no longer single combat)")
 	# a kill
 	m._spawn_enemy_instance(_arch("Frail", {"hp": 10}), Vector2i(15, 6), "mook", 10)

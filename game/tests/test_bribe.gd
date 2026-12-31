@@ -143,7 +143,7 @@ func _run() -> void:
 	_bribe(m, 0, R)
 	m.enemies[1].defeated = true
 	m._settle_rewards()
-	check(_gs.gold == 110 + int(round((200 + 15) * 1.5)), "income counts the defeated enemy, not the bribed one (gold %d)" % _gs.gold)
+	check(_gs.gold == 110 + int(round((200 + 40 * _p.map_level(m.map_id) + 15) * 1.5)), "income counts the defeated enemy, not the bribed one (gold %d)" % _gs.gold)
 	m.queue_free()
 	await process_frame
 

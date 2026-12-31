@@ -550,5 +550,17 @@
     "status": "drafted",
     "word_count": "109",
     "depends_on_named": null
+  },
+  {
+    "scene_id": "sc_e34_gigas",
+    "chapter_id": "ch_e34",
+    "type": "post-battle",
+    "speaker_ids": "u_avatar",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "NICK (ledger Q455): \"You retrieve a rune stone that can be used to summon a gigas, which detonates and destroys the demons at the end of the battle\". TK: who uses the stone, and what do they say?",
+    "status": "drafted",
+    "word_count": "0",
+    "depends_on_named": null
   }
 ]

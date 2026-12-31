@@ -1,0 +1,21 @@
+# map_e32 -- chapter 32, the sixteen fire demons   24 x 16
+# Reads top to bottom (row0 = top). DRAFTED 2026-12-31 (DEMONS_ARC_DESIGN.md).
+#   m burning ground (2 HP a turn; painted as miasma until Antigravity gives fire its own look)
+#   d the road   s the two gaps (foot only)   x rock (fliers cross)   u rubble   * the goal
+
+xxxxxxxx........xxxxxxxx
+xxxxxx............xxxxxx
+xxxxx......*.......xxxxx
+xxxx................xxxx
+xx....mm........mm....xx
+x....mmmm......mmmm....x
+xxxx.mmxxxxddxxxxmm.xxxx
+xxxxsxxxxxxddxxxxxxsxxxx
+...mmmm....dd....mmmm...
+..mmmmmm...dd...mmmmmm..
+...mmmm....dd....mmmm...
+xxx...xxxx.dd.xxxx...xxx
+...........dd...........
+....uu.....dd.....uu....
+...........dd...........
+........................

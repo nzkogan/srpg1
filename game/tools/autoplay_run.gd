@@ -1,7 +1,9 @@
 extends SceneTree
 ## Runs the auto-player over maps and prints how each went, over several seeds.
 ##   godot --headless --path game --script res://tools/autoplay_run.gd -- map_d01 map_d02 [--seeds=10] [--turns=40] [--without=u_dietmar] [--sneak]
-## Each map uses its scene's own deploy roster at base stats (a first-time player's party).
+##     [--level=20] [--sword=wpn_rapier]
+## Each map uses its scene's own deploy roster at base stats (a first-time player's party). --level raises them all to that level
+## (expected growth, certified at 15 into their first open class) with a Steel weapon each; --sword gives sword users that instead.
 
 const Autoplay := preload("res://tools/autoplay.gd")
 
@@ -12,11 +14,17 @@ func _initialize() -> void:
 	var max_turns := 40
 	var without: Array = []
 	var sneak := false
+	var level := 0
+	var sword := "wpn_sword_mid"
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--seeds="):
 			seeds = int(a.trim_prefix("--seeds="))
 		elif a.begins_with("--without="):
 			without = a.trim_prefix("--without=").split(",")
+		elif a.begins_with("--level="):
+			level = int(a.trim_prefix("--level="))
+		elif a.begins_with("--sword="):
+			sword = a.trim_prefix("--sword=")
 		elif a == "--sneak":
 			sneak = true
 		elif a.begins_with("--turns="):
@@ -36,6 +44,9 @@ func _initialize() -> void:
 				var ids: Array[String] = []
 				ids.assign(Array(m.deploy_unit_ids).filter(func(u): return not without.has(u)))
 				m.deploy_unit_ids = ids
+			if level > 0:
+				for uid in m.deploy_unit_ids:
+					_raise(uid, level, sword)
 			root.add_child(m)
 			await process_frame
 			var ap := Autoplay.new()
@@ -53,3 +64,21 @@ func _initialize() -> void:
 		print("%s: won %d/%d, avg turns to win %s, avg HP lost %d%%, units lost %d (%s)" % [map_id, wins, seeds,
 			("%.1f" % (float(turns) / wins)) if wins > 0 else "-", hp_lost / seeds, fallen, ", ".join(notes.keys().map(func(k): return "%s x%d" % [k, notes[k]]))])
 	quit()
+
+func _raise(uid: String, level: int, sword: String) -> void:
+	var p: Node = root.get_node("Progression")
+	var eq: Node = root.get_node("Equipment")
+	var gs: Node = root.get_node("GameState")
+	p.ensure(uid)
+	if not p.is_promoted(uid) and level >= int(p.param("promote_min_level")):
+		p._apply_expected_levels(uid, int(p.param("promote_min_level")) - p.level(uid))
+		for o in p.promotion_options(uid):
+			if not o["locked"]:
+				gs.gold = 100000
+				p.promote(uid, o["class_id"])
+				break
+	p._apply_expected_levels(uid, level - p.level(uid))
+	var art := str(p.class_row(uid).get("art_primary"))
+	eq.convoy_add(sword if art == "sword" else "wpn_%s_mid" % art)
+	if eq.take(uid, gs.convoy.size() - 1):
+		eq.equip(uid, eq.inventory(uid).size() - 1)

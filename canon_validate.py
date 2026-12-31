@@ -20,6 +20,7 @@ Env:      none. Requires openpyxl.
 Provenance: drafted 2026-08-03 for Nick Kogan. No approvals required, read-only.
 """
 
+import os
 import argparse
 import csv
 import re
@@ -340,6 +341,10 @@ def main():
         for act in split_multi(c.get("map_actions")):
             if act not in MAP_ACTIONS:
                 fail("c07", "blocking", f"classes.{c['class_id']}", f"map_actions '{act}' is not one of {sorted(MAP_ACTIONS)}")
+    for tab, key in (("classes", "class_id"), ("enemy_archetypes", "enemy_id")):
+        for c in tabs[tab]:
+            if c.get("movement_skill") not in (None, "", "pass", "zone"):
+                fail("c07", "blocking", f"{tab}.{c[key]}", f"movement_skill '{c['movement_skill']}' must be pass or zone")
     for c in tabs["classes"]:
         um = c.get("unlock_map_id")
         if um in (None, ""):
@@ -427,7 +432,8 @@ def main():
         if m is None:
             continue
         chap_act = next((c.get("act") for c in tabs["chapters"] if c.get("chapter_id") == m.get("chapter_id")), None)
-        if m.get("objective_verb") not in ("escort", "escape") and not (chap_act == "flashback" and m.get("objective_verb") == "defend"):
+        if m.get("objective_verb") not in ("escort", "escape") and not (chap_act == "flashback" and m.get("objective_verb") == "defend") \
+                and not (m.get("objective_verb") == "defend" and cid in str(m.get("must_live_ids") or "").split("|")):   # someone to protect, not to deliver
             fail("c07", "blocking", f"cargo_units.{cid}", f"is on {cu['map_id']}, which is a '{m.get('objective_verb')}' map, not an escort")
         r, c = cu.get("spawn_row"), cu.get("spawn_col")
         if not (isinstance(r, int) and isinstance(c, int) and 0 <= r < m["height"] and 0 <= c < m["width"]):
@@ -839,6 +845,10 @@ def main():
     for nmd in tabs["named"]:
         if str(nmd.get("named_id", "")).startswith("nmd_") and not (isinstance(nmd.get("birth_day"), int) and 1 <= nmd["birth_day"] <= 30):
             fail("c07", "blocking", f"named.{nmd['named_id']}", "a Named is born on a day 1-30 of its sign")
+    is_demon = [e["patron_id"] for e in tabs["enemy_archetypes"] if e.get("patron_id")]
+    for pid in sorted(set(is_demon)):
+        if pid not in pat_ids or is_demon.count(pid) > 1:
+            fail("c07", "blocking", f"enemy_archetypes ({pid})", "an enemy that is one of the 72 names a real pair, and no two are the same one")
     reveal = next((r for r in tabs["promotion_rules"] if r["param_id"] == "prm_patron_reveal_map"), None)
     if reveal is None or reveal.get("text") not in {m["map_id"] for m in tabs["maps"]}:
         fail("c07", "blocking", "promotion_rules", "prm_patron_reveal_map must name a map in its text column")
@@ -869,6 +879,29 @@ def main():
         if r.get("weapon_tier") not in WEAPON_TIERS:
             fail("c07", "blocking", f"enemy_archetypes.{r['enemy_id']}",
                  f"weapon_tier '{r.get('weapon_tier')}' is not one of {WEAPON_TIERS}")
+
+    # --- c07z the level curve: every campaign map says what level the company
+    #     should be, a spawn with a level needs an enemy that knows how to grow,
+    #     and a spawn's own weapon must suit its enemy -----------------------
+    level_of = {m["map_id"]: m.get("party_level") for m in tabs["maps"]}
+    for ch in tabs["chapters"]:
+        if ch.get("map_id") and str(ch.get("act")) in ("1", "2", "3", "paralogue") and not level_of.get(ch["map_id"]):
+            fail("c07", "blocking", f"maps.{ch['map_id']}", "is a campaign map without a party_level")
+    foes = {e["enemy_id"]: e for e in tabs["enemy_archetypes"]}
+    profiles = {g["profile_id"] for g in tabs["growths"]}
+    arms = {w["weapon_id"]: w for w in tabs["weapons"]}
+    for e in tabs["enemy_archetypes"]:
+        if e.get("growth_profile_id") and e["growth_profile_id"] not in profiles:
+            fail("c07", "blocking", f"enemy_archetypes.{e['enemy_id']}", f"growth_profile_id '{e['growth_profile_id']}' does not exist")
+    for r in tabs["encounter_spawns"]:
+        foe = foes.get(r.get("enemy_id"), {})
+        if r.get("level") not in (None, ""):
+            if not str(r["level"]).isdigit() or int(r["level"]) < 1:
+                fail("c07", "blocking", f"encounter_spawns.{r['spawn_id']}", f"level '{r['level']}' must be a whole number from 1")
+            elif not foe.get("growth_profile_id"):
+                fail("c07", "blocking", f"encounter_spawns.{r['spawn_id']}", f"has a level, but {r.get('enemy_id')} has no growth_profile_id")
+        if r.get("weapon_id") and arms.get(r["weapon_id"], {}).get("art") != foe.get("weapon_art"):
+            fail("c07", "blocking", f"encounter_spawns.{r['spawn_id']}", f"weapon_id '{r['weapon_id']}' does not exist or is not what {r.get('enemy_id')} uses")
 
     # --- c07f encounter_spawns: map_id/enemy_id must resolve, kind must be
     #     real, row/col must be within that map's width/height, den rows must
@@ -940,6 +973,20 @@ def main():
             if tier not in ("personal", "paragon", "order", "hybrid"):
                 fail("c08", "warning", f"units.{r['unit_id']}",
                      f"base class '{base}' has no promotion target")
+
+    # --- c07y every map can be won: its goal tile is on it, or its defence has an end
+    for m in tabs["maps"]:
+        path = f"game/data/maps/{m['map_id']}.txt"
+        if not os.path.exists(path):
+            continue
+        with open(path) as f:
+            ground = "".join(l for l in f if not l.startswith("#"))
+        verb, limit = m.get("objective_verb"), m.get("turn_limit") or 0
+        boss = any(s["map_id"] == m["map_id"] and s.get("kind") == "boss" for s in tabs["encounter_spawns"])
+        if (verb == "seize" and "*" not in ground) or (verb in ("escape", "escort", "retrieve") and "E" not in ground) \
+                or (verb == "survive" and limit <= 0) or (verb == "defend" and limit <= 0 and not boss) \
+                or (verb == "beat_bosses" and not boss):
+            fail("c07", "blocking", f"maps.{m['map_id']}", f"can't be won: '{verb}' with no goal on the map")
 
     # --- c09 objective-verb monotony -----------------------------------------
     by_route = defaultdict(list)

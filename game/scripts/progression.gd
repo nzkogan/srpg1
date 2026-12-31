@@ -15,6 +15,8 @@ extends Node
 ##     earliest moment is the cheapest. It never resets a level. It gives a
 ##     flat stat jump, a growth bonus for every later level, an ability slot,
 ##     a movement type, and the high-tier weapons.
+##   - Winning a map pays EXP to the whole company by how far each unit is behind
+##     the map's own level (victory_exp), so a normal playthrough ends at 40-45.
 ##   - Hybrid classes are only offered once their unlock map has been won.
 ##   - The paragon tier is a second certification at level 30 (paragon_min_level):
 ##     the unit must already be certified, have earned a deed that gates
@@ -134,11 +136,17 @@ func state(unit_id: String) -> Dictionary:
 	if not is_known_unit(unit_id):
 		return {}
 	var st := _default_state(unit_id)
-	var median := squad_median()
 	GameState.progression[unit_id] = st      # registered before catch-up so growth bonuses read its state
-	if median >= 0 and median - st["level"] > int(param("catchup_gap")):
-		_apply_expected_levels(unit_id, median - int(param("catchup_gap")) - st["level"])
+	catch_up(unit_id)
 	return st
+
+## Raises a unit to within catchup_gap levels of the rest of the squad: on joining, and on coming back after a defection.
+func catch_up(unit_id: String) -> void:
+	if not GameState.progression.has(unit_id):
+		return
+	var gap := squad_median(unit_id) - int(param("catchup_gap")) - level(unit_id)
+	if gap > 0:
+		_apply_expected_levels(unit_id, gap)
 
 func ensure(unit_id: String) -> Dictionary:
 	return state(unit_id)
@@ -263,6 +271,41 @@ func award_fight(unit_id: String, enemy_level: int, killed: bool, rng: RandomNum
 	var amount := int(round(base * exp_multiplier(unit_id)))
 	return {"exp": amount, "levelups": grant_exp(unit_id, amount, rng)}
 
+## EXP for winning a map, on top of the fighting: clamp(win_exp_base + win_exp_per_level x (the map's level - the unit's), 0,
+## win_exp_max). A unit behind the story gets more, one ahead of it gets less and then nothing, so the whole company keeps
+## pace with the chapters without grinding and there is still no cap. Whoever sat the map out gets win_exp_bench_pct of it.
+func victory_exp(unit_level: int, map_level: int, fielded: bool = true) -> int:
+	var amount := clampi(int(param("win_exp_base")) + int(param("win_exp_per_level")) * (map_level - unit_level), 0, int(param("win_exp_max")))
+	return amount if fielded else int(round(amount * param("win_exp_bench_pct") / 100.0))
+
+## Pays victory_exp to everyone who has joined and is still with the company. Returns {unit_id: new level} for those who rose.
+func award_victory(map_level: int, fielded: Array, rng: RandomNumberGenerator) -> Dictionary:
+	var rose := {}
+	if map_level <= 0:
+		return rose
+	for uid in GameState.progression.keys():
+		if Defections.is_gone(uid) or Epilogue.is_dead(uid):
+			continue
+		if not grant_exp(uid, victory_exp(level(uid), map_level, fielded.has(uid)), rng).is_empty():
+			rose[uid] = level(uid)
+	return rose
+
+## An enemy at another level: its canon row grown (or shrunk) by its growth profile, plus enemy_growth_bonus points on every
+## rate. No dice, so a map is the same every time. `weapon_id` arms it with something else. The row itself is never changed.
+func enemy_at_level(archetype: Dictionary, at_level: int, weapon_id = null) -> Dictionary:
+	var out := archetype.duplicate()
+	if weapon_id != null and str(weapon_id) != "":
+		out["weapon_id"] = weapon_id
+	var levels := at_level - int(archetype.get("level", at_level))
+	var profile = Canon.find_by("growths", "profile_id", str(archetype.get("growth_profile_id", "")))
+	if at_level <= 0 or levels == 0 or profile == null:
+		return out
+	out["level"] = at_level
+	for s in STATS:
+		var base := int(archetype.get(s, 0))
+		out[s] = maxi(mini(base, 1), base + int(round(levels * (float(profile.get(s, 0)) + param("enemy_growth_bonus")) / 100.0)))
+	return out
+
 ## "Jost reaches level 6! (+HP +Str)" for a level-up entry; "" for none.
 func describe_levelup(unit_name: String, up: Dictionary) -> String:
 	var parts: Array[String] = []
@@ -273,14 +316,19 @@ func describe_levelup(unit_name: String, up: Dictionary) -> String:
 
 # -------------------------------------------------------- gold and income
 
-## Gold for winning a map: base + per enemy defeated, x(1 + factor bonus) if
+## Gold for winning a map: base + per level of the map + per enemy defeated, x(1 + factor bonus) if
 ## Hedron's Factor class is still on the map ("end-map income").
-func map_income(kills: int, factor_present: bool, captures: int = 0, routs: int = 0, talks: int = 0) -> int:
-	var gold := param("income_base") + param("income_per_kill") * kills + param("income_per_capture") * captures \
+func map_income(kills: int, factor_present: bool, captures: int = 0, routs: int = 0, talks: int = 0, map_level: int = 0) -> int:
+	var gold := param("income_base") + param("income_per_level") * map_level + param("income_per_kill") * kills + param("income_per_capture") * captures \
 		+ param("income_per_rout") * routs + param("income_per_talk") * talks
 	if factor_present:
 		gold *= 1.0 + param("income_factor_bonus")
 	return int(round(gold))
+
+## The level the company is expected to be when it reaches a map (maps.party_level), 0 if the map has none.
+func map_level(map_id: String) -> int:
+	var row = Canon.find_by("maps", "map_id", map_id)
+	return int(row["party_level"]) if row != null and row.get("party_level") != null else 0
 
 ## Pays a map's income once per playthrough. Returns the gold paid (0 if this
 ## map's income was already claimed).
@@ -288,7 +336,7 @@ func award_income(map_id: String, kills: int, factor_present: bool, captures: in
 	if GameState.income_claimed.has(map_id):
 		return 0
 	GameState.income_claimed[map_id] = true
-	var gold := map_income(kills, factor_present, captures, routs, talks)
+	var gold := map_income(kills, factor_present, captures, routs, talks, map_level(map_id))
 	GameState.gold += gold
 	return gold
 
@@ -745,8 +793,8 @@ func can_mine(unit_id: String) -> bool:
 func sapper_limit() -> int:
 	return int(param("sapper_charges"))
 
-func mine_damage() -> int:
-	return int(param("mine_damage"))
+func mine_damage(sapper_level: int = 0) -> int:
+	return int(param("mine_damage")) + int(round(param("mine_damage_per_level") * maxi(0, sapper_level - 5)))
 
 ## The Martyr's kit: Provoke (an action), Miracle (a signature skill: a blow that would kill leaves
 ## them at 1 HP, once a map).

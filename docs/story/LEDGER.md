@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 450 (Q447 to Q449 are on branch `claude/project-thread-i622zg`). Move a question to "Answers" when Nick answers it.
+Next number: 463. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
+- **Q462.** How does Ozun fight? (Asked 2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -47,6 +48,16 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who in the company can prepare the silkroot?
 - Where did Hedron see silkroot used (Q426), if the Venerated was the last to get any (Q431)?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
+- On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
+- Are the 72 and the old guard religions (Q243) on the same side?
+- How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
+- Is Ozun's homeland (Q460) the ruins of Sardeis, or wherever the Nullidei raised him?
+- Ozun (Q461), the late recruit: the chapter where he joins.
+- Where are the Nullidei (Q454), are they still around, and how did they come to raise Kizen's grandson?
+- What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
+- Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?
+- Are the marks on the rune stone the runes nobody can read (Q93, Q107), or the zealots' "strange runic markings" (Q317)?
+- How did Kizen's family live through the destruction of Sardeis?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
 
@@ -58,7 +69,7 @@ Each needs his go-ahead before the workbook changes.
   included (Q218, Q222), and the hidden signals follow the workbook.
 - It has no row for the pact ending (Q217, Q219).
 - It has no chapter for the Hierophant's soul trial (Q181).
-- The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) isn't built.
+- The rule that the Avatar's death doesn't end the game while the new god is protected (Q177) is built on chapter 35's map (2026-12-31).
 
 ## Answers
 
@@ -2131,3 +2142,129 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > 1-2 range throwing knives usable by sword weilders
 
 *Note:* built (`docs/design/VISITS_DESIGN.md`). The numbers are Claude's draft.
+
+### Q447: why the demons fight the Enlightened One (2026-12-31)
+
+*Why do the demons stand in the Enlightened One's way?* Nick opened it: "So the Enlightened One scenario is missing fights; I think that we have
+to fight through the 72 demons in that arc".
+
+> The demons see an authentic monotheist god as a dead end to their power
+
+*Note:* agrees with the workbook's Sanctification ending. The plan is `docs/design/DEMONS_ARC_DESIGN.md`; nothing is built.
+
+### Q448: where Haagenti stands (2026-12-31)
+
+*Where does Haagenti stand when the demons come for the Enlightened One?*
+
+> Haagenti's amulet shatters and he stands among the other 71
+
+*Note:* the amulet is the ring in Q412. It isn't an item in the game's data, so no rule or map depends on it.
+
+### Q449: when the amulet shatters (2026-12-31)
+
+*What is the Avatar doing at the moment the amulet shatters?*
+
+> Kneeling and offering service to the Enlightened One
+
+*Note:* canon had no scene of this. Claude's placement, not confirmed: after the battle in The Ledger Comes Due (chapter 31), so the 72 arrive in 32.
+
+### Q450: the circlet (2026-12-31)
+
+*What does the Enlightened One do when he sees the amulet break?*
+
+> He shows brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise.
+
+*Note:* read as the Avatar feeling the sadness and receiving the circlet; Nick hasn't confirmed that. No circlet existed in canon before this.
+
+### Q451: where the circlet comes from (2026-12-31)
+
+*Where does the circlet come from?*
+
+> Thin air as if by magic
+
+*Note:* magic in Q26 moves the elements with words and gestures; making an object from nothing goes past that. Left open: a god's power, or a trick.
+
+### Q452: who doubts the circlet (2026-12-31)
+
+*Who in the company sees the circlet appear and doesn't believe it?* (The first four words answer a build question: the "beat every boss" goal.)
+
+> Yes add beat every boss for the nine kings; we need a late recruit to be the dismissive of miracle's character. People should be pretty
+> loyal to the avatar at this point, if the avatar chooses to support the enlightened one people should fall in line
+
+*Note:* nobody still with the company by then is written to object. Waldrada and Anselm, who leave over faith or orders, are gone by chapter 14.
+
+### Q453: who the late recruit is (2026-12-31)
+
+*Why doesn't this person believe in miracles?*
+
+> They are the grandson of Kizen
+
+*Note:* Dendrick Kizen, who struck the Venerated (Q404). That was about forty years ago, so a grandson in their twenties or thirties fits.
+
+### Q455: what the company fetches in chapter 34 (2026-12-31)
+
+*What is worth fetching?* (Chapter 34, the sixteen air demons.)
+
+> You retrieve a rune stone that can be used to summon a gigas, which detonates and destroys the demons at the end of the battle
+
+*Note:* read as a scene after chapter 34 is won, not a rule, and as that chapter's demons only. No gigas, giant or rune stone was in canon before this.
+
+### Q456: who made the rune stone (2026-12-31)
+
+*Who made the rune stone?*
+
+> The mage in Sargath's army
+
+*Note:* read as Enmet, the only mage among the eight in the prologue, who breaks the river wall in one cast; Nick hasn't confirmed the name. Canon gives Enmet no fate and no tie to the 72.
+
+### Q454: what the late recruit was raised to believe (2026-12-31)
+
+*What were they raised to believe about what Kizen did?*
+
+> Saved the world from damnation by an absolutist group the Nullidei
+
+Asked whether the Nullidei raised the recruit, or are who Kizen saved the world from:
+
+> The Nullidei raised him
+
+*Note:* so the recruit is he. The Nullidei are new to canon.
+
+### Q457: what the Nullidei want (2026-12-31)
+
+*What do the Nullidei want?*
+
+> The end of religion
+
+*Note:* no ending gets the world there. A god nobody believes in sleeps and can be woken (Q27), and a fading heaven forces its souls into the trial (Q57).
+
+### Q458: why the late recruit joins (2026-12-31)
+
+*Why does he join the Avatar's company?*
+
+> He believes the avatar is powerful and hopes to convince him to join his cause
+
+*Note:* his cause is the end of religion (Q457). The Avatar stays "they" in the game, since the player chooses.
+
+### Q459: what the late recruit says at the circlet (2026-12-31)
+
+*What does he say when the circlet appears on the Avatar's head?* His line, to be used as written.
+
+> I have failed, I must go.
+
+*Note:* so he leaves at the vow on the Enlightened One's road, the one exception to Q452, and never fights the 72. Not built; what it needs is in `docs/design/DEMONS_ARC_DESIGN.md`.
+
+### Q460: where the late recruit goes (2026-12-31)
+
+*Where does he go?*
+
+> He returns to his homeland, those level ups were a waste
+
+*Note:* read as: he leaves for good, with no refund for the training, and is never met as an enemy. Which place is his homeland is open.
+
+### Q461: the late recruit's name (2026-12-31)
+
+*What is his name?*
+
+> Ozun
+
+*Note:* Kizen's grandson, raised by the Nullidei (Q453, Q454). No name in canon is close to it.

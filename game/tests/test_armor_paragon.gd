@@ -143,6 +143,8 @@ func _run() -> void:
 	check(imm["movement_type"] == "armor" and imm["move"] == 4, "an Immortal moves as armor: 4 (%s, %d)" % [imm["movement_type"], imm["move"]])
 	check(m._terrain_cost(ford, "armor") >= m.IMPASSABLE and m._terrain_cost(Vector2i(4, 6), "armor") < m.IMPASSABLE, "and, like a wagon, must use the bridge rather than the ford")
 	m.unit_positions["u_ricberta"] = Vector2i(8, 10)
+	for e in m.enemies:
+		e.defeated = true                  # (an enemy on the road would block it)
 	m._select_unit(0)
 	check(m.current_reachable.has(Vector2i(12, 10)) and not m.current_reachable.has(Vector2i(13, 10)), "her reach is 4 tiles along open ground, not 5 (%d tiles reachable)" % m.current_reachable.size())
 	check(m.units[0]["weapon_art"] == "lance", "she still fights with the lance")
