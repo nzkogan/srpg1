@@ -11,13 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 463. Move a question to "Answers" when Nick answers it.
+Next number: 465. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
-  (`sc_d02_post`, still Claude's draft)
+- **Q464.** In the abandoned house, what does the Avatar say back to Kest? (`sc_d02_post`; the lines after hers are still Claude's
+  draft)
 - **Q462.** How does Ozun fight? (Asked 2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
@@ -2268,3 +2268,19 @@ Asked whether the Nullidei raised the recruit, or are who Kizen saved the world 
 > Ozun
 
 *Note:* Kizen's grandson, raised by the Nullidei (Q453, Q454). No name in canon is close to it.
+
+### Q446: Kest in the abandoned house (2026-12-31)
+
+*In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?*
+
+> Is this overkill? It's not even that nice. But I WANT it.
+
+*Note:* in the game as `sc_d02_post`. Which voice says which sentence isn't settled.
+
+### Q463: Kest notices the company (2026-12-31)
+
+*In the abandoned house, what does Kest say when she notices she isn't alone?*
+
+> And here I thought we had some privacy. Can I help you?
+
+*Note:* in the game as `sc_d02_post`. Nobody in the scene should remark on the "we".
