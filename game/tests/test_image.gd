@@ -95,6 +95,9 @@ func _run() -> void:
 	m.statue_hp = 1
 	m.selected_unit_index = 0
 	m._attack_statue()
+	check(not m.statue_destroyed, "nobody can strike the statue from across the map")
+	m.unit_positions[m.units[0]["punit_id"]] = Vector2i(8, 1)
+	m._attack_statue()
 	check(m.statue_destroyed and m.image_figure.broken, "when the statue is rubble the image falls with it")
 	m.queue_free()
 	await process_frame

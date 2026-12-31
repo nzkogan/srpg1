@@ -45,7 +45,8 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   HP lost). `campaign_run.gd` plays a whole route with one company and prints its level at each chapter: retune
   `maps.party_level` and the enemies with it (`docs/design/LEVEL_CURVE_DESIGN.md`). Tune maps with them; `test_autoplay` holds the slice's difficulty floor. Before a refactor of the rules,
   `tools/trace_maps.gd -- --out=DIR` records a turn-by-turn trace of every map; run it again after and `diff -r` the
-  two (identical means no rule changed). `tools/shoot_map.gd` saves a screenshot (under `xvfb-run`).
+  two (identical means no rule changed). `test_mouse` pushes real clicks at the maps; extend it when input or anything drawn
+  over the tiles changes. `tools/shoot_map.gd` saves a screenshot (under `xvfb-run`).
   Latest campaign sweep: `docs/playtest/`.
 - `game/dialogue/<scene_id>.txt` scene scripts ("Name: line", "> narration"); `game/art/portraits|backdrops/` art slots
   (see `game/art/README.md`); placeholders stand in until files exist.
