@@ -287,9 +287,9 @@ monotheist god as a dead end to their power” (Q447). Haagenti is no exception:
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
 is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
 The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
-dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: their name, and where
-they join.* They were raised to believe that he “Saved the world from damnation by an absolutist group the Nullidei” (Q454). *Open: whether the
-Nullidei are who taught them that, or who he saved it from.* In the fourth chapter “You retrieve a rune stone that can be used
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: his name, and where
+he joins.* “The Nullidei raised him” to believe that his grandfather “Saved the world from damnation by an absolutist group the Nullidei” (Q454). *Open: what the
+Nullidei want.* In the fourth chapter “You retrieve a rune stone that can be used
 to summon a gigas, which detonates and destroys the demons at the end of the battle” (Q455). “The mage in Sargath's army” made the stone (Q456). *Open: what the mage made it for, which religions join, whether they
 and the demons are on the same side, and what happens in the second and third chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
@@ -509,8 +509,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q454, which reading.** Did the Nullidei raise the recruit to believe Kizen saved the world, or does the family believe Kizen saved it from the
-  Nullidei? (Asked 2026-12-31.)
+- **Q457.** What do the Nullidei want? (Asked 2026-12-31, from Q454.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -543,8 +542,8 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
-- The late recruit (Q452): their name, class, and the chapter where they join.
-- Who are the Nullidei (Q454), where are they, and are they still around?
+- The late recruit (Q452): his name, class, and the chapter where they join.
+- Where are the Nullidei (Q454), are they still around, and how did they come to raise Kizen's grandson?
 - What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
 - Is the mage who made the rune stone (Q456) Enmet? What became of Enmet after the prologue, and why was the stone made?
 - Are the marks on the rune stone the runes nobody can read (Q93, Q107)?
