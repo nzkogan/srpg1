@@ -148,5 +148,15 @@
     "act3": "yes",
     "canon_dependent": "no",
     "notes": "speaks in sc_e31_vow (words TK)"
+  },
+  {
+    "npc_id": "npc_filus",
+    "name": "Filus",
+    "role": "merchant who lends to the crown",
+    "act1": null,
+    "act2": null,
+    "act3": null,
+    "canon_dependent": null,
+    "notes": "a powerful merchant who frequently lends money to the crown, and paid for the grain in the chapter 3 wagons (NICK, ledger Q468, Q477)"
   }
 ]

@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 477. Move a question to "Answers" when Nick answers it.
+Next number: 479. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q468.** Whose grain is in the three wagons in chapter 3? Then: how did the company come to be guarding it? (`sc_d03_pre`, all Claude's
-  draft. Q388 on `main` before 2026-12-31.)
+- **Q478.** What does Filus want from the crown?
+- How did the company come to be guarding the wagons, and where are they going? (`sc_d03_pre`, all Claude's draft; four lines are marked out of
+  date since Q468.)
 - Does the camp scene end on Kest's pork line (Q476)? A guess: Hedron doesn't answer.
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
   pay (`flag_kest_terms` = `refused`). As drafted they never mention it, and supports can't read that answer yet. Nick's to write.
@@ -2383,6 +2384,24 @@ Not settled which it is.
 > Do you carry pork at least?
 
 *Note:* the camp scene ends on this line, with no reply from Hedron. The ending is a guess, not his.
+
+### Q468: whose grain is in the wagons (2026-12-31)
+
+*Whose grain is in the three wagons in chapter 3?* (Q388 on `main` before 2026-12-31.)
+
+> Grain duly paid for by a powerful merchant who frequently lends money to the crown
+
+*Note:* no such person is in canon yet. The nearest: the lending houses of Anbar, the Company of the Road, the Green Ports' grain sellers, the
+arms dealers who killed Braso (Q411), and Al-San (Q375). The workbook's drafts have the Diadem crown lending, not borrowing.
+
+### Q477: who the merchant is (2026-12-31)
+
+*Who is this merchant?*
+
+> Filus
+
+*Note:* new to canon, and close to no other name in it. No pronouns given, so they. Not said: where Filus is from, or whether they belong to any
+of the lenders above.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
