@@ -348,6 +348,10 @@
     "value": "tense"
   },
   {
+    "category": "objective_verb",
+    "value": "beat_bosses"
+  },
+  {
     "category": "deed_category",
     "value": "chest"
   },

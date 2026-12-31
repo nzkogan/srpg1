@@ -181,7 +181,7 @@ func _initialize() -> void:
 			check(held or m.units.all(func(u): return not m.unit_reach(u).has(m.seize_pos)), "%s: the goal is out of reach on turn 1" % ch["map_id"])
 		m.queue_free()
 		await process_frame
-	check(seen == 13, "13 maps in the second half (%d)" % seen)
+	check(seen == 14, "14 maps in the second half (%d)" % seen)     # chapter 32 is the fourteenth
 
 	# the rapier: a sword anyone who uses swords can carry, for armor and nothing else
 	var Combat = load("res://scripts/combat.gd")

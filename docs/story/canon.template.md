@@ -285,7 +285,10 @@ His road runs six chapters. {{ch_e31}} looks back at what your choices have cost
 religions merges to confront and kill the enlightened one” (Q243). The 72 demons come for him too: they “see an authentic
 monotheist god as a dead end to their power” (Q447). Haagenti is no exception: his “amulet shatters and he stands among the
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
-is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451). *Open: which religions join, whether they and the demons are on the same
+is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
+The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: their name, where they
+join, and what they were raised to believe about it.* *Open: which religions join, whether they and the demons are on the same
 side, and what happens in the next three chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
 In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a

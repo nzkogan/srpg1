@@ -12,7 +12,7 @@ const OVERWORLD_SCENE := "res://scenes/overworld.tscn"
 const MapPainterScript := preload("res://scripts/map_painter.gd")
 const PREVIEW_SCALE := 0.8
 const VERBS := {"seize": "Seize the marked tile", "defend": "Hold the marked tile", "survive": "Survive",
-	"escape": "Reach the exit", "escort": "Bring the wagons out", "rout": "Defeat every enemy", "retrieve": "Take the prize and get out, or slay its guardian"}
+	"escape": "Reach the exit", "escort": "Bring the wagons out", "rout": "Defeat every enemy", "beat_bosses": "Bring down every boss", "retrieve": "Take the prize and get out, or slay its guardian"}
 
 ## Tests switch this off so a launch doesn't swap the scene mid-check.
 var leave_on_launch := true

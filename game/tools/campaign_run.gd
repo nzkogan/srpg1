@@ -17,7 +17,7 @@ const DIADEM := ["d01", "d02", "d03", "p_karkadann", "d05", "p_poemen", "p_simur
 const ASSEMBLY := ["a01", "a02", "a03", "p_karkadann", "p_poemen", "p_simurgh", "a07", "p_pambo", "p_shadhavar", "a09", "a10", "p_buried_works", "x11",
 	"p_anzu", "p_huma", "m21", "m22"]
 const SHARED := ["c21", "b15", "r16", "ct19", "tp19", "rf20", "k21", "k22"]
-const ENDS := {"war": ["h31", "h33_mercy", "h34_war1", "h34_war2", "h34_war3"], "sanctified": ["e31", "e32_sanctified"], "idol": ["e31", "e32_perverse"]}
+const ENDS := {"war": ["h31", "h33_mercy", "h34_war1", "h34_war2", "h34_war3"], "sanctified": ["e31", "e32", "e32_sanctified"], "idol": ["e31", "e32", "e32_perverse"]}
 
 var P: Node
 var E: Node

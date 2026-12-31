@@ -1,13 +1,36 @@
 # The 72 demons on the Enlightened One's road
 
-A plan, 2026-12-31. **Nothing here is built, and the layout is DRAFTED.** Nick: "So the Enlightened One scenario is missing fights; I think
+2026-12-31. **Chapter 32 and the nine kings are built; chapters 33 to 35 are a plan. Everything but the kings' goal is DRAFTED.** Nick: "So the Enlightened One scenario is missing fights; I think
 that we have to fight through the 72 demons in that arc". Why they fight (Q447): "The demons see an authentic monotheist god as a dead end to
 their power".
+
+## Built
+
+- **A new goal, `beat_bosses`.** Nick: "Yes add beat every boss for the nine kings". The map is won when no boss is left, in any order and however
+  each one left (felled, talked down, taken alive). It can't be waited out. Approved for the kings only; an exception to the systems freeze.
+- **The kings (`map_e32_sanctified`).** Nine kings in three courts of three: a grove, a terrace no horse can climb, an island with two bridges.
+  A king holds his ground, so each has 26 more HP than the class he fights as. Replaces 12 soldiers and the drafted "hold until turn 10".
+- **Chapter 32 (`map_e32`), the size test.** The sixteen fire demons who aren't kings. Furcas holds the middle of the road and Vassago stands on
+  the goal. Ordinary Seize.
+- **A demon is himself** (`enemy_archetypes.patron_id`): his own name, blessing, curse and seal, on the demon's side.
+
+| Map | Company on arrival | Won first try | Turns | HP lost | Falls |
+|---|---|---|---|---|---|
+| Chapter 32 | 35 | 8/8 | 5 | 50% | 3.5 |
+| The nine kings | 37 | 8/8 | 9 | 52% | 3.5 |
+
+Eight whole campaigns by the auto-player (`campaign_run.gd --end=sanctified --runs=4 --no-paralogues`, both routes). **Sixteen at once is fine**: The Capture
+costs 51% and the War's fronts about 70%. With chapters 33 to 35 built the company would reach the kings at about 41, so they'd want another look.
+
+Data: `tools/canon_edits/demons_arc.py`. Tests: `game/tests/test_demons_arc.gd`, `canon_validate.py` c07.
+
+**Known limits.** Burning ground is painted as miasma and costs 2 HP, which is little at this level: Antigravity's to paint. Chapter 32's title,
+place and scenes are TK. Both maps field a stand-in squad that mixes the two routes, as every late map does.
 
 ## What canon already fixes
 
 - **They are already the last fight.** The workbook's Sanctification ending: "The party fights the deposed patrons of the Hundred Cities -- the
-  full Lesser Key roster". Today that map has 12 ordinary soldiers. This plan starts the fight four chapters earlier.
+  full Lesser Key roster". That map had 12 ordinary soldiers. This plan starts the fight four chapters earlier.
 - **Beating one isn't killing one.** "a god is never truly killed as belief can be rekindled, but they do lie dormant" (Q27).
 - **Being bound doesn't keep them off the field.** Haagenti was bound in Sargath's book (Q323) and still flew to the village (Q317, Q318).
 - **Chapter 35 is taken.** The merged old guard religions attack while the company protects the ascension (Q243).
@@ -69,10 +92,7 @@ Birth days are drafted, so these can move.
 
 ## Risks
 
-- **Sixteen at once may be too many.** The hardest maps now have 9 to 12 enemies and cost the auto-player 50 to 70% of its HP. Everyone but a
-  boss advances from turn 1. Build chapter 32 first and measure. If it's too much, make it two battles of eight, as the War is three.
-- **Chapter 36 needs Nick's yes:** no map today is won by beating several bosses, so "beat all nine" is a small new goal and systems are frozen.
-  Without it, the nearest is Seize: one king stands on the goal and the other eight can be left alone.
+- **Sixteen at once: tested, fine** (see Built).
 - **A goal can be reached early.** Chapters 32 to 34 can be won with some spirits still standing. If "through the 72" means beating every one,
   they need the same new goal.
 - **Art:** 72 portraits is out of reach. Seals and rank bodies carry it.
@@ -88,7 +108,8 @@ Birth days are drafted, so these can move.
    which is before any demon is on a map, so the layout doesn't move. Haagenti can be seen among the 72 from then and is fought in 35.
    Then "He shows brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise" (Q450). The circlet is a story
    object, not an item with numbers, unless Nick says so. It comes from "Thin air as if by magic" (Q451).
-   Open: who in the company sees it and doesn't believe it (Q452).
+   The doubter is a late
+   recruit, "the grandson of Kizen" (Q452, Q453); everyone else falls in line. Open: what they were raised to believe (Q454).
 2. **The Idol.** They fear an "authentic" god, and on The Idol he's a scam. If they stay away, the player knows by chapter 32. If they come, they
    were wrong about him too. In this layout the kings appear only on Sanctification; why is TK.
 3. **The old guard religions** want him dead as well (Q243). Are they and the spirits on the same side in chapter 35?

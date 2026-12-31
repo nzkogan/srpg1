@@ -330,7 +330,7 @@ func refresh_unit_token(idx: int) -> void:
 ## Mirrors the unit tokens for one enemy instance, in ENEMY_TOKEN_COLOR (NEUTRAL_TOKEN_COLOR once bribed).
 func add_enemy_token(inst: Dictionary) -> void:
 	var t := _token(inst.pos, String(inst.archetype.get("name", "?")), ENEMY_TOKEN_COLOR)
-	if not map._is_flashback() and (inst.kind == "boss" or inst.archetype.get("named_id") != null):
+	if not map._is_flashback() and (inst.kind == "boss" or inst.archetype.get("named_id") != null or inst.archetype.get("patron_id") != null):
 		var b := Patrons.birth_of_enemy(inst.archetype, map._enemy_key(inst))       # the pact-holders carry their patron's seal
 		var sg := Patrons.make_sigil(Patrons.patron_for(str(b["sign"]), int(b["day"])), Patrons.side_of(Patrons.lean_of_enemy(b)), 5.0)
 		if sg != null:

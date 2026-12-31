@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 453. Move a question to "Answers" when Nick answers it.
+Next number: 455. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q452.** Who in the company sees the circlet appear and doesn't believe it? (Asked 2026-12-31; Nick raised this arc himself.)
+- **Q454.** What was the late recruit, Kizen's grandson, raised to believe about what Kizen did? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -51,6 +51,8 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
+- The late recruit (Q452): their name, class, and the chapter where they join.
+- How did Kizen's family live through the destruction of Sardeis?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
 
@@ -2176,3 +2178,20 @@ to fight through the 72 demons in that arc".
 > Thin air as if by magic
 
 *Note:* magic in Q26 moves the elements with words and gestures; making an object from nothing goes past that. Left open: a god's power, or a trick.
+
+### Q452: who doubts the circlet (2026-12-31)
+
+*Who in the company sees the circlet appear and doesn't believe it?* (The first four words answer a build question: the "beat every boss" goal.)
+
+> Yes add beat every boss for the nine kings; we need a late recruit to be the dismissive of miracle's character. People should be pretty
+> loyal to the avatar at this point, if the avatar chooses to support the enlightened one people should fall in line
+
+*Note:* nobody still with the company by then is written to object. Waldrada and Anselm, who leave over faith or orders, are gone by chapter 14.
+
+### Q453: who the late recruit is (2026-12-31)
+
+*Why doesn't this person believe in miracles?*
+
+> They are the grandson of Kizen
+
+*Note:* Dendrick Kizen, who struck the Venerated (Q404). That was about forty years ago, so a grandson in their twenties or thirties fits.

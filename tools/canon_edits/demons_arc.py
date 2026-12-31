@@ -1,0 +1,148 @@
+"""The 72 demons on the Enlightened One's road, first part: the nine kings (Sanctification) and chapter 32's sixteen fire demons. 2026-12-31.
+
+Nick: "I think that we have to fight through the 72 demons in that arc". And: "Yes add beat every boss for the nine kings".
+- enums: a new objective_verb, beat_bosses: the map is won when every boss on it has fallen, yielded or been taken.
+- enemy_archetypes.patron_id: this enemy IS that demon, so it fights with that pair's own blessing and curse, and wears its seal.
+- Each demon's stats are copied from the enemy class its rank fights as (BODY, KINGS), so there are no new stat blocks to balance.
+- map_e32_sanctified: the nine kings replace twelve ordinary soldiers and the drafted "hold until turn 10".
+- map_e32: chapter 32, the size test for the arc. It uses the ordinary 'seize' goal.
+Bodies, tiles, levels and ground are all DRAFTED. Terrain is in game/data/maps/*.txt.
+Run after level_curve.py. Safe to run twice. Reverse: restore canon.xlsx from git. See docs/design/DEMONS_ARC_DESIGN.md."""
+import openpyxl
+
+wb = openpyxl.load_workbook('canon.xlsx')
+
+
+def cols(ws):
+    return {c.value: c.column for c in ws[1] if c.value}
+
+
+def rows(tab, prefix):
+    ws = wb[tab]
+    return {ws.cell(r, 1).value: r for r in range(2, ws.max_row + 1) if str(ws.cell(r, 1).value or '').startswith(prefix)}
+
+
+def upsert(tab, prefix, key, vals):
+    ws = wb[tab]
+    ids = rows(tab, prefix)
+    r = ids.get(key)
+    if r is None:
+        last = max(ids.values())
+        r = last + 1
+        ws.insert_rows(r)
+        for k in range(1, ws.max_column + 1):
+            ws.cell(r, k)._style = ws.cell(last, k)._style
+        ws.cell(r, 1).value = key
+    c = cols(ws)
+    for k, v in vals.items():
+        ws.cell(r, c[k]).value = v
+
+
+def drop_spawns(map_id):
+    ws = wb['encounter_spawns']
+    c = cols(ws)
+    for r in range(ws.max_row, 1, -1):
+        if ws.cell(r, c['map_id']).value == map_id:
+            ws.delete_rows(r)
+
+
+D = 'DRAFTED 2026-12-31'
+
+# ------------------------------------------------------------------ the goal, and who an enemy is
+ws = wb['enums']
+c = cols(ws)
+verbs = [ws.cell(r, c['objective_verb']).value for r in range(2, ws.max_row + 1)]
+if 'beat_bosses' not in verbs:
+    ws.cell(max(i for i, v in enumerate(verbs) if v) + 3, c['objective_verb']).value = 'beat_bosses'
+ws = wb['enemy_archetypes']
+if 'patron_id' not in cols(ws):
+    n = max(cols(ws).values()) + 1
+    ws.cell(1, n).value = 'patron_id'
+    ws.cell(1, n)._style = ws.cell(1, 1)._style
+
+# ------------------------------------------------------------------ the demons
+ws = wb['patrons']
+c = cols(ws)
+PATRON = {ws.cell(r, c['demon_name']).value: (ws.cell(r, 1).value, ws.cell(r, c['demon_rank']).value)
+          for r in range(2, ws.max_row + 1) if str(ws.cell(r, 1).value or '').startswith('pat_')}
+ws = wb['enemy_archetypes']
+ec = cols(ws)
+BASE = {k: {h: ws.cell(r, n).value for h, n in ec.items()} for k, r in rows('enemy_archetypes', 'ea_').items()}
+
+
+def demon(name, body, **more):
+    pid, rank = PATRON[name]
+    vals = {k: v for k, v in BASE[f'ea_{body}'].items() if k != 'enemy_id'}
+    vals.update(name=name, patron_id=pid, affiliation='individual', behavior=f'{D}: one of the 72, a {rank}. Fights as a {BASE[f"ea_{body}"]["name"]}.')
+    vals.update(more)
+    key = 'ea_dmn_' + name.lower().replace('-', '_')
+    upsert('enemy_archetypes', 'ea_', key, vals)
+    return key
+
+
+def spawns(map_id, short, level, foes):
+    drop_spawns(map_id)
+    for i, (enemy, kind, row, col, plus) in enumerate(foes):
+        tier = BASE_TIER[enemy]
+        upsert('encounter_spawns', 'spn_', f'spn_{short}_dmn{i + 1:02d}', {
+            'map_id': map_id, 'kind': kind, 'enemy_id': enemy, 'row': row, 'col': col, 'wave_size': 1, 'level': level + plus,
+            'weapon_id': None if tier[1] == 'high' else f'wpn_{tier[0]}_high', 'notes': f'{D} (DEMONS_ARC_DESIGN.md).'})
+
+
+BASE_TIER = {}
+
+
+def make(name, body, **more):
+    key = demon(name, body, **more)
+    BASE_TIER[key] = (BASE[f'ea_{body}']['weapon_art'], BASE[f'ea_{body}']['weapon_tier'])
+    return key
+
+
+KING_HP = 26        # a king holds his ground, so he has to be a fight by himself: this much more HP than the class he fights as
+KINGS = [           # name, body, row, col. Three courts of three: from most tiles beside one king, another can reach you.
+    ('Bael', 'baron', 8, 4), ('Beleth', 'paladin', 9, 3), ('Balam', 'sniper', 7, 3),
+    ('Paimon', 'mage_knight', 3, 12), ('Zagan', 'war_monk', 4, 13), ('Vine', 'wyvern_lord', 3, 14),
+    ('Purson', 'great_shield', 8, 21), ('Asmoday', 'jaguar_knight', 9, 22), ('Belial', 'swordmaster', 7, 22),
+]
+FIRE = [            # name, body, kind, row, col, levels above or below the map's
+    ('Vassago', 'mage_knight', 'boss', 2, 11, 2),
+    ('Furcas', 'immortal', 'mook', 6, 11, 0),
+    ('Agares', 'paladin', 'mook', 9, 11, -2), ('Berith', 'paladin', 'mook', 8, 12, -2), ('Valefor', 'swordmaster', 'mook', 9, 5, -2),
+    ('Crocell', 'swordmaster', 'mook', 9, 18, -2),
+    ('Alloces', 'paladin', 'mook', 4, 10, -2), ('Astaroth', 'paladin', 'mook', 4, 13, -2), ('Bune', 'paladin', 'mook', 3, 15, -2),
+    ('Murmur', 'swordmaster', 'mook', 5, 4, -2),
+    ('Samigina', 'falcon_knight', 'mook', 5, 19, -2), ('Ronove', 'wyvern_lord', 'mook', 5, 2, -2), ('Forneus', 'wyvern_lord', 'mook', 3, 18, -2),
+    ('Marbas', 'bishop', 'mook', 2, 9, -2), ('Glasya-Labolas', 'warlock', 'mook', 8, 3, -2), ('Caim', 'warlock', 'mook', 8, 20, -2),
+]
+KEYS = {}
+for name, body, *_ in KINGS:
+    KEYS[name] = make(name, body, hp=BASE[f'ea_{body}']['hp'] + KING_HP)
+for name, body, *_ in FIRE:
+    KEYS[name] = make(name, body)
+
+# ------------------------------------------------------------------ Sanctification: the nine kings
+spawns('map_e32_sanctified', 'e32s', 43, [(KEYS[n], 'boss', r, k, 3) for n, b, r, k in KINGS])
+ws = wb['maps']
+mc = cols(ws)
+r = rows('maps', 'map_')['map_e32_sanctified']
+note = str(ws.cell(r, mc['design_note']).value).split(' No specific roster is invented')[0].split(' THE NINE KINGS')[0]
+upsert('maps', 'map_', 'map_e32_sanctified', {
+    'objective_verb': 'beat_bosses', 'turn_limit': 0, 'approaches': 'the grove (west)|the terrace (north, no riders)|the island (east, two bridges)',
+    'design_note': note + f' THE NINE KINGS ({D}; the goal is Nick\'s: "Yes add beat every boss for the nine kings"): nine kings of the 72, in three courts of '
+    'three, taken in any order. Won when all nine are beaten. Replaces twelve ordinary soldiers and the drafted "hold until turn 10".'})
+
+# ------------------------------------------------------------------ chapter 32: sixteen fire demons
+cw = wb['chapters']
+cc = cols(cw)
+title = cw.cell(rows('chapters', 'ch_')['ch_e32'], cc['title']).value
+upsert('maps', 'map_', 'map_e32', {
+    'title': title, 'width': 24, 'height': 16, 'objective_verb': 'seize', 'turn_limit': 0, 'terrain': 'TK: where does this happen? Rock, and ground that burns.',
+    'chapter_id': 'ch_e32', 'design_note': f'{D} (DEMONS_ARC_DESIGN.md). The size test for the 72: the sixteen fire demons who are not kings, all on the map from the '
+    'start. Vassago stands on the goal. A clean road up the middle, held by Furcas; burning ground on both sides, and two gaps only people on foot can use.',
+    'reuse_in_act3': 'no', 'reinforcement_source': 'none', 'den_capturable': 'no', 'min_solution_units': 1, 'boss_gated_until_turn': 0,
+    'deploy_slots': 10, 'approaches': 'the road (anyone)|the two gaps (foot)|over the rock (flying)', 'palette': 'maghreb', 'template': 'no', 'party_level': 36})
+cw.cell(rows('chapters', 'ch_')['ch_e32'], cc['map_id']).value = 'map_e32'
+n = cw.cell(rows('chapters', 'ch_')['ch_e32'], cc['notes'])
+n.value = str(n.value).replace(' No map yet.', f' Map {D}: the fire demons.')
+spawns('map_e32', 'e32', 36, [(KEYS[n], kind, row, col, plus) for n, b, kind, row, col, plus in FIRE])
+wb.save('canon.xlsx')

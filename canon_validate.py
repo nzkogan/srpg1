@@ -844,6 +844,10 @@ def main():
     for nmd in tabs["named"]:
         if str(nmd.get("named_id", "")).startswith("nmd_") and not (isinstance(nmd.get("birth_day"), int) and 1 <= nmd["birth_day"] <= 30):
             fail("c07", "blocking", f"named.{nmd['named_id']}", "a Named is born on a day 1-30 of its sign")
+    is_demon = [e["patron_id"] for e in tabs["enemy_archetypes"] if e.get("patron_id")]
+    for pid in sorted(set(is_demon)):
+        if pid not in pat_ids or is_demon.count(pid) > 1:
+            fail("c07", "blocking", f"enemy_archetypes ({pid})", "an enemy that is one of the 72 names a real pair, and no two are the same one")
     reveal = next((r for r in tabs["promotion_rules"] if r["param_id"] == "prm_patron_reveal_map"), None)
     if reveal is None or reveal.get("text") not in {m["map_id"] for m in tabs["maps"]}:
         fail("c07", "blocking", "promotion_rules", "prm_patron_reveal_map must name a map in its text column")
@@ -979,7 +983,8 @@ def main():
         verb, limit = m.get("objective_verb"), m.get("turn_limit") or 0
         boss = any(s["map_id"] == m["map_id"] and s.get("kind") == "boss" for s in tabs["encounter_spawns"])
         if (verb == "seize" and "*" not in ground) or (verb in ("escape", "escort", "retrieve") and "E" not in ground) \
-                or (verb == "survive" and limit <= 0) or (verb == "defend" and limit <= 0 and not boss):
+                or (verb == "survive" and limit <= 0) or (verb == "defend" and limit <= 0 and not boss) \
+                or (verb == "beat_bosses" and not boss):
             fail("c07", "blocking", f"maps.{m['map_id']}", f"can't be won: '{verb}' with no goal on the map")
 
     # --- c09 objective-verb monotony -----------------------------------------

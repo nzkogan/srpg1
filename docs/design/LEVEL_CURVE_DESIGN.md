@@ -122,7 +122,7 @@ The civilians on the Drowned March are a little hardier (24 HP), and their pursu
 
 ## Known limits
 
-- **The Enlightened One's road ends at level 38.** Its chapters 32 to 35 have no maps. When they do, the company should arrive at about 41.
+- **The Enlightened One's road ends at about level 40.** Chapter 32 has a map since (`DEMONS_ARC_DESIGN.md`); 33 to 35 don't. When they do, the company should arrive at about 41.
 - **The Simurgh is no harder than before**, only sturdier, and falls in two turns. A little more and a low-level company stalls on it.
 - The rock around the Simurgh's nest is drawn as brick wall, because the painter has no crag. One for Antigravity.
 - The Huma's road (1% HP lost) has two looters and no boss. It is unchanged.

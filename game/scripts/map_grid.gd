@@ -12,7 +12,7 @@ extends Node2D
 ##
 ## map_f00 keeps its own bespoke mechanics (wall/statue destruction, the Sargath-only seize) gated behind
 ## `_is_flashback()` / map_id checks -- they were never general systems. Objective handling branches on
-## maps.objective_verb (seize, defend, survive, escape, escort, rout, retrieve ...).
+## maps.objective_verb (seize, defend, survive, escape, escort, rout, retrieve, beat_bosses ...).
 ##
 ## Units block the other side's movement; Pass and zone of control bend that (see "blocking" below).
 ##
@@ -1364,6 +1364,7 @@ func _apply_hazard_damage() -> void:
 		if inst.hp == 0:
 			inst.defeated = true
 			_remove_enemy_token(inst)
+			_check_bosses_beaten()
 	_check_defeat()
 
 func _hazard_at(pos: Vector2i) -> int:
@@ -1593,7 +1594,7 @@ func _capture_enemy() -> void:
 	var more := _award_exp(unit, target, true, rng)
 	more.append_array(_capture_deed(pid, unit.get("name")))
 	info_text += "\n" + " ".join(more)
-	if map_row.get("objective_verb") == "retrieve":
+	if map_row.get("objective_verb") in ["retrieve", "beat_bosses"]:
 		var told := info_text
 		_boss_resolved(target, "is taken")
 		info_text = told
@@ -1668,7 +1669,7 @@ func _push_path(from: Vector2i, dir: Vector2i, dist: int, movement_type: String)
 ## An enemy as it reads mid-sentence: "the Looter", but a person by name ("Jost").
 func _enemy_label(inst: Dictionary) -> String:
 	var ename := str(inst.archetype.get("name", "enemy"))
-	return ename if inst.has("recruit") else "the %s" % ename
+	return ename if inst.has("recruit") or inst.archetype.get("patron_id") != null else "the %s" % ename   # a demon goes by name
 
 func _occupant_label(who: Dictionary) -> String:
 	if who.has("enemy"):
@@ -3101,12 +3102,28 @@ func _take_material_notes() -> Array[String]:
 
 ## A boss leaving the fight, however it ends (falls, yields), wins a 'defend' map, and a 'retrieve' map it guards.
 func _boss_resolved(inst: Dictionary, how: String) -> void:
+	if inst.kind == "boss":
+		_check_bosses_beaten()
 	if inst.kind == "boss" and map_row.get("objective_verb") in ["defend", "retrieve"] and not map_won:
 		if _last_actor != "":
 			_credit_objective(_last_actor)
 		map_won = true
 		status_text = "The %s %s. Threat neutralized." % [str(inst.archetype.get("name")).trim_prefix("The "), how]
 		info_text = "Victory."
+
+func _bosses_left() -> int:
+	return enemies.filter(func(e): return e.kind == "boss" and not e.defeated).size()
+
+## A 'beat_bosses' map (Nick, 2026-12-31, for the nine kings; docs/design/DEMONS_ARC_DESIGN.md) is won when no boss is left on it, in any
+## order and however each one left. Anyone else still standing doesn't matter.
+func _check_bosses_beaten() -> void:
+	if map_won or map_lost or map_row.get("objective_verb") != "beat_bosses" or _bosses_left() > 0:
+		return
+	if _last_actor != "":
+		_credit_objective(_last_actor)
+	map_won = true
+	status_text = "ALL BEATEN. No boss is left on the field."
+	info_text = "Victory."
 
 # ------------------------------------------------------------------ enemy phase
 #
@@ -3359,6 +3376,7 @@ func _rout_off(inst: Dictionary) -> Array[String]:
 	inst.defeated = true
 	inst["routed"] = true
 	_remove_enemy_token(inst)
+	_check_bosses_beaten()
 	var lines: Array[String] = []
 	var pid: String = str(inst.get("rout_blow", ""))
 	if pid != "" and Progression.is_known_unit(pid) and not _is_flashback():
@@ -4072,6 +4090,8 @@ func _goal_text() -> String:
 			return "%d more to the way out" % maxi(0, int(map_row.get("min_solution_units", 1)) - escaped_count)
 		"survive":
 			return "last until turn %d" % limit
+		"beat_bosses":
+			return "bring down every boss (%d left)" % _bosses_left()
 		"defend":
 			var ways: Array[String] = []
 			if limit > 0:

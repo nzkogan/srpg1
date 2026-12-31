@@ -169,6 +169,7 @@ FKS = {
     ("materials", "enemy_id"): ("enemy_archetypes", "enemy_id"),
     ("materials", "weapon_id"): ("weapons", "weapon_id"),
     ("enemy_archetypes", "named_id"): ("named", "named_id"),
+    ("enemy_archetypes", "patron_id"): ("patrons", "patron_id"),
     ("epithets", "deed_terrain"): ("terrain_costs", "terrain_id"),
     ("encounter_spawns", "enemy_id"): ("enemy_archetypes", "enemy_id"),
     # encounter_spawns.drop_weapon_id may hold several weapons ("wpn_a|wpn_b"): checked by canon_validate c07h, not a foreign key

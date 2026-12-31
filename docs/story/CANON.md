@@ -285,7 +285,10 @@ His road runs six chapters. *The Ledger Comes Due* looks back at what your choic
 religions merges to confront and kill the enlightened one” (Q243). The 72 demons come for him too: they “see an authentic
 monotheist god as a dead end to their power” (Q447). Haagenti is no exception: his “amulet shatters and he stands among the
 other 71” (Q448). It breaks while the Avatar is “Kneeling and offering service to the Enlightened One” (Q449). There
-is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451). *Open: which religions join, whether they and the demons are on the same
+is “brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise” (Q450). It comes from “Thin air as if by magic” (Q451).
+The company stands by the Avatar: “if the avatar chooses to support the enlightened one people should fall in line” (Q452). One person
+dismisses the miracle, “a late recruit” (Q452): “the grandson of Kizen” (Q453), who struck the Venerated down. *Open: their name, where they
+join, and what they were raised to believe about it.* *Open: which religions join, whether they and the demons are on the same
 side, and what happens in the next three chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
 In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
@@ -504,7 +507,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q452.** Who in the company sees the circlet appear and doesn't believe it? (Asked 2026-12-31; Nick raised this arc himself.)
+- **Q454.** What was the late recruit, Kizen's grandson, raised to believe about what Kizen did? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -537,5 +540,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
+- The late recruit (Q452): their name, class, and the chapter where they join.
+- How did Kizen's family live through the destruction of Sardeis?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.

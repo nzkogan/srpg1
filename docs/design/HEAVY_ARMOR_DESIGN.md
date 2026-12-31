@@ -21,7 +21,7 @@ the map from the start and never come in waves.
 | Kaisareia, the Granary District (`map_k21`) | Great shield | Stands by the captain and heals. Cut it off first or hit the captain hard. |
 | What Feeds the Colossus (`map_k22`) | War monk | Holds the foot of the colossus, so one tile is left to reach the goal from. |
 | The Ledger Comes Due (`map_e31`) | Baron | Armor that casts, walking at your line. Your own armor is the wrong answer. |
-| Sanctification (`map_e32_sanctified`) | Immortal x2 | Two march down the road side by side, a moving wall. |
+| Sanctification (`map_e32_sanctified`) | Bael, Zagan, Purson | Since replaced: three of the nine kings are armored, one in each court (`DEMONS_ARC_DESIGN.md`). |
 | The Idol (`map_e32_perverse`) | Pavisier x2 | One bow on each side of the idol, so either way around it stops you in range. |
 | The Capture (`map_h31`) | General | Waits at the far end of the siege road. The battle ends when it falls. |
 | Subterfuge (`map_h33_mercy`) | Housecarl | Hunts the west side, but armor cannot enter the narrow street. The street is your shelter. |

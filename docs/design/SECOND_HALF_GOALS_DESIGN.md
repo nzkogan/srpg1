@@ -14,7 +14,7 @@ mechanics and no story; each uses a way to win the game already had.
 | Subterfuge (`map_h33_mercy`) | Can't be won | Reach the foot of the hidden image, inside a narrow street riders and armor can't enter. A captain blocks half of it. | 3 |
 | The War: Reckoning (`map_h34_war3`) | Can't be won | The warlord stands on the goal, on high ground nobody can ride up to. | 3 to 5 |
 | The Idol (`map_e32_perverse`) | Can't be won | He stands on the goal behind the Idol. Come round one side or the other, past a bow. | 3 to 5 |
-| Sanctification (`map_e32_sanctified`) | Can't be won | Hold until turn 10. | 10 |
+| Sanctification (`map_e32_sanctified`) | Can't be won | Changed later the same day: beat all nine kings (Nick; `DEMONS_ARC_DESIGN.md`). It was "hold until turn 10". | 9 |
 
 At level 20 the auto-player wins all eight, 20 of 20. At starting stats: Throat Pass 5, Reunion 8, Colossus 20, Capture 0, Subterfuge 1, Reckoning
 0, Idol 2, Sanctification 10.
@@ -27,7 +27,7 @@ with no goal, so this can't come back unnoticed.
 - TK: where is the Hierophant in The Capture, and who takes him alive? Today the battle ends when a nameless General falls.
 - TK: is the boss of The Idol the Enlightened One himself? Canon says "the party fights HIM directly"; the game has a generic Warlord there.
 - TK: is the warlord at the Reckoning somebody?
-- TK: what ends the fight in Sanctification?
+- Settled: Sanctification ends when all nine kings are beaten.
 
 ## Known limits
 
