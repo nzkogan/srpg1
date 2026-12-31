@@ -1,0 +1,5 @@
+# sc_e31_ozun -- DRAFTED 2026-12-31. Follows sc_e31_vow, only if Ozun is with the company and alive.
+# His line is NICK's, exactly as written (story ledger Q459). That he goes home is Nick's too (Q460). TK: does anyone answer him, or try to stop him?
+> Ozun is looking at the circlet.
+Ozun: I have failed, I must go.
+> Ozun leaves the company and returns to his homeland.

@@ -60,11 +60,20 @@ func _initialize() -> void:
 	d.on_map_won("map_h31", true)
 	check(not d.is_gone("u_ozun"), "he stays on the Hierophant's road")
 	# the Enlightened One's: he goes, weapons and all, for good
+	var sc: Node = root.get_node("Scenes")
+	check(sc.pending("ch_e31", "post-battle") == ["sc_e31_vow", "sc_e31_ozun"], "the vow, then his leaving")
 	var lines: Array = d.on_map_won("map_e31", true)
-	check(d.is_gone("u_ozun") and lines == ["Ozun leaves the company: \"I have failed, I must go.\""], "he goes with his own words: %s" % [lines])
+	check(d.is_gone("u_ozun") and lines.is_empty(), "he goes, and the win screen leaves it to the scene: %s" % [lines])
+	check(sc.pending("ch_e31", "post-battle") == ["sc_e31_vow", "sc_e31_ozun"], "both scenes still play once he is off the roster")
+	var said: Array = sc.script("sc_e31_ozun").filter(func(l): return l["speaker_id"] == "u_ozun").map(func(l): return l["text"])
+	check(said == ["I have failed, I must go."], "his line is Nick's, word for word: %s" % [said])
+	for l in sc.script("sc_e31_vow"):
+		check(l["speaker_id"] == "" and l["name"] == "" or l["speaker_id"] != "" and l["text"].begins_with("TK: "), "nothing in the vow is spoken yet but TK: %s" % l["text"])
 	check(not gs.inventories.has("u_ozun"), "he takes his weapons")
 	for r in root.get_node("Canon").get_table("maps"):
 		check(not d.lieutenants_for(r["map_id"]).any(func(l): return l["unit_id"] == "u_ozun"), "nobody meets him as an enemy on %s" % r["map_id"])
+	# if he fell, or never came, the vow plays without him
 	gs.reset()
+	check(sc.pending("ch_e31", "post-battle") == ["sc_e31_vow"], "without him, only the vow")
 	print("%d checks, %d failures" % [_checks, _failures])
 	quit(1 if _failures > 0 else 0)

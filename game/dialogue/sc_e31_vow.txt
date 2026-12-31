@@ -1,0 +1,11 @@
+# sc_e31_vow -- DRAFTED 2026-12-31, a skeleton. What happens is Nick's (story ledger Q448 to Q451); the stage directions are Claude's and plain on purpose.
+# That it comes after the battle in chapter 31 is Claude's placement. Nobody says whether the circlet is magic: that's the question the scene leaves.
+# TK: whose sadness is it (Q450: "He shows brief sadness")? TK: is Haagenti seen here, among the other 71 (Q448)?
+> The Avatar kneels before the Enlightened One.
+Avatar: TK: what does the Avatar say to offer service?
+> Haagenti's amulet shatters.
+> A moment of sadness.
+> The Enlightened One holds a circlet. It came from thin air.
+> The Enlightened One places the circlet on the Avatar's head.
+The Enlightened One: TK: what does the Enlightened One say to tell the Avatar to rise?
+> The Avatar rises.

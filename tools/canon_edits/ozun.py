@@ -57,4 +57,17 @@ upsert('defections', 'def_', 'def_ozun', {
 SLOTS = {'rf20': 9, 'k21': 10, 'k22': 10, 'e31': 10, 'h31': 10, 'h33_mercy': 9, 'h34_war1': 9, 'h34_war2': 9, 'h34_war3': 10}
 for short, n in SLOTS.items():
     upsert('maps', 'map_', f'map_{short}', {'deploy_slots': n})
+
+# ------------------------------------------------------------------ the vow (ledger Q448 to Q451) and his leaving (Q459, Q460), after chapter 31
+upsert('npcs', 'npc_', 'npc_enlightened', {
+    'name': 'The Enlightened One', 'role': 'comes out of the Company of the Road', 'act1': 'no', 'act2': 'no', 'act3': 'yes', 'canon_dependent': 'no',
+    'notes': 'speaks in sc_e31_vow (words TK)'})
+upsert('scenes', 'sc_', 'sc_e31_vow', {
+    'chapter_id': 'ch_e31', 'type': 'post-battle', 'speaker_ids': 'u_avatar|npc_enlightened', 'status': 'drafted', 'word_count': '0',
+    'depends_on_units': None, 'depends_on_flags': None, 'depends_on_named': None,
+    'summary': 'The Avatar is "Kneeling and offering service to the Enlightened One" when Haagenti\'s amulet shatters, and is given a circlet (ledger Q448 to Q451). TK: what they say.'})
+upsert('scenes', 'sc_', 'sc_e31_ozun', {
+    'chapter_id': 'ch_e31', 'type': 'post-battle', 'speaker_ids': 'u_ozun', 'status': 'drafted', 'word_count': '6',
+    'depends_on_units': 'u_ozun', 'depends_on_flags': None, 'depends_on_named': None,
+    'summary': 'Ozun sees the circlet: "I have failed, I must go." (ledger Q459) He goes home (Q460).'})
 wb.save('canon.xlsx')

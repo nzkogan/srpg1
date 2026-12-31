@@ -562,5 +562,29 @@
     "status": "drafted",
     "word_count": "0",
     "depends_on_named": null
+  },
+  {
+    "scene_id": "sc_e31_vow",
+    "chapter_id": "ch_e31",
+    "type": "post-battle",
+    "speaker_ids": "u_avatar|npc_enlightened",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "The Avatar is \"Kneeling and offering service to the Enlightened One\" when Haagenti's amulet shatters, and is given a circlet (ledger Q448 to Q451). TK: what they say.",
+    "status": "drafted",
+    "word_count": "0",
+    "depends_on_named": null
+  },
+  {
+    "scene_id": "sc_e31_ozun",
+    "chapter_id": "ch_e31",
+    "type": "post-battle",
+    "speaker_ids": "u_ozun",
+    "depends_on_flags": null,
+    "depends_on_units": "u_ozun",
+    "summary": "Ozun sees the circlet: \"I have failed, I must go.\" (ledger Q459) He goes home (Q460).",
+    "status": "drafted",
+    "word_count": "6",
+    "depends_on_named": null
   }
 ]
