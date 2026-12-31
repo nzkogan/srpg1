@@ -61,17 +61,17 @@ func _run() -> void:
 
 	# ---- the catalogue
 	var cat_a: Array = _f.catalogue("frg_standard_a")
-	check(cat_a.size() == 15 and cat_a.all(func(e): return e["tier"] != "high") and _names(cat_a).has("Morningstar"), "tier 1: iron and steel for each of the seven arts, and the Morningstar (15), no silver")
+	check(cat_a.size() == 16 and cat_a.all(func(e): return e["tier"] != "high") and _names(cat_a).has("Morningstar") and _names(cat_a).has("Rapier"), "tier 1: iron and steel for each of the seven arts, the Rapier and the Morningstar (16), no silver")
 	check(not _names(cat_a).has("Halberd") and not _names(cat_a).has("Censer") and not _names(cat_a).has("Feather Blade") and not _names(cat_a).has("Worn Sword"), "...and no overlap weapons, relics or scavenged gear")
 	check(_entry(cat_a, "wpn_sword_basic")["cost"] == 120 and _entry(cat_a, "wpn_sword_mid")["cost"] == 240 and _entry(cat_a, "wpn_axe_basic")["cost"] == 150 and _entry(cat_a, "wpn_axe_mid")["cost"] == 300, "the Diadem's house arts are 20% cheaper (a sword 120/240, an axe full price)")
 	var cat_b: Array = _f.catalogue("frg_standard_b")
 	check(_entry(cat_b, "wpn_axe_basic")["cost"] == 120 and _entry(cat_b, "wpn_bow_mid")["cost"] == 240 and _entry(cat_b, "wpn_brawl_basic")["cost"] == 120 and _entry(cat_b, "wpn_sword_basic")["cost"] == 150, "the Assembly's: axe, bow and brawl cheaper")
 	check(_entry(cat_a, "wpn_sword_basic")["tier"] == "basic" and cat_a[0]["tier"] == "basic" and cat_a[-1]["tier"] == "mid", "basic weapons are listed before steel")
 	_gs.won_maps["map_x11"] = true
-	check(_f.catalogue("frg_standard_a").size() == 15, "tier 2 adds no silver")
+	check(_f.catalogue("frg_standard_a").size() == 16, "tier 2 adds no silver")
 	_gs.won_maps["map_rf20"] = true
 	var cat3: Array = _f.catalogue("frg_standard_a")
-	check(cat3.size() == 22 and _entry(cat3, "wpn_sword_high")["cost"] == 640 and _entry(cat3, "wpn_bow_high")["cost"] == 800, "tier 3 adds the seven silver weapons (800, or 640 in house)")
+	check(cat3.size() == 23 and _entry(cat3, "wpn_sword_high")["cost"] == 640 and _entry(cat3, "wpn_bow_high")["cost"] == 800, "tier 3 adds the seven silver weapons (800, or 640 in house)")
 
 	# ---- ordering
 	_gs.reset()
@@ -125,7 +125,7 @@ func _run() -> void:
 	await process_frame
 	check(not _f.orders_mode and sc.standard, "the screen reads the flag once and clears it")
 	var rows: Array = sc.rows()
-	check(rows.all(func(r): return r["kind"] == "order" and r["forge_id"] == "frg_standard_b") and rows.size() == 16, "at an Assembly place it offers the Assembly's fifteen weapons and a Warhorse")
+	check(rows.all(func(r): return r["kind"] == "order" and r["forge_id"] == "frg_standard_b") and rows.size() == 17, "at an Assembly place it offers the Assembly's sixteen weapons and a Warhorse")
 	var ix := -1
 	for i in rows.size():
 		if rows[i]["weapon_id"] == "wpn_axe_basic":

@@ -155,5 +155,41 @@ func _initialize() -> void:
 	check(m.has_zone(m._roster_row("u_kest")), "a General has zone of control")
 	m.queue_free()
 	await process_frame
+	# heavy armor on every map of the second half (chapter 19 on), there from the start (Nick, 2026-12-31)
+	GS.reset()
+	var seen := 0
+	for ch in root.get_node("Canon").get_table("chapters"):
+		if ch["map_id"] == null or int(ch["number"]) < 19 or ch["act"] not in ["2", "3"]:
+			continue
+		seen += 1
+		m = load("res://scenes/%s.tscn" % ch["map_id"]).instantiate()
+		root.add_child(m)
+		await process_frame
+		var tiles := {}
+		for e in m.enemies:
+			tiles[e.pos] = int(tiles.get(e.pos, 0)) + 1
+		for p in m.unit_positions:
+			tiles[m.unit_positions[p]] = 9
+		var heavy: Array = m.enemies.filter(func(e): return m.has_zone(e.archetype))
+		check(not heavy.is_empty() and heavy.all(func(e): return tiles[e.pos] == 1 and m._terrain_cost(e.pos, "armor") < m.IMPASSABLE),
+			"%s starts with heavy armor on ground of its own" % ch["map_id"])
+		check(m.dens.all(func(d): return not m.has_zone(m.enemy_archetypes_by_id[d.spawn_row["enemy_id"]])), "%s sends no armor in waves" % ch["map_id"])
+		m.queue_free()
+		await process_frame
+	check(seen == 13, "13 maps in the second half (%d)" % seen)
+
+	# the rapier: a sword anyone who uses swords can carry, for armor and nothing else
+	var Combat = load("res://scripts/combat.gd")
+	var C: Node = root.get_node("Canon")
+	var rapier: Dictionary = C.find_by("weapons", "weapon_id", "wpn_rapier")
+	var steel: Dictionary = C.find_by("weapons", "weapon_id", "wpn_sword_mid")
+	var armor: Dictionary = C.find_by("enemy_archetypes", "enemy_id", "ea_general")
+	var captain: Dictionary = C.find_by("enemy_archetypes", "enemy_id", "ea_war_captain")
+	var rider: Dictionary = captain.merged({"movement_type": "riding"}, true)
+	var me := {"str": 13, "weapon_art": "sword"}
+	check(Combat.can_wield(["sword"], rapier) and rapier.get("req_arts") == null, "any sword user can wield it")
+	check(Combat.damage(me, armor, rapier, false) > 2 * Combat.damage(me, armor, steel, false), "against armor it does over twice a Steel Sword's damage (%d, %d)" % [Combat.damage(me, armor, rapier, false), Combat.damage(me, armor, steel, false)])
+	check(Combat.damage(me, captain, rapier, false) < Combat.damage(me, captain, steel, false), "against anyone else it does less")
+	check(Combat.damage(me, rider, rapier, false) == Combat.damage(me, captain, rapier, false), "and riders are nobody special to it")
 	print("%d checks, %d failed" % [_checks, _failures])
 	quit(1 if _failures > 0 else 0)

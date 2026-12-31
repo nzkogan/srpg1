@@ -34,7 +34,6 @@ freeze, at Nick's request.
 ## Not built
 
 - Any mark on the map for Pass or zones (Antigravity's, in the battle UI brief).
-- Enemies who have either skill. No enemy type has a class, so only a defector can bring one today. An enemy type gets one by
-  adding a `movement_skill` column to `enemy_archetypes`.
+- Enemies with Pass. An enemy gets either skill from `enemy_archetypes.movement_skill`; the armored ones have zones (`HEAVY_ARMOR_DESIGN.md`).
 - The 3D prologue, which has its own movement (`f00_board.gd`).
 - The auto-player doesn't hold a choke point or use armor as a wall on purpose.

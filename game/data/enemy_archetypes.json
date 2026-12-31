@@ -23,7 +23,8 @@
     "talk_line": "We were told it was a drill. ... It isn't, is it.",
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "sword"
+    "death_noun": "sword",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_conscript_levy",
@@ -49,7 +50,8 @@
     "talk_line": "I never wanted this spear. Tell them you never saw me.",
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "spear"
+    "death_noun": "spear",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_looter",
@@ -75,7 +77,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "band",
-    "death_noun": "axe"
+    "death_noun": "axe",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_relic_hunter",
@@ -101,7 +104,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "band",
-    "death_noun": "arrow"
+    "death_noun": "arrow",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_privateer",
@@ -127,7 +131,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "band",
-    "death_noun": "cutlass"
+    "death_noun": "cutlass",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_conquered_soldier",
@@ -153,7 +158,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "lance"
+    "death_noun": "lance",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_hardened_veteran",
@@ -179,7 +185,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "sword"
+    "death_noun": "sword",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_war_captain",
@@ -205,7 +212,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "lance"
+    "death_noun": "lance",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_warlord",
@@ -231,7 +239,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "axe"
+    "death_noun": "axe",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_preacher_boyan",
@@ -257,7 +266,8 @@
     "talk_line": "You answered the still night, and the night answers you. Go on, then.",
     "named_id": null,
     "affiliation": "individual",
-    "death_noun": null
+    "death_noun": null,
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_relic_hunter_captain",
@@ -283,7 +293,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "individual",
-    "death_noun": null
+    "death_noun": null,
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_shadhavar",
@@ -309,7 +320,8 @@
     "talk_line": null,
     "named_id": "nmd_shadhavar",
     "affiliation": "named",
-    "death_noun": null
+    "death_noun": null,
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_simurgh",
@@ -335,7 +347,8 @@
     "talk_line": null,
     "named_id": "nmd_simurgh",
     "affiliation": "named",
-    "death_noun": null
+    "death_noun": null,
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_karkadann",
@@ -361,7 +374,8 @@
     "talk_line": null,
     "named_id": "nmd_karkadann",
     "affiliation": "named",
-    "death_noun": null
+    "death_noun": null,
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_anzu",
@@ -387,7 +401,8 @@
     "talk_line": null,
     "named_id": "nmd_anzu",
     "affiliation": "named",
-    "death_noun": null
+    "death_noun": null,
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_billman",
@@ -413,7 +428,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "halberd"
+    "death_noun": "halberd",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_wharf_boss",
@@ -439,7 +455,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "band",
-    "death_noun": "axe"
+    "death_noun": "axe",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_troop_soldier",
@@ -465,7 +482,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "lance"
+    "death_noun": "lance",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_troop_captain",
@@ -491,7 +509,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "state",
-    "death_noun": "sword"
+    "death_noun": "sword",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_ford_bandit",
@@ -517,7 +536,8 @@
     "talk_line": "The ford pays worse than you do. I never saw your wagons.",
     "named_id": null,
     "affiliation": "band",
-    "death_noun": "axe"
+    "death_noun": "axe",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_ford_captain",
@@ -543,7 +563,8 @@
     "talk_line": null,
     "named_id": null,
     "affiliation": "individual",
-    "death_noun": "axe"
+    "death_noun": "axe",
+    "movement_skill": null
   },
   {
     "enemy_id": "ea_jost",
@@ -569,6 +590,223 @@
     "talk_line": "You there, you hesitate; you know this is wrong, we can protect you if you join us.",
     "named_id": null,
     "affiliation": "band",
-    "death_noun": "axe"
+    "death_noun": "axe",
+    "movement_skill": null
+  },
+  {
+    "enemy_id": "ea_general",
+    "name": "General",
+    "weapon_art": "lance",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 44,
+    "str": 13,
+    "mag": 2,
+    "dex": 11,
+    "spd": 6,
+    "lck": 5,
+    "def": 16,
+    "res": 4,
+    "behavior": "Heavy armor with zone of control: the plain wall. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_tp19",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "lance",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_sentinel",
+    "name": "Sentinel",
+    "weapon_art": "sword",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 42,
+    "str": 12,
+    "mag": 2,
+    "dex": 13,
+    "spd": 8,
+    "lck": 6,
+    "def": 15,
+    "res": 5,
+    "behavior": "Heavy armor with zone of control: the surest hand, a little quicker. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_rf20",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "sword",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_housecarl",
+    "name": "Housecarl",
+    "weapon_art": "axe",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 48,
+    "str": 15,
+    "mag": 1,
+    "dex": 9,
+    "spd": 5,
+    "lck": 4,
+    "def": 15,
+    "res": 3,
+    "behavior": "Heavy armor with zone of control: hits hardest, misses most. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_tp19",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "axe",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_pavisier",
+    "name": "Pavisier",
+    "weapon_art": "bow",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 38,
+    "str": 12,
+    "mag": 2,
+    "dex": 14,
+    "spd": 6,
+    "lck": 5,
+    "def": 14,
+    "res": 4,
+    "behavior": "Heavy armor with zone of control: shoots from two tiles, helpless up close. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_ct19",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "bolt",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_war_monk",
+    "name": "War monk",
+    "weapon_art": "brawl",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 44,
+    "str": 13,
+    "mag": 4,
+    "dex": 13,
+    "spd": 8,
+    "lck": 6,
+    "def": 14,
+    "res": 7,
+    "behavior": "Heavy armor with zone of control: magic is less of an answer. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_k22",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "fists",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_baron",
+    "name": "Baron",
+    "weapon_art": "reason",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 38,
+    "str": 5,
+    "mag": 13,
+    "dex": 11,
+    "spd": 6,
+    "lck": 5,
+    "def": 14,
+    "res": 9,
+    "behavior": "Heavy armor with zone of control: armor that casts, near or far. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_e31",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "spell",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_great_shield",
+    "name": "Great shield",
+    "weapon_art": "faith",
+    "weapon_tier": "mid",
+    "movement_type": "armor",
+    "tier": "order",
+    "level": 20,
+    "hp": 42,
+    "str": 5,
+    "mag": 11,
+    "dex": 10,
+    "spd": 4,
+    "lck": 7,
+    "def": 17,
+    "res": 9,
+    "behavior": "Heavy armor with zone of control: heals its own. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_k21",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "rite",
+    "movement_skill": "zone"
+  },
+  {
+    "enemy_id": "ea_immortal",
+    "name": "Immortal",
+    "weapon_art": "lance",
+    "weapon_tier": "high",
+    "movement_type": "armor",
+    "tier": "paragon",
+    "level": 30,
+    "hp": 50,
+    "str": 16,
+    "mag": 2,
+    "dex": 14,
+    "spd": 9,
+    "lck": 7,
+    "def": 18,
+    "res": 6,
+    "behavior": "Heavy armor with zone of control: the best of them. Numbers DRAFTED against the war captain.",
+    "first_seen_map_id": "map_e32_sanctified",
+    "weapon_id": null,
+    "flees_below_pct": null,
+    "talk_mod": null,
+    "talk_line": null,
+    "named_id": null,
+    "affiliation": "state",
+    "death_noun": "lance",
+    "movement_skill": "zone"
   }
 ]

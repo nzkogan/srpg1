@@ -340,9 +340,10 @@ def main():
         for act in split_multi(c.get("map_actions")):
             if act not in MAP_ACTIONS:
                 fail("c07", "blocking", f"classes.{c['class_id']}", f"map_actions '{act}' is not one of {sorted(MAP_ACTIONS)}")
-    for c in tabs["classes"]:
-        if c.get("movement_skill") not in (None, "", "pass", "zone"):
-            fail("c07", "blocking", f"classes.{c['class_id']}", f"movement_skill '{c['movement_skill']}' must be pass or zone")
+    for tab, key in (("classes", "class_id"), ("enemy_archetypes", "enemy_id")):
+        for c in tabs[tab]:
+            if c.get("movement_skill") not in (None, "", "pass", "zone"):
+                fail("c07", "blocking", f"{tab}.{c[key]}", f"movement_skill '{c['movement_skill']}' must be pass or zone")
     for c in tabs["classes"]:
         um = c.get("unlock_map_id")
         if um in (None, ""):
