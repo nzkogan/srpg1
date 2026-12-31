@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 451. Move a question to "Answers" when Nick answers it.
+Next number: 452. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q450.** What does the Enlightened One do when he sees the amulet break? (Asked 2026-12-31; Nick raised this arc himself.)
+- **Q451.** Where does the circlet come from? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -2159,3 +2159,11 @@ to fight through the 72 demons in that arc".
 > Kneeling and offering service to the Enlightened One
 
 *Note:* canon had no scene of this. Claude's placement, not confirmed: after the battle in The Ledger Comes Due (chapter 31), so the 72 arrive in 32.
+
+### Q450: the circlet (2026-12-31)
+
+*What does the Enlightened One do when he sees the amulet break?*
+
+> He shows brief sadness, but then the Enlightened One places a circlet on his head and tells him to rise.
+
+*Note:* read as the Avatar feeling the sadness and receiving the circlet; Nick hasn't confirmed that. No circlet existed in canon before this.
