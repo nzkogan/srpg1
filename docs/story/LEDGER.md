@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 491. Move a question to "Answers" when Nick answers it.
+Next number: 492. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q490.** What does the Avatar say to Nisu's offer?
+- **Q491.** What does Nisu say to the price?
+- Are crowns (Q490) the same as the game's gold (Kest asks for "200 gold", Q471)? Canon had no coin called a crown.
+- Does winning chapter 3 really pay the 2,000 (Q490)? Nothing in the game does yet.
 - **Q489, two words.** What does Nisu call the Avatar instead of "good sir"? The player chooses the Avatar's gender, and the game can't swap a word by it.
 - "We share a benefactor" (Q489): is Filus behind the Avatar's audit contract too (Q349)? Canon never says who gave the Avatar that contract.
 - How do the company and Nisu meet, and how do they learn his name? The Avatar uses it (Q488).
@@ -2527,6 +2529,15 @@ the Diadem's. He doesn't say what the job is, or name Filus.
 
 *Note:* in the game as Nisu's second line in `sc_d03_minix`. The benefactor is read as Filus, whom Nisu doesn't name. "Share" makes him the Avatar's
 benefactor too; how isn't said. "Good sir" is as he wrote it, against Q159 (the player chooses the Avatar's gender).
+
+### Q490: the Avatar's price (2026-12-31)
+
+*What does the Avatar say to the offer?*
+
+> We're all rooting for the countryside, aren't we? Guarantee 2 thousand crowns and your best lodging for the night and you have a deal.
+
+*Note:* in the game as the Avatar's second line in `sc_d03_minix`. New here: crowns as money. Winning chapter 3 pays about 560 gold today, 840 with Hedron
+on the map, and 2,000 on top isn't built.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
