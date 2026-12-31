@@ -59,7 +59,7 @@ Weapon numbers and forge prices didn't change.
 | 19 | The Cinder Track | 25 | 21 | 10/10 | 23% | 1.1 |
 | 19 | The Throat Pass | 25 | 24 | 10/10 | 30% | 0.8 |
 | 20 | The Reunion | 27 | 26 | 10/10 | 31% | 1.0 |
-| 21 | Kaisareia, the Granary District | 30 | 28 | 9/10 | 62% | 4.2 |
+| 21 | Kaisareia, the Granary District | 30 | 28 | 10/10 | 46% | 2.8 |
 | 22 | What Feeds the Colossus | 32 | 30 | 10/10 | 28% | 1.9 |
 | 31 | The Capture | 35 | 32 | 10/10 | 51% | 3.5 |
 | 33 | Subterfuge | 37 | 35 | 10/10 | 30% | 0.9 |
@@ -75,16 +75,36 @@ the Reckoning, most of it between 40 and 45. Playing every paralogue puts it one
 
 ## The slice
 
-Same enemies, same maps. 30 plays each, before and after; "level" is the company's middle level on arrival.
+Same maps, and the same enemies except the Karkadann (below). 30 plays each on the Diadem road; "level" is the company's middle level on arrival.
 
 | Map | Level before | after | Won first try before | after | HP lost before | after |
 |---|---|---|---|---|---|---|
 | The tally house | 5 | 5 | 30/30 | 30/30 | 16% | 16% |
 | The weighbridge | 5 | 5 | 29/30 | 27/30 | 25% | 23% |
 | The grain road | 5 | 6 | 30/30 | 30/30 | 15% | 14% |
-| The Dove Colony | 5 | 7 | 30/30 | 29/30 | 17% | 15% |
+| The Dove Colony | 5 | 7 | 30/30 | 30/30 | 17% | 20% |
 
 The prologue isn't touched.
+
+**The Dove Colony: one change, the Karkadann is level 10 instead of 8.** HP 46 to 48, and one point more in strength, dexterity, speed,
+luck, defense and resistance. It is still alone, with the same weapon, tile, ground, silkroot and way out. From the Assembly road, whose
+company arrives at level 5, 29 of 30 were won first try and HP lost went from 16% to 22%.
+
+## The paralogues
+
+A beast stays alone and gets harder by itself; a human boss gets guards named by class. HP lost is over 10 campaigns, Diadem / Assembly road.
+
+| Paralogue | What changed | HP lost before | after | Turns after |
+|---|---|---|---|---|
+| The Karkadann | Level 8 to 10 | 15 / 16% | 20 / 22% | 3.0 / 3.5 |
+| The Simurgh | HP 61 to 80; rock around the nest, three ways in; level 14 to 12 | 17 / 27% | 17 / 24% | 1.9 / 2.0 |
+| The Shadhavar | HP 56 to 86; water either side, so only two can stand beside it on foot | 14 / 10% | 22 / 24% | 2.9 / 3.7 |
+| The Anzu | HP 65 to 127; magic at 1 to 2 tiles instead of a bow, so it answers anyone beside it; the flats stay bare | 2 / 0% | 20 / 24% | 2.0 / 2.2 |
+| Poemen | A hardened veteran, a relic hunter and a privateer | 0 / 4% | 15 / 20% | 3.6 / 4.3 |
+| Pambo | A hardened veteran on the ford, a conscript behind it, a relic hunter and a privateer by the boss | 2 / 4% | 18 / 17% | 4.1 / 3.9 |
+| The Buried Works | A hardened veteran, a sniper and a warlock at the archive door | 5 / 6% | 20 / 23% | 2.5 / 3.2 |
+
+The Simurgh kept level 14 and 96 HP in one trial and the Assembly road needed ten turns and lost half its HP, so it came down.
 
 ## Who is on the maps
 
@@ -103,8 +123,11 @@ The civilians on the Drowned March are a little hardier (24 HP), and their pursu
 ## Known limits
 
 - **The Enlightened One's road ends at level 38.** Its chapters 32 to 35 have no maps. When they do, the company should arrive at about 41.
-- **Paralogues with one boss are easy** (0 to 27% HP lost): six people against one. They need company or a rule of their own.
-- Granary District is harder than the chapters either side of it.
+- **The Simurgh is no harder than before**, only sturdier, and falls in two turns. A little more and a low-level company stalls on it.
+- The rock around the Simurgh's nest is drawn as brick wall, because the painter has no crag. One for Antigravity.
+- The Huma's road (1% HP lost) has two looters and no boss. It is unchanged.
+- The Granary District is still a little harder than its neighbours: 36 to 46% HP lost across four roads, from 46 to 62%, and 38 of 40 won first
+  try, from 35. Its warlock is gone and everyone else there is three levels lower.
 - Flat effects don't grow: hazard ground (1 to 2 HP), patron blessings and curses, and weapon effects that heal 5 or cost 3.
 - Chapters 15 and 18 have levels (23 and 24) but wait for the shop. The company in the table skipped them.
 - The auto-player earns fewer deeds than a person would, so it takes fewer paragon classes (2 to 6 of 9).
@@ -113,6 +136,7 @@ The civilians on the Drowned March are a little hardier (24 HP), and their pursu
 
 - Everyone in the company learning from a win, including those who sat it out.
 - Every map's level, every new enemy and its tile, the new ground, and the prices.
+- Everything in the paralogue table, above all the Anzu fighting with magic rather than a bow.
 - That a named creature must be beaten or captured to win its paralogue.
 
 Data: `tools/canon_edits/level_curve.py`. Code: `Progression.victory_exp`, `award_victory`, `enemy_at_level`. Tests: `game/tests/test_level_curve.gd`,

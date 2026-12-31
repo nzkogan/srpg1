@@ -9,7 +9,8 @@ enemies and only whoever fights learns. So:
 - enemy_archetypes.growth_profile_id: how an enemy grows, from the same tab the company grows by.
 - eleven enemies named after their classes (riders, fliers, casters, bows, two with Pass) for the second half, on the map from
   the start. Act 3's reinforcement dens are gone except in the two maps about holding out.
-The prologue, Diadem 1 to 3 and the Dove Colony keep the enemies they had. All numbers and tiles are DRAFTED.
+The prologue and Diadem 1 to 3 keep the enemies they had; the Dove Colony's Karkadann is two levels up. The other paralogue beasts
+stay alone with more HP (BEASTS), and the paralogues' human bosses have guards (ADD). All numbers and tiles are DRAFTED.
 Run after goals_second_half.py. Safe to run twice. Terrain is in game/data/maps/*.txt. Reverse: restore canon.xlsx from git.
 See docs/design/LEVEL_CURVE_DESIGN.md."""
 import openpyxl
@@ -122,6 +123,13 @@ NEW = {   # class: art, movement, skill, tier, weapon tier, level, noun, hp str 
     'grappler': ('brawl', 'infantry', 'pass', 'order', 'mid', 20, 'fists', (40, 13, 2, 13, 15, 8, 10, 5), 'gp_bruiser', 'walks through your line (Pass)'),
     'jaguar_knight': ('axe', 'infantry', 'pass', 'paragon', 'high', 30, 'axe', (52, 18, 2, 16, 16, 9, 14, 7), 'gp_bruiser', 'walks through your line (Pass), and hits like a wall'),
 }
+BEASTS = {   # a paralogue beast stands alone, so it has to be a fight by itself: more HP than a captain, and never helpless up close
+    'shadhavar': {'hp': 98}, 'simurgh': {'hp': 92},
+    'anzu': {'hp': 132, 'weapon_art': 'reason', 'growth_profile_id': 'gp_mage'},   # range 1-2: with a bow it couldn't answer anyone beside it
+}
+for b, vals in BEASTS.items():
+    upsert('enemy_archetypes', 'ea_', f'ea_{b}', vals)
+
 cw = wb['classes']
 NAMES = {cw.cell(r, 1).value: cw.cell(r, 2).value for r in range(2, cw.max_row + 1)}
 for cls, (art, mv, skill, tier, wt, lv, noun, st, grow, how) in NEW.items():
@@ -146,6 +154,9 @@ for s, (row, col) in MOVE.items():
     upsert('encounter_spawns', 'spn_', s, {'row': row, 'col': col, 'kind': 'boss'})
 
 ADD = {
+    'p_poemen': [('hardened_veteran', 4, 12), ('relic_hunter', 6, 12), ('privateer', 2, 11)],
+    'p_pambo': [('hardened_veteran', 5, 8), ('relic_hunter', 3, 7), ('privateer', 3, 9), ('conscript_levy', 8, 7)],
+    'p_buried_works': [('hardened_veteran', 8, 12), ('sniper', 5, 12), ('warlock', 4, 12)],
     'd10': [('sniper', 1, 13), ('hardened_veteran', 7, 12)],
     'a10': [('sniper', 1, 12), ('hardened_veteran', 7, 12)],
     'a07': [('privateer', 2, 11), ('relic_hunter', 7, 12)],
@@ -156,7 +167,7 @@ ADD = {
     'ct19': [('bow_knight', 5, 17), ('falcon_knight', 1, 14)],
     'tp19': [('sniper', 3, 12), ('warlock', 7, 12)],
     'rf20': [('paladin', 7, 15), ('warlock', 5, 10)],
-    'k21': [('falcon_knight', 2, 4), ('sniper', 8, 12), ('warlock', 5, 13)],
+    'k21': [('falcon_knight', 2, 4), ('sniper', 8, 12)],
     'k22': [('mage_knight', 9, 11), ('wyvern_lord', 3, 13), ('sniper', 4, 11), ('grappler', 13, 10), ('paladin', 12, 13), ('warlock', 9, 13)],
     'h31': [('paladin', 5, 20), ('bow_knight', 6, 17), ('warlock', 5, 12), ('grappler', 7, 7), ('bishop', 2, 16), ('wyvern_lord', 2, 19)],
     'h33_mercy': [('swordmaster', 2, 10), ('sniper', 3, 9), ('grappler', 7, 3), ('wyvern_lord', 4, 16), ('warlock', 7, 14), ('bishop', 1, 9)],
@@ -179,9 +190,10 @@ for m, foes in ADD.items():
 
 # levels: the map's own, a boss two above it, and whoever ends a road five above
 BOSS_PLUS = {'spn_hw3_boss': 5, 'spn_e32p_boss': 5, 'spn_k22_boss': 4,
-             'spn_ppoemen_boss': 7, 'spn_ppambo_boss': 7, 'spn_psimurgh_boss': 4, 'spn_pshadhavar_boss': 4, 'spn_panzu_boss': 10, 'spn_v21_mook2': 4,
+             'spn_ppoemen_boss': 7, 'spn_ppambo_boss': 7, 'spn_psimurgh_boss': 2, 'spn_pshadhavar_boss': 4, 'spn_panzu_boss': 9, 'spn_v21_mook2': 4,
              'spn_pburiedworks_boss': 5}
-LEVEL = {'spn_m21_den': 10, 'spn_m21_mook1': 10, 'spn_m21_mook2': 10, 'spn_m21_mook3': 11, 'spn_m21_mook4': 11}
+LEVEL = {'spn_pkarkadann_boss': 10, 'spn_m21_den': 10, 'spn_m21_mook1': 10, 'spn_m21_mook2': 10, 'spn_m21_mook3': 11, 'spn_m21_mook4': 11}
+LOWER = {'map_k21': 3}     # everyone here stands this many levels under the map (it was the hardest map before the last chapters)
 SILVER_FROM = 37      # from here on the plain ranks carry silver too
 BASIC_UNTIL = 14      # and up to here they carry iron
 e = wb['enemy_archetypes']
@@ -189,9 +201,11 @@ ec = cols(e)
 ARCH = {e.cell(r, 1).value: {k: e.cell(r, n).value for k, n in ec.items()} for r in range(2, e.max_row + 1)}
 for r in range(2, ws.max_row + 1):
     sid, mid = ws.cell(r, 1).value, ws.cell(r, c['map_id']).value
+    if mid in KEEP and sid in LEVEL:
+        ws.cell(r, c['level']).value = LEVEL[sid]      # the Karkadann: a level only, no other change
     if not str(sid or '').startswith('spn_') or mid in KEEP or str(mid)[4:] not in PARTY:
         continue
-    lv = PARTY[mid[4:]]
+    lv = PARTY[mid[4:]] - LOWER.get(mid, 0)
     boss = ws.cell(r, c['kind']).value == 'boss'
     ws.cell(r, c['level']).value = LEVEL.get(sid, lv + (BOSS_PLUS.get(sid, 2) if boss else 0))
     a = ARCH[ws.cell(r, c['enemy_id']).value]

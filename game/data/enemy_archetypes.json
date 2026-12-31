@@ -315,7 +315,7 @@
     "movement_type": "riding",
     "tier": "paragon",
     "level": 33,
-    "hp": 68,
+    "hp": 98,
     "str": 14,
     "mag": 20,
     "dex": 18,
@@ -343,7 +343,7 @@
     "movement_type": "flying",
     "tier": "paragon",
     "level": 33,
-    "hp": 72,
+    "hp": 92,
     "str": 10,
     "mag": 24,
     "dex": 16,
@@ -394,12 +394,12 @@
   {
     "enemy_id": "ea_anzu",
     "name": "The Anzu",
-    "weapon_art": "bow",
+    "weapon_art": "reason",
     "weapon_tier": "high",
     "movement_type": "flying",
     "tier": "paragon",
     "level": 33,
-    "hp": 70,
+    "hp": 132,
     "str": 12,
     "mag": 22,
     "dex": 22,
@@ -417,7 +417,7 @@
     "affiliation": "named",
     "death_noun": null,
     "movement_skill": null,
-    "growth_profile_id": "gp_archer"
+    "growth_profile_id": "gp_mage"
   },
   {
     "enemy_id": "ea_billman",
