@@ -1,4 +1,4 @@
-"""Whose grain is in the three wagons. 2026-12-31, Nick (story ledger, Q468, Q477 to Q482). Re-runnable; run after slice_scenes.py.
+"""Whose grain is in the three wagons. 2026-12-31, Nick (story ledger, Q468, Q477 to Q485). Re-runnable; run after slice_scenes.py.
 - sc_d03_pre's summary stops calling it the weighbridge's grain. The drafted lines it contradicts are marked in the script file.
 - ch_d03's story_job gets Nick's answer.
 - npcs gets npc_filus, the merchant, and npc_nisu, who had the job of guarding the wagons.
@@ -29,7 +29,8 @@ NICK = [
              'notes': 'a powerful merchant who frequently lends money to the crown, and paid for the grain in the chapter 3 wagons (NICK, ledger Q468, Q477). '
                       'He wants "Ongoing favorable treatment in his attempts at trade expansionism, a Dutch East India company style arrangement" (NICK, Q478). He has soldiers of his own (NICK, Q479): "They are on loan securing the southern border" (NICK, Q480)'},
     {'npc_id': 'npc_nisu', 'name': 'Nisu', 'role': 'had the job of guarding the chapter 3 wagons',
-     'notes': 'hands the job to the company: "The Avatar tells Nisu about the thieves and poison and he gets scared" (NICK, ledger Q482)'}]
+     'notes': 'hands the job to the company: "The Avatar tells Nisu about the thieves and poison and he gets scared" (NICK, ledger Q482). Talks to outsiders when Minix won\'t: '
+              '"Filus gave him silkroot years ago, so he is now immune to the plague" (NICK, Q485)'}]
 for row in NICK:
     r = ids.get(row['npc_id'])
     if r is None:

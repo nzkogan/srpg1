@@ -11,13 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 486. Move a question to "Answers" when Nick answers it.
+Next number: 487. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q485.** Why does Nisu talk to the company when nobody else in Minix will?
-- Why are the people of Minix reticent to speak to outsiders (Q484)?
+- **Q486.** How did Filus come to have silkroot (Q485)? The last person to get any was "rumored to be the venerated one" (Q431).
+- Does silkroot make everyone it cures immune, or only Nisu (Q485)? It matters for Ricberta's mother, and for the Avatar's extra (Q431).
+- Does Nisu say the word silkroot in Minix? If he does, the company hears of it before Hedron names it in Buko (Q426). Not in his scene until Nick says.
+- Why are the people of Minix reticent to speak to outsiders (Q484)? A guess from Q485: they're afraid of the plague.
 - **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, TK after its first line). What do the Avatar and Nisu say?
 - Is the name Minix final? It is also the name of a computer operating system.
 - What does the Avatar tell Nisu if Dietmar died in chapter 1? The poison only comes up in Dietmar's scene (`sc_d01_post`), which then never plays.
@@ -2472,6 +2474,16 @@ but it's on the west side, off the road. Not decided which, or whether it's a ne
 > People are reticent to speak to outsiders
 
 *Note:* the first line of `sc_d03_minix`. He hasn't said why they are.
+
+### Q485: why Nisu talks to them (2026-12-31)
+
+*Why does Nisu talk to the company when nobody else will?*
+
+> Filus gave him silkroot years ago, so he is now immune to the plague
+
+*Note:* so Nisu and Filus know each other. New here: that silkroot leaves you immune; before, it treats (Q418) and cures (Q426, Q430). It strains Q431, where
+the last person to get any was rumored to be the Venerated, gone forty years or more. It could explain where Hedron saw it used (Q426); Nick hasn't said so.
+Not in `sc_d03_minix` yet.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
