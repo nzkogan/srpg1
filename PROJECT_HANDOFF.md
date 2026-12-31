@@ -33,7 +33,8 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q489:** what Nisu says when the Avatar tells him to speak plainly (Q487, Q488 are in). He's immune to the plague because Filus gave him silkroot, which Filus had by
+- **Asked next, Q490:** what the Avatar says to Nisu's offer (Q487 to Q489 are in). "Good sir" in his second line needs a word that doesn't assume
+  the Avatar's gender. He's immune to the plague because Filus gave him silkroot, which Filus had by
   "extortion from the royal family" (Q485, Q486). Don't put silkroot in Nisu's scene until Nick says so: the company first hears of it in Buko (Q426). They meet Nisu in Minix, the
   new city between the weighbridge and the grain road, where people are "reticent to speak to outsiders" (Q483, Q484). There Nisu hands
   them the job of guarding the chapter 3 wagons (Q481, Q482). The grain is Filus's, a merchant whose own soldiers are away on the southern border

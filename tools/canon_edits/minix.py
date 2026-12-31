@@ -1,7 +1,7 @@
 """Minix, the city between the weighbridge and the grain road. 2026-12-31, Nick (story ledger, Q481 to Q483). Re-runnable; run after
 grain_merchant.py (npc_nisu).
 - settlements gets set_minix. DRAFTED: where exactly it stands, and that it is the Diadem's.
-- scenes gets sc_d03_minix, before sc_d03_pre. The spoken lines are Nick's (Q487, Q488); the rest is mostly TK.
+- scenes gets sc_d03_minix, before sc_d03_pre. The spoken lines are Nick's (Q487 to Q489); the rest is mostly TK.
 Reverse: delete the two rows and game/dialogue/sc_d03_minix.txt."""
 import openpyxl
 
@@ -31,5 +31,5 @@ put('scenes', 'sc_d03_pre', False, {
     'scene_id': 'sc_d03_minix', 'chapter_id': 'ch_d03', 'type': 'pre-battle', 'speaker_ids': 'u_avatar|npc_nisu',
     'summary': 'In Minix, Nisu has the job of guarding three wagons of grain. The Avatar tells him about the thieves and the poison, he gets '
                'scared, and he hands the job to the company.',
-    'status': 'drafted', 'word_count': 75})
+    'status': 'drafted', 'word_count': 136})
 wb.save('canon.xlsx')

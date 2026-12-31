@@ -4,9 +4,11 @@
 #   the first line. DRAFTED: only that it opens on the city's name.
 # Nisu's line is Nick's, word for word (Q487), "survive" included, until he says whether it should be "survived".
 # The Avatar's line is Nick's too (Q488). The Avatar calls Nisu by name, so the player has to learn it earlier.
+# So is Nisu's second (Q489). "Good sir" assumes the Avatar is a man, and the player chooses: it stays until Nick says what Nisu calls them.
 # Read as: Nisu had the job of guarding the wagons and hands it over. A TK line is a gap for Nick to write: don't fill it.
 > Minix. People are reticent to speak to outsiders.
 > TK: They meet Nisu and learn his name. He has the job of guarding three wagons of grain. What does the Avatar say about the thieves and the poison?
 Nisu: Ah, that's terrible news, yes quite awful indeed…But you lot seem quite strong to have survive such trouble, maybe you could help your countrymen in a different fashion? I feel for the suffering of our starving patriots, but no one here is…equipped to help them so to speak. Might I request your strength and courage? I promise it will be worth your while.
 Avatar: Nisu, speak plainly, the road is long and full of tediums already.
-> TK: What does Nisu say when he has to speak plainly? (He hasn't said yet what the job is, or whose grain it is.)
+Nisu: I see good sir, we, ahem, share a benefactor who needs three wagons of grain delivered to the capital, and our country's current conditions have placed a terrible burden on him. If you could do this service, he will pay handsomely, and you will help nourish the countryside! All you need is my signature on this document, what do you say?
+> TK: What does the Avatar say to the offer? (Nisu hasn't named the benefactor.)

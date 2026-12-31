@@ -11,15 +11,17 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 490. Move a question to "Answers" when Nick answers it.
+Next number: 491. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q489.** What does Nisu say when he has to speak plainly?
+- **Q490.** What does the Avatar say to Nisu's offer?
+- **Q489, two words.** What does Nisu call the Avatar instead of "good sir"? The player chooses the Avatar's gender, and the game can't swap a word by it.
+- "We share a benefactor" (Q489): is Filus behind the Avatar's audit contract too (Q349)? Canon never says who gave the Avatar that contract.
 - How do the company and Nisu meet, and how do they learn his name? The Avatar uses it (Q488).
 - **Q487, one word.** Is "to have survive such trouble" meant to be "to have survived"? The game keeps "survive" until he says.
-- When does the company learn what the job is, and that the grain is Filus's? Nisu's first line says neither.
+- When does the company learn that the grain is Filus's? Nisu only says "a benefactor" (Q489).
 - Parked for later chapters: where did the royal family get silkroot (Q486)? The last person to get any was "rumored to be the venerated one" (Q431).
 - Parked for later chapters: who else knew the royal family had silkroot, and what does Filus hold over them (Q486)?
 - Who are the royal family? Canon names none of them.
@@ -32,7 +34,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
-- Where are the wagons going? (`sc_d03_pre`, all Claude's draft; four lines are marked out of
+- The wagons go to the capital (Q489). What else is said before the battle? (`sc_d03_pre`, all Claude's draft; four lines are marked out of
   date since Q468.)
 - Does the camp scene end on Kest's pork line (Q476)? A guess: Hedron doesn't answer.
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
@@ -2516,6 +2518,15 @@ the Diadem's. He doesn't say what the job is, or name Filus.
 > Nisu, speak plainly, the road is long and full of tediums already.
 
 *Note:* in the game as the Avatar's line in `sc_d03_minix`. "Tediums" is as he wrote it.
+
+### Q489: Nisu speaks plainly (2026-12-31)
+
+*What does Nisu say when he has to speak plainly?*
+
+> I see good sir, we, ahem, share a benefactor who needs three wagons of grain delivered to the capital, and our country's current conditions have placed a terrible burden on him. If you could do this service, he will pay handsomely, and you will help nourish the countryside! All you need is my signature on this document, what do you say?
+
+*Note:* in the game as Nisu's second line in `sc_d03_minix`. The benefactor is read as Filus, whom Nisu doesn't name. "Share" makes him the Avatar's
+benefactor too; how isn't said. "Good sir" is as he wrote it, against Q159 (the player chooses the Avatar's gender).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
