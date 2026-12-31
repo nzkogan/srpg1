@@ -91,7 +91,9 @@ func on_map_won(map_id: String, newly: bool) -> Array[String]:
 		if st == "" and r.get("trigger_map_id") == map_id and joined(uid) and not Epilogue.is_dead(uid):
 			var unless = r.get("trigger_unless_map_id")
 			if unless == null or not GameState.won_maps.has(unless):
-				lines.append(_defect(r))
+				var line := _defect(r)
+				if not _scene_tells(uid, map_id):
+					lines.append(line)
 		elif st == "gone" and r.get("return_map_id") == map_id and r.get("recruitable_back") == "yes" and not is_fallen(did):
 			lines.append(_return(r))
 	for g in Canon.get_table("guest_units"):
@@ -100,6 +102,12 @@ func on_map_won(map_id: String, newly: bool) -> Array[String]:
 			GameState.guests[gid] = "departed"
 			lines.append("%s leaves the company for good: back to the rebaptism fieldwork." % g["name"] if g.get("off_screen_purpose_on_exit") != null else "%s leaves." % g["name"])
 	return lines
+
+## Whether a scene after this map is about to show them go (Ozun's): then the win screen doesn't say it first.
+func _scene_tells(uid: String, map_id: String) -> bool:
+	var m = Canon.find_by("maps", "map_id", map_id)
+	return m != null and Scenes.pending(str(m.get("chapter_id")), "post-battle").any(
+		func(sid): return str(Scenes.row(sid).get("depends_on_units")).split("|").has(uid))
 
 func _defect(r: Dictionary) -> String:
 	var uid: String = r["unit_id"]

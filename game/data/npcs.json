@@ -138,5 +138,15 @@
     "act3": "no",
     "canon_dependent": "no",
     "notes": "a blacksmith's widow in Buko, sick with the plague (NICK, ledger Q385, Q419 to Q424). No name yet."
+  },
+  {
+    "npc_id": "npc_enlightened",
+    "name": "The Enlightened One",
+    "role": "comes out of the Company of the Road",
+    "act1": "no",
+    "act2": "no",
+    "act3": "yes",
+    "canon_dependent": "no",
+    "notes": "speaks in sc_e31_vow (words TK)"
   }
 ]
