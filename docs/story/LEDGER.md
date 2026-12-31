@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 471. Move a question to "Answers" when Nick answers it.
+Next number: 472. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q470.** What makes Kest come with the company? (`sc_d02_post`)
+- **Q471.** What does Kest say to the Avatar's offer? It closes the scene. (`sc_d02_post`)
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
 - **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
   2026-12-31.)
@@ -2321,6 +2321,14 @@ Then, on "fairs" (2026-12-31):
 > Mind your manners, we were soldiers, if…it's besides the point, I'm not on trial here.
 
 *Note:* in the game as `sc_d02_post`. "We were soldiers" reads as: the men were from Ricberta's troop. What Ricberta stops short of saying after "if" isn't settled.
+
+### Q470: the Avatar's offer to Kest (2026-12-31)
+
+*What makes Kest come with the company?*
+
+> The Avatar says, 'Look I'm not here to judge, I just want to find out what's going on, and I need more hands. Do you know the area well? If you can hold a weapon and hold a shift I can offer square meals.'
+
+*Note:* in the game as `sc_d02_post`, in place of the drafted lines about calling the watch.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
