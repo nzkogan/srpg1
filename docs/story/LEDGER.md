@@ -11,13 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 483. Move a question to "Answers" when Nick answers it.
+Next number: 484. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q482.** Who gives the company the job of guarding the wagons?
-- Which city is "the next city" (Q481)? The map has none between the weighbridge and the grain road.
+- **Q483.** Which city is "the next city" (Q481)? The map has none between the weighbridge and the grain road.
 - **A scene to write:** the stop in that city, before the grain road battle (Q481). Nothing is in the game for it yet.
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
@@ -2445,6 +2444,15 @@ it was marching south the day before the captain turned it around (Q445).
 *Note:* on top of the audit contract that has them on the road (Q349). The game's map goes straight from the weighbridge to the grain road, with no city
 between. Thessala is the next city on that road, but it comes after the grain road, in chapter 4. Nikaia is Kest's city and the Duke's (Q395, Q396),
 but it's on the west side, off the road. Not decided which, or whether it's a new city.
+
+### Q482: who gives the company the job (2026-12-31)
+
+*Who gives them the job?*
+
+> The Avatar tells Nisu about the thieves and poison and he gets scared
+
+*Note:* Nisu is new to canon, and he. Read as: Nisu had the job, and hands it to the company because he's scared. The thieves and the poison are chapter
+1's, the men at the granary and the hemsap that grazed Dietmar. Not said: whether Nisu works for Filus, or who pays the company.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

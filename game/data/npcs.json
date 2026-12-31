@@ -158,5 +158,15 @@
     "act3": null,
     "canon_dependent": null,
     "notes": "a powerful merchant who frequently lends money to the crown, and paid for the grain in the chapter 3 wagons (NICK, ledger Q468, Q477). He wants \"Ongoing favorable treatment in his attempts at trade expansionism, a Dutch East India company style arrangement\" (NICK, Q478). He has soldiers of his own (NICK, Q479): \"They are on loan securing the southern border\" (NICK, Q480)"
+  },
+  {
+    "npc_id": "npc_nisu",
+    "name": "Nisu",
+    "role": "had the job of guarding the chapter 3 wagons",
+    "act1": null,
+    "act2": null,
+    "act3": null,
+    "canon_dependent": null,
+    "notes": "hands the job to the company: \"The Avatar tells Nisu about the thieves and poison and he gets scared\" (NICK, ledger Q482)"
   }
 ]
