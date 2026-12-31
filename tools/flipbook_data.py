@@ -25,6 +25,9 @@ def trim(s, n=260):
         return ""
     s = " ".join(str(s).split())
     s = re.sub(r"\s*\([^)]*20\d\d-\d\d-\d\d[^)]*\)", "", s)
+    s = re.sub(r"\s*\((?:NICK, )?(?:ledger )?Q\d+(?:, Q\d+)*\)", "", s)
+    s = re.sub(r"^NICK's name and pair\.\s*|\bNICK, ledger Q\d+: ", "", s)
+    s = re.sub(r"(?:DRAFTED: )?no signature skill, and on foot unless movement says riding\.\s*|No class has this pair yet\.\s*", "", s)
     s = re.sub(r"^(?:[A-Z][A-Z ,\-]{3,}[A-Z])[:.]?\s*", "", s)
     s = re.sub(r"^\(forged from [^)]*\)\.?\s*", "", s)
     s = re.sub(r"\s*\([^)]*weapons\.[^)]*\)", "", s)

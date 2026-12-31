@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 466. Move a question to "Answers" when Nick answers it.
+Next number: 469 (Q466 is held for the demons thread). Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q465.** In the abandoned house, what does Kest answer the Avatar? (`sc_d02_post`)
+- **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
+  2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -2298,3 +2300,11 @@ Asked whether the Nullidei raised the recruit, or are who Kizen saved the world 
 > Uh…maybe? Do you know what happened here?
 
 *Note:* in the game as `sc_d02_post`, in place of "Who were you talking to?"
+
+### Q467: the Dragoon's mount (2026-12-28)
+
+*When a Dragoon leaves the ground, what is carrying them?*
+
+> dragoon is carried by a wyvern
+
+*Note:* was Q387 on `main` and in the online copies made on 2026-12-28; renumbered because Q387 here is the Venerated's blood.

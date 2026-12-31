@@ -362,6 +362,7 @@ proves somebody right.
   presses “a pouch of gold into Tyra's hand” (Q304), kneels, and tells his son: “Be brave and stand tall, I'll be back and I
   want you to tell me everything” (Q304). Tyra's goodbye: “Don't die, you dunce” (Q270).
 - **{{u_solveig}}** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She isn't the only one who leaves the ground: a Dragoon “is carried by a wyvern” (Q467).
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   That story is under Kindra, below.
