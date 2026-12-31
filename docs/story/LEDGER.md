@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 459. Move a question to "Answers" when Nick answers it.
+Next number: 460. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
-- **Q458.** Why does the late recruit, raised by the Nullidei, join the Avatar's company? (Asked 2026-12-31, from Q457.)
+- **Q459.** What does the late recruit say when the circlet appears on the Avatar's head? (Asked 2026-12-31, from Q450 and Q458.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -51,6 +51,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
 - Are the 72 and the old guard religions (Q243) on the same side?
 - How does Hedron join on an Assembly run? The workbook says "both", but his only joining chapter is the Diadem's first.
+- When the Avatar kneels to the Enlightened One, does the late recruit still hope to win them over (Q458)?
 - The late recruit (Q452): his name, class, and the chapter where they join.
 - Where are the Nullidei (Q454), are they still around, and how did they come to raise Kizen's grandson?
 - What becomes of a demon the gigas destroys: gone, or dormant like a beaten god (Q27)? And can the gigas be called again?
@@ -2235,3 +2236,11 @@ Asked whether the Nullidei raised the recruit, or are who Kizen saved the world 
 > The end of religion
 
 *Note:* no ending gets the world there. A god nobody believes in sleeps and can be woken (Q27), and a fading heaven forces its souls into the trial (Q57).
+
+### Q458: why the late recruit joins (2026-12-31)
+
+*Why does he join the Avatar's company?*
+
+> He believes the avatar is powerful and hopes to convince him to join his cause
+
+*Note:* his cause is the end of religion (Q457). The Avatar stays "they" in the game, since the player chooses.
