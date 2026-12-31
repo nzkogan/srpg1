@@ -3,8 +3,10 @@
 #   scared" (Q482); "A new city, Minix" (Q483); "People are reticent to speak to outsiders" (Q484), used as
 #   the first line. DRAFTED: only that it opens on the city's name.
 # Nisu's line is Nick's, word for word (Q487), "survive" included, until he says whether it should be "survived".
+# The Avatar's line is Nick's too (Q488). The Avatar calls Nisu by name, so the player has to learn it earlier.
 # Read as: Nisu had the job of guarding the wagons and hands it over. A TK line is a gap for Nick to write: don't fill it.
 > Minix. People are reticent to speak to outsiders.
-> TK: They meet Nisu, who has the job of guarding three wagons of grain. What does the Avatar say about the thieves and the poison?
+> TK: They meet Nisu and learn his name. He has the job of guarding three wagons of grain. What does the Avatar say about the thieves and the poison?
 Nisu: Ah, that's terrible news, yes quite awful indeed…But you lot seem quite strong to have survive such trouble, maybe you could help your countrymen in a different fashion? I feel for the suffering of our starving patriots, but no one here is…equipped to help them so to speak. Might I request your strength and courage? I promise it will be worth your while.
-> TK: What does the Avatar say back? (Nisu hasn't said yet what the job is, or whose grain it is.)
+Avatar: Nisu, speak plainly, the road is long and full of tediums already.
+> TK: What does Nisu say when he has to speak plainly? (He hasn't said yet what the job is, or whose grain it is.)
