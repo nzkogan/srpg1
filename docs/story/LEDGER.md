@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 447. Move a question to "Answers" when Nick answers it.
+Next number: 450. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
+- **Q449.** What is the Avatar doing at the moment the amulet shatters? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -47,6 +48,8 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who in the company can prepare the silkroot?
 - Where did Hedron see silkroot used (Q426), if the Venerated was the last to get any (Q431)?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
+- On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
+- Are the 72 and the old guard religions (Q243) on the same side?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
 
@@ -2131,3 +2134,20 @@ company meeting him early without knowing it. In `TRUTH.md`, not in the game's d
 > 1-2 range throwing knives usable by sword weilders
 
 *Note:* built (`docs/design/VISITS_DESIGN.md`). The numbers are Claude's draft.
+
+### Q447: why the demons fight the Enlightened One (2026-12-31)
+
+*Why do the demons stand in the Enlightened One's way?* Nick opened it: "So the Enlightened One scenario is missing fights; I think that we have
+to fight through the 72 demons in that arc".
+
+> The demons see an authentic monotheist god as a dead end to their power
+
+*Note:* agrees with the workbook's Sanctification ending. The plan is `docs/design/DEMONS_ARC_DESIGN.md`; nothing is built.
+
+### Q448: where Haagenti stands (2026-12-31)
+
+*Where does Haagenti stand when the demons come for the Enlightened One?*
+
+> Haagenti's amulet shatters and he stands among the other 71
+
+*Note:* the amulet is the ring in Q412. It isn't an item in the game's data, so no rule or map depends on it.

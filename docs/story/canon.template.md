@@ -282,8 +282,10 @@ He comes out of the Company of the Road, and he is kind. He gives freely, on fai
 frightening thing about him is how good he is at it.
 
 His road runs six chapters. {{ch_e31}} looks back at what your choices have cost. Then “A faction of the old guard
-religions merges to confront and kill the enlightened one” (Q243). *Open: who joins, and what the next three chapters
-are.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
+religions merges to confront and kill the enlightened one” (Q243). The 72 demons come for him too: they “see an authentic
+monotheist god as a dead end to their power” (Q447). Haagenti is no exception: his “amulet shatters and he stands among the
+other 71” (Q448). *Open: which religions join, whether they and the demons are on the same
+side, and what happens in the next three chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
 In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
 manner that is massively broadcast to the people” (Q243). A chapter or two before the end, the Venerated walks on screen.

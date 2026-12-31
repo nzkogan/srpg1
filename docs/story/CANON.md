@@ -282,8 +282,10 @@ He comes out of the Company of the Road, and he is kind. He gives freely, on fai
 frightening thing about him is how good he is at it.
 
 His road runs six chapters. *The Ledger Comes Due* looks back at what your choices have cost. Then “A faction of the old guard
-religions merges to confront and kill the enlightened one” (Q243). *Open: who joins, and what the next three chapters
-are.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
+religions merges to confront and kill the enlightened one” (Q243). The 72 demons come for him too: they “see an authentic
+monotheist god as a dead end to their power” (Q447). Haagenti is no exception: his “amulet shatters and he stands among the
+other 71” (Q448). *Open: which religions join, whether they and the demons are on the same
+side, and what happens in the next three chapters.* Somewhere on this road Sigrun does something heroic and “is blessed by the enlightened one” (Q241).
 
 In the fifth chapter you hold off his enemies for a long time while he “'ascends' and leaves this mortal plane in a
 manner that is massively broadcast to the people” (Q243). A chapter or two before the end, the Venerated walks on screen.
@@ -501,6 +503,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q446.** In the abandoned house after the weighbridge, what is Kest saying out loud when the company walks in on her?
   (`sc_d02_post`, still Claude's draft)
+- **Q449.** What is the Avatar doing at the moment the amulet shatters? (Asked 2026-12-31; Nick raised this arc himself.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
@@ -530,5 +533,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Who in the company can prepare the silkroot?
 - Where did Hedron see silkroot used (Q426), if the Venerated was the last to get any (Q431)?
 - Who tells the company about the herb, or where it grows, when Hedron or Jost isn't with them?
+- On The Idol the Enlightened One is a scam: do the 72 come for him anyway (Q447)?
+- Are the 72 and the old guard religions (Q243) on the same side?
 
 The five in `TRUTH.md` are open too, apart from the parts of the second one he has answered.
