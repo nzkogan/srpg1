@@ -362,6 +362,7 @@ proves somebody right.
   presses “a pouch of gold into Tyra's hand” (Q304), kneels, and tells his son: “Be brave and stand tall, I'll be back and I
   want you to tell me everything” (Q304). Tyra's goodbye: “Don't die, you dunce” (Q270).
 - **Solveig** rides a pegasus and comes from a family of living prophecy, which has never helped with planning.
+  She isn't the only one who leaves the ground: a Dragoon “is carried by a wyvern” (Q467).
   She is 36. The prophecy says “she will haunt whoever she falls in love with provided the 'sun still shines'” (Q272).
   And “she thinks it's inevitable, but the sun in question is a sunstone that can be destroyed in a paralogue” (Q272).
   That story is under Kindra, below.
@@ -509,6 +510,8 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 ## What Nick still has to decide
 
 - **Q465.** In the abandoned house, what does Kest answer the Avatar? (`sc_d02_post`)
+- **Q468.** Whose grain is in the three wagons in chapter 3, and how did the company come to be guarding it? (Q388 on `main` before
+  2026-12-31.)
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?

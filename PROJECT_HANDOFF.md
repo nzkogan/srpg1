@@ -2,63 +2,55 @@
 
 Last rewritten 2026-11-17, after a whole-project review. This replaces the September handoff, which predated the code.
 
-## Handoff, 2026-12-27
+## Handoff, 2026-12-31
 
-**State.** Q386 to Q443, Q445, Q354, Q446, Q463 and Q464 are recorded on `claude/project-thread-sg31qk`, which starts from `claude/friendly-carson-vmktmw`. Not merged to
-`main`; the online docs and pages stop at Q385.
+**State.** `main` holds everything finished through 2026-12-31 (Nick: "Update progress and push to main"): the story through Q464, and the work
+below. Validator 0 blocking / 13 warning / 13 info; 64 tests and a sweep of 57 maps pass. Nick's words are in `docs/story/LEDGER.md`.
 
-**Decided** (Nick's words are in `docs/story/LEDGER.md`): the relic in the Reliquary Sword, the signs of an heir, who struck the
-Venerated and why he hid, Hector Braso and the war, Jost's and Maren's pasts, the Avatar's ring, and the Dove Colony's story:
-Ricberta's mother is sick in Buko, and the company goes for an herb.
+**Built since the last merge, at Nick's request** (exceptions to the systems freeze; every number and tile is DRAFTED)
+
+| What | Where |
+|---|---|
+| Units block each other; Pass; armored units stop whoever walks past | `BLOCKING_DESIGN.md` |
+| Heavy armor on the second half maps, and a Rapier to answer it | `HEAVY_ARMOR_DESIGN.md` |
+| A goal for every second half map | `SECOND_HALF_GOALS_DESIGN.md` |
+| Levels past 20: a company finishes at 40 to 45 | `LEVEL_CURVE_DESIGN.md` |
+| The 72 demons: chapters 32 to 35 and the nine kings | `DEMONS_ARC_DESIGN.md` |
+| Ozun, Kizen's grandson, joins in chapter 20 and leaves if the Avatar kneels | `DEFECTIONS_DESIGN.md` |
+| The Dove Colony's two endings | `RETRIEVE_DESIGN.md` |
+| Throwing Knives from the family at the weighbridge | `VISITS_DESIGN.md` |
+| Clicks reach the battle maps, the world map and the 3D prologue's characters | "Mouse controls" below |
+
+**Waiting for Antigravity:** the battle UI, `docs/briefs/2026-12-31-battle-ui.md`.
+
+**Story decided** (read `CANON.md`): the signs of an heir, who struck the Venerated and why he hid, Hector Braso and the war, Jost's and Maren's
+pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the circlet, the rune stone, the Nullidei and Ozun.
+- **Pambo is the Venerated (Q438).** The company works it out just before Sanctification, from the villagers' clues (Q439, Q440). Nothing in the
+  game's data should say so before then.
+
+**Next for Nick.** He wants questions in the order the game is played (2026-12-29).
+- Q465: what Kest answers the Avatar (`sc_d02_post`). The lines after the TK there are still drafts.
+- Q468: whose grain is in the three wagons in chapter 3, and why the company is guarding it. `sc_d03_pre` waits on this.
+- The prologue's two scenes are still all Claude's drafts.
+- Parked until the story gets there: Pambo's scene (Q441 to Q444), who works out how to make more silkroot (Q433), Q382 and the rest of the
+  ledger's open list.
+- TK in the game: Ozun's joining lines and supports, the vow after chapter 31, the gigas, and the titles, places and scenes of chapters 32 to 35.
 
 **To follow up**
-- Nick wants questions in the order the game is played (2026-12-29). Q445 finished `sc_d02_ricberta`; the family's gift is built (Q354); Kest's scene
-  (`sc_d02_post`) runs as far as the Avatar's reply (Q446, Q463, Q464), and Q465, what Kest answers, is next. Its `word_count` in the workbook is out of date.
-- Q433: who works out how to make more silkroot; the Avatar kept some (Q431).
-- Q434 is built (2026-12-28, an exception to the freeze Nick approved): the Dove Colony is won by getting the silkroot, the Avatar and
-  Ricberta out, or by slaying the beast. Guesses to confirm are in `docs/design/RETRIEVE_DESIGN.md`.
-- Q435: slay the beast and the doves become one shining bird (`sc_p_karkadann_bird`). It flies to the Scattered
-  Islands (Q436), which stays out of the game's data because the Venerated was hidden there. Its nest is
-  near the hermit, read as Pambo (Q437). Pambo is the Venerated (Q438), and the
-  company works it out just before Sanctification, from clues the villagers of Pelagos gave them (Q439). Nothing in the game's data
-  should say so before then. Not built: the villagers' lines (his clues are in
-  Q440), `sc_p_pambo` (the exchange so far is Q441 to Q443; Q444 is parked) and the moment they realize. The lake map's palette is `balkan`, but he calls the place tropical. `sc_p_karkadann_buko` has no gaps left, but it names Hedron and Jost even when
-  one is missing; Nick hasn't said who speaks then.
-- Drafted supports now contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
-- The Dove Colony also opens on the Assembly route, where visiting Buko (Diadem country) makes less sense and Jost isn't there.
-- `sc_p_karkadann`, after the battle, is still the old draft and doesn't mention the herb. It now plays only if the beast wasn't
-  slain, but it also plays if the beast was captured, when "Still guarded" is wrong. Nobody has said what the doves do then.
-- Buko isn't on the world map yet.
+- Drafted supports contradict canon: Jost and Maren as strangers, and the war as something nobody under thirty remembers.
+- The Dove Colony also opens on the Assembly route, where visiting Buko makes less sense and Jost isn't there. `sc_p_karkadann_buko` names Hedron
+  and Jost even when one is missing.
+- `sc_p_karkadann` is an old draft that never mentions the herb, and is wrong if the beast was captured. Buko isn't on the world map.
+- The lake map's palette is `balkan`, but Nick calls the islands tropical (Q440).
+- A Dragoon is carried by a wyvern (Q467; it was Q387 on `main` until 2026-12-31). The other mounts in the class flipbook are guesses, listed in
+  `tools/flipbook_figures.py`.
+- Confirm or change the demon for each stat, and the names Cestus, Monk and Warden. The boss of Jost's gang and the weighbridge captain have no
+  names, and Hedron's sister Edna is one letter from Edda.
+- On Nick's word: build Al-San's shop (`SHOP_DESIGN.md`). Until then chapters 15 and 18 can't be won and the twelve new classes stay shut.
+- The regenerated world map, when it arrives: check it against `docs/briefs/2026-12-24-world-map-prompt.md`.
+- `backup/nick-pc-2026-12-28` holds Nick's own 3D models and is not on `main`.
 
-## Handoff, 2026-12-24
-
-**State.** Work is on `claude/friendly-carson-vmktmw`. `main` and the two online canon docs were brought up to date through
-Q385 on 2026-12-24. Validator 0 blocking / 19 warning / 13 info; 58 tests and a sweep of
-53 maps pass.
-
-**Decided since the last merge** (Nick's words are in `docs/story/LEDGER.md`, Q369 and Q371 to Q385):
-- The monastery is Yaha. Jost is talked round mid-battle; the gang's boss runs, and turns up at the Stranded Harbour if he
-  gets away. If caught he drops the member card to Al-San's shop in Sarn (chapter 18).
-- Al-San sells class crests, combination weapons, demon accessories made by the demons' acolytes, and stat boosts
-  (`docs/design/SHOP_DESIGN.md`).
-- Every pair of weapon skills has a class, and all but one have a weapon (`docs/design/WEAPON_PAIRS.md`).
-- The Templar is axe + rite. Ricberta's hammer was her father's, a blacksmith; her mother refused to sell it.
-
-**Open questions for Nick**
-- Q382: the Arcane Knight's weapon (lance + tome).
-- Q386: whose relic is in the Reliquary Sword? And should the sword be the Exarch's alone, given to Sigrun with the blessing?
-- Q354: what the family at the weighbridge gives. The rest are at the top of the ledger.
-- Confirm or change the demon for each stat, and the drafted numbers and unlocks for the new weapons and classes.
-- Names: "Cestus" is a glove rather than a person; the Monk sits beside the War Monk, and the Warden beside the Miasma Warden.
-- The boss of Jost's gang and the weighbridge captain still have no names. Hedron's sister Edna is one letter from Edda.
-
-**Next steps**
-1. On Nick's word: build the shop and the `purchase` objective together. Until then chapters 15 and 18 can't be won, and the
-   twelve new classes can't be reached.
-2. Slice scenes still waiting for Nick's words: `sc_d02_ricberta`, `sc_d03_pre` and Kest's.
-3. The regenerated world map, when it arrives: check it against `docs/briefs/2026-12-24-world-map-prompt.md`.
-
-**Mouse controls, 2026-12-28** (branch `claude/project-thread-co3cjh`)
+**Mouse controls, 2026-12-28**
 - Clicks now reach the battle maps and the world map: decorative rectangles were swallowing them. Anything new drawn over
   the tiles needs `mouse_filter = IGNORE`; `test_mouse` pushes real clicks and fails if something blocks them.
 - 2D battles: click a unit to select, a blue tile to move, an enemy in range for the forecast and again to attack. The
@@ -71,7 +63,7 @@ Q385 on 2026-12-24. Validator 0 blocking / 19 warning / 13 info; 58 tests and a 
 
 - **Canon:** `canon.xlsx`, about 50 tabs, validated by `canon_validate.py` (0 blocking). Story questions that canon
   deliberately leaves open, and that the author must answer privately, are in `TRUTH.md`.
-- **Game:** a Godot 4.3 project in `game/` that runs end to end: world map, 44 battle maps, two Act 1 routes of six
+- **Game:** a Godot 4.3 project in `game/` that runs end to end: world map, 49 battle maps and 8 templates, two Act 1 routes of six
   chapters, Act 2 columns, the Act 3 branches, eight paralogues, three playable flashbacks, saving, supports, the
   barracks, forges, mounts, the deputy's ledger, the trial, the epilogue roll and the patron procs. About 2,500 headless
   test checks and a map sweep run on every push.
