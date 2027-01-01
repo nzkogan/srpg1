@@ -145,12 +145,12 @@
     "map_id": "map_d05",
     "sect_id": null,
     "recruits_unit_ids": null,
-    "notes": "voyage to the Green Ports; the Diadem is the sea power and this is where that shows",
+    "notes": "OUT OF DATE (ledger Q526: they are delivering supplies, and where to is open): voyage to the Green Ports; the Diadem is the sea power and this is where that shows",
     "tonal_register": "wondrous",
     "teaches_system": "boarding / grapple-dens",
     "location_id": "loc_salt_ford",
     "unlock_after": "ch_d03",
-    "story_job": "DRAFTED. The Diadem's reach: grain bought abroad, on credit, through the factors. The convoy routes the player builds here are the distribution network canon says the Enlightened One is handed in Act 3."
+    "story_job": "NICK (2027-01-01, ledger Q522, Q525, Q526): Filus sends the company, for 10,000. \"They are delivering supplies by boat.\" OUT OF DATE, the old draft: DRAFTED. The Diadem's reach: grain bought abroad, on credit, through the factors. The convoy routes the player builds here are the distribution network canon says the Enlightened One is handed in Act 3."
   },
   {
     "chapter_id": "ch_f00",

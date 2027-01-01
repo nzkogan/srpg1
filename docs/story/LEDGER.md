@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 527. Move a question to "Answers" when Nick answers it.
+Next number: 528. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q526.** What is the job Filus is paying for (Q525)?
+- **Q527.** Chapter 5: who are the supplies for (Q526)?
+- Chapter 5, left over from the old draft (Q526): its title "The grain fleet", where the boats sail from and to, and why the privateers attack.
+- Where the Diadem gets its grain, now that the company doesn't sail abroad to buy it in chapter 5 (Q526). Chapter 15's draft still has the Diadem buying grain.
 - Is Filus's 10,000 in gold or crowns (Q525)? The Avatar asked Nisu for crowns (Q490). And how much of it should the player really get? See the plan for chapter 4.
 - How long have Hedron and Filus known each other (Q523)?
 - What the game says when Hedron retires from battle (Q522). A TK stands in (`epi_retires`).
@@ -2870,6 +2872,14 @@ Asked which weapon:
 > The Avatar steps up. “Excuse me, may I join this cattle auction? I can't speak for everyone-“. Filus: “10,000.” The Avatar- Excuse me? Filus- “10000 gold. 2000 up front, 8000 upon successful delivery. I believe that should be appropriate, don't you agree?” The Avatar- eyes grow big. “Ah yes.” Looks around. “Perhaps I can speak for everyone…sold”
 
 *Note:* so the company goes to sea for the money. Read: this closes the scene, and the Avatar's argument with Hedron (Q520, Q521) comes after Filus has gone. Nothing is paid in the game yet.
+
+### Q526: the job (2027-01-01)
+
+*What is the job Filus is paying for?*
+
+> They are delivering supplies by boat.
+
+*Note:* this replaces the drafted reason for chapter 5, which was buying grain abroad on credit. Not said: what the supplies are, who they're for, or where the boats go.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
