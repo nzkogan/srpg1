@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 512. Move a question to "Answers" when Nick answers it.
+Next number: 513. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q511.** What is the bait in Hedron's message (Q510)?
+- **Q512.** Who is the known double agent (Q511)?
+- Is Hedron's ambush of the Tigers (Q511) seen in the game, or does it happen offstage? No map as built is that fight; don't add one until he says.
 - Who is Hedron's liaison in the capital (Q509, Q510)?
 - What happens when the wagons reach the capital (Q489), and do the company get their "best lodging" (Q490)? No scene shows it.
 - What does the false trail (Q509) change? No later chapter has the Tigers looking for the company. They next turn up at the Stranded Harbour (chapter 7),
@@ -2717,6 +2718,15 @@ not his words. In the game the line starts with a capital and says "grant you a 
 > The capital. "Tigers far from jungle. Bait the hook"
 
 *Note:* the first sentence says which city the liaison is in (Q509). Read as the Diadem's capital, Kaisareia. The company doesn't know this either.
+
+### Q511: what the bait is (2027-01-01)
+
+*What is the bait in Hedron's message?*
+
+> The grain destination intel; informing the known double agent will lead to an ambush
+
+*Note:* background the company doesn't know. A READING, not confirmed: the liaison lets a known double agent learn where the grain is going, the Tigers
+come for it, and Hedron's side ambushes them.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
