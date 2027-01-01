@@ -19,6 +19,7 @@ in so many words. The title is his to give.
 - Eldos answers: “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.” (Q518)
 - Afterwards: "Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms." (Q519)
 - The Avatar, to Hedron: “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron: “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.” (Q520) Read, not confirmed: once the company knows Eldos is being sent away alive.
+- How it ends: The Avatar: “Hedron, I need you to be straight with me when the team is in danger.” Hedron: “And I absolutely will, when the danger is real, and I suspect it soon shall be.” (Q521)
 
 ## Reading, to confirm
 
@@ -46,12 +47,20 @@ Nothing here needs a new rule. Letting the player choose the groups would, and s
 - Tiger fighters: none exist. Their weapon does ("the go-to weapon of the Tigers", the Tiger Shuriken, Q380).
 - Going straight for Eldos and rejoining first should be about as hard as each other ("roughly equivalent difficulty"), measured with `autoplay_run.gd`.
 
-## Open
+## What it still needs from Nick before it can be built
 
-- How the Avatar leaves things with Hedron (Q521).
+1. A yes that this is chapter 4, and its title.
+2. Who is in each group, or that the player chooses (which would be a new rule). Hedron is in the second group and carries a bow now ("Arrow first, generally sword later").
+3. What happens if Hedron has already died: nobody would know about the ambush, or have sent the raven.
+4. The scene before the battle: what the company says on arriving, who the Avatar signs for, and what anyone says as the guards fall.
+5. Where in the capital it happens. Claude's suggestion is the docks from chapter 1.
+6. Whether the player sees Hedron and Filus make their deal (Q519) or only hears of it, and what they say.
+
+## Open, but it can be built without these
+
 - Whether Eldos goes to Cyrgus as a prisoner or home to the Tigers, and what Filus gets out of the deal (Q519).
 - How Hedron knows the name Filus, which nobody has said to the company by then.
-- Who else is in each group. Hedron carries a bow now ("Arrow first, generally sword later").
-- What the chapter does if Hedron has already died: nobody would know about the ambush, or have sent the raven.
-- Whether the player chooses the groups.
+- Who Hedron's father is, and how Eldos met him (Q517).
+- Who Hedron's liaison is.
+- What the Tigers think is coming (Q518), and what danger Hedron suspects (Q521).
 - On the map, the grain road is farther from the capital than Minix is. Swapping the two would fix it. Waiting for Nick's yes.

@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 522. Move a question to "Answers" when Nick answers it.
+Next number: 523. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q521.** How does the Avatar leave things with Hedron (Q520)?
+- **Q522.** Chapter 5: who sends the company to sea for the grain?
 - Does Eldos go to Hedron's people in Cyrgus as a prisoner, or home to the Tigers (Q519)? Claude reads it as Cyrgus.
 - What does Filus get out of the deal with Hedron (Q519)?
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
@@ -2834,6 +2834,14 @@ Asked which weapon:
 > “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron- “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.”
 
 *Note:* the first line is the Avatar's, and it trails off on purpose. Read, not confirmed: it comes once the company knows Eldos is being sent away alive.
+
+### Q521: how the Avatar leaves it with Hedron (2027-01-01)
+
+*How does the Avatar leave things with Hedron?*
+
+> The Avatar- ‘Hedron, I need you to be straight with me when the team is in danger.’ Hedron- ‘And I absolutely will, when the danger is real, and I suspect it soon shall be.’
+
+*Note:* read as the end of the argument, and of the chapter. "The danger" that's coming goes with Eldos's "something big is coming" (Q518); Hedron doesn't say what he suspects.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
