@@ -6,7 +6,8 @@
 ## What is Nick's
 
 - If Rinko got away on the grain road, he's here: "at the Stranded Harbour, he's working for the Tigers now" (Q374), with more enemies (Q373).
-- Nothing else. Why the company goes, who is there and what happens are all open.
+- Why the company goes: "To audit on behalf of the crown" (Q540)
+- Nothing else. Who is there and what happens are open.
 
 ## What is drafted
 
@@ -16,7 +17,13 @@
 - The road there on the world map: Thessala, the salt ford, Anthe, then the harbour.
 - There's a one-paragraph summary for a scene after the battle (`sc_d07`), and no script.
 
-## Loose threads from chapters 3 to 5 that could lead here (none chosen)
+## The audit in canon (checked 2027-01-01)
+
+- "The Avatar has a contract to execute the audit" (Q349). It starts from the grain missing at the capital's granary. No place on it is named.
+- Nobody was said to have ordered it. Q540 reads as the crown.
+- In the draft, the church surveyor turns out in chapter 11 to be the crown's own auditor, who has been watching the company since chapter 1.
+
+## Loose threads from chapters 3 to 5 that could still show up here (the reason they go is the audit, Q540)
 
 | Thread | Where it stands | How it touches this place |
 |---|---|---|
@@ -30,7 +37,8 @@
 
 ## Open
 
-- Why the company goes there (Q540).
+- What the crown wants audited at a ruined harbor (Q541).
+- Whether it's the same contract that put the Avatar on the road (Q349).
 - What the scavengers want, and whether they stay if Rinko is the one in charge.
 - What the silent do when a battle starts in their home.
 - Who speaks in the scenes before and after.

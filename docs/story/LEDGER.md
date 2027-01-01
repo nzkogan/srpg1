@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 541. Move a question to "Answers" when Nick answers it.
+Next number: 542. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q540.** Chapter 7: why does the company go to the Stranded Harbour? See `docs/design/CHAPTER_7_PLAN.md`.
+- **Q541.** Chapter 7: what does the crown want audited at a ruined harbor (Q540)?
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
@@ -55,7 +55,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - What happens if all three wagons are lost (Q492)? For now the battle is lost, as before.
 - Are crowns (Q490) the same as the game's gold (Kest asks for "200 gold", Q471)? Canon had no coin called a crown. The game counts them the same for now, which is a guess.
 - **Q489, two words.** What does Nisu call the Avatar instead of "good sir"? The player chooses the Avatar's gender, and the game can't swap a word by it.
-- "We share a benefactor" (Q489): is Filus behind the Avatar's audit contract too (Q349)? Canon never says who gave the Avatar that contract.
+- "We share a benefactor" (Q489): is Filus behind the Avatar's audit contract too (Q349)? The crown is behind the one in chapter 7 (Q540); whether it's the same contract isn't said.
 - How do the company and Nisu meet, and how do they learn his name? The Avatar uses it (Q488).
 - **Q487, one word.** Is "to have survive such trouble" meant to be "to have survived"? The game keeps "survive" until he says.
 - When does the company learn that the grain is Filus's? Nisu only says "a benefactor" (Q489).
@@ -3018,6 +3018,14 @@ Asked which weapon:
 > They deliver it successfully; time to make coherent narrative to start the next chapter
 
 *Note:* so the food, weapons and wood reach Filus's army, and that closes chapter 5's story. The next main chapter is 7, the Stranded Harbour.
+
+### Q540: why the company goes to the Stranded Harbour (2027-01-01)
+
+*Why does the company go to the Stranded Harbour?*
+
+> To audit on behalf of the crown
+
+*Note:* read, not confirmed: this is the same audit contract that put the Avatar on the road (Q349), so the crown gave it. Canon never said who did.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
