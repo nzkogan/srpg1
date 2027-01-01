@@ -34,7 +34,7 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
 - **Asked next, Q506:** what Jost tells them at camp about why the bandits were there (Q500 to Q505). If the Avatar won him over in the battle,
-  `sc_d03_jost` plays instead. The camp scene (`sc_d03_camp`) plays only if nobody talked to him in the battle (Q499). The bandits' boss is Rinko (Q497, `ea_rinko`). `sc_d03_pre` ends with the arrow, three shouts and Jost's remark (Q493 to Q498); the talk before it is out of date. Their boss shot the arrow, "I guess"
+  or the company killed him, `sc_d03_jost` plays instead. The camp scene (`sc_d03_camp`) plays only if nobody talked to him in the battle (Q499). The bandits' boss is Rinko (Q497, `ea_rinko`). `sc_d03_pre` ends with the arrow, three shouts and Jost's remark (Q493 to Q498); the talk before it is out of date. Their boss shot the arrow, "I guess"
   (Q494), in the scene only. In the battle the bandits now go for the wagons (`maps.enemies_after`) and the boss has a head start (Q495). The battle pays 2,000, 1,000 or nothing for three, two or
   one wagon across (Q492, `maps.cargo_pay`). "Good sir" in his second line needs a word that doesn't assume
   the Avatar's gender. He's immune to the plague because Filus gave him silkroot, which Filus had by

@@ -1,3 +1,3 @@
-# sc_d03_post -- after the battle, however it went with Jost. What follows depends on him: sc_d03_jost if the Avatar won him over,
-# sc_d03_camp if nobody talked to him, nothing if the company killed him.
+# sc_d03_post -- after the battle, however it went with Jost. What follows depends on him: sc_d03_camp if nobody talked to him,
+# sc_d03_jost if the Avatar won him over or the company killed him.
 > The north bank. The wagons that made it are counted.

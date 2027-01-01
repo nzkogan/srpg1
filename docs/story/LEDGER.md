@@ -18,7 +18,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 
 - **Q506.** What does Jost tell them at camp, when the Avatar asks why the bandits were there and whether more are coming (Q505)? (A TK in `sc_d03_camp`.)
 - **Q505, one word.** Is "grant you stay" meant to be "grant you a stay"? The game keeps it until he says.
-- If the company killed Jost, nobody names the Tigers in chapter 3 any more. Should they come up another way?
+- If the company killed Jost, how does the player learn that the Tigers hired the gang? For now a line of narration says so (`sc_d03_jost`), as before.
 - Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
@@ -2667,7 +2667,7 @@ line ends with a full stop.
 
 > The Avatar says "we can grant you stay, but we will need a little bit more. We are not fond of bandit attacks, why was your lot there, and do we have more en route?"
 
-*Note:* they ask Jost outright. So the narration about the Tigers (`sc_d03_jost`) plays only when the Avatar won Jost over in the battle: a reading,
+*Note:* they ask Jost outright. So the narration about the Tigers (`sc_d03_jost`) plays in every case but this one: a reading,
 not his words. In the game the line starts with a capital.
 
 ### Q467: the Dragoon's mount (2026-12-28)

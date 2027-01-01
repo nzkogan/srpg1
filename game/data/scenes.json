@@ -496,9 +496,9 @@
     "chapter_id": "ch_d03",
     "type": "post-battle",
     "speaker_ids": "u_avatar|u_jost",
-    "depends_on_flags": "flag_d03_jost=talked",
+    "depends_on_flags": "flag_d03_jost=talked,fell",
     "depends_on_units": null,
-    "summary": "Only if the Avatar won Jost over in the battle: the Tigers hired Jost's gang and stiffed them (NICK, ledger Q367).",
+    "summary": "Unless Jost volunteers at camp, where the company asks him: the Tigers hired Jost's gang and stiffed them (NICK, ledger Q367).",
     "status": "drafted",
     "word_count": "8",
     "depends_on_named": null

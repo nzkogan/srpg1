@@ -1,6 +1,6 @@
 """If nobody talks to Jost in the battle, he volunteers at the company's camp. 2027-01-01, Nick (story ledger, Q499). Re-runnable.
 - canon_flags gets flag_d03_jost: talked | volunteers | fell, settled when the grain road is won (encounter_spawns.outcome_flag on his row).
-- scenes gets sc_d03_jost, after sc_d03_post, only when he was won over: the line about the Tigers, which sc_d03_post used to have.
+- scenes gets sc_d03_jost, after sc_d03_post, unless he volunteers: the line about the Tigers, which sc_d03_post used to have.
 - scenes gets sc_d03_camp, after sc_d03_post, only when he volunteers. What is said is TK.
 Reverse: delete both rows, clear the outcome_flag on spn_d03_ambush1, delete game/dialogue/sc_d03_camp.txt."""
 import openpyxl
@@ -32,8 +32,8 @@ put('scenes', 'sc_d03_post', {
     'summary': 'Only if nobody talked to Jost in the battle: he comes to the company\'s camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q505).',
     'status': 'drafted', 'word_count': 125})
 put('scenes', 'sc_d03_post', {
-    'scene_id': 'sc_d03_jost', 'chapter_id': 'ch_d03', 'type': 'post-battle', 'speaker_ids': 'u_avatar|u_jost', 'depends_on_flags': 'flag_d03_jost=talked',
-    'summary': "Only if the Avatar won Jost over in the battle: the Tigers hired Jost's gang and stiffed them (NICK, ledger Q367).",
+    'scene_id': 'sc_d03_jost', 'chapter_id': 'ch_d03', 'type': 'post-battle', 'speaker_ids': 'u_avatar|u_jost', 'depends_on_flags': 'flag_d03_jost=talked,fell',
+    'summary': "Unless Jost volunteers at camp, where the company asks him: the Tigers hired Jost's gang and stiffed them (NICK, ledger Q367).",
     'status': 'drafted', 'word_count': 8})
 put('scenes', None, {'scene_id': 'sc_d03_post', 'speaker_ids': 'u_avatar', 'summary': 'The wagons that made it across are counted. DRAFTED.', 'word_count': 10})
 wb.save('canon.xlsx')

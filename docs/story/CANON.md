@@ -511,7 +511,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q506.** What does Jost tell them at camp, when the Avatar asks why the bandits were there and whether more are coming (Q505)? (A TK in `sc_d03_camp`.)
 - **Q505, one word.** Is "grant you stay" meant to be "grant you a stay"? The game keeps it until he says.
-- If the company killed Jost, nobody names the Tigers in chapter 3 any more. Should they come up another way?
+- If the company killed Jost, how does the player learn that the Tigers hired the gang? For now a line of narration says so (`sc_d03_jost`), as before.
 - Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.

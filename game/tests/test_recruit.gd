@@ -88,7 +88,7 @@ func _initialize() -> void:
 	_jost(k).defeated = true
 	k.map_won = true
 	check(ep.is_dead("u_jost"), "killed instead of talked to, Jost is dead for good")
-	check(gs.get_flag("flag_d03_jost") == "fell" and scenes.pending("ch_d03", "post-battle") == ["sc_d03_post"], "and doesn't turn up at camp")
+	check(gs.get_flag("flag_d03_jost") == "fell" and scenes.pending("ch_d03", "post-battle") == ["sc_d03_post", "sc_d03_jost"], "and doesn't turn up at camp")
 	k.queue_free()
 	await process_frame
 	check(gs.won_maps.has("map_d03"), "the map is won")
