@@ -1,6 +1,11 @@
 # Chapter 10, Vashti Gate: what exists (2027-01-01)
 
-Nick's so far: “I think Filus has to send them to Vashti based on some sort of national crisis occurring, we may have to brainstorm deeper” (Q572). So Filus sends them, and the crisis is open (Q573).
+What is Nick's:
+
+- The crisis is the plague. It has reached the capital, Vashti has shut its gate, and nobody inside is sick. He picked this from three suggestions (Q573).
+- The Diadem's government sends the company: “Ah let's do number 1 but have the government send them, Filus gave them a positive recommendation” (Q573). This changes his first answer, “I think Filus has to send them to Vashti
+  based on some sort of national crisis occurring” (Q572). So Filus only recommended them.
+- What they're told to do there is asked (Q574).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -9,7 +14,7 @@ comes from the workbook.
 
 | | |
 |---|---|
-| Why the company goes | The workbook doesn't say. Filus sends them (Q572) |
+| Why the company goes | The government sends them, because of the plague (Q573) |
 | The place | Vashti, a walled town in the Ashland, in the east: rich volcanic soil, bad air. One road in, narrowed by lava |
 | Who's there | The Unstained, a faith that takes "no sacrament from guilty hands" and won't talk to outsiders. The lords who hosted "the experiments" still hold office. Nobody is named |
 | The battle | Break through the gate and take it. A war captain (lance), two veterans (swords) and a sniper. Poisonous ash on the approach. Six people can go; about level 13 |
@@ -29,24 +34,27 @@ comes from the workbook.
    "the experiments" were isn't said in the ledger either.
 6. **The date.** The scene's summary puts chapter 12 "almost a decade" later. It's two chapters later.
 
-## Which crisis? Three suggestions, checked against canon (none is canon until Nick picks)
+## Making the plague work (Claude's suggestions, not canon)
 
-| | 1. Plague reaches the capital, and Vashti has no sick | 2. Famine, and Vashti has full stores | 3. Filus claims the Assembly has taken the town |
-|---|---|---|---|
-| Already in canon | Buko is hit (Q420). The Assembly lost many | The Diadem "doesn't have enough to eat". The Tigers want "to starve the capital and destabilize the Diadem" (Q333). "All the towns are starving" (Q533). The Ashland's crops "are extraordinary" (workbook) | He wants "more security" (Q528) and trade favors from the crown (Q478). The Assembly did attack his ships (Q529) |
-| What it breaks | **The cure.** Only silkroot is known to work, it's "not scalable", and the Venerated was rumored to be the last to get it (Q431). A whole town without sick needs an explanation: sealed gates are enough, a cure isn't. **Filus** had silkroot himself (Q485, Q486), so he'd be hiding it. **The side chapter** where the company finds silkroot can be skipped. **Act 2** has the Ashland's sick being abandoned, which is why Maren can leave (Assembly road): she'd need the plague to have got in by then | **Nothing.** Chapters 3 and 5 go well (the wagons and the supplies arrive), so it has to be clear that they weren't enough. Nobody has said Vashti's stores are full; that would be new | **The workbook's guards** already fight for the Assembly, so the "lie" would be true unless that changes. **His soldiers** are on loan in the south (Q480), which explains sending the company, but not a plan to use his army. **Waldrada** is from the Assembly: being told to fight it could make her leave here, not in chapter 12. **The war** would look restarted in Act 1, and the peace is still in place until something breaks it |
-| How it leads into Act 2 | Weakly. Nobody occupies a town for being healthy | Strongly. The Diadem takes the town's food and stays, which is the occupation Waldrada won't serve. Later the capital's food turns out to be feeding a colossus (chapter 22) | Well, if the lie comes out later. It could sit inside the famine: a real hunger, and a false reason for who is to blame |
+| Problem | Suggestion |
+|---|---|
+| Silkroot cures the plague | It does, and it's "not scalable" (Q431). A few roots can save a mother, not a capital. So it raises the pressure: the Avatar "pockets extra" (Q431) if the company went to the Dove Colony |
+| Why nobody in Vashti is sick | The shut gate is enough, and it means the Unstained are right to keep it shut. A hidden cure would fight with Q431. Nick's call |
+| The Act 2 draft has the sick of the Ashland being abandoned (why Maren can leave, on the Assembly's road) | The company breaks the quarantine, and the plague gets in behind it. That makes the win at the gate the cause |
+| Act 2 needs the Diadem to occupy the town | People with power want to move into the one healthy town, and they bring soldiers. That's the order Waldrada won't carry |
+| Filus had silkroot, and got it by "Extortion from the royal family" (Q485, Q486) | So the crown has known of a cure for years. Whoever gives the order may be hiding that, and so may the man who recommended the company. Nobody in the company knows it yet |
+| The side chapter with silkroot can be skipped | Nobody at Vashti should assume the company knows about it, or a line needs two versions |
+| The famine | Still true, and the Tigers still want it (Q333). It makes a plague worse. It isn't the reason they go |
 
-**What the Unstained believe** holds for all three. They take no sacrament from guilty hands, and the lords who hosted the experiments still hold office there. They refuse
-talk with everyone, so a shut gate needs no extra reason.
+**Who could give the order.** Nobody in the Diadem's government has a name, a face or a line.
 
-**What Filus can order.** Nothing. He's a merchant who lends to the crown and pays for work (Q468, Q525). He can hire the company, or lean on the crown to send it. A national
-crisis gives him a reason to do either.
+- The crown itself. Nobody says who wears it. Canon has only a "Kaisiarean king" in the Venerated's day (Q400) and "the royal family" (Q486). The workbook lists "the heir" as a
+  passing figure in Act 1, with no notes.
+- Whoever reads the Avatar's audits. The company already works "on behalf of the crown" (Q540), and the last report asked it to act "with great haste" (Q552).
+- The church surveyor, who turns out in chapter 11 to be the crown's own auditor (workbook). Using them here would give that away a chapter early.
 
-**What Act 2 needs to be true after Vashti:** the company has got in or been seen to try; the Diadem can hold the town by chapter 12; Waldrada is still in the company; and the
-war hasn't openly restarted.
-
-Claude's view: 2 is the safest and the strongest, and 3 works best as a twist inside it. 1 needs the most repair.
+**What Act 2 needs to be true after Vashti:** the company has got in, or been seen to try; the Diadem can hold the town by chapter 12; Waldrada is still in the company; and the
+war hasn't openly restarted. So the gate's guards shouldn't be fighting for the Assembly, as the workbook has it. They could simply be the town's own.
 
 ## Threads that could lead there (facts, not a proposal)
 
@@ -57,7 +65,9 @@ Claude's view: 2 is the safest and the strongest, and 3 works best as a twist in
 
 ## Open
 
-- What is the national crisis? (Q573)
+- What does the government tell the company to do there? (Q574)
+- Who in the government gives the order?
+- Why is nobody in Vashti sick?
 - Who holds it, and who are they fighting?
 - Does the gate open?
 - What were "the experiments"?

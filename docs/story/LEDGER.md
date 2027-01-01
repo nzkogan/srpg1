@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 574. Move a question to "Answers" when Nick answers it.
+Next number: 575. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q573.** Chapter 10, Vashti Gate: what is the national crisis that makes Filus send them (Q572)? Brainstorming; suggestions and checks: `docs/design/CHAPTER_10_PLAN.md`.
+- **Q574.** Chapter 10, Vashti Gate: what does the government tell the company to do at Vashti?
+- Chapter 10: who in the Diadem's government gives the order? Nobody in it is named.
+- Chapter 10: why is nobody sick in Vashti (Q573)?
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
 - His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
@@ -3371,6 +3373,14 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 
 *Note:* partly answered: Filus sends them, because of a national crisis that isn't chosen yet. He asked to brainstorm, so suggestions are allowed here; none is canon until
 he picks.
+
+### Q573: the national crisis (2027-01-01)
+
+*What is the national crisis?* (He was given three: 1, the plague reaches the capital, and nobody inside sealed Vashti is sick; 2, famine; 3, Filus makes it up.)
+
+> Ah let's do number 1 but have the government send them, Filus gave them a positive recommendation
+
+*Note:* number 1 is the plague. This changes Q572: the government sends the company, and Filus only recommended them. Read as the Diadem's government.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
