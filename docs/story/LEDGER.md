@@ -17,7 +17,8 @@ Ask in the order the game is played (Nick, 2026-12-29: "we should go back to mor
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
 - **Q560.** His Lake: what does Pintra say when the door opens (Q558, Q559)?
-- **Q559, more.** He asked for other ideas for charges. Suggestions were given; he hasn't picked any. The four stand.
+- His Lake: was Pintra already condemned once, when the Venerated saved them (Q387)? "Evading a lawful death" (Q559) implies it.
+- His Lake: does "refusing to name an accomplice" (Q559) mean the Venerated? If so, the head can't say it, or the company learns too early that he was hidden alive (Q439).
 - His Lake: who condemned Pintra, and how does Pintra die (Q558)?
 - His Lake: which church is the one in the charge (Q559)? The old one that held the realm together ends about ninety years ago in the workbook, just as the Venerated appears.
 - What are Pintra's pronouns? They, until he says.
@@ -3230,7 +3231,14 @@ the door opens, and the saint is martyred anyway. So the soul on trial is a dead
 > Pintra; conspiracy against the state; conspiracy against the church; idolatry; unlawful use of state property; let me know if you have other
 > good concepts for this
 
-*Note:* Pintra of the Continuing Word (Q388). Four charges, read as one for each head. Other ideas are suggestions until he picks.
+*Note:* Pintra of the Continuing Word (Q388).
+
+*Claude suggested four more charges: evading a lawful death; refusing to name an accomplice; feeding the condemned; showing no fear before the court.*
+
+> Add your four and subtract my conspiracy against the state
+
+*Note:* so there are seven. Three are his: conspiracy against the church, idolatry, unlawful use of state property. Four are Claude's suggestions that he
+approved. The reason given for keeping the church charge was wrong: the Continuing Word made Pintra a saint (Q388), not the old church. He has been told.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

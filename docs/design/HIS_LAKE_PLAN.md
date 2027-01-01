@@ -43,12 +43,20 @@ recites a charge. When all have spoken, the door opens, and the saint is martyre
 
 So there is one new rule: several tiles that each speak once, and a door that opens after the last. The Retrieve goal got the same kind of exception (Q434).
 
-The four heads and their charges (Nick's, Q559; which corner is open):
+The heads and their seven charges (Q559). The layout is Claude's draft:
 
-1. "conspiracy against the state"
-2. "conspiracy against the church"
-3. "idolatry"
-4. "unlawful use of state property"
+| Head used | Charges | Whose |
+|---|---|---|
+| First | Conspiracy against the church; idolatry | Nick's |
+| Second | Unlawful use of state property; feeding the condemned | Nick's; Claude's, approved |
+| Third | Refusing to name an accomplice; showing no fear before the court | Claude's, approved |
+| Last | Evading a lawful death | Claude's, approved |
+
+The charges follow the order the heads are used in, whichever corner the player starts from. That needs nothing beyond the one new rule above, because the map has to
+count the heads anyway: the count picks the line, not the corner.
+
+- "Refusing to name an accomplice" is about the Venerated, who was hidden alive (Q403). The head mustn't say who, or the company learns it too early (Q439).
+- "Evading a lawful death" points to the blood that saved Pintra (Q387). It implies Pintra was already condemned when he saved them, which canon doesn't say.
 
 The full lines the heads say are `TK: how does each head put its charge?`
 
@@ -68,6 +76,7 @@ Claude's notes for the map, not Nick's: four heads, one in each corner; six peop
 - The old church held the one realm together for seven centuries. The workbook ends its age about 90 years ago, the same time the Venerated appears, and "The last
   court of the Long Reign" shows the day people stopped believing in it. No exact year is given for that day.
 - The Venerated's time is about 90 to 40 years ago. The realm hadn't split yet, so there was still one state.
+- The old church didn't make Pintra a saint. The Continuing Word did (Q388), and it sees itself as the old church's replacement.
 - So the charge works if the old church was still standing, weaker, when Pintra was tried. Nothing in canon says so or rules it out.
 - "idolatry" fits a follower of someone whose picture no two sects agree on.
 
