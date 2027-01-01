@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 526. Move a question to "Answers" when Nick answers it.
+Next number: 527. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q525.** Chapter 4: who answers Filus (Q524), and what do they say?
+- **Q526.** What is the job Filus is paying for (Q525)?
+- Is Filus's 10,000 in gold or crowns (Q525)? The Avatar asked Nisu for crowns (Q490). And how much of it should the player really get? See the plan for chapter 4.
 - How long have Hedron and Filus known each other (Q523)?
-- Chapter 5: why does the company say yes when Filus sends them to sea (Q522)?
 - What the game says when Hedron retires from battle (Q522). A TK stands in (`epi_retires`).
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
 - Does Nick want to keep "cookie jars" (Q518)?
@@ -2862,6 +2862,14 @@ Asked which weapon:
 > ‘I trust you are well Filus. You may also note the rattle of the snake in our company. I would prefer we let my people…adjudicate properly.’ Filus-I see Hedron. I can accept that…for a price. This little band has done quite a job with this last task, and we both know good people are hard to find. I could use some good people a little longer.’
 
 *Note:* recorded as typed. Read, not confirmed: "my people" are Hedron's side in Cyrgus, so Eldos goes there and not home to the Tigers (Q519); and Filus's price is the company's service, which leads to the voyage in chapter 5 (Q522). "This last task" is read as the three wagons of grain.
+
+### Q525: the Avatar says yes (2027-01-01)
+
+*Who answers Filus, and what do they say?*
+
+> The Avatar steps up. “Excuse me, may I join this cattle auction? I can't speak for everyone-“. Filus: “10,000.” The Avatar- Excuse me? Filus- “10000 gold. 2000 up front, 8000 upon successful delivery. I believe that should be appropriate, don't you agree?” The Avatar- eyes grow big. “Ah yes.” Looks around. “Perhaps I can speak for everyone…sold”
+
+*Note:* so the company goes to sea for the money. Read: this closes the scene, and the Avatar's argument with Hedron (Q520, Q521) comes after Filus has gone. Nothing is paid in the game yet.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

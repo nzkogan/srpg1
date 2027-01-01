@@ -20,6 +20,7 @@ in so many words. The title is his to give.
 - Afterwards: "Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms." (Q519) "Everyone sees Hedron and Filus's deal." (Q522) So it's a scene, before the Avatar's argument with Hedron.
 - Filus's first line, in that scene: “Ah, here are my weary travelers. It is good to see you all in one piece. Hedron was right to speak highly of you.” (Q523, with "hear" read as "here")
 - Hedron: “I trust you are well Filus. You may also note the rattle of the snake in our company. I would prefer we let my people…adjudicate properly.” Filus: “I see Hedron. I can accept that…for a price. This little band has done quite a job with this last task, and we both know good people are hard to find. I could use some good people a little longer.” (Q524) Read, not confirmed: Eldos goes to Hedron's side in Cyrgus, and Filus's price is the company's service, which leads to chapter 5.
+- The end of the scene: The Avatar steps up. “Excuse me, may I join this cattle auction? I can't speak for everyone-“. Filus: “10,000.” The Avatar- Excuse me? Filus- “10000 gold. 2000 up front, 8000 upon successful delivery. I believe that should be appropriate, don't you agree?” The Avatar- eyes grow big. “Ah yes.” Looks around. “Perhaps I can speak for everyone…sold” (Q525) Read, not confirmed: the Avatar's argument with Hedron comes after Filus has gone.
 - Who is in each group: "the split of the party can be RNG, I don't really care, whatever is balanced" (Q522) Read as: random but balanced, with the Avatar always in the first group and Hedron always in the second.
 - Hedron can't be dead by then: he's "just retired from use in battle permanently" (Q522). If he has retired, he still sends the raven and is in the scenes, but the second group fights without him.
 - The Avatar, to Hedron: “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron: “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.” (Q520) Read, not confirmed: once the company knows Eldos is being sent away alive.
@@ -56,9 +57,18 @@ Nothing here needs a new rule for the player to learn.
 1. A yes that this is chapter 4, and its title.
 2. The scene before the battle: what the company says on arriving, who the Avatar signs for, and what anyone says as the guards fall.
 3. Where in the capital it happens. Claude's suggestion is the docks from chapter 1.
-4. The deal: who answers Filus's price, and what they say (Q525). The rest of it is written (Q523, Q524).
+
+## Filus's 10,000, if it were paid as the game's gold (checked 2027-01-01, not built)
+
+- Winning chapters 1 to 10 pays about 4,200 gold, or 6,100 with Hedron in every battle he can be in. The wagons add up to 2,000, and side chapters more.
+- So 2,000 after chapter 4 and 8,000 after chapter 5 would more than double the company's money by chapter 10.
+- There is little to spend it on by then: iron and steel weapons (150 and 300) and a warhorse (400). Silver comes after chapter 20, and class
+  changes start at level 15, while the company reaches chapter 10 at about level 12.
+- Later it would pay for about 33 class changes at 300 each, so money would stop mattering for most of Act 2.
 
 ## Open, but it can be built without these
+
+- Whether the 10,000 is gold or crowns, and how much of it the player gets (Q525).
 
 - How long Hedron and Filus have known each other (Q523).
 - Who Hedron's father is, and how Eldos met him (Q517).
