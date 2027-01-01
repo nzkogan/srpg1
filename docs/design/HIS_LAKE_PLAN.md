@@ -27,7 +27,10 @@ It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after c
 
 - The level: "So I think the level design should be fighting in the foreground, trying to reach the condemned saint who is locked behind a door of some sort towards the back of the level. Clearing enemies lets the character interact with a giant head that recites charges towards the saint in different corners of the map. Completing all opens the door, and then you see the saint martyred anyway." (Q558)
 
-## The level (not built; the systems freeze needs Nick's yes)
+## The level (approved: "Yes build all of it", 2027-01-01)
+
+The door rule below is an approved exception to the systems freeze. It's being built with stand-in art in a separate thread, on its own branch. Maps, scenes and game data for
+the lake belong to that thread; this plan keeps the story.
 
 Claude's reading: the saint is behind a door at the back. Giant heads stand around the map (no longer only in the corners, see below). Beat a head's guards and a character can use it, and it
 recites a charge. When all have spoken, the door opens, and the saint is martyred anyway.
@@ -268,7 +271,6 @@ Sword: the Enlightened One made its crystal (Q386), and it could tie Pambo to th
 
 From Nick:
 
-- Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
 - Whether someone who falls in there is gone for good.
 - What each head says.
 - What replaces "hey guys" (Q570), the Assembly's version of the last talk, and the one without Jost.
