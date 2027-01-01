@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 554. Move a question to "Answers" when Nick answers it.
+Next number: 555. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q553.** Chapter 7: who in the company reacts to what the Avatar's report leaves out, and how (Q552)?
+- **Q554.** Chapter 7: what does Waldrada say or do when she stumbles upon the Avatar's report (Q553)?
+- Chapter 7: who finds the report if Waldrada has died (Q553)? Hedron stood in for her over the badge (Q538), and he never dies (Q522).
 - Chapter 7: where do the hermits flee to (Q551)? (Forneus's portal looks like the old monk's, Q293, but that's on the Assembly route only and this is the Diadem's, so one Avatar never sees both.) Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
 - Chapter 7: where does Forneus's portal really go (Q550)?
 - Chapter 7: what is the "tainted grail", and is it "from which we all return" or "to which" (Q549)? Claude reads the grail as the Avatar's ring. Asked.
@@ -3148,6 +3149,14 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 > “We have found a great opportunity foreclosed to our ancestors. We must take advantage with great haste.”
 
 *Note:* it doesn't mention Forneus or the hermits.
+
+### Q553: who finds the report (2027-01-01)
+
+*Who in the company reacts to what the report leaves out, and what do they say?*
+
+> Waldrada stumbles upon it
+
+*Note:* "it" is read as the report, so she wasn't meant to see it. What she says or does is open.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
