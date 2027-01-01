@@ -21,6 +21,7 @@
 - Forneus rises and says: “Who bears a tainted grail in my holy quarters? Ye shall find nought but the unceasing waves from which we all return.” (Q549). The last line before the fight.
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
 - When he's beaten: "He returns to a humanoid form and enters a portal, ostensibly to his heaven." (Q550). Where the portal goes is open.
+- The hermits: "They go into hysterics and flee" (Q551). Where to is open. Claude's suggestion: Pambo's lake.
 
 ## What is drafted
 
@@ -95,13 +96,14 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 
 ## Open
 
-- What the hermits do once he's gone (Q551).
+- Where the hermits flee to.
+- Whether the Avatar reacts to the portal, which looks like the one that took the old monk (Q293).
 - Where the portal really goes (Q550).
 - What the "tainted grail" is (Claude reads the ring), and "from which" or "to which" (Q549).
 - Whether anyone sees the ring glow.
 - Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.
-- What the Avatar finally reports to the crown.
+- What the Avatar reports to the crown about the port (Q552).
 - Whether the company ever sees Forneus in chapter 7.
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.

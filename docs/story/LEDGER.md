@@ -11,18 +11,19 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 552. Move a question to "Answers" when Nick answers it.
+Next number: 553. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q551.** Chapter 7: what do the hermits do once Forneus is gone (Q550)?
+- **Q552.** Chapter 7: what does the Avatar report to the crown about the port (Q541, Q551)?
+- Chapter 7: where do the hermits flee to (Q551)? Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
+- Chapter 7: does the Avatar react to the portal, which looks like the one that took the old monk (Q293, Q550)?
 - Chapter 7: where does Forneus's portal really go (Q550)?
 - Chapter 7: what is the "tainted grail", and is it "from which we all return" or "to which" (Q549)? Claude reads the grail as the Avatar's ring. Asked.
 - Chapter 7: does anyone see the Avatar's ring glow at the idol (Q547)?
 - Chapter 7: if Rinko escaped (Q374), where is he now that the battle is in a flooded temple (Q547)?
 - Chapter 7: who is the hermit who speaks (Q542)?
-- Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
 - Chapter 7: who "wanted to blend in in an undesirable locale" (Q541)? Claude read the Venerated, living as Pambo. If so, was he at this harbor before the islands (Q403)?
 - Forneus is drafted as a fire demon in chapter 32, who flies. Does he move to the water chapter, 35 (Q541)?
@@ -3132,6 +3133,14 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 > He returns to a humanoid form and enters a portal, ostensibly to his heaven.
 
 *Note:* "ostensibly" is read as: the company doesn't know where the portal goes. "Returns to" a humanoid form says that's his own shape.
+
+### Q551: the hermits after the fight (2027-01-01)
+
+*What do the hermits do once he's gone?*
+
+> They go into hysterics and flee
+
+*Note:* so the harbor is left empty. Where they go is open.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
