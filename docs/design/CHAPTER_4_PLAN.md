@@ -13,6 +13,7 @@ in so many words. The title is his to give.
   themselves, should be roughly equivalent difficulty. We see the Tigers take out a few city guardsmen pretty easily." (Q513)
 - Correcting the line above: "You don't win by reaching the other group, it just makes the final portion of the fight easier. Goal remains to capture Eldos, he'll have dialogue after battle." (Q513) So there is one way to win, and Eldos is he.
 - What splits them: "The Avatar is signing documents, Hedron knows they are about to ambush and stays separate." (Q514)
+- Why Hedron doesn't warn the Avatar: "He needs to corner Eldos and kill as many tigers as possible, the party would object to being bait" (Q515) The company doesn't know that yet.
 
 ## Reading, to confirm
 
@@ -42,9 +43,8 @@ Nothing here needs a new rule. Letting the player choose the groups would, and s
 
 ## Open
 
-- What Eldos says after the battle.
-- Why Hedron doesn't warn the Avatar (Q515).
-- Who else is in each group. Hedron carries no weapon, so someone with him has to be able to fight Eldos.
+- What Eldos says once he's captured (Q516).
+- Who else is in each group. Hedron is getting a bow ("Arrow first, generally sword later").
 - What the chapter does if Hedron has already died: nobody would know about the ambush, or have sent the raven.
 - Whether the player chooses the groups.
 - On the map, the grain road is farther from the capital than Minix is. Swapping the two would fix it. Waiting for Nick's yes.

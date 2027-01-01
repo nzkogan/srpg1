@@ -11,17 +11,17 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 516. Move a question to "Answers" when Nick answers it.
+Next number: 517. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q515.** Why doesn't Hedron warn the Avatar about the ambush (Q514)?
-- Chapter 4: who else is in each group (Q514)? Hedron carries no weapon.
+- **Q516.** What does Eldos say once he's captured (Q513)?
+- Chapter 4: who else is in each group (Q514)?
 - Chapter 4: what happens if Hedron has already died? Nobody would have sent the raven (Q509) or known to stay apart (Q514).
 - Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
 - Should Minix and the grain road swap places on the map? The wagons go to the capital (Q489), but the grain road is farther from it than Minix is.
-- Who does Eldos (Q512) think he's fooling in the capital? And what does he say after the battle (Q513)?
+- Who does Eldos (Q512) think he's fooling in the capital?
 - Who is Hedron's liaison in the capital (Q509, Q510)?
 - What happens when the wagons reach the capital (Q489), and do the company get their "best lodging" (Q490)? No scene shows it.
 - What does the false trail (Q509) change? No later chapter has the Tigers looking for the company. They next turn up at the Stranded Harbour (chapter 7),
@@ -2768,6 +2768,26 @@ Then, told it was read as two ways to win, reaching the first group or defeating
 
 *Note:* read as: the Avatar's group is the one that has to stay alive, and Hedron is with the other. The Avatar's death already loses any battle, so
 the chapter needs no new rule.
+
+### Hedron fights (2027-01-01)
+
+Told that Hedron carried no weapon:
+
+> What? Hedron should have a weapon, he should have been playable this whole time
+
+Asked which weapon:
+
+> Arrow first, generally sword later
+
+*Note:* read as: a bow from when he joins, and a later class that leads to the sword. The unarmed Factor was Claude's draft, not his.
+
+### Q515: why Hedron doesn't warn the Avatar (2027-01-01)
+
+*Why doesn't Hedron warn the Avatar?*
+
+> He needs to corner Eldos and kill as many tigers as possible, the party would object to being bait
+
+*Note:* the company doesn't know this yet.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
