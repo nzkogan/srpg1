@@ -12,7 +12,8 @@ What is Nick's:
 - Valon sends a mounted healer: “Yeah mounted healer sounds great, name her Eunice” (Q578).
 - Valon introduces her: “I will go one further and lend you an aide, meet Eunice, one of the finest field doctors in our ranks. Lean on her as you would one of your own, she will be held to that standard.” (Q579; typed "led").
 - Eunice, in front of Valon: “Pleased to meet all of you. I look forward to our journey together.” (Q580).
-- On the road, out of Valon's hearing, someone asks her what happens to the sick. What she says is asked (Q581).
+- On the road, out of Valon's hearing, someone asks her what happens to the sick. She says: “The plague cares not whether man is mighty or meek, they all fall the same. I have tended many wounds, and brought those near death back to life, but the plague carries on, unyielding. Underestimate it at your own peril.” (Q581). She doesn't answer the question itself.
+- Whether anyone tells her there's a cure is asked (Q582).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -118,12 +119,21 @@ Emmerich, a clerk who joins in chapter 2 without a scene, still has no entrance 
 | Ricberta | Saw it cure her mother (Q430) | Knows nothing |
 | The Avatar | Was there, and "pockets extra" (Q431) | Knows nothing |
 | Everyone else in the company | Could have heard. The Buko scene doesn't say who else is standing there | Knows nothing |
-| Eunice | Nothing in canon. As an army doctor she could know it as a rumor, or not at all. Nick's call | The same |
+| Eunice | She says the plague is "unyielding" (Q581). Read as: she hasn't heard of silkroot, or doesn't believe in it | The same |
 | General Valon and the crown | The royal family had some, until Filus extorted it (Q486, a reading). Whether Valon knows isn't said. The company knows none of this | The same |
 
 - So the Avatar may be standing beside a plague doctor with the cure in a pocket. That only works if they went to the Dove Colony, so it needs a second version.
 - Hedron never dies, so he always hears Valon's speech knowing a cure exists. If he says nothing, a player who did Buko will notice. Either he speaks, or his silence is meant.
 - Who can ask Eunice: the Avatar and Hedron are always there. Anyone else's question needs a second version.
+
+Versions the road scene would need if someone tells her (or visibly doesn't):
+
+1. **They did the Dove Colony.** The Avatar has the spare roots, and the company has seen it work. Anyone who was there could speak.
+2. **They skipped it.** Only Hedron knows, or Jost, who knows where it grows. Nobody has proof or a root. The side chapter stays open, so this could send the player there.
+3. **Nobody says anything.** One scene does for everyone, if the silence is never pointed at. Showing the Avatar's hand go to a pocket needs version 1 and a plain one.
+
+Hedron can speak in every version, since he never dies. A scene can already check an answer, a beast's fate or who's in the company, but not whether a side chapter was won, so
+telling 1 from 2 needs one small check added to the scene player. It isn't a battle rule.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
 
@@ -188,7 +198,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does Eunice say about the sick? (Q581)
+- Does anyone tell Eunice there's a cure, or why do they keep quiet? (Q582)
 - Who asks her?
 - Does Hedron bring up silkroot?
 - Does she join before the battle (Claude's reading) or after?

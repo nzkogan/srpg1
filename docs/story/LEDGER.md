@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 582. Move a question to "Answers" when Nick answers it.
+Next number: 583. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q581.** Chapter 10, on the road to Vashti, out of Valon's hearing: someone asks Eunice what happens to the sick. What does she say?
+- **Q582.** Chapter 10, on the road to Vashti: does anyone tell Eunice there's a cure (silkroot, Q426), and what do they say, or why do they keep quiet?
+- Chapter 10: who asks Eunice about the sick, and does anyone say what happens to them? She doesn't answer that (Q581).
 - Chapter 10: does Hedron say anything about silkroot (Q426) when Valon talks of the plague (Q576)? He knows of it whether or not the company went to the Dove Colony.
 - Does Eunice join before the battle at Vashti or after it? Does she ever join on the Assembly's road?
 - Chapter 10: should Valon mention the refuge (Q574)? The speech leaves it out. Asked.
@@ -3444,6 +3445,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Pleased to meet all of you. I look forward to our journey together.
 
 *Note:* said in front of Valon.
+
+### Q581: Eunice on the plague (2027-01-01)
+
+*On the road, when Valon can't hear, someone asks Eunice what happens to the sick. What does she say?*
+
+> The plague cares not whether man is mighty or meek, they all fall the same. I have tended many wounds, and brought those near death back to life, but the plague carries on, unyielding. Underestimate it at your own peril.
+
+*Note:* she doesn't say what happens to the sick; he has been told. Claude's reading: she hasn't heard of silkroot, or doesn't believe in it. Who asks isn't said.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
