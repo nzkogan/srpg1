@@ -56,7 +56,9 @@ Read, not confirmed: Jost and Kest rush the bridge and start in exposed spots. R
 
 If Jost died in chapter 3, or Kest has died, the other one reacts alone. If both are gone: TK, who reacts?
 
-Two things to settle when it's built:
+Three things to settle when it's built:
+- Ordinary bows do no extra damage to fliers in this game (only the Vila's moonbow does). In Fire Emblem they do. Changing that is one value per bow,
+  but it changes every map with a flier, so it needs Nick's yes.
 - The map is won by holding for 10 turns. If beating the boss only stops the reinforcements, the player may be left waiting out the clock.
 - Nick has said he dislikes reinforcement spam, so few per wave, and fliers only from one side.
 
