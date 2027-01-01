@@ -28,6 +28,6 @@ put('canon_flags', 'flag_d03_boss', {
                '(NICK, ledger Q499, sc_d03_camp). fell: the company killed him, and he never joins (DRAFTED).', 'severity': 'info'})
 put('scenes', 'sc_d03_post', {
     'scene_id': 'sc_d03_camp', 'chapter_id': 'ch_d03', 'type': 'post-battle', 'speaker_ids': 'u_jost|u_hedron|u_avatar', 'depends_on_flags': 'flag_d03_jost=volunteers',
-    'summary': 'Only if nobody talked to Jost in the battle: he comes to the company\'s camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q502).',
-    'status': 'drafted', 'word_count': 61})
+    'summary': 'Only if nobody talked to Jost in the battle: he comes to the company\'s camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q503).',
+    'status': 'drafted', 'word_count': 66})
 wb.save('canon.xlsx')

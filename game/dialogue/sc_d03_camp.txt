@@ -1,5 +1,5 @@
 # sc_d03_camp -- only if the battle is won and nobody talked to Jost. NICK (2027-01-01, story ledger Q499):
-# "Yeah he just volunteers at the campground afterwards". Jost's lines are NICK's (Q500, Q502), and so is Hedron's (Q501; "the axe" from Q502).
+# "Yeah he just volunteers at the campground afterwards". Jost's lines are NICK's (Q500, Q502), and so is Hedron's (Q501; "the axe" from Q502) and the Avatar's (Q503).
 # If Hedron has died, sc_d03_camp.without_u_hedron.txt plays instead.
 # It doesn't play if the company killed him.
 > Jost volunteers at the campground.
@@ -7,4 +7,5 @@ Jost: Ho fellow travelers! I, uh, come in peace!
 Hedron: Well met, cast aside the axe and you can approach without an arrow betwixt your eyes.
 > Jost casts aside the axe.
 Jost: You got it boss! If I had a white flag I'd wave it, but you know, traveling light.
-> TK: What does the Avatar say to Jost?
+Avatar: What's your name? And what brings you here?
+> TK: How does Jost answer?
