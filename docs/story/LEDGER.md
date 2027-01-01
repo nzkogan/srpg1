@@ -16,7 +16,9 @@ Next number: 539. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q538, the rest.** Chapter 5: what does Waldrada say when she finds the badge (Q537)? Then what Hedron says, if she's dead.
+- **Q538, the last part.** Chapter 5: what does Hedron say over the badge if Waldrada is dead?
+- Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
+- The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
 - Chapter 5: why would hired privateers carry Assembly badges (Q537)? Careless, or planted?
 - Chapter 5: is the line about the ship feeding the captain's town for a month (Q530) still wanted? His reply (Q533) leaves it out.
 - Chapter 5: what are the captain's name and his town?
@@ -2991,6 +2993,14 @@ Asked which weapon:
 > Waldrada generally finds it. Hedron recognizes it if she's dead.
 
 *Note:* Waldrada is she. Hedron never dies (Q522), so one of the two is always there. What each says is still open.
+
+### Q538, continued: Waldrada and the badge (2027-01-01)
+
+*What does Waldrada say when she finds the badge?*
+
+> “Ugh, these are no buccaneers. And this explains their hardiness too. These were members of the Naval Second Division. We went through the same basic training.” She takes the badge and briefly holds it close.
+
+*Note:* new to canon: the Assembly's Naval Second Division, and that Waldrada went through the same basic training.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
