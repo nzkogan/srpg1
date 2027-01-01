@@ -9,15 +9,26 @@
 - Why the company goes: "To audit on behalf of the crown" (Q540)
 - What the crown wants to know: "To see if the infrastructure exists to restore the port and increase trade, it's currently underutilized." (Q541) Claude's reading, not confirmed: a working port would
   threaten Filus and the Tigers, and end the hermits' life there.
+- The place: "It should be a working port, this isn't Monty python" (Q541). It's on the sea and ships can use it. It's underused, not dry.
 - Nothing else. Who is there and what happens are open.
 
 ## What is drafted
 
-- The place: a ruin on the middle terrace of the Stepped Coast, in the west. Hermits called the silent live in it. They won't explain or judge.
-- The battle: clear looters out of the ruin and take their cache. Their boss drops Neith's Bow. Six people can go.
+- The place: on the Stepped Coast, in the west. Hermits called the silent live in it. The old draft had it as a ruin high above the sea, which is out of date. They won't explain or judge.
+- The battle: clear looters out of the harbor and take their cache. Their boss drops Neith's Bow. Six people can go.
 - The mood: the first sight of the silent, before the hermit Pambo.
 - The road there on the world map: Thessala, the salt ford, Anthe, then the harbour.
 - There's a one-paragraph summary for a scene after the battle (`sc_d07`), and no script.
+
+## What the working port touches (not changed yet)
+
+| What | Now | Needs |
+|---|---|---|
+| Battle map | 14 by 10: raised land along the top and bottom, a blocked ruin in the middle, no water | Water, a quay and buildings in use, then a difficulty check |
+| World map | The game's map, the published map and its brief: the brief draws it "high and dry on the middle terrace" | Move or redraw it at the shore |
+| Name | "The Stranded Harbour", in the chapter title and Nick's own Q374 | Nick's call |
+| Anthe | A port "stranded above its own water"; its harbor is dry | Nick's call |
+| The coast | Three old shorelines, "each with a ruined harbor at the wrong altitude" | Follows from Anthe |
 
 ## The audit in canon (checked 2027-01-01)
 
@@ -41,8 +52,7 @@
 
 - What happens when the Avatar tries to ask the hermits about the port (Q542).
 - What the Avatar finally reports to the crown.
-- Whether the crown knows the sea has left. In the workbook this harbor sits on the middle terrace, high above the waterline, because the land rose. The
-  name means it: no ship can reach it. Anthe, on the road there, is a port in the same trouble.
+- Whether the harbor keeps the name "Stranded", and whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).
 - What the scavengers want, and whether they stay if Rinko is the one in charge.
 - What the silent do when a battle starts in their home.

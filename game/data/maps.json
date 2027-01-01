@@ -1320,7 +1320,7 @@
     "turn_limit": 0,
     "terrain": "a ruin on the middle terrace where sect_coast's renunciants live",
     "chapter_id": "ch_d07",
-    "design_note": "Grounded in locations.loc_stranded_harbour, same region as map_d06 -- reuses the same terrace/ruin vocabulary (ter_terrace_high, ter_building) since it's the same coast, not copy-pasted from map_d06's own layout. The renunciants are named flavor, not enemies -- combat is scavengers/looters (ea_looter) picking through the ruin. objective_verb='seize' is an honest default.",
+    "design_note": "OUT OF DATE where it says ruin or terrace (ledger Q541: it is a working port on the sea, underused): Grounded in locations.loc_stranded_harbour, same region as map_d06 -- reuses the same terrace/ruin vocabulary (ter_terrace_high, ter_building) since it's the same coast, not copy-pasted from map_d06's own layout. The renunciants are named flavor, not enemies -- combat is scavengers/looters (ea_looter) picking through the ruin. objective_verb='seize' is an honest default.",
     "reuse_in_act3": "no",
     "reinforcement_source": "none",
     "den_capturable": "no",

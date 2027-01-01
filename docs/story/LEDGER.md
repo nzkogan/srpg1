@@ -18,7 +18,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 
 - **Q542.** Chapter 7: what happens when the Avatar tries to ask the hermits about the port (Q541)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
-- Chapter 7: the workbook has this harbor stranded high above the sea, because the land rose. Does the crown not know, or does Nick want the water back (Q541)?
+- Chapter 7: now that the harbor is a working port (Q541), does it keep the name "Stranded"? And does Anthe, whose harbor is also drafted as dry, get its sea back too?
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
@@ -3035,7 +3035,11 @@ Asked which weapon:
 
 > To see if the infrastructure exists to restore the port and increase trade, it's currently underutilized.
 
-*Note:* Claude's reading, not confirmed: a working port would threaten Filus and the Tigers, and end the hermits' life there. In the workbook the harbor is on the middle terrace, high above the waterline, so ships can't reach it.
+*Note:* Claude's reading, not confirmed: a working port would threaten Filus and the Tigers, and end the hermits' life there. In the draft the harbor was on the middle terrace, high above the waterline, so ships couldn't reach it. Asked about that, Nick, 2027-01-01:
+
+> It should be a working port, this isn't Monty python
+
+*Note:* So the sea is back: a working port that's underused. The draft's words for the place are changed (`tools/canon_edits/stranded_harbour_port.py`). The battle map, the world map, the name and Anthe are not. Jokes come from people, and the world stays serious.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

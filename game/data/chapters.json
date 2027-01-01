@@ -570,12 +570,12 @@
     "map_id": "map_d07",
     "sect_id": null,
     "recruits_unit_ids": null,
-    "notes": "New (2026-09-25). Diadem route Act1 gap, found by auditing every locations row with acts containing '1' against the chapters tab -- 10 diadem locations are declared (chapters '1' through '10' in locations' own legacy numbering) but only ch_d01/d02/d03/d05 existed as built chapters. This is one of the 6 remaining. locations.loc_stranded_harbour (region_id=rgn_stepped_coast, 'ruin on the middle terrace; the renunciants live in it'). 'The renunciants' are sects.sect_coast's own people (doctrine: 'renunciation; refuse to adjudicate') -- named here for the first time as inhabitants of this specific ruin, not combatants (sect_coast is 'unreachable by writ' per its own notes, so this stays sect_id=None like every other diadem Act1 chapter, not a formal sect encounter). The actual fight is against looters/scavengers picking through the ruin, reusing ea_looter again -- the renunciants themselves are flavor, not enemies.",
+    "notes": "OUT OF DATE where it says ruin or terrace (ledger Q541: it is a working port on the sea, underused): New (2026-09-25). Diadem route Act1 gap, found by auditing every locations row with acts containing '1' against the chapters tab -- 10 diadem locations are declared (chapters '1' through '10' in locations' own legacy numbering) but only ch_d01/d02/d03/d05 existed as built chapters. This is one of the 6 remaining. locations.loc_stranded_harbour (region_id=rgn_stepped_coast, 'ruin on the middle terrace; the renunciants live in it'). 'The renunciants' are sects.sect_coast's own people (doctrine: 'renunciation; refuse to adjudicate') -- named here for the first time as inhabitants of this specific ruin, not combatants (sect_coast is 'unreachable by writ' per its own notes, so this stays sect_id=None like every other diadem Act1 chapter, not a formal sect encounter). The actual fight is against looters/scavengers picking through the ruin, reusing ea_looter again -- the renunciants themselves are flavor, not enemies.",
     "tonal_register": "elegiac",
     "teaches_system": "a ruin with residents who are not the enemy",
     "location_id": "loc_stranded_harbour",
     "unlock_after": "ch_d05",
-    "story_job": "DRAFTED. First sight of the silent: renunciants living in a ruin who will not explain or judge. Sets up Pambo and the refusal to adjudicate as a position, not an evasion."
+    "story_job": "OUT OF DATE where it says ruin or terrace (ledger Q541: it is a working port on the sea, underused): DRAFTED. First sight of the silent: renunciants living in a ruin who will not explain or judge. Sets up Pambo and the refusal to adjudicate as a position, not an evasion."
   },
   {
     "chapter_id": "ch_d10",

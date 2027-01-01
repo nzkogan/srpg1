@@ -90,12 +90,12 @@
     "route": "diadem",
     "chapters": "7",
     "acts": "1",
-    "what_the_ground_is_for": "ruin on the middle terrace; the renunciants live in it",
+    "what_the_ground_is_for": "a working port on the sea, underused; the renunciants live in it",
     "map_x": 210,
     "map_y": 365,
     "patron_id": "pat_55",
     "patron_side": "angel",
-    "patron_note": "the renunciants' ruin: the faithful spirit that will not deceive"
+    "patron_note": "the renunciants' harbour: the faithful spirit that will not deceive"
   },
   {
     "location_id": "loc_dry_country",

@@ -163,9 +163,9 @@
     "settlement_id": "set_stranded",
     "name": "the stranded harbour",
     "polity_id": "pol_diadem",
-    "status": "ruin",
+    "status": "shrunken",
     "region_id": "rgn_stepped_coast",
-    "notes": "on the middle terrace, high above the waterline; the renunciants live in it"
+    "notes": "a working port on the sea, underused (NICK, 2027-01-01, ledger Q541); the renunciants live in it"
   },
   {
     "settlement_id": "set_kindra",
