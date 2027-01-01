@@ -510,7 +510,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 ## What Nick still has to decide
 
 - **Q495.** Who speaks first after the arrow lands, and what do they say?
-- Should the bandits' boss carry a bow (Q494)? The boss has an axe in the game. Tested: with a bow, the auto-player's results barely change. Waiting for Nick's yes.
 - Should the bandits go after the wagons? The auto-player saves all three in 29 of 30 tries (Q492). Waiting for Nick.
 - Nobody in Minix says the terms: 2,000 for three wagons, 1,000 for two, nothing for one (Q492). Who does? (A TK in `sc_d03_minix`.)
 - What happens if all three wagons are lost (Q492)? For now the battle is lost, as before.

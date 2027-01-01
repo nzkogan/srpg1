@@ -3,7 +3,7 @@
 # The lines marked out of date call it the weighbridge's grain, or a requisition. Don't write new ones: they are Nick's.
 # So is the Avatar's last: the battle now pays for each wagon (Q492).
 # How the bandits show themselves, NICK (Q493): "Stray arrow misses team". It opens the scene. Their boss shot it, "I guess" (Q494).
-# GUESS: it gives the ambush away.
+# The shot is in this scene only, from any distance; the boss keeps the axe in the battle. GUESS: it gives the ambush away.
 > A stray arrow misses the company.
 > TK: Who speaks first after the arrow lands, and what do they say?
 > [TK, out of date] The grain road. Three wagons of the weighbridge's grain, bound for the capital, and a river with one bridge a wagon can cross.
