@@ -24,10 +24,11 @@
 1. Scene before the battle: a stormy night on deck, and the talk with the captain. It opens with his line (Q531)
    and Ricberta's answer (Q532). Then his reply (Q533), read as the end of the talk.
    TK, optional: the ship that could feed his town for a month (Q530), if Nick still wants it. Then two beats (Q534): an arrow kills a crewman, and a ladder bridge drops onto the ship.
-   Jost and Kest react first (Q535). TK: what they say.
+   Jost and Kest react first (Q535). Jost: “On it”. Kest: “Not if I beat you to it”. (The order is Claude's reading.)
+   Lochlan, coming aboard, has the last line: “We've landed ourselves a big one today boys! Let's treat her real tenderly.” (Q536)
    If Ricberta has died, a second script plays (`<scene_id>.without_u_ricberta.txt`). TK: who answers the captain then, and what do they say?
 2. The battle: privateers board. As it is today.
-3. Scene after the battle. TK: whether there is one, and what happens in it.
+3. Scene after the battle: "They find assembly badges on their corpses" (Q537) TK: who finds them, and everything anyone says (Q538).
 
 ## How the attack fits the map as it is (checked 2027-01-01, nothing changed)
 
@@ -51,21 +52,22 @@ Read, not confirmed: Jost and Kest rush the bridge and start in exposed spots. R
 | Fliers | The game has enemy Falcon knights (pegasus, lance) and Wyvern lords (axe). Spawns can set their level, so they can be level 9. Water is open to fliers only | Enough. They come over the water, where nobody can block them |
 | The Assembly has pegasi | Yes: Solveig, from the Assembly, rides one. Waldrada is an Assembly flier too | Fits |
 | Bows | No privateer has one. The nearest is the relic hunter | A privateer with a bow, as a new enemy row. No rule |
-| A boss | None on this map | A new enemy. Name and look are Nick's |
-| Reinforcements stop when the boss falls | No: they stop when their line is cut, or after a set number | One small new rule, and the goal line has to say so |
+| A boss | None on this map | A new enemy, Lochlan (Q536). He (Q536). His look, weapon and stats are open |
+| Reinforcements stop when the boss falls | No: they stop when their line is cut, or after a set number | The boss falling wins the map, which ends them. The goal line has to say so |
 
 If Jost died in chapter 3, or Kest has died, the other one reacts alone. If both are gone: TK, who reacts?
 
-Three things to settle when it's built:
-- Ordinary bows do no extra damage to fliers in this game (only the Vila's moonbow does). In Fire Emblem they do. Changing that is one value per bow,
-  but it changes every map with a flier, so it needs Nick's yes.
-- The map is won by holding for 10 turns. If beating the boss only stops the reinforcements, the player may be left waiting out the clock.
-- Nick has said he dislikes reinforcement spam, so few per wave, and fliers only from one side.
+"Either beating the boss or lasting ten turns wins the map." (Q535) The boss half needs a small rule: a hold-for-turns map that a boss's fall also wins.
+Since that ends the battle, reinforcements need no rule of their own for stopping.
+
+"Bows should hit pegasi harder." (Q535) Built 2027-01-01 for every bow and every flier, both armies (`docs/design/NEW_WEAPONS_DESIGN.md`).
+
+Nick has said he dislikes reinforcement spam, so few per wave, and fliers only from one side.
 
 ## Open
 
-- What Jost and Kest say (Q535).
-- Who the boss is.
+- Who finds the badges, and what they say (Q538).
+- Why hired privateers would carry Assembly badges: careless, or planted.
 - Who answers the captain if Ricberta has died.
 - Whether anyone says outright that it's for an army. The captain only hints (Q531).
 - Who made the weapons.

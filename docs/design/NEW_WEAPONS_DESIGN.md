@@ -75,3 +75,12 @@ Engine: a boss's `drop_weapon_id` may now be a pipe list (`wpn_axe_high|wpn_svar
 `drop_weapon_id` to weapons is gone (the validator checks every id). **Drafted guesses:** the paragon gate (relax it in `Progression.can_use_tier`), all the numbers, and the
 sources. Two mythic weapons sit on paralogues that open early, so the chapter reference reads early even though a paragon is level 30 or more; move a drop if you want them later.
 Tests: `test_mythic` (37 checks).
+
+## Bows against fliers (2027-01-01)
+
+Nick: "Bows should hit pegasi harder." Every weapon on the bow skill has `effective_vs` = flying: might x2 against anyone who flies, for both armies.
+It's the rule the Halberd and the Maul already had, so the forecast and the convoy screen show it. Before this only Vila's Moonbow had it, which still
+reaches three tiles. Guesses to confirm: "pegasi" means every flier, the x2, and that the Slingshot, Bow Blade, Bayonet and Indulgence count as bows.
+
+Measured on every map with a flier or an enemy archer from chapter 14 on, 20 games each: the company with no fliers wins as often, or slightly more, and loses up to
+2% less health. With Waldrada and Solveig flying, the biggest change was Waldrada on the War's last map, who fell 15 times instead of 11.

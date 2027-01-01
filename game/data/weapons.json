@@ -184,7 +184,7 @@
     "range_max": 2,
     "notes": null,
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -203,7 +203,7 @@
     "range_max": 2,
     "notes": null,
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 1,
     "effect": null,
     "not_forged": null
@@ -222,7 +222,7 @@
     "range_max": 2,
     "notes": null,
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -469,7 +469,7 @@
     "range_max": 2,
     "notes": "Below Iron -- scavenged/broken-in gear, not a tuned tier like basic/mid/high.",
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -659,7 +659,7 @@
     "range_max": 2,
     "notes": "LEGENDARY (forged from the Shadhavar's hollow horn). Hums and drags the foe it hits a tile closer to the archer -- it cannot be turned off, so it is a liability against a melee line and an asset against anything that kites. Bosses are not dragged.",
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": "pull",
     "not_forged": null
@@ -735,7 +735,7 @@
     "range_max": 2,
     "notes": "DRAFTED 2026-10-22. Neith, the Libyan-born huntress and weaver goddess of Sais, carried a bow and two arrows. Almost weightless, so it follows up easily, and it crits often. Dropped at the Stranded Harbour.",
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -887,7 +887,7 @@
     "range_max": 3,
     "notes": "DRAFTED 2026-10-23. Rostam, the hero of the Shahnameh, killed the invulnerable Esfandiyar with a tamarisk arrow shown him by the Simurgh. A bow that reaches three tiles with the power of a champion. Taken in the North Wind Winds.",
     "req_arts": null,
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -982,7 +982,7 @@
     "range_max": 2,
     "notes": "OVERLAP WEAPON, sold by Al-San (NICK, ledger Q379). Numbers DRAFTED. No class has this pair yet. Unlike a bow, it works up close.",
     "req_arts": "brawl|bow",
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -1039,7 +1039,7 @@
     "range_max": 2,
     "notes": "OVERLAP WEAPON (NICK, ledger Q382). Numbers DRAFTED. Nothing hands it out yet.",
     "req_arts": "sword|bow",
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -1058,7 +1058,7 @@
     "range_max": 2,
     "notes": "OVERLAP WEAPON (NICK, ledger Q382). Numbers DRAFTED. Nothing hands it out yet.",
     "req_arts": "axe|bow",
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null
@@ -1191,7 +1191,7 @@
     "range_max": 2,
     "notes": "OVERLAP WEAPON (NICK, ledger Q382). Numbers DRAFTED. Nothing hands it out yet.",
     "req_arts": "bow|faith",
-    "effective_vs": null,
+    "effective_vs": "flying",
     "convoy_qty": 0,
     "effect": null,
     "not_forged": null

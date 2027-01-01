@@ -11,13 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 536. Move a question to "Answers" when Nick answers it.
+Next number: 539. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q535, the rest.** Chapter 5: Jost and Kest react first (Q535). What do they say?
-- Chapter 5: who is the privateers' boss (Q535)? There is none on the map today.
+- **Q538.** Chapter 5: who finds the badges (Q537), and what do they say?
+- Chapter 5: why would hired privateers carry Assembly badges (Q537)? Careless, or planted?
 - Chapter 5: is the line about the ship feeding the captain's town for a month (Q530) still wanted? His reply (Q533) leaves it out.
 - Chapter 5: what are the captain's name and his town?
 - Chapter 5: who answers the captain if Ricberta has died (Q532)?
@@ -2959,6 +2959,30 @@ Asked which weapon:
 > Jost and Kest are quickest, they are placed inconveniently on the next map. Reinforcements are fine, should be a penalty for not defeating the boss. They can have bows. FE always does Pegasus spam on boat levels, could be an homage
 
 *Note:* read, not confirmed: Jost and Kest rush the bridge, so they start the battle in exposed spots; reinforcements keep coming until the boss is beaten, instead of until the lines are cut; some privateers carry bows, and some fly. What the two of them say is still open. "FE" is Fire Emblem. Not built: see `docs/design/CHAPTER_5_PLAN.md`.
+
+### Q535, the rest: the lines, the boss and the bows (2027-01-01)
+
+*What do Jost and Kest say?*
+
+> Bows should hit pegasi harder. Either beating the boss or lasting ten turns wins the map. The boss's name is Bocun. Jost and Kest say ‘On it' and ‘Not if I beat you to it'
+
+*Note:* read as Jost first, then Kest. The boss is Lochlan now (Q536). Built: every bow does double might against every flier, for both armies (read from "pegasi"). Not built: the boss, and the two ways to win.
+
+### Q536: Lochlan comes aboard (2027-01-01)
+
+*What does the boss say when he comes aboard?*
+
+> Change Bocun to Lochlan. When he comes on board says “We've landed ourselves a big one today boys! Let's treat her real tenderly.”
+
+*Note:* so the boss is he. "Her" is read as the ship. It's the last line before the battle.
+
+### Q537: the badges (2027-01-01)
+
+*How does the company find out that the Assembly sent Lochlan?*
+
+> They find assembly badges on their corpses
+
+*Note:* so there is a scene after the battle. Why they'd carry badges isn't said.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

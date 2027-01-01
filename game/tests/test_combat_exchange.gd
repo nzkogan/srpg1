@@ -84,6 +84,10 @@ func _triangle_and_effective() -> void:
 	check(_combat.is_effective(halberd, rider) and not _combat.is_effective(halberd, foot), "is_effective keys off movement_type")
 	check(_combat.is_effective(_w["wpn_maul"], _fighter({"movement_type": "armor"})) and not _combat.is_effective(_w["wpn_maul"], rider), "maul is effective vs armor, not riding")
 	check(not _combat.is_effective(_w["wpn_censer"], rider), "censer has no effectiveness")
+	# bows hit fliers harder (Nick, 2027-01-01), whoever holds them
+	var flier := _fighter({"movement_type": "flying"})
+	check(_w.values().filter(func(w): return w["art"] == "bow").all(func(w): return _combat.is_effective(w, flier) and not _combat.is_effective(w, rider)), "every bow is effective against fliers, and only fliers")
+	check(_combat.forecast(user, flier, _w["wpn_bow_basic"], sword, 2)["atk"]["effective"], "and the forecast says so")
 	check(_combat.forecast(user, rider, halberd, sword, 1)["atk"]["effective"], "forecast flags the effective attack")
 	check(not _combat.forecast(user, foot, halberd, sword, 1)["atk"]["effective"], "and not the ordinary one")
 	# magic damage reads mag/res
