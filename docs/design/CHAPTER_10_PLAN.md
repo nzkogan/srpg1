@@ -8,7 +8,8 @@ What is Nick's:
 - The order: “Work with leadership there to establish a refuge for the healthy” (Q574).
 - General Valon gives it (Q575): “Good afternoon. You have received strong commendations, and you now have a commensurate task of national importance. The plague has begun to accelerate, spreading throughout the land. We must ally ourselves with those that remain vital so that we can save all those we can. The Vashti have historically been difficult to work with; you will handle that difficulty. Their lords should be amenable; their fanatics, less so.” (Q576)
 - So the "leadership" is the town's lords, and the "fanatics" are read as the Unstained.
-- Who answers, and what they say, is asked (Q577).
+- The Avatar answers: “thank you for your confidence General. Do you have any aide you can provide in this endeavor?” (Q577). The wording is left alone; he has been asked whether "aide" is a person or "aid".
+- What Valon says to that is asked (Q578).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -82,8 +83,17 @@ Nick's: "General Valon" gives the order. Everything else here is checking or sug
 - "those that remain vital" can mean the healthy or the useful, which is worth keeping unclear.
 - "The Vashti" for the townspeople is new. Until now Vashti was the town, and others call the Unstained "Vashti men", so the two could be confused: Valon means the whole town.
 - If Waldrada is alive she hears this speech. Nothing is written for her.
-- Who is sure to be there to answer: the Avatar and Hedron. Anyone else may have died, and a line of theirs would need a second version.
 - Valon would need a portrait, a row in the workbook and a scene before the battle. Not added yet.
+
+### If Valon sends a person (checked 2027-01-01; suggestions, not canon)
+
+- Nobody is due to join at Vashti. The next to join on the Diadem's road are Rinsa (chapter 15) and Ozun (chapter 20), and each has a reason to join there.
+- **Emmerich** is the closest fit in the company. The workbook has them as a "requisitions clerk", and the readable canon (a draft) as "an anxious young official". They join by themselves after chapter 2, with no scene, no line in any
+  script, and nothing from Nick. A government clerk sent along by a general would finally give them an entrance. But they've fought in the company since chapter 2, and they're its only attack mage,
+  so moving their joining to here would change the balance of chapters 3 to 7.
+- Tancred (a "village recruit", chapter 3) also joins without a scene, but doesn't fit a general.
+- If it's someone new, the aide could come as a guest who never fights. That's a story choice, and needs no new rule.
+- If "aid" is meant, existing things can carry it: gold, a weapon, or supplies.
 
 What canon says about how it's governed, which is little: it's a crown passed down by "crowned succession", against the Assembly's elected leader. No council, minister or
 office is mentioned. The King's Chapel, the court's own church, sits in the capital and teaches that "Obedience belongs to the throne"; the workbook has it grow a Grand Inquisitor
@@ -101,7 +111,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Who answers Valon, and what do they say? (Q577)
+- What does Valon answer when asked for "aide"? (Q578)
 - Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?

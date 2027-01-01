@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 578. Move a question to "Answers" when Nick answers it.
+Next number: 579. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q577.** Chapter 10, Vashti Gate: who answers General Valon (Q576), and what do they say?
+- **Q578.** Chapter 10, Vashti Gate: what does General Valon answer when the Avatar asks for "aide" (Q577)?
+- **Q577, wording.** Is "aide" a person, or "aid"? Asked. It stays until he says.
 - Chapter 10: should Valon mention the refuge (Q574)? The speech leaves it out. Asked.
 - Is General Valon also the one in charge of the occupation in Act 2, or the one who reads out the writ in chapter 11? Claude's suggestion, not his.
 - Chapter 10: how does the order end in a fight at the gate?
@@ -3408,6 +3409,14 @@ he picks.
 
 *Note:* the "leadership" of Q574 is the town's lords; the "fanatics" are read as the Unstained. Valon doesn't mention the refuge. "The Vashti" for the people is new: before this
 Vashti was only the town, and "Vashti men" a common name for the Unstained.
+
+### Q577: the Avatar answers Valon (2027-01-01)
+
+*Who answers General Valon, and what do they say?*
+
+> The Avatar-thank you for your confidence General. Do you have any aide you can provide in this endeavor?
+
+*Note:* the wording is left alone; he has been asked whether "aide" means a person or "aid".
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
