@@ -178,5 +178,15 @@
     "act3": null,
     "canon_dependent": null,
     "notes": "NICK named him (ledger Q497). The same man as enemy ea_rinko. Shot the stray arrow (NICK, Q494); \"does try to escape\" (NICK, Q373); \"a coward\" (NICK, Q372, Jost)."
+  },
+  {
+    "npc_id": "npc_eldos",
+    "name": "Eldos",
+    "role": "a Tiger, and a known double agent",
+    "act1": null,
+    "act2": null,
+    "act3": null,
+    "canon_dependent": null,
+    "notes": "\"A Tiger named Eldos\" (NICK, ledger Q512). \"informing the known double agent will lead to an ambush\" (NICK, Q511). The company doesn't know any of it. In no scene yet."
   }
 ]

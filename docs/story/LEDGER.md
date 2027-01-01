@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 513. Move a question to "Answers" when Nick answers it.
+Next number: 514. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q512.** Who is the known double agent (Q511)?
-- Is Hedron's ambush of the Tigers (Q511) seen in the game, or does it happen offstage? No map as built is that fight; don't add one until he says.
+- **Q513.** What does the company see of the ambush (Q511) when the wagons reach the capital? No map as built is that fight; don't add a scene or a
+  battle until he says.
+- Eldos (Q512): who do they think they're fooling, and is Eldos he or she?
 - Who is Hedron's liaison in the capital (Q509, Q510)?
 - What happens when the wagons reach the capital (Q489), and do the company get their "best lodging" (Q490)? No scene shows it.
 - What does the false trail (Q509) change? No later chapter has the Tigers looking for the company. They next turn up at the Stranded Harbour (chapter 7),
@@ -2727,6 +2728,14 @@ not his words. In the game the line starts with a capital and says "grant you a 
 
 *Note:* background the company doesn't know. A READING, not confirmed: the liaison lets a known double agent learn where the grain is going, the Tigers
 come for it, and Hedron's side ambushes them.
+
+### Q512: the double agent (2027-01-01)
+
+*Who is the known double agent?*
+
+> A Tiger named Eldos
+
+*Note:* new to canon (`npc_eldos`), and in no scene yet. They, until Nick says. The company doesn't know about Eldos.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
