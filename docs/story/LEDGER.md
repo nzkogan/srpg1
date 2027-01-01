@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 545. Move a question to "Answers" when Nick answers it.
+Next number: 546. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q544.** Chapter 7: what does the Avatar say back to the hermit (Q542)?
+- **Q545.** Chapter 7: who does the company find while looking around the harbor, and what are they doing there? (The looters are only drafted, and need a reason not to fear Forneus.)
 - Chapter 7: who is the hermit who speaks (Q542)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
@@ -3069,6 +3069,14 @@ Why it's called Stranded, Nick, 2027-01-01:
 > Yes, though generally more a deterrent via reputation than actively busting folks up
 
 *Note:* Claude's link, not Nick's: it fits Q414, that believing things is powerful whether or not they're true.
+
+### Q544: the Avatar answers the hermit (2027-01-01)
+
+*What does the Avatar say back?*
+
+> “Noted. I'll do a little more research before I take a swim.”
+
+*Note:* follows the hermit's line in Q542. So the company looks around the harbor next.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
