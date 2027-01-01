@@ -11,7 +11,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 498. Move a question to "Answers" when Nick answers it.
+Next number: 499. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
@@ -2599,7 +2599,15 @@ Both are built. GUESS: "the first wave" is the bandits already in sight, not rei
 
 > The boss says "We're spotted! Let's make quick work of them, they'll never know what hit them!"
 
-*Note:* the last line of `sc_d03_pre`, straight before the battle.
+*Note:* in `sc_d03_pre`, straight before the battle.
+
+### Q498: what Jost says to that (2027-01-01)
+
+*What does Jost do or say when he hears that order?*
+
+> Busted again, why does anyone take his orders at this point?
+
+*Note:* read as spoken aloud, right after the boss's shout. It is now the last line of `sc_d03_pre`.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
