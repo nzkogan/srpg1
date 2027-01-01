@@ -22,27 +22,58 @@ It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after c
 - Why him: the calm hermits "seem to orbit you, even if at a distance" (Q444).
 - If the company slew the Karkadann, the shining bird nests near him (Q437).
 
+- The battle: "I think we bust out a soul trial that shows something like a flashback to the time of the venerated. I want something like the vibe of Shirley's
+  Shrine in Legend of Dragoon as a setting." (Q557)
+
+## The soul trial (not built)
+
+What canon says about soul trials, all Nick's:
+
+- They're how the dead leave a heaven and go back to the cycle of rebirth (Q57). Trials are "shaped by their own behavior" and "visible via temporary portals to the
+  various underworlds" (Q70).
+- They judge "virtu and ethos" (Q197), in Aristotle's sense (Q202). "'right' mostly means the willingness to improve oneself and be better" (Q211). One theft
+  "wouldn't be a defining characteristic" (Q139).
+- The one trial with a story is the Hierophant's: touching the flame "transports you to the underworld", and the company fights the souls of the thieves who believed
+  him (Q181, Q186). Beaten, "They're released to the cycle" (Q191). It isn't built, and it has no chapter in the workbook.
+
+What the game has:
+
+- No soul trial exists in the game. "The Kaisareia Trial" (chapter 32) is a court case played as a choice on a screen, not a battle.
+- Flashbacks exist (the prologue, The scribes' quarter, The last court). Nobody dies for good in them, they use their own cast, not the company, and each has a small
+  rule of its own. The last court can be lost and still count.
+- So there are two existing ways to build this: the company fights inside the trial as on any map, or the player takes over people from the Venerated's time.
+  Both work without a new mechanic. Mixing them (the company, but nobody can die) would need a small code change.
+
+The setting, mood only. Players' descriptions of the Shrine of Shirley: "a time-worn temple full of white stone, overgrown vegetation, and crystal clear water"
+(https://legendofdragoon.org/wiki/Shrine_of_Shirley). It's quiet, warns people away, and its spirit questions the party about "their purpose, beliefs, and ambitions"
+before she gives her blessing. Don't take its people, layout, traps or puzzles.
+
+- Useful: Pambo already asks that kind of question (Q441).
+- Map templates: none is a shrine or a temple. `map_t_castle` has stairs, ramparts and water; `map_t_cave` has halls and a river. The tiles for stairs, rubble, water,
+  shallows, trees, walls and indoor halls all exist, so a shrine can be laid out now.
+- Looks: the painter has three palettes (balkan, maghreb, cave). White stone with green growing over it would need a new one, which is a brief for Antigravity.
+- Chapter 7 is also an old temple with water. Keep them apart: that one is dark, flooded and under the sea; this one is pale, still and open to the sky.
+
 ## What is drafted
 
 - The place: his island on the north shore of the water, Pelagos on the south, with one ford the company can hold. Pelagos feeds him.
-- The battle: last 8 turns against a warlord raiding Pelagos. Six people can go, and the company is expected at level 12.
-  - The enemies are five stock types on foot: the warlord (19), and a veteran, a relic hunter, a privateer and a conscript (12 each). None of them has a story tied to this lake.
-  - They start on Pambo's side of the water and on the ford, with the company on the village's side. So the draft has the raiders already on his island.
-  - The water is open to fliers only. The ford is 3 wide and for people on foot, no riders or armor. No enemy flies, so the water does nothing yet.
-  - The warlord drops the Silver Axe and Svyatogor's Grip.
-  - Free to change with the story: who the enemies are, the goal and the map. Only the two dropped weapons would need a new home.
+- **Out of date (Q557):** the battle as built. Last 8 turns against a warlord and four stock fighters, company at about level 12, six people. They drop the
+  Silver Axe and Svyatogor's Grip, which need a new home. Nothing else depends on this fight.
 - The talk with Pambo comes after the battle. He refuses to judge anything, and his silence reads darker if the company has lost people.
 
 ## To watch
 
 - No scene may say, or let the company guess, that Pambo is the Venerated.
-- The raid is another band of raiders, and Nick is "tired of trying to figure out new and interesting ways for our party to fight brigands". See `ENEMY_VARIETY_PLAN.md`.
+- A soul trial is for the dead, and the Venerated is alive (Q230). Either the soul on trial is someone else's, or this trial breaks the rule and that should mean something.
+- Nick planned to have the Venerated on screen "only a chapter or two before sanctification" (Q225). Showing him in the trial would be earlier, and his face would give Pambo away.
 - The map is painted in the Balkan style; Q440 says "seemingly tropical".
 - If the calm hermits stayed because of Pambo's teaching, his link to the harbor fits "he wanted to blend in in an undesirable locale" (Q541). Claude's link, not Nick's.
 
 ## Open
 
-- What trouble reaches the lake (Q557).
+- Which moment from the Venerated's life the trial shows (Q558).
+- Whose soul is on trial, who is being tested, and what winning means.
+- Whether the talk with Pambo comes before the trial, after it, or around it. In the draft it comes after the battle.
 - Whether the talk ends on Pambo's answer (Q556).
 - What the Avatar says instead on the Assembly's road.
 - Why the company goes on the Assembly's road, which never plays The Stranded Harbour.

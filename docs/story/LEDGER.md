@@ -11,12 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 558. Move a question to "Answers" when Nick answers it.
+Next number: 559. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q557.** His Lake: what trouble reaches the lake? The draft's raid by a warlord is the kind of fight he's tired of.
+- **Q558.** His Lake: which moment from the Venerated's life does the trial show (Q557)?
+- His Lake: whose soul is on trial (Q557)? A soul trial is for the dead (Q57, Q181), and the Venerated is alive (Q230).
+- His Lake: who is being tested, and what does winning mean (Q557)? In the Hierophant's trial the souls are released (Q191).
+- His Lake: if the Venerated is shown, what keeps the company from seeing that he is Pambo (Q439)?
 - **Q556, wording.** Is "follow their heart's content" meant to be "follow their hearts" or "to their heart's content"? Asked. It stays as it is until he says.
 - His Lake: what does the Avatar say to Pambo on the Assembly's road (Q444)? Nick's line is about the harbor, which that road never visits.
 - His Lake: why does the company go looking for Pambo on the Assembly's road? Q555 is about the hermits in chapter 7, which is on the Diadem's road only.
@@ -3194,6 +3197,15 @@ It also says why the company came to Pambo: the calm ones seem to orbit him.
 > I can only assume they follow their heart's content, just as I hope the same for you.
 
 *Note:* for `sc_p_pambo`, after Q444. He doesn't say why they're calm. The wording is his and is left alone; he has been asked about "follow their heart's content".
+
+### Q557: the trial at the lake (2027-01-01)
+
+*What trouble reaches the lake?*
+
+> I think we bust out a soul trial that shows something like a flashback to the time of the venerated. I want something like the vibe of
+> Shirley's Shrine in Legend of Dragoon as a setting.
+
+*Note:* replaces the drafted raid by a warlord, which is out of date. Not built. Only the shrine's mood is taken, not its characters or layout.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
