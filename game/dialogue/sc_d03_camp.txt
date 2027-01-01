@@ -1,6 +1,8 @@
 # sc_d03_camp -- only if the battle is won and nobody talked to Jost. NICK (2027-01-01, story ledger Q499):
-# "Yeah he just volunteers at the campground afterwards". Jost's line is NICK's (Q500).
+# "Yeah he just volunteers at the campground afterwards". Jost's line is NICK's (Q500), and so is Hedron's (Q501).
+# If Hedron has died, sc_d03_camp.without_u_hedron.txt plays instead.
 # It doesn't play if the company killed him.
 > Jost volunteers at the campground.
 Jost: Ho fellow travelers! I, uh, come in peace!
-> TK: Who answers Jost, and what do they say?
+Hedron: Well met, cast aside your scabbard and you can approach without an arrow betwixt your eyes.
+> TK: What does Jost do or say back?

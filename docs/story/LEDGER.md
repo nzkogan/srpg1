@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 502. Move a question to "Answers" when Nick answers it.
+Next number: 503. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q501.** Who answers Jost when he walks into camp, and what do they say? (A TK in `sc_d03_camp`.)
+- **Q502.** What does Jost do or say back to Hedron at camp (Q501)? (A TK in `sc_d03_camp`.)
+- **Q501, one word.** Jost carries an axe. Is "scabbard" meant? The game keeps it until he says.
+- Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
 - Does "the first wave" (Q495) mean the bandits already in sight? Read that way: no reinforcements were added.
@@ -2628,6 +2630,14 @@ Both are built. GUESS: "the first wave" is the bandits already in sight, not rei
 *What does Jost say when he walks into camp?*
 
 > Ho fellow travelers! I, uh, come in peace!
+
+### Q501: who answers Jost (2027-01-01)
+
+*Who answers Jost, and what do they say?*
+
+> Hedron hears him and says, 'well met, cast aside your scabbard and you can approach without an arrow betwixt your eyes'
+
+*Note:* in the game the line starts with a capital and ends with a full stop.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

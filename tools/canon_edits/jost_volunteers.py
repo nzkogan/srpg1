@@ -27,7 +27,7 @@ put('canon_flags', 'flag_d03_boss', {
     'affects': "talked: the Avatar won him over in the battle (ledger Q368). volunteers: nobody talked to him, so he volunteers at the company's camp "
                '(NICK, ledger Q499, sc_d03_camp). fell: the company killed him, and he never joins (DRAFTED).', 'severity': 'info'})
 put('scenes', 'sc_d03_post', {
-    'scene_id': 'sc_d03_camp', 'chapter_id': 'ch_d03', 'type': 'post-battle', 'speaker_ids': 'u_jost', 'depends_on_flags': 'flag_d03_jost=volunteers',
-    'summary': 'Only if nobody talked to Jost in the battle: he comes to the company\'s camp and volunteers (NICK, ledger Q499).',
-    'status': 'drafted', 'word_count': 22})
+    'scene_id': 'sc_d03_camp', 'chapter_id': 'ch_d03', 'type': 'post-battle', 'speaker_ids': 'u_jost|u_hedron', 'depends_on_flags': 'flag_d03_jost=volunteers',
+    'summary': 'Only if nobody talked to Jost in the battle: he comes to the company\'s camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q501).',
+    'status': 'drafted', 'word_count': 37})
 wb.save('canon.xlsx')
