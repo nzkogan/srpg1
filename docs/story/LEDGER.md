@@ -11,16 +11,19 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 509. Move a question to "Answers" when Nick answers it.
+Next number: 510. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q508.** How did the Tigers know to expect the company (Q507)? (A TK in `sc_d03_camp`.)
+- **Q509.** Where does Hedron go that night (Q508)?
+- How are the Tigers tracking the company (Q508)?
+- Should players who won Jost over in the battle hear about the Tigers at camp too (Q507, Q508)? Today they only get the line of narration in
+  `sc_d03_jost`. Don't build it until he says.
 - **Q507 against Q367.** At camp Jost says the gang "would be paid based on what we could take". Q367 says the Tigers "stiffed them", and the narration in
   `sc_d03_jost` still does. Does Q507 replace it? Nothing changes until he says.
 - If the company killed Jost, how does the player learn that the Tigers hired the gang? For now a line of narration says so (`sc_d03_jost`), as before.
-- Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
+- If Hedron has died, who answers Jost at camp, and who answers the news that the Tigers expected them? (TKs in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
 - Does "the first wave" (Q495) mean the bandits already in sight? Read that way: no reinforcements were added.
@@ -2686,6 +2689,14 @@ not his words. In the game the line starts with a capital and says "grant you a 
 > Hold the crossing. The Avatar- "so you were given provisions you say?" Jost- "yes, we would be paid based on what we could take. This group..what did they call themselves? Tigers? Something like that. A bit menacing. They said to expect you lot."
 
 *Note:* the first sentence corrects Jost's line in Q506. In the game each line starts with a capital.
+
+### Q508: what Hedron says to that (2027-01-01)
+
+*How did the Tigers know to expect the company?*
+
+> Hedron- "…so they're tracking us. Very well. I will rejoin the group in the morning, Jost can have the rest of my portion."
+
+*Note:* answers it only in part: the Tigers are tracking them, but not how. Hedron leaves the camp for the night.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

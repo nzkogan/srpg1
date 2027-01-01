@@ -1,5 +1,5 @@
 # sc_d03_camp -- only if the battle is won and nobody talked to Jost. NICK (2027-01-01, story ledger Q499):
-# "Yeah he just volunteers at the campground afterwards". Jost's lines are NICK's (Q500, Q502, Q504, Q506, Q507), and so is Hedron's (Q501; "the axe" from Q502) and the Avatar's (Q503, Q505, Q507).
+# "Yeah he just volunteers at the campground afterwards". Jost's lines are NICK's (Q500, Q502, Q504, Q506, Q507), and so are Hedron's (Q501, Q508; "the axe" from Q502) and the Avatar's (Q503, Q505, Q507).
 # If Hedron has died, sc_d03_camp.without_u_hedron.txt plays instead.
 # It doesn't play if the company killed him.
 > Jost volunteers at the campground.
@@ -13,4 +13,4 @@ Avatar: We can grant you a stay, but we will need a little bit more. We are not 
 Jost: You won't have to worry about other gangs, we were given provisions more for our availability than our merit, as long as we'd hold the crossing.
 Avatar: So you were given provisions you say?
 Jost: Yes, we would be paid based on what we could take. This group..what did they call themselves? Tigers? Something like that. A bit menacing. They said to expect you lot.
-> TK: How did the Tigers know to expect the company?
+Hedron: …so they're tracking us. Very well. I will rejoin the group in the morning, Jost can have the rest of my portion.
