@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 514. Move a question to "Answers" when Nick answers it.
+Next number: 515. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q513.** What does the company see of the ambush (Q511) when the wagons reach the capital? No map as built is that fight; don't add a scene or a
-  battle until he says.
+- **Q514.** What splits the company in two at the capital (Q513)?
+- Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
+- Should Minix and the grain road swap places on the map? The wagons go to the capital (Q489), but the grain road is farther from it than Minix is.
 - Eldos (Q512): who do they think they're fooling, and is Eldos he or she?
 - Who is Hedron's liaison in the capital (Q509, Q510)?
 - What happens when the wagons reach the capital (Q489), and do the company get their "best lodging" (Q490)? No scene shows it.
@@ -2736,6 +2737,21 @@ come for it, and Hedron's side ambushes them.
 > A Tiger named Eldos
 
 *Note:* new to canon (`npc_eldos`), and in no scene yet. They, until Nick says. The company doesn't know about Eldos.
+
+### Q513: the ambush at the capital (2027-01-01)
+
+*What does the company see of the ambush when the wagons reach the capital?*
+
+First he asked:
+
+> Are we sure this shouldn't just be chapter 4? Do we have something better?
+
+Then:
+
+> The company is present but split in two; one group has to stay alive, the second group can either try to re-join or take out Eldos themselves, should be roughly equivalent difficulty. We see the Tigers take out a few city guardsmen pretty easily.
+
+*Note:* read as making it chapter 4, which has been empty since the old one was cut. Read as two ways to win for the second group, reach the first or
+defeat Eldos. "Themselves" could be the group or Eldos, so it doesn't settle Eldos's pronoun. Planned in `docs/design/CHAPTER_4_PLAN.md`, not built.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
