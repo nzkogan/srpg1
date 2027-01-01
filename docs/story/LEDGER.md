@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 521. Move a question to "Answers" when Nick answers it.
+Next number: 522. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q520.** What does the Avatar say to Hedron after this (Q519)?
+- **Q521.** How does the Avatar leave things with Hedron (Q520)?
 - Does Eldos go to Hedron's people in Cyrgus as a prisoner, or home to the Tigers (Q519)? Claude reads it as Cyrgus.
 - What does Filus get out of the deal with Hedron (Q519)?
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
@@ -2826,6 +2826,14 @@ Asked which weapon:
 > Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms.
 
 *Note:* the first time Filus is anywhere in person. Not said: whether the company is there, where the two meet, or whether they already knew each other. Cyrgus and the Tigers' four cities are all River Kingdoms, so "back" could mean either.
+
+### Q520: the Avatar and Hedron, afterwards (2027-01-01)
+
+*What does the Avatar say to Hedron after this?*
+
+> “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron- “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.”
+
+*Note:* the first line is the Avatar's, and it trails off on purpose. Read, not confirmed: it comes once the company knows Eldos is being sent away alive.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

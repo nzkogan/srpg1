@@ -18,6 +18,7 @@ in so many words. The title is his to give.
 - Hedron answers: “Come now Eldos, you've met my father! But to answer your question, you'll tell me why the Tigers are here, what interest they have in Filus, and why I shouldn't cut out your tongue, in that order.” (Q517)
 - Eldos answers: “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.” (Q518)
 - Afterwards: "Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms." (Q519)
+- The Avatar, to Hedron: “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron: “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.” (Q520) Read, not confirmed: once the company knows Eldos is being sent away alive.
 
 ## Reading, to confirm
 
@@ -47,7 +48,7 @@ Nothing here needs a new rule. Letting the player choose the groups would, and s
 
 ## Open
 
-- What the Avatar says to Hedron after this (Q520).
+- How the Avatar leaves things with Hedron (Q521).
 - Whether Eldos goes to Cyrgus as a prisoner or home to the Tigers, and what Filus gets out of the deal (Q519).
 - How Hedron knows the name Filus, which nobody has said to the company by then.
 - Who else is in each group. Hedron carries a bow now ("Arrow first, generally sword later").
