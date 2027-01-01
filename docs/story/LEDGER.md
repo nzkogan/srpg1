@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 508. Move a question to "Answers" when Nick answers it.
+Next number: 509. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q507.** What does Jost say when he's asked who gave them the provisions (Q506)? Nobody has named the Tigers at camp yet. (A TK in `sc_d03_camp`.)
-- **Q506, two checks.** Is "hold the pass" right, when the battle is at a river crossing? And how does "given provisions" fit with the Tigers
-  stiffing them (Q367)? One reading: food up front, and the money never came. The game keeps his words until he says.
+- **Q508.** How did the Tigers know to expect the company (Q507)? (A TK in `sc_d03_camp`.)
+- **Q507 against Q367.** At camp Jost says the gang "would be paid based on what we could take". Q367 says the Tigers "stiffed them", and the narration in
+  `sc_d03_jost` still does. Does Q507 replace it? Nothing changes until he says.
 - If the company killed Jost, how does the player learn that the Tigers hired the gang? For now a line of narration says so (`sc_d03_jost`), as before.
 - Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
@@ -2677,7 +2677,15 @@ not his words. In the game the line starts with a capital and says "grant you a 
 
 > Grant you a stay. Jost- "You won't have to worry about other gangs, we were given provisions more for our availability than our merit, as long as we'd hold the pass."
 
-*Note:* the first sentence corrects the Avatar's line in Q505.
+*Note:* the first sentence corrects the Avatar's line in Q505. In the game Jost says "hold the crossing" (Q507).
+
+### Q507: who gave them the provisions (2027-01-01)
+
+*What does Jost say when he's asked who gave them the provisions?*
+
+> Hold the crossing. The Avatar- "so you were given provisions you say?" Jost- "yes, we would be paid based on what we could take. This group..what did they call themselves? Tigers? Something like that. A bit menacing. They said to expect you lot."
+
+*Note:* the first sentence corrects Jost's line in Q506. In the game each line starts with a capital.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

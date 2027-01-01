@@ -1,5 +1,5 @@
 # sc_d03_camp -- only if the battle is won and nobody talked to Jost. NICK (2027-01-01, story ledger Q499):
-# "Yeah he just volunteers at the campground afterwards". Jost's lines are NICK's (Q500, Q502, Q504, Q506), and so is Hedron's (Q501; "the axe" from Q502) and the Avatar's (Q503, Q505).
+# "Yeah he just volunteers at the campground afterwards". Jost's lines are NICK's (Q500, Q502, Q504, Q506, Q507), and so is Hedron's (Q501; "the axe" from Q502) and the Avatar's (Q503, Q505, Q507).
 # If Hedron has died, sc_d03_camp.without_u_hedron.txt plays instead.
 # It doesn't play if the company killed him.
 > Jost volunteers at the campground.
@@ -10,5 +10,7 @@ Jost: You got it boss! If I had a white flag I'd wave it, but you know, travelin
 Avatar: What's your name? And what brings you here?
 Jost: My name is Jost, and I am looking to lend my skills. As you may have seen, I am recently…unemployed, if you can call it that.
 Avatar: We can grant you a stay, but we will need a little bit more. We are not fond of bandit attacks, why was your lot there, and do we have more en route?
-Jost: You won't have to worry about other gangs, we were given provisions more for our availability than our merit, as long as we'd hold the pass.
-> TK: What does Jost say when he's asked who gave them the provisions?
+Jost: You won't have to worry about other gangs, we were given provisions more for our availability than our merit, as long as we'd hold the crossing.
+Avatar: So you were given provisions you say?
+Jost: Yes, we would be paid based on what we could take. This group..what did they call themselves? Tigers? Something like that. A bit menacing. They said to expect you lot.
+> TK: How did the Tigers know to expect the company?
