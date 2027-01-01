@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 533. Move a question to "Answers" when Nick answers it.
+Next number: 534. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q532.** Chapter 5: who answers the captain (Q531), and what do they say?
-- Chapter 5: how does the captain say that the ship could feed his town for a month (Q530)? And what are his name and his town?
+- **Q533.** Chapter 5: what does the captain say back to Ricberta (Q532)? This is where the ship feeding his town for a month belongs (Q530).
+- Chapter 5: what are the captain's name and his town?
+- Chapter 5: who answers the captain if Ricberta has died (Q532)?
 - Chapter 5: does anyone say outright that the supplies are for an army? The captain only hints at it (Q531).
 - Chapter 5: who made the weapons on the boats (Q531)? The Tigers hope to sell to Filus later (Q529).
 - Chapter 5, left over from the old draft (Q526): its title "The grain fleet", and where the boats sail from and to.
@@ -2924,6 +2925,14 @@ Asked which weapon:
 > “Ay this lady's strapped to the gills. Food, weapons,  wood. Filus isn't hosting a tea party is he?”
 
 *Note:* so the cargo is food, weapons and wood. He hints at the army and doesn't name it. His line about feeding his town for a month (Q530) is still to come.
+
+### Q532: Ricberta answers the captain (2027-01-01)
+
+*Who answers the captain, and what do they say?*
+
+> Ricberta- “You're very casual captain. Are you so used to war? I know my people could desperately use this.”
+
+*Note:* "my people" is read as Buko, her village on the grain road (Q419), and the levy families like hers.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

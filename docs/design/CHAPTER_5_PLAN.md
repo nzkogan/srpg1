@@ -10,6 +10,7 @@
 - The Assembly sends the privateers (Q529).
 - The night before the fight: "On a stormy night they talk to the captain, he admits it's ironic seeing his countrymen starve while piloting a ship that could feed his town for a month. Then the fight occurs?" (Q530) Nick was told yes, the fight follows the talk.
 - The captain's first line: “Ay this lady's strapped to the gills. Food, weapons,  wood. Filus isn't hosting a tea party is he?” (Q531) So the cargo is food, weapons and wood.
+- Ricberta answers: “You're very casual captain. Are you so used to war? I know my people could desperately use this.” (Q532)
 
 ## Reading, to confirm
 
@@ -19,13 +20,15 @@
 ## The chapter, in order
 
 1. Scene before the battle: a stormy night on deck, and the talk with the captain. It opens with his line (Q531).
-   TK: who answers him (Q532), how he says the ship could feed his town for a month (Q530), and how it ends.
+   and Ricberta's answer (Q532). TK: what he says back, with the ship that could feed his town for a month (Q530, Q533), and how it ends.
+   If Ricberta has died, a second script plays (`<scene_id>.without_u_ricberta.txt`). TK: who answers the captain then, and what do they say?
 2. The battle: privateers board. As it is today.
 3. Scene after the battle. TK: whether there is one, and what happens in it.
 
 ## Open
 
-- Who answers the captain, and what they say (Q532).
+- What the captain says back (Q533).
+- Who answers the captain if Ricberta has died.
 - Whether anyone says outright that it's for an army. The captain only hints (Q531).
 - Who made the weapons.
 - The captain's name, and his town.
