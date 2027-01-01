@@ -12,6 +12,7 @@
 - The place: "It should be a working port, this isn't Monty python" (Q541). It's on the sea and ships can use it. It's underused, not dry.
 - The name: "It's stranded because historically a sea creature would destroy boats seeking safety there. Maybe a demon if there's an analogous one, and these hermits can worship it lowkey" (Q541)
 - The creature, and what the hermits believe: "Forneus it is; Forneus protected these hermits from enemy fleets as well. Some do worship the Venerated, he wanted to blend in in an undesirable locale" (Q541). Claude reads "he" as the Venerated, not confirmed.
+- Forneus is still in the harbor: "Yes, though generally more a deterrent via reputation than actively busting folks up" (Q543). Claude's link: Q414, belief is powerful whether or not it's true.
 - Nothing else. Who is there and what happens are open.
 
 ## What is drafted
@@ -69,7 +70,7 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 
 - What happens when the Avatar tries to ask the hermits about the port (Q542).
 - What the Avatar finally reports to the crown.
-- Whether Forneus is still in the harbor (Q543).
+- Whether the company ever sees Forneus in chapter 7.
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).

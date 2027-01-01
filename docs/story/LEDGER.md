@@ -19,7 +19,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - **Q542.** Chapter 7: what happens when the Avatar tries to ask the hermits about the port (Q541)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
-- **Q543.** Chapter 7: is Forneus still in the harbor (Q541)? Asked before Q542.
 - Chapter 7: who "wanted to blend in in an undesirable locale" (Q541)? Claude read the Venerated, living as Pambo. If so, was he at this harbor before the islands (Q403)?
 - Forneus is drafted as a fire demon in chapter 32, who flies. Does he move to the water chapter, 35 (Q541)?
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
@@ -3053,6 +3052,14 @@ Why it's called Stranded, Nick, 2027-01-01:
 > Forneus it is; Forneus protected these hermits from enemy fleets as well. Some do worship the Venerated, he wanted to blend in in an undesirable locale
 
 *Note:* so the creature is Forneus (30), and the hermits are split between him and the Venerated. Claude reads "he wanted to blend in" as the Venerated, not confirmed. Forneus isn't changed in the game yet.
+
+### Q543: is Forneus still in the harbor (2027-01-01)
+
+*Is Forneus still in the harbor?*
+
+> Yes, though generally more a deterrent via reputation than actively busting folks up
+
+*Note:* Claude's link, not Nick's: it fits Q414, that believing things is powerful whether or not they're true.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
