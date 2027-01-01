@@ -67,7 +67,7 @@ Claude's suggestion, not confirmed: three heads have a boss standing on them, an
   heads would be seven boss fights, which is too many. Check it with the auto-player once it's built; it doesn't know how to use heads, so it would have to learn.
 
 - "Refusing to name an accomplice" is about the Venerated, who was hidden alive (Q403). The head mustn't say who, or the company learns it too early (Q439).
-- "Evading a lawful death" points to the blood that saved Pintra (Q387). It implies Pintra was already condemned when he saved them, which canon doesn't say.
+- "Evading a lawful death" points to the blood that saved Pintra (Q387). It implies Pintra was already condemned when the Venerated saved him, which canon doesn't say.
 
 The full lines the heads say are `TK: how does each head put its charge?`
 
@@ -76,24 +76,35 @@ Claude's notes for the map, not Nick's: put the heads at different distances, th
 ## When the door opens
 
 - Pintra says: "Thank you" (Q560). **Claude's reading, not confirmed:** Nick may only have been thanking Claude.
-- Then "you see the saint martyred anyway" (Q558). How is open (Q561).
+- Then "you see the saint martyred anyway" (Q558): "a pillar rises from the earth, Pintra falls from it, and then the pillar crumbles and buries him" (Q561).
 
 What canon says about executions: almost nothing, and nothing from Pintra's time.
 
 - Maren's gang "was hanged" (Q398), in the present.
-- The Hierophant can be executed after his trial in Act 3. The workbook doesn't show how; its model is Jan Hus, who was burned. If Pintra burns as well, the two will
-  echo each other, so that should be on purpose.
-- Chapter 7 has the sea demon's drowned temple just before this, so a drowning would repeat its water.
+- The Hierophant can be executed after his trial in Act 3. The workbook doesn't show how; its model is Jan Hus, who was burned.
 
-What limits it in the game: it plays as a scene after the battle, in text with portraits and one painted backdrop, with no moving figures. One strong
-still image carries it best. The image would be a brief for Antigravity. Who else is there, and whether the company can try to stop it, is Nick's.
+How it's shown: Nick asked for characters who move on the map during scenes ("do number 2", Q561). That's being built separately. This scene needs it to show a
+pillar rising from a tile with Pintra on it, a fall, and the pillar coming down on him. The pillar and its rubble are art for Antigravity.
+
+Who can move stone, in canon:
+
+- One mage in Sargath's army, Enmet, brings down the river wall at Ur-Nashet in a single spell, 800 years ago. The same army's mage made the rune stone that calls a
+  gigas (Q455, Q456).
+- The earthquake in Forneus's temple comes when the Avatar's ring glows and the company touches the idol (Q547).
+- Ordinary magic is "words and gestures moving the elements", and it's stronger through objects marked by what gods, demons or people did.
+- The old church: nothing says it had magic of its own. Canon says only that those in power "are incentivized to grow belief in a god, but hoard the power of
+  invocation" (Q27). If the church could call on a god, it kept that to itself.
+- No weapon or spell in the game raises stone.
+
+Echoes to know about: the Hierophant is "buried alive by what appears to be an avalanche" (Q181), so he and Pintra are both buried by the earth. And the lake's
+old reward, Svyatogor's Grip, is named for a giant the earth couldn't bear.
 
 ## Pintra, the saint (Q559)
 
 - A disciple of the Venerated, later made a saint by the Continuing Word, in the Drowned March (Q388).
 - The Venerated "supposedly slashed his wrist to use his blood to save a disciple" (Q387). "Supposedly": the story is told, not confirmed.
 - That blood, turned to crystal, is in the Reliquary Sword (Q386).
-- Nothing says how, when or where Pintra died, whether Pintra was martyred, or Pintra's pronouns (they, until he says).
+- He is he (Q561). Before this chapter, canon didn't say how, when or where he died.
 - The Continuing Word rebaptises the dead by name (Q58). Rebaptism "is something of a curse": it makes the soul's trial harder. So a saint of theirs could well still
   be on trial. Claude's link, not Nick's.
 
@@ -154,7 +165,7 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 ## Open
 
 - Whether "Thank you" is Pintra's line (Q560).
-- How Pintra is martyred (Q561), and who condemned them.
+- Who, or what, raises the pillar (Q562), and who condemned Pintra.
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
 - What the company gains, since the saint dies anyway.

@@ -11,18 +11,17 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 562. Move a question to "Answers" when Nick answers it.
+Next number: 563. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q561.** His Lake: how is Pintra martyred, as the company sees it (Q558)?
+- **Q562.** His Lake: who, or what, raises the pillar that kills Pintra (Q561)?
 - His Lake: is "Thank you" Pintra's line (Q560)? Claude's reading; he may have been thanking Claude.
-- His Lake: was Pintra already condemned once, when the Venerated saved them (Q387)? "Evading a lawful death" (Q559) implies it.
+- His Lake: was Pintra already condemned once, when the Venerated saved him (Q387)? "Evading a lawful death" (Q559) implies it.
 - His Lake: does "refusing to name an accomplice" (Q559) mean the Venerated? If so, the head can't say it, or the company learns too early that he was hidden alive (Q439).
 - His Lake: who condemned Pintra (Q558)?
 - His Lake: which church is the one in the charge (Q559)? The old one that held the realm together ends about ninety years ago in the workbook, just as the Venerated appears.
-- What are Pintra's pronouns? They, until he says.
 - His Lake: when is this? Is the Venerated seen in it at all, or already gone (Q557, Q558)?
 - His Lake: may the trial's map rules be built, as an exception to the freeze (Q558)?
 - His Lake: who is being tested, and what does winning mean (Q557)? In the Hierophant's trial the souls are released (Q191).
@@ -3254,6 +3253,15 @@ approved. The reason given for keeping the church charge was wrong: the Continui
 > Thank you
 
 *Note:* Claude's reading is that this is Pintra's line when the door opens. He may only have been thanking Claude. It stays marked until he goes on from it.
+
+### Q561: Pintra's death (2027-01-01)
+
+*How is Pintra martyred, and what does the company see?*
+
+> Well do number 2; a pillar rises from the earth, Pintra falls from it, and then the pillar crumbles and buries him
+
+*Note:* "number 2" is the option of characters moving on the map during scenes, which he wants built (a separate piece of work). Pintra is he from here on.
+Who raises the pillar isn't said. The Hierophant is also buried (Q181).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
