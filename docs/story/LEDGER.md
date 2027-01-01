@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 581. Move a question to "Answers" when Nick answers it.
+Next number: 582. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q580.** Chapter 10, Vashti Gate: what does Eunice say first (Q579)?
+- **Q581.** Chapter 10, on the road to Vashti, out of Valon's hearing: someone asks Eunice what happens to the sick. What does she say?
+- Chapter 10: does Hedron say anything about silkroot (Q426) when Valon talks of the plague (Q576)? He knows of it whether or not the company went to the Dove Colony.
 - Does Eunice join before the battle at Vashti or after it? Does she ever join on the Assembly's road?
 - Chapter 10: should Valon mention the refuge (Q574)? The speech leaves it out. Asked.
 - Is General Valon also the one in charge of the occupation in Act 2, or the one who reads out the writ in chapter 11? Claude's suggestion, not his.
@@ -3435,6 +3436,14 @@ a party member (Q578); the numbers are in `docs/design/CHAPTER_10_PLAN.md`.
 
 *Note:* "led" is read as a typo for "lend"; Nick has been told, and the plan uses "lend". "Aide" is deliberate: it plays on the "aid" the Avatar asked for (Q577). She's a field
 doctor in the Diadem's army. Claude's reading, not confirmed: she's there when the order is given, so she joins before the battle.
+
+### Q580: Eunice's first line (2027-01-01)
+
+*What does Eunice say first?*
+
+> Pleased to meet all of you. I look forward to our journey together.
+
+*Note:* said in front of Valon.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

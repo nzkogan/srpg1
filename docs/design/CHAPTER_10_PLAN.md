@@ -11,7 +11,8 @@ What is Nick's:
 - The Avatar answers: “thank you for your confidence General. Do you have any aid you can provide in this endeavor?” (Q577).
 - Valon sends a mounted healer: “Yeah mounted healer sounds great, name her Eunice” (Q578).
 - Valon introduces her: “I will go one further and lend you an aide, meet Eunice, one of the finest field doctors in our ranks. Lean on her as you would one of your own, she will be held to that standard.” (Q579; typed "led").
-- What Eunice says first is asked (Q580).
+- Eunice, in front of Valon: “Pleased to meet all of you. I look forward to our journey together.” (Q580).
+- On the road, out of Valon's hearing, someone asks her what happens to the sick. What she says is asked (Q581).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -108,6 +109,22 @@ Nick's: her name, that she's a mounted healer, that she's she, and that she's "o
 
 Emmerich, a clerk who joins in chapter 2 without a scene, still has no entrance anywhere.
 
+### Who knows about silkroot by then (checked 2027-01-01)
+
+| Who | If the company went to the Dove Colony | If it didn't |
+|---|---|---|
+| Hedron | Knows it can cure the plague with "the right preparation" (Q426), and said so in Buko | Still knows, from his travels, and has told nobody |
+| Jost | Knows what it looks like and where it grows (Q427, Q428), and said so | Still knows, if he's in the company |
+| Ricberta | Saw it cure her mother (Q430) | Knows nothing |
+| The Avatar | Was there, and "pockets extra" (Q431) | Knows nothing |
+| Everyone else in the company | Could have heard. The Buko scene doesn't say who else is standing there | Knows nothing |
+| Eunice | Nothing in canon. As an army doctor she could know it as a rumor, or not at all. Nick's call | The same |
+| General Valon and the crown | The royal family had some, until Filus extorted it (Q486, a reading). Whether Valon knows isn't said. The company knows none of this | The same |
+
+- So the Avatar may be standing beside a plague doctor with the cure in a pocket. That only works if they went to the Dove Colony, so it needs a second version.
+- Hedron never dies, so he always hears Valon's speech knowing a cure exists. If he says nothing, a player who did Buko will notice. Either he speaks, or his silence is meant.
+- Who can ask Eunice: the Avatar and Hedron are always there. Anyone else's question needs a second version.
+
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
 
 Nick: "how are we doing on party balance when Wal leaves? We could give them gold, class upgrades, or a party member (pre-promote?)"
@@ -171,7 +188,9 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does Eunice say first? (Q580)
+- What does Eunice say about the sick? (Q581)
+- Who asks her?
+- Does Hedron bring up silkroot?
 - Does she join before the battle (Claude's reading) or after?
 - Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?
