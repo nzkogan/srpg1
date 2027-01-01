@@ -30,7 +30,8 @@
 2. The battle: privateers board. As it is today.
 3. Scene after the battle: "They find assembly badges on their corpses" (Q537) "Waldrada generally finds it. Hedron recognizes it if she's dead." (Q538) So it has two versions:
    - Waldrada finds the badge: “Ugh, these are no buccaneers. And this explains their hardiness too. These were members of the Naval Second Division. We went through the same basic training.” She takes the badge and briefly holds it close. (Q538)
-   - If she's dead (`<scene_id>.without_u_waldrada.txt`), Hedron recognizes it. TK: what he says. He never dies (Q522), so he's always there.
+   - If she's dead (`<scene_id>.without_u_waldrada.txt`), Hedron recognizes it: “Interesting accoutrements for our seafaring friends here. The Assembly is either less interested in peace than we thought or someone has a vested interest in making it appear that way.” (Q538)
+     That someone else set it up is only his suspicion: the Assembly did send them (Q529). He never dies (Q522), so he's always there.
 
 ## How the attack fits the map as it is (checked 2027-01-01, nothing changed)
 
@@ -68,7 +69,8 @@ Nick has said he dislikes reinforcement spam, so few per wave, and fliers only f
 
 ## Open
 
-- What Hedron says over the badge if Waldrada is dead (Q538).
+- What the company does with the cargo (Q539).
+- Whether Hedron also says his second sentence when Waldrada is there.
 - Whether Lochlan's people were serving sailors in disguise or former ones. The draft canon gives the Assembly no fleet of its own.
 - Why hired privateers would carry Assembly badges: careless, or planted.
 - Who answers the captain if Ricberta has died.

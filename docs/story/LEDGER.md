@@ -16,7 +16,8 @@ Next number: 539. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q538, the last part.** Chapter 5: what does Hedron say over the badge if Waldrada is dead?
+- **Q539.** Chapter 5: what does the company do with the cargo?
+- Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
 - Chapter 5: why would hired privateers carry Assembly badges (Q537)? Careless, or planted?
@@ -3001,6 +3002,14 @@ Asked which weapon:
 > “Ugh, these are no buccaneers. And this explains their hardiness too. These were members of the Naval Second Division. We went through the same basic training.” She takes the badge and briefly holds it close.
 
 *Note:* new to canon: the Assembly's Naval Second Division, and that Waldrada went through the same basic training.
+
+### Q538, the last part: Hedron and the badge (2027-01-01)
+
+*What does Hedron say over the badge if Waldrada is dead?*
+
+> “Interesting accoutrements for our seafaring friends here. The Assembly is either less interested in peace than we thought or someone has a vested interest in making it appear that way.”
+
+*Note:* that someone else set it up is only Hedron's suspicion. In canon the Assembly sent them (Q529).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
