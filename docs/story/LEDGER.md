@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 587. Move a question to "Answers" when Nick answers it.
+Next number: 588. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q586.** Chapter 10: once they're inside and the gate shuts, who meets them, and what does that person say?
+- **Q587.** Chapter 10: what is Vashti's military leader's name, and what does he tell them on the way to the palace?
+- Chapter 10: why did his soldiers stay inside the gate while the envoy was attacked (Q586)?
 - **Q585, two words.** What does Eunice call the Avatar instead of "Milord"? The player chooses the Avatar's gender, and the game can't swap a word by it (the same problem as Q489). And is "ay" meant to be "aye"?
 - Chapter 10: how are the fanatics "treacherous" (Q583)? Were they part of the envoy, or people it trusted? And who is the lead diplomat: no name yet (TK).
 - Chapters 12 and 13: the draft has the company fight the lords' own guards at Vashti. After Q583 the lords are on its side. Ask when the rounds reach chapter 12.
@@ -3490,6 +3491,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Eunice says, “Milord, we are surrounded, and I don't know that we're in time.” The Avatar says “ay, we'll cover for the envoy, we should have more support inside the gates.”
 
 *Note:* so the goal is to cover the envoys and get inside the gates. "Milord" and "ay" stay as he wrote them until he answers; both have been raised with him. Claude's reading: "the envoy" here is the diplomat's surviving party.
+
+### Q586: who is waiting inside (2027-01-01)
+
+*Once they're inside and the gate shuts behind them, who meets them, and what does that person say?*
+
+> The military leader is waiting inside, he escorts them to the secure palace.
+
+*Note:* what he says is still open (Q587). Claude's reading, not confirmed: he serves the town's lords, and the palace is theirs. The palace is new.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

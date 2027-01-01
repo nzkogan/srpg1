@@ -17,7 +17,8 @@ What is Nick's:
 - At the gate: “An envoy from the lords; the lead diplomat is murdered by treacherous fanatics in front of the party and the battle begins” (Q583).
 - The lead diplomat's only line: “I received word that I would be entertaining a party from the capital, it is good to see you all in one piece. Welcome to the land of Vashti! We look forward to opening our doors- (clubbed in head)” (Q584). The stage direction is his, so the killers carry clubs.
 - Eunice reacts first: “Milord, we are surrounded, and I don't know that we're in time.” The Avatar: “ay, we'll cover for the envoy, we should have more support inside the gates.” (Q585). So the company is surrounded, and its goal is to cover the envoys and get inside. "Milord" and "ay" are both waiting on him.
-- Who meets them once they're inside and the gate shuts is asked (Q586).
+- Inside: “The military leader is waiting inside, he escorts them to the secure palace.” (Q586).
+- His name, and what he tells them on the way, is asked (Q587).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -191,6 +192,18 @@ screen, for about two seconds. Then the first reaction (Q585). The line is cut a
 **Who is sure to be there.** The Avatar (their death ends the game), Hedron (he never dies) and Eunice (she has only just joined), so Q585's two speakers need no
 stand-ins. It also settles that she joins before the battle. Anyone else who speaks would need a stand-in for players who have lost them.
 
+### The military leader (Q586; suggestions, nothing built)
+
+Nick's: he's Vashti's military leader, he waits inside, and he takes them to "the secure palace". Read as the lords' man, and the lords' palace. The palace is new, and "secure" suggests the rest of the town isn't.
+
+- **He can take over the old draft's captain.** That captain was the gate's boss, with a lance, no name and no lines. The Unstained's killer is the boss now, so the captain is free. Nothing in canon is lost.
+- **He can be the one they face in chapter 12.** The draft's boss there is an unnamed veteran of "the lord's household guard", level 21, guarding the town's seat. So the man who let them in could be the
+  man who tries to keep the Diadem out. It needs a reason for him to turn against them, such as the occupation. Nick's call, when the rounds get there.
+- That battle is won by taking the seat, so he could survive it. The draft allows no talking on that map, because the Unstained won't talk. He isn't one of them, so that could change.
+- **His soldiers never came out.** He was waiting just inside while the envoy was clubbed and the company fought. Either he was ordered to keep the gate shut, or he was afraid of the plague, or he knew. Any of
+  these works, and the company would notice.
+- He'd need a portrait and a row in the workbook. The walk to the palace can be a scene over a backdrop, with no map.
+
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
@@ -256,11 +269,11 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Who meets them inside, and what do they say? (Q586)
+- What is the military leader's name, and what does he tell them on the way? (Q587)
+- Why did his soldiers stay inside? Is he the lords' man, and is the palace theirs?
 - What does Eunice call the Avatar instead of "Milord"? Is "ay" meant to be "aye"? (Q585)
 - Who is the lead diplomat (TK), and how were the fanatics "treacherous"?
 - Does he agree the fighters are the Unstained's?
-- Who or what is the "support inside the gates" (Q585), and does it come out to help?
 - In time for what (Q585)?
 - Who tells Eunice about the cure, in the B support talk? None of her support talks is written.
 - Parked until chapter 12: does Waldrada leave at all?
