@@ -16,8 +16,9 @@ the pillar crumbles and buries him" (Q561). "It's supernatural, it doesn't need 
    when they exist and keep its coded poses when they don't.
 2. **The other character models.** Nick's PC has more than this branch does (GitHub branch `backup/nick-pc-2026-12-28`, `game/assets/chars/`). Ask Nick before
    bringing them in. A file is picked up by name alone: `jost.glb` is worn by `u_jost`.
-3. **The pillar**, in place of `game/scripts/stage_pillar.gd`'s drums and blocks: carved stone, breaking ground, rubble, dust. Keep `setup`, `prepare_crumble`
-   and `crumble_at`, because the stage runs them on its own clock.
+3. **The pillar**, in place of `game/scripts/stage_pillar.gd`'s drums and blocks: carved stone, breaking ground, rubble, dust. Keep `setup`, `prepare_crumble`,
+   `crumble_at`, `shake_at` and `covered_at`, because the stage runs them on its own clock. Keep the order too: cracks and a shudder, a lean, a break from the top
+   down, a heavy landing in dust, then quiet over the heap.
 4. **A model for Pintra.** TK: what does Pintra look like?
 5. **The ground it happens on.** TK: this waits for the lake's map.
 

@@ -35,6 +35,12 @@ Add `over 3` to the end of any of them to set how many seconds it takes.
 - The fallen are left out, as their lines are: any direction that names someone who has died is dropped.
 - A direction that can't be read is skipped with a warning. `test_scene_acting` reads and plays every script in the game, so a typo fails the tests.
 
+## The collapse
+
+Nick, on the first version: "Essentially, the pillar crumbling may need a little work" (2027-01-01). Now the pillar cracks and shudders, leans toward whoever it will
+bury, and breaks from the top down into uneven pieces that bounce and settle. A stump stays standing. The heap covers the body from feet to head, and the dust clears
+before the next beat. With nobody to bury and nowhere to lean, it comes straight down. He didn't say what was wrong, so the changes are Claude's guess.
+
 ## The try-outs
 
 `game/dialogue/tryouts/` holds scripts that nothing in the campaign plays. Run `scenes/acting_demo.tscn` by itself to watch one (it starts again when it ends);

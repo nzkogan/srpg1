@@ -10,6 +10,5 @@
 @ fall Pintra to 6,4 & camera on pillar far over 1
 @ pause 0.8
 @ crumble pillar onto Pintra
-@ pause 0.5
 @ camera on 6,4 middle over 3
-@ pause 1
+@ pause 2

@@ -152,10 +152,19 @@ func _pillar() -> void:
 	check(a.position.is_equal_approx(Vector3(6.5, 0, 4.5)) and a.fallen and is_equal_approx(a.body.rotation.x, PI / 2), "down on the tile, on their face")
 	_play(st, ["crumble pillar onto A"])
 	st.advance(0.5)
-	check(a.visible, "still seen as it starts to come down")
+	check(a.visible and st.props["pillar"]._drums.all(func(d): return d["node"].visible), "it cracks and shudders first, still whole")
 	st.settle()
 	var p: Node3D = st.props["pillar"]
-	check(p._blocks.all(func(b): return st.to_local(b["node"].global_position).distance_to(a.position) < 1.5), "every block lands round them")
+	var heavy: Array = p._blocks.filter(func(b): return b["size"] > 0.38)
+	check(heavy.size() > 10 and p._blocks.any(func(b): return b["size"] < 0.15), "it breaks into big pieces and small ones")
+	check(p._blocks.all(func(b): return b["node"].position.y > 0.0 and b["node"].position.y < 1.6), "every piece ends in the heap, none in the air or the ground")
+	var bare := []
+	for k in 7:
+		var spot: Vector3 = a.transform * (a.body.transform * Vector3(0, 0.15 * k, 0)) - p.position
+		if p.heap_height(spot) < 0.34:
+			bare.append(k)
+	check(bare.is_empty(), "covered from feet to head (bare at %s)" % str(bare))
+	check(p._drums[0]["node"].visible and not p._drums[1]["node"].visible, "only a stump is left standing")
 	check(not a.visible, "buried")
 	_play(st, ["crumble pillar"])
 	check(st.problems.size() == 1, "it can only come down once")
@@ -207,7 +216,7 @@ func _screen() -> void:
 	root.add_child(k)
 	await process_frame
 	check(k._acting and k._stage.actors.has("Pintra"), "the try-out plays")
-	for i in 400:
+	for i in 800:
 		k._process(0.05)
 	check(not k._acting and k._margin.visible and not k._box.visible, "to its end, with no empty dialogue box")
 	k.advance()

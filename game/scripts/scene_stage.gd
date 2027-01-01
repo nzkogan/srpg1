@@ -403,15 +403,17 @@ func _do_crumble(d: Dictionary) -> Dictionary:
 	for a in actors.values():                             # anyone still standing on top comes down with it
 		if _tile_of(a.position) == under and a.position.y > p.position.y + 0.3:
 			a.position.y = p.position.y
-	var total: float = p.prepare_crumble(to - p.position) + 0.4
-	var dust := _dust(to, 22, 1.5)
-	var step := func(s: float):
+	# someone lying down stretches away from the tile they fell on: bury all of them, not just the feet
+	var along := Vector3.ZERO
+	if buried != null:
+		var head: Vector3 = buried.transform * (buried.body.transform * Vector3(0, 0.9, 0))
+		along = Vector3(head.x - to.x, 0, head.z - to.z) * 0.5
+		to += along
+	var total: float = p.prepare_crumble(to - p.position, along)
+	return _clip(d, total, func(s):
 		p.crumble_at(s)
-		_shake = 0.07 * clampf(1.0 - absf(s / total - 0.5) * 2.0, 0.0, 1.0)
-		_blow(dust, (s - total * 0.35) / (total * 0.65))
-	return _clip(d, total, step, func():
-		_sweep(dust)
-		if buried != null:
+		_shake = 0.075 * p.shake_at(s)
+		if buried != null and s >= p.covered_at:
 			buried.visible = false)
 
 func _ball(radius: float, colour: Color) -> MeshInstance3D:
