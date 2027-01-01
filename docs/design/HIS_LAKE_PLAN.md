@@ -94,7 +94,7 @@ old reward, Svyatogor's Grip, is named for a giant the earth couldn't bear.
 ## Back on the island with Pambo
 
 - Pambo speaks first: “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere” (Q563). The wording is left alone; he has been asked about it.
-- The Avatar answers, then turns to the company: “I see. I don't know if understand is the word, but certainly feel something. Team I think we've seen enough here by any reckoning. We ship off tomorrow.” (Q564). The wording is left alone; he has been asked about it.
+- The Avatar answers, then turns to the company: “I see. I don't know if understand is the word, but certainly feel something.” [TK: what the Avatar calls the company, if anything] “I think we've seen enough here by any reckoning. We ship off tomorrow.” (Q564). "Team" is to be replaced; the clipped "I" before "certainly" is deliberate (Q565).
 - So there is one evening left before they sail.
 
 Claude's reading of the order, not confirmed: the talk (Q441 to Q556) comes before the trial, and a short scene with him follows it. The draft has the whole talk after
@@ -117,7 +117,10 @@ How it could end: nothing in canon fixes a parting. What it has to leave in plac
 - If the company slew the Karkadann, the shining bird nests near him (Q437).
 - The next main chapter on the Diadem's road is Vashti Gate.
 
-## The last evening, on Pelagos (Q565, open)
+## The last evening, on Pelagos
+
+- First villager: “whatever you believe yourself capable of, Pambo believes in you tenfold” (Q565).
+- Second villager, something odd they've noticed: asked (Q566). It should plant one of the clues below.
 
 Claude's placing, not confirmed: the villagers talk about Pambo here. Pelagos is a fishing village on the next island; "the saint lives on the next island and they
 feed him" (workbook). So they know him by bringing him food.
@@ -201,7 +204,8 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 
 - Whether "Thank you" is Pintra's line (Q560).
 - Who condemned Pintra.
-- What a villager says about Pambo on the last evening (Q565).
+- What replaces "Team" in the Avatar's order (Q564).
+- What a second villager has noticed about Pambo (Q566).
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
