@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 548. Move a question to "Answers" when Nick answers it.
+Next number: 549. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q547.** Chapter 7: what does the Avatar do in front of the idol to Forneus (Q546)?
-- Chapter 7: does anyone notice that the Avatar's ring came off a statue of Haagenti (Q412) when they see the idol (Q546)?
-- Chapter 7: if Rinko escaped (Q374), what is he doing in a fight with Forneus and the hermits (Q545)?
+- **Q548.** Chapter 7: what do the hermits say when they see what the Avatar has done (Q547)?
+- Chapter 7: does anyone see the Avatar's ring glow at the idol (Q547)?
+- Chapter 7: if Rinko escaped (Q374), where is he now that the battle is in a flooded temple (Q547)?
 - Chapter 7: who is the hermit who speaks (Q542)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
@@ -3096,6 +3096,15 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 > The party finds the cave with an idol to Forneus
 
 *Note:* comes after "Noted" (Q544) and before the battle (Q545). Claude's link, not Nick's: the Avatar's ring came off a small statue of Haagenti (Q412).
+
+### Q547: what the Avatar does in front of the idol (2027-01-01)
+
+*What does the Avatar do in front of the idol?*
+
+> Their ring glows, they touch the idol, and an earthquake starts. The cave is something of a semi-underwater temple. Aqueous temples are notoriously sick in video games
+
+*Note:* the ring is the one from the Haagenti statue (Q412), so it answers to another of the 72. It stays whole here: it shatters after chapter 31 (Q448). The battle
+(Q545) moves from the docks into the temple.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

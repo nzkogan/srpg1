@@ -16,8 +16,8 @@
 - When the Avatar asks about the port, a hermit says: “The waves are gentle, but it has been many years since those who seek to rule have found it worth their while. You would do well to heed their lessons.” (Q542). The hermit has no name yet.
 - The Avatar answers: “Noted. I'll do a little more research before I take a swim.” (Q544)
 - What turns the hermits against the company: "The party finds the cave with an idol to Forneus" (Q546). Claude's link, not Nick's: the Avatar's ring came off a statue of Haagenti (Q412).
+- In front of the idol: "Their ring glows, they touch the idol, and an earthquake starts. The cave is something of a semi-underwater temple. Aqueous temples are notoriously sick in video games" (Q547). The ring stays whole; it shatters after chapter 31 (Q448).
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
-- Nothing else. Who is there and what happens are open.
 
 ## What is drafted
 
@@ -31,7 +31,7 @@
 
 | What | Now | Needs |
 |---|---|---|
-| Battle map | 14 by 10: raised land along the top and bottom, a blocked ruin in the middle, no water | Water, a quay and buildings in use, then a difficulty check |
+| Battle map | 14 by 10: raised land along the top and bottom, a blocked ruin in the middle, no water | The flooded temple (Q547), then a difficulty check |
 | World map | The game's map, the published map and its brief: the brief draws it "high and dry on the middle terrace" | Move or redraw it at the shore |
 | Anthe | A port "stranded above its own water"; its harbor is dry | Nick's call |
 | The coast | Three old shorelines, "each with a ruined harbor at the wrong altitude" | Follows from Anthe |
@@ -79,14 +79,21 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
   hard. Beaten, he goes under the water. "a god is never truly killed" (Q27), so he can come back among the 72 at level 34.
 - **Hermits:** Warlocks (attack magic) and a Bishop or two (healing), level 10 or 11, with one War monk so not all are mages. All three
   exist as enemies. They're strong against armor and fall quickly to a blade.
-- **Map:** needs water. Start from the harbor template `map_t_port` (piers, quays, warehouses). Forneus crosses the water, and the company holds the piers.
-- **Rinko, if he escaped:** he and his two men already appear only then. Put them on a quay with a boat, against the company. There's no third side in the rules.
+- **Map:** the cave, a half-flooded temple (Q547). The cave look and its template `map_t_cave` exist, and chapter 33 uses them.
+  - Water (`c`) stops everyone but fliers, so Forneus owns it. Shallows (`F`) let people on foot through, not riders or armor. Also there: bridges one tile wide,
+    pillars and rock, stairs, rubble, and low tunnels where fliers can't go, which would be the safe places from Forneus.
+  - The cave template's halls are mostly low tunnels. This map needs open halls, or Forneus can't move.
+  - Water that rises or falls doesn't exist. It would be a new rule, and systems are frozen, so the earthquake happens in the scene and the map starts flooded.
+  - Tiles change mid-battle only when a Sapper breaks a wall, and in the prologue.
+- **Who can go:** riders and armor would struggle with the shallows, so keep a dry way round.
+- **Rinko, if he escaped:** open. The docks no longer fit.
 - **Neith's Bow:** the looter boss carried it. Forneus could drop it.
 - **To change when it's built:** the looter, the map, the goal, `sc_d07` (it says the hermits don't fight) and `test_boss_runs.gd` (it uses Rinko here).
 
 ## Open
 
-- What the Avatar does in front of the idol (Q547), and whether anyone connects it with the ring.
+- What the hermits say when they see what the Avatar has done (Q548).
+- Whether anyone sees the ring glow.
 - Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.
 - What the Avatar finally reports to the crown.
@@ -94,6 +101,6 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).
-- What Rinko is doing there, if he escaped.
+- Where Rinko is, if he escaped.
 - What the silent do when a battle starts in their home.
 - Who speaks in the scenes before and after.
