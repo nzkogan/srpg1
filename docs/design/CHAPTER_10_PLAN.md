@@ -13,7 +13,8 @@ What is Nick's:
 - Valon introduces her: “I will go one further and lend you an aide, meet Eunice, one of the finest field doctors in our ranks. Lean on her as you would one of your own, she will be held to that standard.” (Q579; typed "led").
 - Eunice, in front of Valon: “Pleased to meet all of you. I look forward to our journey together.” (Q580).
 - On the road, out of Valon's hearing, someone asks her what happens to the sick. She says: “The plague cares not whether man is mighty or meek, they all fall the same. I have tended many wounds, and brought those near death back to life, but the plague carries on, unyielding. Underestimate it at your own peril.” (Q581). She doesn't answer the question itself.
-- Whether anyone tells her there's a cure is asked (Q582).
+- Nobody tells her there's a cure yet: “They wait to tell her there's a cure until she's more established in the party; could reasonably be like a B tier support conversation” (Q582).
+- Who meets the company at the gate, and what they say, is asked (Q583).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -126,14 +127,30 @@ Emmerich, a clerk who joins in chapter 2 without a scene, still has no entrance 
 - Hedron never dies, so he always hears Valon's speech knowing a cure exists. If he says nothing, a player who did Buko will notice. Either he speaks, or his silence is meant.
 - Who can ask Eunice: the Avatar and Hedron are always there. Anyone else's question needs a second version.
 
-Versions the road scene would need if someone tells her (or visibly doesn't):
+The cure comes out later, in a B support talk (Q582), so the road scene needs one version. It mustn't point at the secret, or players who skipped the Dove Colony would be lost.
 
-1. **They did the Dove Colony.** The Avatar has the spare roots, and the company has seen it work. Anyone who was there could speak.
-2. **They skipped it.** Only Hedron knows, or Jost, who knows where it grows. Nobody has proof or a root. The side chapter stays open, so this could send the player there.
-3. **Nobody says anything.** One scene does for everyone, if the silence is never pointed at. Showing the Avatar's hand go to a pocket needs version 1 and a plain one.
+- Who tells her isn't decided. Hedron always knows and never dies. The Avatar, Jost or Ricberta would know only if they did the side chapter (Jost knows either way, if he's there).
+- Support talks are optional. A player may never see it, so no later scene can assume she knows.
+- Hedron still hears Valon's speech knowing a cure exists. The talk could be where he explains why he kept quiet.
 
-Hedron can speak in every version, since he never dies. A scene can already check an answer, a beast's fate or who's in the company, but not whether a side chapter was won, so
-telling 1 from 2 needs one small check added to the scene player. It isn't a battle rule.
+### The town, the faithful and the lords (checked 2027-01-01; all workbook or draft)
+
+**The town.** One road leads in from the west, squeezed to a single lane in places by old lava. The last stretch is ash with bad air. Then a wall with one gate. The soil is so good that people
+farm it in spite of the air. The region is known for its medicine: hospitals with wards, and surgical and optical instruments sold up the trade road. A family of smiths has worked the same forge
+for generations and "treats the war as weather". So a plague doctor like Eunice may know the place by reputation, and its hospitals could help explain why it's healthy.
+
+**The Unstained.** Modelled on the Donatists, Christians in Roman North Africa who held that a priest who had given in to persecutors couldn't give a true sacrament, so it had to be done again.
+
+- A sacrament from guilty hands is void, and has to be "re-made clean".
+- They keep no feast days: every calendar was kept by guilty hands.
+- They won't talk to outsiders. The draft allows no talking on their maps.
+- No leader, dress, greeting or ritual is described. Others call them "washers", so washing is a fair guess, but it's only a guess.
+
+**The lords.** They "hosted the experiments" and "still hold office". Nobody is named. Nothing says what the experiments were, who ran them or on whom. The only trace is a sealed building under the
+town with records in it, and a shrine built on top (The Buried Works, a side chapter that opens after this one).
+
+**At the gate.** Valon expects the lords to be "amenable" and the "fanatics" not (Q576). If one of the Unstained answers the gate and speaks, that bends the draft's rule that they never talk to
+outsiders, so it should be worth it. If it's a lord or a lord's servant, someone is opening the door that the faithful want shut.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
 
@@ -198,9 +215,10 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Does anyone tell Eunice there's a cure, or why do they keep quiet? (Q582)
-- Who asks her?
-- Does Hedron bring up silkroot?
+- Who meets the company at the gate, and what do they say? (Q583)
+- Who tells Eunice about the cure, in the B support talk? None of her support talks is written.
+- Parked until chapter 12: does Waldrada leave at all?
+- Who asks Eunice about the sick?
 - Does she join before the battle (Claude's reading) or after?
 - Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?

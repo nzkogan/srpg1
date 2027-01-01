@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 583. Move a question to "Answers" when Nick answers it.
+Next number: 584. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q582.** Chapter 10, on the road to Vashti: does anyone tell Eunice there's a cure (silkroot, Q426), and what do they say, or why do they keep quiet?
+- **Q583.** Chapter 10: who meets the company at Vashti's gate, and what do they say?
+- Who tells Eunice about the cure in the B support talk (Q582)? And all of her support talks: none is written.
+- Parked until chapter 12: does Waldrada leave at all? Her leaving comes from the workbook, not from any recorded answer (checked 2027-01-01). He asked why she does.
 - Chapter 10: who asks Eunice about the sick, and does anyone say what happens to them? She doesn't answer that (Q581).
 - Chapter 10: does Hedron say anything about silkroot (Q426) when Valon talks of the plague (Q576)? He knows of it whether or not the company went to the Dove Colony.
 - Does Eunice join before the battle at Vashti or after it? Does she ever join on the Assembly's road?
@@ -3453,6 +3455,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > The plague cares not whether man is mighty or meek, they all fall the same. I have tended many wounds, and brought those near death back to life, but the plague carries on, unyielding. Underestimate it at your own peril.
 
 *Note:* she doesn't say what happens to the sick; he has been told. Claude's reading: she hasn't heard of silkroot, or doesn't believe in it. Who asks isn't said.
+
+### Q582: when Eunice hears of the cure (2027-01-01)
+
+*Does anyone tell Eunice there's a cure? If so, what do they say, and if not, why do they keep quiet?*
+
+> They wait to tell her there's a cure until she's more established in the party; could reasonably be like a B tier support conversation
+
+*Note:* so nobody tells her on the road. She stays in the company for good. Who tells her isn't decided. Support talks are optional, so no later scene can assume she knows.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
