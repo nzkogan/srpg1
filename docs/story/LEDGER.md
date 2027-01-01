@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 542. Move a question to "Answers" when Nick answers it.
+Next number: 543. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q541.** Chapter 7: what does the crown want audited at a ruined harbor (Q540)?
+- **Q542.** Chapter 7: what happens when the Avatar tries to ask the hermits about the port (Q541)?
+- Chapter 7: what does the Avatar finally report to the crown (Q541)?
+- Chapter 7: the workbook has this harbor stranded high above the sea, because the land rose. Does the crown not know, or does Nick want the water back (Q541)?
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
@@ -3026,6 +3028,14 @@ Asked which weapon:
 > To audit on behalf of the crown
 
 *Note:* read, not confirmed: this is the same audit contract that put the Avatar on the road (Q349), so the crown gave it. Canon never said who did.
+
+### Q541: what the crown wants to know (2027-01-01)
+
+*What does the crown want audited at a ruined harbor?*
+
+> To see if the infrastructure exists to restore the port and increase trade, it's currently underutilized.
+
+*Note:* Claude's reading, not confirmed: a working port would threaten Filus and the Tigers, and end the hermits' life there. In the workbook the harbor is on the middle terrace, high above the waterline, so ships can't reach it.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

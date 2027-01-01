@@ -7,6 +7,8 @@
 
 - If Rinko got away on the grain road, he's here: "at the Stranded Harbour, he's working for the Tigers now" (Q374), with more enemies (Q373).
 - Why the company goes: "To audit on behalf of the crown" (Q540)
+- What the crown wants to know: "To see if the infrastructure exists to restore the port and increase trade, it's currently underutilized." (Q541) Claude's reading, not confirmed: a working port would
+  threaten Filus and the Tigers, and end the hermits' life there.
 - Nothing else. Who is there and what happens are open.
 
 ## What is drafted
@@ -37,7 +39,10 @@
 
 ## Open
 
-- What the crown wants audited at a ruined harbor (Q541).
+- What happens when the Avatar tries to ask the hermits about the port (Q542).
+- What the Avatar finally reports to the crown.
+- Whether the crown knows the sea has left. In the workbook this harbor sits on the middle terrace, high above the waterline, because the land rose. The
+  name means it: no ship can reach it. Anthe, on the road there, is a port in the same trouble.
 - Whether it's the same contract that put the Avatar on the road (Q349).
 - What the scavengers want, and whether they stay if Rinko is the one in charge.
 - What the silent do when a battle starts in their home.
