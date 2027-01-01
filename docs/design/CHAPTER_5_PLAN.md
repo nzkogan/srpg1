@@ -28,7 +28,9 @@
    Lochlan, coming aboard, has the last line: “We've landed ourselves a big one today boys! Let's treat her real tenderly.” (Q536)
    If Ricberta has died, a second script plays (`<scene_id>.without_u_ricberta.txt`). TK: who answers the captain then, and what do they say?
 2. The battle: privateers board. As it is today.
-3. Scene after the battle: "They find assembly badges on their corpses" (Q537) TK: who finds them, and everything anyone says (Q538).
+3. Scene after the battle: "They find assembly badges on their corpses" (Q537) "Waldrada generally finds it. Hedron recognizes it if she's dead." (Q538) So it has two versions:
+   - Waldrada finds the badge. TK: what she says.
+   - If she's dead (`<scene_id>.without_u_waldrada.txt`), Hedron recognizes it. TK: what he says. He never dies (Q522), so he's always there.
 
 ## How the attack fits the map as it is (checked 2027-01-01, nothing changed)
 
@@ -66,7 +68,7 @@ Nick has said he dislikes reinforcement spam, so few per wave, and fliers only f
 
 ## Open
 
-- Who finds the badges, and what they say (Q538).
+- What Waldrada says when she finds the badge, and what Hedron says if she's dead (Q538).
 - Why hired privateers would carry Assembly badges: careless, or planted.
 - Who answers the captain if Ricberta has died.
 - Whether anyone says outright that it's for an army. The captain only hints (Q531).

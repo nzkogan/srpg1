@@ -16,7 +16,7 @@ Next number: 539. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q538.** Chapter 5: who finds the badges (Q537), and what do they say?
+- **Q538, the rest.** Chapter 5: what does Waldrada say when she finds the badge (Q537)? Then what Hedron says, if she's dead.
 - Chapter 5: why would hired privateers carry Assembly badges (Q537)? Careless, or planted?
 - Chapter 5: is the line about the ship feeding the captain's town for a month (Q530) still wanted? His reply (Q533) leaves it out.
 - Chapter 5: what are the captain's name and his town?
@@ -2983,6 +2983,14 @@ Asked which weapon:
 > They find assembly badges on their corpses
 
 *Note:* so there is a scene after the battle. Why they'd carry badges isn't said.
+
+### Q538: who finds the badge (2027-01-01)
+
+*Who finds the badges, and what do they say?*
+
+> Waldrada generally finds it. Hedron recognizes it if she's dead.
+
+*Note:* Waldrada is she. Hedron never dies (Q522), so one of the two is always there. What each says is still open.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
