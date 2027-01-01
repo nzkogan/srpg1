@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 505. Move a question to "Answers" when Nick answers it.
+Next number: 506. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q504.** How does Jost answer "What's your name? And what brings you here?" (Q503)? (A TK in `sc_d03_camp`.)
+- **Q505.** How does the company find out at camp that the Tigers hired the gang? Jost doesn't mention them (Q504). (A TK in `sc_d03_camp`.)
 - `sc_d03_post` plays before the camp scene and says "The Tigers hired Jost's gang and stiffed them." If nobody talked to Jost, that gives away his name
   and his reason before the Avatar asks (Q503). Should it play only when the Avatar won him over in the battle?
 - Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
@@ -2654,6 +2654,12 @@ line ends with a full stop.
 *What does the Avatar say to Jost?*
 
 > What's your name? And what brings you here?
+
+### Q504: how Jost answers (2027-01-01)
+
+*How does Jost answer?*
+
+> My name is Jost, and I am looking to lend my skills. As you may have seen, I am recently…unemployed, if you can call it that.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
