@@ -6,7 +6,9 @@ What is Nick's:
 - The Diadem's government sends the company: “Ah let's do number 1 but have the government send them, Filus gave them a positive recommendation” (Q573). This changes his first answer, “I think Filus has to send them to Vashti
   based on some sort of national crisis occurring” (Q572). So Filus only recommended them.
 - The order: “Work with leadership there to establish a refuge for the healthy” (Q574).
-- General Valon gives it (Q575). What they say is asked (Q576).
+- General Valon gives it (Q575): “Good afternoon. You have received strong commendations, and you now have a commensurate task of national importance. The plague has begun to accelerate, spreading throughout the land. We must ally ourselves with those that remain vital so that we can save all those we can. The Vashti have historically been difficult to work with; you will handle that difficulty. Their lords should be amenable; their fanatics, less so.” (Q576)
+- So the "leadership" is the town's lords, and the "fanatics" are read as the Unstained.
+- Who answers, and what they say, is asked (Q577).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -54,14 +56,14 @@ comes from the workbook.
   decides. People with power would come first.
 - **The danger comes with it.** Filling a town that's safe because it's shut is how the plague gets in.
 
-"Leadership there" could mean two different groups, and the workbook names neither:
+"Leadership there" is the lords (Q576). The workbook names nobody in either group:
 
 | Who | Would they work with the company? |
 |---|---|
 | The Unstained, the faith. They call themselves "the Unstained"; others say "Vashti men", or "washers" as an insult. No leader, title or council is given | No. They won't talk to outsiders, and they take no sacrament from guilty hands |
-| The town's lords, who hosted "the experiments" and "still hold office" | Probably. They're the officials a government would write to, and the ones the Unstained call guilty |
+| The town's lords, who hosted "the experiments" and "still hold office" | Yes, Valon expects: "Their lords should be amenable" (Q576). They're the officials a government would write to, and the ones the Unstained call guilty |
 
-So following the order could put the company on the side of the lords against the faithful, without knowing it. That would also explain how a peaceful order ends in a fight at a shut gate,
+So following the order puts the company on the side of the lords against the faithful. Valon says so openly, but not why the faithful object. That would also explain how a peaceful order ends in a fight at a shut gate,
 which nothing explains yet.
 
 ### General Valon (Q575)
@@ -75,6 +77,12 @@ Nick's: "General Valon" gives the order. Everything else here is checking or sug
 - Suggestion: Valon could be the face of the Act 2 draft, which names nobody for any of these: who commands the occupation in chapters 12 and 13, whose orders Waldrada won't carry,
   and who reads out the crown's writ in chapter 11. She "serves the state that beat her country" (workbook), so a general of that state is the natural person for her to refuse.
 - Not known: how Valon knows Filus, whose soldiers are on loan in the south (Q480), and whether they know of the crown's silkroot (Q486).
+- The speech (Q576) never says "refuge". Nick has been asked whether it should. If it stays out, the company goes in knowing less than the player has been told here, and the
+  refuge can come as a surprise at the gate.
+- "those that remain vital" can mean the healthy or the useful, which is worth keeping unclear.
+- "The Vashti" for the townspeople is new. Until now Vashti was the town, and others call the Unstained "Vashti men", so the two could be confused: Valon means the whole town.
+- If Waldrada is alive she hears this speech. Nothing is written for her.
+- Who is sure to be there to answer: the Avatar and Hedron. Anyone else may have died, and a line of theirs would need a second version.
 - Valon would need a portrait, a row in the workbook and a scene before the battle. Not added yet.
 
 What canon says about how it's governed, which is little: it's a crown passed down by "crowned succession", against the Assembly's elected leader. No council, minister or
@@ -93,8 +101,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does General Valon say to the company? (Q576)
-- Which leadership are they to work with?
+- Who answers Valon, and what do they say? (Q577)
+- Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?
 - Who holds it, and who are they fighting?

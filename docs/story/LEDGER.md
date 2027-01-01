@@ -11,14 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 577. Move a question to "Answers" when Nick answers it.
+Next number: 578. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q576.** Chapter 10, Vashti Gate: what does General Valon say to the company when giving the order (Q574, Q575)?
+- **Q577.** Chapter 10, Vashti Gate: who answers General Valon (Q576), and what do they say?
+- Chapter 10: should Valon mention the refuge (Q574)? The speech leaves it out. Asked.
 - Is General Valon also the one in charge of the occupation in Act 2, or the one who reads out the writ in chapter 11? Claude's suggestion, not his.
-- Chapter 10: which leadership are they to work with (Q574), the Unstained's or the town's lords? And how does a peaceful order end in a fight at the gate?
+- Chapter 10: how does the order end in a fight at the gate?
 - Chapter 10: why is nobody sick in Vashti (Q573)?
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
@@ -3398,6 +3399,15 @@ he picks.
 > General Valon
 
 *Note:* the first half only; what Valon says is Q576. New to canon, and the first named person in the Diadem's government. They, until he says otherwise.
+
+### Q576: General Valon's speech (2027-01-01)
+
+*What does General Valon say to the company?*
+
+> Good afternoon. You have received strong commendations, and you now have a commensurate task of national importance. The plague has begun to accelerate, spreading throughout the land. We must ally ourselves with those that remain vital so that we can save all those we can. The Vashti have historically been difficult to work with; you will handle that difficulty. Their lords should be amenable; their fanatics, less so.
+
+*Note:* the "leadership" of Q574 is the town's lords; the "fanatics" are read as the Unstained. Valon doesn't mention the refuge. "The Vashti" for the people is new: before this
+Vashti was only the town, and "Vashti men" a common name for the Unstained.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
