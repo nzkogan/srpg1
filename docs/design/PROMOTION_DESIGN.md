@@ -236,6 +236,8 @@ barracks lists them under "Other deeds" with progress.
   - **The grain road pays by the wagon** (Nick, 2026-12-31, ledger Q492): `maps.cargo_pay` = `0|0|1000|2000`, the gold for 0, 1, 2 and 3 wagons
     across, once, on top of the map's income. A map with `cargo_pay` goes on until every wagon still on it is across, and is lost only when none can
     be (`cargo_needed` is 1 there now). The goal line shows the count and what it's worth. GUESSES: a crown is one gold, and it comes on top.
+  - **The bandits go after the wagons** (Nick, 2027-01-01, ledger Q495): `maps.enemies_after` = `cargo`. They strike a wagon if they can reach one,
+    fight whoever is in reach if not, and otherwise take the road to the nearest wagon. DRAFTED: one more bandit on the east side.
   - Maps with the older "escort" shape and no cargo (x11) are unchanged.
   - **The Drowned March (m21) escorts people** (Nick, 2026-12-22, ledger Q265 and Q266): Orion and five civilians,
     `cargo_units.person = yes`, so the screen says civilians. Orion is `must_survive`: if he dies the map is lost. It is

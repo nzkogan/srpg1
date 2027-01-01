@@ -3296,6 +3296,8 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 		var marked := _marked_pids()
 		if not marked.is_empty():
 			best = _best_attack(attacker, weapon, reach, occupied, inst, marked)       # the Huma's mark draws every enemy
+	if best.is_empty() and _after_cargo():
+		best = _best_attack(attacker, weapon, reach, occupied, inst, unit_positions.keys().filter(_is_cargo))
 	if best.is_empty():
 		best = _best_attack(attacker, weapon, reach, occupied, inst, unit_positions.keys())
 
@@ -3452,6 +3454,9 @@ func _rout_off(inst: Dictionary) -> Array[String]:
 ## No target within reach this turn: walk to the reachable free tile closest
 ## (by straight-line tiles) to the nearest player unit.
 func _enemy_advance(inst: Dictionary, reach: Dictionary, occupied: Dictionary) -> void:
+	if _after_cargo():
+		_advance_on_cargo(inst, reach, occupied)
+		return
 	var best_dest: Vector2i = inst.pos
 	var best_d := 999999
 	for dest in reach:
@@ -3460,6 +3465,29 @@ func _enemy_advance(inst: Dictionary, reach: Dictionary, occupied: Dictionary) -
 		for pid in unit_positions:
 			var d := _distance(dest, unit_positions[pid])
 			if d < best_d or (d == best_d and reach[dest] < reach.get(best_dest, 0)):
+				best_d = d
+				best_dest = dest
+	_enemy_move(inst, best_dest)
+
+## Whether this map's enemies want the cargo more than the company (maps.enemies_after = cargo), and some is still on the map.
+## The grain road's bandits were hired to stop the wagons (story ledger Q366; Nick, 2027-01-01).
+func _after_cargo() -> bool:
+	return map_row.get("enemies_after") == "cargo" and _cargo_remaining() > 0
+
+## The same walk, but toward the nearest cargo, by the road rather than as the crow flies (a river may lie between).
+func _advance_on_cargo(inst: Dictionary, reach: Dictionary, occupied: Dictionary) -> void:
+	var mtype: String = inst.archetype.get("movement_type", "infantry")
+	var best_dest: Vector2i = inst.pos
+	var best_d := 999999
+	for pid in unit_positions:
+		if not _is_cargo(pid):
+			continue
+		var road := _compute_reachable(unit_positions[pid], 999, mtype)
+		for dest in reach:
+			if dest != inst.pos and occupied.has(dest):
+				continue
+			var d := int(road.get(dest, 999998))
+			if d < best_d or (d == best_d and int(reach[dest]) < int(reach.get(best_dest, 0))):
 				best_d = d
 				best_dest = dest
 	_enemy_move(inst, best_dest)

@@ -471,12 +471,12 @@
     "scene_id": "sc_d03_pre",
     "chapter_id": "ch_d03",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|u_tancred|u_sigrun",
+    "speaker_ids": "u_avatar|u_tancred|u_sigrun|u_ricberta",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "Three wagons of grain, \"duly paid for by a powerful merchant who frequently lends money to the crown\" (NICK, ledger Q468), and one bridge a wagon can cross. Tancred is here. DRAFTED, and partly out of date: see the script.",
+    "summary": "Three wagons of grain, \"duly paid for by a powerful merchant who frequently lends money to the crown\" (NICK, ledger Q468), and one bridge a wagon can cross. A stray arrow misses the company; Ricberta sees it and calls them to arms, and the Avatar puts everyone by the wagons (NICK, ledger Q493, Q495). The talk before the arrow is DRAFTED and out of date: see the script.",
     "status": "drafted",
-    "word_count": "99",
+    "word_count": "157",
     "depends_on_named": null
   },
   {

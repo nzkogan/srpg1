@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 496. Move a question to "Answers" when Nick answers it.
+Next number: 497. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q495.** Who speaks first after the arrow lands, and what do they say?
-- Should the bandits go after the wagons? The auto-player saves all three in 29 of 30 tries (Q492). Waiting for Nick.
+- **Q496.** What does the bandits' boss shout back?
+- **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
+- Does "the first wave" (Q495) mean the bandits already in sight? Read that way: no reinforcements were added.
 - Nobody in Minix says the terms: 2,000 for three wagons, 1,000 for two, nothing for one (Q492). Who does? (A TK in `sc_d03_minix`.)
 - What happens if all three wagons are lost (Q492)? For now the battle is lost, as before.
 - Are crowns (Q490) the same as the game's gold (Kest asks for "200 gold", Q471)? Canon had no coin called a crown. The game counts them the same for now, which is a guess.
@@ -38,7 +39,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
-- What else is said on the road before the battle? The wagons go to the capital (Q489). (`sc_d03_pre`, all Claude's draft; five lines are marked out of
+- What else is said on the road before the battle? The wagons go to the capital (Q489). (`sc_d03_pre`, all Claude's draft; six lines are marked out of
   date since Q468.)
 - Does the camp scene end on Kest's pork line (Q476)? A guess: Hedron doesn't answer.
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
@@ -2581,6 +2582,15 @@ Nick, when told the boss carries an axe and a bow only hits from two tiles away:
 > The arrow can be a cutscene, doesn't need to literally be on a square that close
 
 *Note:* read as: the shot happens in the scene before the battle, from any distance, and the boss keeps the axe in the battle.
+
+### Q495: who speaks after the arrow (2027-01-01)
+
+*Who speaks first after the arrow lands, and what do they say?*
+
+> Yes to both. Ricberta notices the arrow and shouts "Comrades, at arms! Arrows!" Then the Avatar shouts "Everyone into position by the wagons! Defeat the first wave, then we'll find their leader!
+
+*Note:* "Yes to both" answers two questions about the battle: the bandits should go after the wagons, and their boss should be harder to catch.
+Both are built. GUESS: "the first wave" is the bandits already in sight, not reinforcements, which he generally dislikes.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

@@ -38,6 +38,7 @@ func _initialize() -> void:
 		var hp_lost := 0
 		var notes: Dictionary = {}
 		var across: Dictionary = {}         # cargo units delivered -> how many wins
+		var runners := {"caught": 0, "got away": 0}      # a boss who runs (encounter_spawns.runs_within)
 		for s in seeds:
 			root.get_node("GameState").reset()
 			var m: Node = load("res://scenes/%s.tscn" % map_id).instantiate()
@@ -57,6 +58,8 @@ func _initialize() -> void:
 				wins += 1
 				turns += int(r["turns"])
 				across[m.delivered.size()] = int(across.get(m.delivered.size(), 0)) + 1
+			for e in m.enemies.filter(func(x): return x.has("runs_within")):
+				runners["caught" if e.defeated and not e.get("got_away", false) else "got away"] += 1
 			fallen += r["fallen"].size()
 			hp_lost += int(r["hp_lost_pct"])
 			for p in r["fallen"]:
@@ -67,6 +70,8 @@ func _initialize() -> void:
 			("%.1f" % (float(turns) / wins)) if wins > 0 else "-", hp_lost / seeds, fallen, ", ".join(notes.keys().map(func(k): return "%s x%d" % [k, notes[k]]))])
 		if across.keys() != [0] and not across.is_empty():
 			print("  cargo delivered: %s" % ", ".join(across.keys().map(func(k): return "%d in %d wins" % [k, across[k]])))
+		if runners["caught"] + runners["got away"] > 0:
+			print("  the boss who runs: caught %d, got away %d" % [runners["caught"], runners["got away"]])
 	quit()
 
 func _raise(uid: String, level: int, sword: String) -> void:

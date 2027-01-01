@@ -33,7 +33,8 @@ grain road (`map_d03`).
 Nick, 2026-12-24 (Q373): "the boss does try to escape, he drops a member card to a secret shop later in the game. If he gets
 away there are more enemies in a later map". Built because Nick decided it, though systems are otherwise frozen.
 
-- The boss holds the bridge until anyone in the company is within 4 tiles, or until hurt. Then he stops fighting and runs,
+- Nick, 2027-01-01 (Q495), wants him harder to catch. DRAFTED: he starts three tiles nearer his way out, a few steps east of the bridge.
+- The boss stands his ground until anyone in the company is within 4 tiles, or until hurt. Then he stops fighting and runs,
   a full move a turn, for the north-east corner. That takes him past the ford, so "flank him" (Q372) is good advice.
 - Caught: the member card drops. Reaching the corner, or still being on the field when the map is won, counts as away.
 - `flag_d03_boss` is set to `caught` or `escaped` when the map is won, never before.

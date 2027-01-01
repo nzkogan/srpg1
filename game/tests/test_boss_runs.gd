@@ -33,7 +33,7 @@ func _initialize() -> void:
 	var b := _boss(m)
 	var home: Vector2i = b.pos
 	m._enemy_act(b, rng)
-	check(b.pos == home, "with nobody near, the boss holds the bridge")
+	check(b.pos == home, "with nobody near, the boss stays put")
 	m.unit_positions["u_avatar"] = home + Vector2i(0, 4)
 	m._enemy_act(b, rng)
 	check(b.pos != home and m.enemy_log[-1] == "The Ford captain runs for it.", "with the Avatar 4 tiles off, the boss runs")
@@ -42,7 +42,7 @@ func _initialize() -> void:
 	while not b.defeated and turns < 10:
 		m._enemy_act(b, rng)
 		turns += 1
-	check(turns == 4 and b.get("got_away", false), "the boss doesn't stop, and is gone in 4 turns (%d)" % turns)
+	check(turns == 3 and b.get("got_away", false), "the boss doesn't stop, and is gone in 3 turns (%d)" % turns)
 	check(m.enemy_log[-1] == "The Ford captain gets away." and m.enemy_log[-2] == "The Ford captain runs for it.", "and the enemy turn says so (%s)" % m.enemy_log[-1])
 	check(not gs.has_flag("flag_d03_boss"), "nothing is settled until the map is won")
 	m.map_won = true

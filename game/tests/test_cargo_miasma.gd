@@ -256,6 +256,7 @@ func _run() -> void:
 	check(m.map_won and not m.map_lost, "once it goes too, the battle ends with the one that got through")
 	m.queue_free()
 	await process_frame
+	await _after_the_wagons()
 	await _wagon_pay()
 
 	# enemies attack cargo like any unit
@@ -373,6 +374,28 @@ func _run() -> void:
 	check(shown.contains("[x] miasma walked") and shown.contains("[x] delivery"), "earned ones are ticked")
 	check(not shown.contains("not recordable yet") or not shown.contains("dispersal"), "(the untracked ones aren't listed)")
 	bar.free()
+
+## The grain road's bandits want the wagons (maps.enemies_after = cargo; Nick, story ledger Q495).
+func _after_the_wagons() -> void:
+	_reset()
+	var m = await _setup("map_d03", ["u_dietmar"], [Vector2i(2, 4)], [{"arch": _arch("Thief", {"str": 12, "dex": 90, "hp": 500}), "pos": Vector2i(8, 11)}])
+	m.unit_positions["u_dietmar"] = Vector2i(8, 10)
+	m.unit_positions["cargo_d03_wagon1"] = Vector2i(10, 11)
+	m.unit_hp["u_dietmar"] = 1
+	var rng := RandomNumberGenerator.new()
+	rng.seed = 1
+	var hp: int = m.unit_hp["cargo_d03_wagon1"]
+	m._enemy_act(m.enemies[0], rng)
+	check(m.unit_hp["cargo_d03_wagon1"] < hp and m.unit_hp["u_dietmar"] == 1, "a bandit strikes the wagon, even with an easy kill beside them")
+	m.unit_positions["cargo_d03_wagon1"] = Vector2i(19, 13)
+	m.unit_positions["cargo_d03_wagon2"] = Vector2i(0, 13)
+	m.unit_positions["cargo_d03_wagon3"] = Vector2i(0, 12)
+	m.unit_positions["u_dietmar"] = Vector2i(12, 0)
+	m.enemies[0].pos = Vector2i(9, 5)
+	m._enemy_act(m.enemies[0], rng)
+	check(m._distance(m.enemies[0].pos, Vector2i(4, 6)) < 6 or m._distance(m.enemies[0].pos, Vector2i(16, 6)) < 8, "from across the river, they make for a crossing (%s)" % m.enemies[0].pos)
+	m.queue_free()
+	await process_frame
 
 ## What the wagons pay (Nick, story ledger Q492): 2,000 for three, 1,000 for two, nothing for one, on top of the map's income, once.
 func _wagon_pay() -> void:

@@ -481,6 +481,11 @@ def main():
         if pay != [""] and (len(pay) != cargo_by_map.get(mid, 0) + 1 or not all(p.isdigit() for p in pay)):
             fail("c07", "blocking", f"maps.{mid}", f"cargo_pay '{m.get('cargo_pay')}' must be a whole number for each count, 0 to {cargo_by_map.get(mid, 0)}")
 
+    for mid, m in maps_by_id.items():
+        after = m.get("enemies_after")
+        if after not in (None, "") and (after != "cargo" or not cargo_by_map.get(mid, 0)):
+            fail("c07", "blocking", f"maps.{mid}", f"enemies_after '{after}' must be 'cargo', on a map that has some")
+
     # --- c07l enemy behaviours: a flee threshold is a sane percent; a talkable enemy has a
     #     number for how receptive it is and something to say
     for ea in tabs["enemy_archetypes"]:
