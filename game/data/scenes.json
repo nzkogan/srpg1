@@ -510,9 +510,9 @@
     "speaker_ids": "u_jost|u_hedron|u_avatar",
     "depends_on_flags": "flag_d03_jost=volunteers",
     "depends_on_units": null,
-    "summary": "Only if nobody talked to Jost in the battle: he comes to the company's camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q505).",
+    "summary": "Only if nobody talked to Jost in the battle: he comes to the company's camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q506).",
     "status": "drafted",
-    "word_count": "125",
+    "word_count": "159",
     "depends_on_named": null
   },
   {

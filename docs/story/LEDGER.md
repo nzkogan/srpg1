@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 507. Move a question to "Answers" when Nick answers it.
+Next number: 508. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q506.** What does Jost tell them at camp, when the Avatar asks why the bandits were there and whether more are coming (Q505)? (A TK in `sc_d03_camp`.)
-- **Q505, one word.** Is "grant you stay" meant to be "grant you a stay"? The game keeps it until he says.
+- **Q507.** What does Jost say when he's asked who gave them the provisions (Q506)? Nobody has named the Tigers at camp yet. (A TK in `sc_d03_camp`.)
+- **Q506, two checks.** Is "hold the pass" right, when the battle is at a river crossing? And how does "given provisions" fit with the Tigers
+  stiffing them (Q367)? One reading: food up front, and the money never came. The game keeps his words until he says.
 - If the company killed Jost, how does the player learn that the Tigers hired the gang? For now a line of narration says so (`sc_d03_jost`), as before.
 - Who answers Jost at camp if Hedron has died? (A TK in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
@@ -2668,7 +2669,15 @@ line ends with a full stop.
 > The Avatar says "we can grant you stay, but we will need a little bit more. We are not fond of bandit attacks, why was your lot there, and do we have more en route?"
 
 *Note:* they ask Jost outright. So the narration about the Tigers (`sc_d03_jost`) plays in every case but this one: a reading,
-not his words. In the game the line starts with a capital.
+not his words. In the game the line starts with a capital and says "grant you a stay" (Q506).
+
+### Q506: what Jost tells them (2027-01-01)
+
+*What does Jost tell them?*
+
+> Grant you a stay. Jost- "You won't have to worry about other gangs, we were given provisions more for our availability than our merit, as long as we'd hold the pass."
+
+*Note:* the first sentence corrects the Avatar's line in Q505.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
