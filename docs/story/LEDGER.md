@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 551. Move a question to "Answers" when Nick answers it.
+Next number: 552. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q550.** Chapter 7: what happens when Forneus is beaten (Q549)?
+- **Q551.** Chapter 7: what do the hermits do once Forneus is gone (Q550)?
+- Chapter 7: where does Forneus's portal really go (Q550)?
 - Chapter 7: what is the "tainted grail", and is it "from which we all return" or "to which" (Q549)? Claude reads the grail as the Avatar's ring. Asked.
 - Chapter 7: does anyone see the Avatar's ring glow at the idol (Q547)?
 - Chapter 7: if Rinko escaped (Q374), where is he now that the battle is in a flooded temple (Q547)?
@@ -3123,6 +3124,14 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 
 *Note:* the last line before the fight. Claude reads the tainted grail as the Avatar's ring, not confirmed. The wording is his and is left alone; asked whether
 "from which" should be "to which".
+
+### Q550: Forneus is beaten (2027-01-01)
+
+*What happens when Forneus is beaten?*
+
+> He returns to a humanoid form and enters a portal, ostensibly to his heaven.
+
+*Note:* "ostensibly" is read as: the company doesn't know where the portal goes. "Returns to" a humanoid form says that's his own shape.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

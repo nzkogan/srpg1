@@ -20,6 +20,7 @@
 - The hermits say: “You fool! You know not what you have bargained for, now you must face His Grace.” (Q548)
 - Forneus rises and says: “Who bears a tainted grail in my holy quarters? Ye shall find nought but the unceasing waves from which we all return.” (Q549). The last line before the fight.
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
+- When he's beaten: "He returns to a humanoid form and enters a portal, ostensibly to his heaven." (Q550). Where the portal goes is open.
 
 ## What is drafted
 
@@ -78,7 +79,7 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 
 - **Goal:** bring down Forneus (the `beat_bosses` goal, built for the nine kings). The hermits don't have to die for the company to win.
 - **Forneus:** about level 13, two above the company, as the Karkadann is a boss at level 8. He flies, which stands in for swimming, so bows hit him twice as
-  hard. Beaten, he goes under the water. "a god is never truly killed" (Q27), so he can come back among the 72 at level 34.
+  hard. Beaten, he takes a humanoid form and leaves by a portal (Q550). "a god is never truly killed" (Q27), so he can come back among the 72 at level 34.
 - **Hermits:** Warlocks (attack magic) and a Bishop or two (healing), level 10 or 11, with one War monk so not all are mages. All three
   exist as enemies. They're strong against armor and fall quickly to a blade.
 - **Map:** the cave, a half-flooded temple (Q547). The cave look and its template `map_t_cave` exist, and chapter 33 uses them.
@@ -94,7 +95,8 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 
 ## Open
 
-- What happens when Forneus is beaten (Q550).
+- What the hermits do once he's gone (Q551).
+- Where the portal really goes (Q550).
 - What the "tainted grail" is (Claude reads the ring), and "from which" or "to which" (Q549).
 - Whether anyone sees the ring glow.
 - Whether the hermits who worship the Venerated fight too (Q541).
