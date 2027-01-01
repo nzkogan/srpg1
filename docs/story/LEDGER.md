@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 580. Move a question to "Answers" when Nick answers it.
+Next number: 581. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q579.** Chapter 10, Vashti Gate: how does General Valon introduce Eunice (Q578)?
+- **Q580.** Chapter 10, Vashti Gate: what does Eunice say first (Q579)?
 - Does Eunice join before the battle at Vashti or after it? Does she ever join on the Assembly's road?
 - Chapter 10: should Valon mention the refuge (Q574)? The speech leaves it out. Asked.
 - Is General Valon also the one in charge of the occupation in Act 2, or the one who reads out the writ in chapter 11? Claude's suggestion, not his.
@@ -3426,6 +3426,15 @@ a party member (Q578); the numbers are in `docs/design/CHAPTER_10_PLAN.md`.
 > Yeah mounted healer sounds great, name her Eunice
 
 *Note:* the "who" half only; how Valon introduces her is Q579. She. A new recruit, planned as a Valkyrie at about level 15 (DRAFTED). Not in the game's data until her chapter is written.
+
+### Q579: Valon introduces Eunice (2027-01-01)
+
+*How does General Valon introduce Eunice?*
+
+> I will go one further and led you an aide, meet Eunice, one of the finest field doctors in our ranks. Lean on her as you would one of your own, she will be held to that standard.
+
+*Note:* "led" is read as a typo for "lend"; Nick has been told, and the plan uses "lend". "Aide" is deliberate: it plays on the "aid" the Avatar asked for (Q577). She's a field
+doctor in the Diadem's army. Claude's reading, not confirmed: she's there when the order is given, so she joins before the battle.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

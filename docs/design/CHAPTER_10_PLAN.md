@@ -9,7 +9,9 @@ What is Nick's:
 - General Valon gives it (Q575): “Good afternoon. You have received strong commendations, and you now have a commensurate task of national importance. The plague has begun to accelerate, spreading throughout the land. We must ally ourselves with those that remain vital so that we can save all those we can. The Vashti have historically been difficult to work with; you will handle that difficulty. Their lords should be amenable; their fanatics, less so.” (Q576)
 - So the "leadership" is the town's lords, and the "fanatics" are read as the Unstained.
 - The Avatar answers: “thank you for your confidence General. Do you have any aid you can provide in this endeavor?” (Q577).
-- Valon sends a mounted healer: “Yeah mounted healer sounds great, name her Eunice” (Q578). How Valon introduces her is asked (Q579).
+- Valon sends a mounted healer: “Yeah mounted healer sounds great, name her Eunice” (Q578).
+- Valon introduces her: “I will go one further and lend you an aide, meet Eunice, one of the finest field doctors in our ranks. Lean on her as you would one of your own, she will be held to that standard.” (Q579; typed "led").
+- What Eunice says first is asked (Q580).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -87,20 +89,21 @@ Nick's: "General Valon" gives the order. Everything else here is checking or sug
 
 ### Eunice, a new recruit (Q578)
 
-Nick's: her name, that she's a mounted healer, and that she's she. The rest is DRAFTED and not in the game's data.
+Nick's: her name, that she's a mounted healer, that she's she, and that she's "one of the finest field doctors in our ranks" (Q579), so a soldier of the Diadem. The rest is DRAFTED and not in the game's data.
 
 | | |
 |---|---|
 | Class | Valkyrie: rides, heals and attacks with faith magic. Already promoted |
 | Level | 15, two above the map. The company is about 12 when it gets there |
 | Starting numbers | To be set from the other certified starters (Dietmar, Ozun) with a healer's growth, then auto-played |
-| Joins | On the Diadem's road, in chapter 10. Before the battle makes Vashti much easier (11% health lost instead of 27%); after keeps it hard |
+| Joins | On the Diadem's road, in chapter 10. Claude's reading, not confirmed: before the battle, since Valon introduces her when giving the order. Before makes Vashti much easier (11% health lost instead of 27%); after keeps it hard. If it's before, the gate can get tougher guards to make up for her |
 | Still needed | Her look, portrait, birthday, lines and support talks, and a place on each later map's team |
 
 - The name is free. It's a Greek name, and in the New Testament Eunice is the mother of Timothy, praised for her sincere faith, so it suits this world.
 - She'd be the only healer once Sigrun is promoted, so losing her in battle would matter.
 - **The Assembly's road doesn't need her.** It never goes to Vashti in Act 1, and it already has Maren (a healer) and Anselm (faith). Maren can leave around chapter 15 and Anselm leaves after
   14, so she could matter later. From chapter 11 the drafted teams mix people from both roads, so someone has to decide whether an Assembly player ever meets her.
+- "she will be held to that standard" (Q579) says she answers to someone, and not who. She's lent, so Valon can also ask for her back.
 - Story questions, not answered: whether she works for the company or for Valon, and what she thinks of a refuge that leaves the sick outside.
 
 Emmerich, a clerk who joins in chapter 2 without a scene, still has no entrance anywhere.
@@ -168,8 +171,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- How does Valon introduce Eunice? (Q579)
-- Does she join before the battle or after?
+- What does Eunice say first? (Q580)
+- Does she join before the battle (Claude's reading) or after?
 - Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?
