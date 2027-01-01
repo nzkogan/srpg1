@@ -18,7 +18,8 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 
 - **Q542.** Chapter 7: what happens when the Avatar tries to ask the hermits about the port (Q541)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
-- Chapter 7: now that the harbor is a working port (Q541), does it keep the name "Stranded"? And does Anthe, whose harbor is also drafted as dry, get its sea back too?
+- Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
+- Chapter 7: which creature destroyed the boats at the harbor, is it one of the 72, and is it still there (Q541 follow-up)?
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
@@ -3040,6 +3041,12 @@ Asked which weapon:
 > It should be a working port, this isn't Monty python
 
 *Note:* So the sea is back: a working port that's underused. The draft's words for the place are changed (`tools/canon_edits/stranded_harbour_port.py`). The battle map, the world map, the name and Anthe are not. Jokes come from people, and the world stays serious.
+
+Why it's called Stranded, Nick, 2027-01-01:
+
+> It's stranded because historically a sea creature would destroy boats seeking safety there. Maybe a demon if there's an analogous one, and these hermits can worship it lowkey
+
+*Note:* so the name stays. Which creature is open. In the draft the silent refuse to judge and refuse titles; nothing says what they worship.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
