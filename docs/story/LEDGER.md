@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 564. Move a question to "Answers" when Nick answers it.
+Next number: 565. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q563.** His Lake: when the company is back on the island with Pambo, what is said first, and who says it?
+- **Q564.** His Lake: who answers Pambo, and what do they say (Q563)?
+- **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
+- Who in the company first works out that Pambo is the Venerated (Q439), and what gives it away?
 - His Lake: does the talk with Pambo (Q441 to Q444, Q556) come before the trial, with this after it? Claude's reading.
 - His Lake: is "Thank you" Pintra's line (Q560)? Claude's reading; he may have been thanking Claude.
 - His Lake: was Pintra already condemned once, when the Venerated saved him (Q387)? "Evading a lawful death" (Q559) implies it.
@@ -3271,6 +3273,14 @@ Who raises the pillar isn't said. The Hierophant is also buried (Q181).
 > It's supernatural, it doesn't need explaining
 
 *Note:* closed. Nobody in the game explains it, and he isn't to be asked again.
+
+### Q563: Pambo after the trial (2027-01-01)
+
+*When the company is back on the island, what is said first, and who says it?*
+
+> Pambo says “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere “
+
+*Note:* he sends them away. For the scene after the battle. The wording is left alone; he has been asked about "to guide you and understand this place".
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

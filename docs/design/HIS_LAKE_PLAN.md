@@ -91,7 +91,10 @@ The pillar: "It's supernatural, it doesn't need explaining" (Q562). Closed. Nobo
 Echoes to know about: the Hierophant is "buried alive by what appears to be an avalanche" (Q181), so he and Pintra are both buried by the earth. And the lake's
 old reward, Svyatogor's Grip, is named for a giant the earth couldn't bear.
 
-## Back on the island with Pambo (Q563, open)
+## Back on the island with Pambo
+
+- Pambo speaks first: “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere” (Q563). The wording is left alone; he has been asked about it.
+- Who answers, and what they say, is asked (Q564).
 
 Claude's reading of the order, not confirmed: the talk (Q441 to Q556) comes before the trial, and a short scene with him follows it. The draft has the whole talk after
 the battle. The game can play scenes on both sides of a battle, so either works.
@@ -105,7 +108,10 @@ What Pambo can't give away yet, because the company only works it out after leav
 
 How it could end: nothing in canon fixes a parting. What it has to leave in place:
 
-- The villagers of Pelagos still have to be talked to for the clues (Q439, Q440).
+- The villagers of Pelagos still have to be talked to for the clues (Q439, Q440). Pambo is sending the company away, so that fits either before they reach him or on
+  the way out. The lines aren't written, and nothing lets the player talk to villagers yet: the smallest version is a scene.
+- After that, nothing of Nick's is set on the islands. They work out who he is only when "the sanctification is about to occur" (Q439), which is on the Enlightened
+  One's road, in Act 3. On other roads they may never know. Who works it out isn't said.
 - The company came to learn why some hermits are calm (Q555). He has only said "I can only assume" (Q556).
 - If the company slew the Karkadann, the shining bird nests near him (Q437).
 - The next main chapter on the Diadem's road is Vashti Gate.
@@ -177,8 +183,8 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 
 - Whether "Thank you" is Pintra's line (Q560).
 - Who condemned Pintra.
-- What's said first back on the island, and by whom (Q563).
-- How the scene ends before the company leaves.
+- Who answers Pambo, and what they say (Q564).
+- Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
 - What the company gains, since the saint dies anyway.
