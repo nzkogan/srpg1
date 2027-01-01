@@ -17,7 +17,6 @@ Ask in the order the game is played (Nick, 2026-12-29: "we should go back to mor
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
 - **Q530.** Chapter 5: when does the company find out who the supplies are for (Q527)?
-- Later: were the arms dealers who had Braso killed (Q411) the Tigers, or the same kind of people (Q529)?
 - Chapter 5, left over from the old draft (Q526): its title "The grain fleet", and where the boats sail from and to.
 - Where the Diadem gets its grain, now that the company doesn't sail abroad to buy it in chapter 5 (Q526). Chapter 15's draft still has the Diadem buying grain.
 - Is Filus's 10,000 in gold or crowns (Q525)? The Avatar asked Nisu for crowns (Q490). And how much of it should the player really get? See the plan for chapter 4.
@@ -90,7 +89,7 @@ Gaps the latest answers opened, not asked yet (no numbers):
 - Why does the Duke of Nikaia want Jost dead?
 - The signs of an heir (Q392): Jost's amulet, vision and stars; Maren's beast, amulet, vision and stars. The holy land.
 - Whose temple took Maren in?
-- Who were the arms dealers who killed Hector Braso, and what is his son's name?
+- Who were the arms dealers who killed Hector Braso (Q411), is there a link to the Tigers, who deal in arms (Q529), and what is his son's name?
 - What is Ricberta's mother called, and what becomes of her if the company never goes for the herb?
 - Who is the traveling merchant?
 - How old is the Venerated? Ninety years ago he was already teaching, so Pambo is well past a hundred.
