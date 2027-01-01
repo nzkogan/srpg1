@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 567. Move a question to "Answers" when Nick answers it.
+Next number: 568. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q566.** Pelagos, that last evening: what odd thing has a second villager noticed about Pambo?
+- **Q567.** His Lake: how does the company get from talking with Pambo into the soul trial?
 - **Q564, wording.** What replaces "Team"? He wants it gone and hasn't picked a word. Cutting it has been suggested.
 - **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
 - Who in the company first works out that Pambo is the Venerated (Q439), and what gives it away?
@@ -3300,6 +3300,14 @@ deliberate.
 > We should replace Team, and I did clip the I. One villager says, “whatever you believe yourself capable of, Pambo believes in you tenfold”
 
 *Note:* the first sentence settles Q564's wording. The villager has no name. The line isn't one of the Q440 clues; it's closest to how he pushes people's thoughts.
+
+### Q566: the second villager on Pambo (2027-01-01)
+
+*What odd thing has a second villager noticed about Pambo?*
+
+> We used to keep cats on our fishing boats, but they all seemed to find their way to Pambo.
+
+*Note:* plants the clue that "animals seem oddly charmed by him" (Q440). The villager has no name. Claude's reading: this is the chapter's last scene.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

@@ -120,7 +120,8 @@ How it could end: nothing in canon fixes a parting. What it has to leave in plac
 ## The last evening, on Pelagos
 
 - First villager: “whatever you believe yourself capable of, Pambo believes in you tenfold” (Q565).
-- Second villager, something odd they've noticed: asked (Q566). It should plant one of the clues below.
+- Second villager: “We used to keep cats on our fishing boats, but they all seemed to find their way to Pambo.” (Q566). It plants the animals clue.
+- Claude's reading, not confirmed: the chapter ends here. The sleeves, and how few remember a time before him, aren't planted yet.
 
 Claude's placing, not confirmed: the villagers talk about Pambo here. Pelagos is a fishing village on the next island; "the saint lives on the next island and they
 feed him" (workbook). So they know him by bringing him food.
@@ -166,6 +167,14 @@ What canon says about soul trials, all Nick's:
 - The one trial with a story is the Hierophant's: touching the flame "transports you to the underworld", and the company fights the souls of the thieves who believed
   him (Q181, Q186). Beaten, "They're released to the cycle" (Q191). It isn't built, and it has no chapter in the workbook.
 
+### Getting in (Q567, open)
+
+- Canon has two ways: the trials are "visible via temporary portals" (Q70), which nobody is said to open, and touching the flame where the Hierophant died, which
+  "transports you to the underworld" (Q181).
+- The only ones seen using a portal on their own account are demons: Haagenti with the old monk (Q293) and Forneus (Q550).
+- So if Pambo opens one with his own hands, he looks like a god or a demon, which is too much too early (Q439). If a portal is simply there, or he only knows where to
+  look, he stays a hermit. Nothing in canon puts Pintra's death, or anything of his, on the island.
+
 What the game has:
 
 - No soul trial exists in the game. "The Kaisareia Trial" (chapter 32) is a court case played as a choice on a screen, not a battle.
@@ -183,6 +192,23 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
   shallows, trees, walls and indoor halls all exist, so a shrine can be laid out now.
 - Looks: the painter has three palettes (balkan, maghreb, cave). White stone with green growing over it would need a new one, which is a brief for Antigravity.
 - Chapter 7 is also an old temple with water. Keep them apart: that one is dark, flooded and under the sea; this one is pale, still and open to the sky.
+
+## Before it can be built
+
+From Nick:
+
+- How they get in (Q567).
+- Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
+- Who the player fights, and whether the company itself goes in or the player takes over people from the Venerated's time.
+- What each head says.
+- What the company gains, since Pintra dies anyway.
+- Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.
+
+From Claude, once those are settled: a new map to replace the old battle, the enemies and their levels, a new home for the two axes the old battle drops, the scenes
+before and after, and tests. The Ash Ascetic class is unlocked by this map, so that has to carry over.
+
+From elsewhere: characters who move during scenes (being built separately), and art from Antigravity for the shrine, the heads, the door and the pillar. Plain stand-ins
+work until then.
 
 ## What is drafted
 
@@ -205,7 +231,7 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 - Whether "Thank you" is Pintra's line (Q560).
 - Who condemned Pintra.
 - What replaces "Team" in the Avatar's order (Q564).
-- What a second villager has noticed about Pambo (Q566).
+- How the company gets from the talk into the trial (Q567).
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
@@ -216,4 +242,4 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 - Why the company goes on the Assembly's road, which never plays The Stranded Harbour.
 - How the company notices that the calm hermits orbit Pambo.
 - Whether they ever get their answer about the calm hermits.
-- What the villagers of Pelagos say (the clues as lines).
+- Whether the other clues (the sleeves, how long he's been there) get a villager's line too.
