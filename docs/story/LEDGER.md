@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 573. Move a question to "Answers" when Nick answers it.
+Next number: 574. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q572.** Chapter 10, Vashti Gate: why does the company go there? What exists and what doesn't fit: `docs/design/CHAPTER_10_PLAN.md`.
+- **Q573.** Chapter 10, Vashti Gate: what is the national crisis that makes Filus send them (Q572)? Brainstorming; suggestions and checks: `docs/design/CHAPTER_10_PLAN.md`.
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
 - His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
@@ -3362,6 +3362,15 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 > Yes build all of it
 
 *Note:* so the one new rule, heads that each speak once and a door that opens after the last, is an approved exception to the systems freeze. Built in its own thread.
+
+### Q572: why the company goes to Vashti (2027-01-01)
+
+*Why does the company go to Vashti?*
+
+> I think Filus has to send them to Vashti based on some sort of national crisis occurring, we may have to brainstorm deeper
+
+*Note:* partly answered: Filus sends them, because of a national crisis that isn't chosen yet. He asked to brainstorm, so suggestions are allowed here; none is canon until
+he picks.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
