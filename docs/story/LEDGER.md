@@ -16,7 +16,8 @@ Next number: 536. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q535.** Chapter 5: who reacts first to the privateers (Q534), and what do they say?
+- **Q535, the rest.** Chapter 5: Jost and Kest react first (Q535). What do they say?
+- Chapter 5: who is the privateers' boss (Q535)? There is none on the map today.
 - Chapter 5: is the line about the ship feeding the captain's town for a month (Q530) still wanted? His reply (Q533) leaves it out.
 - Chapter 5: what are the captain's name and his town?
 - Chapter 5: who answers the captain if Ricberta has died (Q532)?
@@ -2950,6 +2951,14 @@ Asked which weapon:
 > Kill a crew man with an arrow and drop a ladder bridge down onto the vessel
 
 *Note:* two beats, right after the captain's speech. It echoes the stray arrow in chapter 3, which missed (Q493); this one doesn't.
+
+### Q535: who reacts first, and the battle (2027-01-01)
+
+*Who reacts first, and what do they say?*
+
+> Jost and Kest are quickest, they are placed inconveniently on the next map. Reinforcements are fine, should be a penalty for not defeating the boss. They can have bows. FE always does Pegasus spam on boat levels, could be an homage
+
+*Note:* read, not confirmed: Jost and Kest rush the bridge, so they start the battle in exposed spots; reinforcements keep coming until the boss is beaten, instead of until the lines are cut; some privateers carry bows, and some fly. What the two of them say is still open. "FE" is Fire Emblem. Not built: see `docs/design/CHAPTER_5_PLAN.md`.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

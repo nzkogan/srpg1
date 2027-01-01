@@ -24,7 +24,7 @@
 1. Scene before the battle: a stormy night on deck, and the talk with the captain. It opens with his line (Q531)
    and Ricberta's answer (Q532). Then his reply (Q533), read as the end of the talk.
    TK, optional: the ship that could feed his town for a month (Q530), if Nick still wants it. Then two beats (Q534): an arrow kills a crewman, and a ladder bridge drops onto the ship.
-   TK: who reacts first, and what they say (Q535).
+   Jost and Kest react first (Q535). TK: what they say.
    If Ricberta has died, a second script plays (`<scene_id>.without_u_ricberta.txt`). TK: who answers the captain then, and what do they say?
 2. The battle: privateers board. As it is today.
 3. Scene after the battle. TK: whether there is one, and what happens in it.
@@ -38,11 +38,32 @@
 - The ladder bridge fits where the grapple lines are now, at the far left or far right. It could be the same object under a new name:
   cut it and they stop coming.
 
+## The battle Nick wants (not built)
+
+"Jost and Kest are quickest, they are placed inconveniently on the next map. Reinforcements are fine, should be a penalty for not defeating the boss. They can have bows. FE always does Pegasus spam on boat levels, could be an homage" (Q535)
+
+Read, not confirmed: Jost and Kest rush the bridge and start in exposed spots. Reinforcements keep coming until the boss is beaten, in place of the
+"cut the lines" rule. Some privateers carry bows, and some fly.
+
+| Part | Today | For this battle |
+|---|---|---|
+| Jost and Kest in bad spots | `maps.start_tiles` does this, but only if the first person named is there: without Jost, Kest would start in line | One small fix, so each is placed if present |
+| Fliers | The game has enemy Falcon knights (pegasus, lance) and Wyvern lords (axe). Spawns can set their level, so they can be level 9. Water is open to fliers only | Enough. They come over the water, where nobody can block them |
+| The Assembly has pegasi | Yes: Solveig, from the Assembly, rides one. Waldrada is an Assembly flier too | Fits |
+| Bows | No privateer has one. The nearest is the relic hunter | A privateer with a bow, as a new enemy row. No rule |
+| A boss | None on this map | A new enemy. Name and look are Nick's |
+| Reinforcements stop when the boss falls | No: they stop when their line is cut, or after a set number | One small new rule, and the goal line has to say so |
+
+If Jost died in chapter 3, or Kest has died, the other one reacts alone. If both are gone: TK, who reacts?
+
+Two things to settle when it's built:
+- The map is won by holding for 10 turns. If beating the boss only stops the reinforcements, the player may be left waiting out the clock.
+- Nick has said he dislikes reinforcement spam, so few per wave, and fliers only from one side.
+
 ## Open
 
-- Whether one privateer should carry a bow, to match the arrow.
-
-- Who reacts first, and what they say (Q535).
+- What Jost and Kest say (Q535).
+- Who the boss is.
 - Who answers the captain if Ricberta has died.
 - Whether anyone says outright that it's for an army. The captain only hints (Q531).
 - Who made the weapons.
