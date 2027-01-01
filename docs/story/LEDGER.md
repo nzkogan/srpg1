@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 520. Move a question to "Answers" when Nick answers it.
+Next number: 521. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q519.** What happens to Eldos now (Q518)?
+- **Q520.** What does the Avatar say to Hedron after this (Q519)?
+- Does Eldos go to Hedron's people in Cyrgus as a prisoner, or home to the Tigers (Q519)? Claude reads it as Cyrgus.
+- What does Filus get out of the deal with Hedron (Q519)?
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
 - Does Nick want to keep "cookie jars" (Q518)?
 - Who is Hedron's father, and how has Eldos met him (Q517)?
@@ -2816,6 +2818,14 @@ Asked which weapon:
 > “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.”
 
 *Note:* "the west" is read as the Diadem and its neighbours, seen from the River Kingdoms in the east. He gives a softer reason than Q333 ("starve the capital and destabilize the Diadem") and leaves out the invasion of Anbar (Q360). Whether he's hiding that or doesn't know isn't said.
+
+### Q519: what happens to Eldos (2027-01-01)
+
+*What happens to Eldos now?*
+
+> Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms.
+
+*Note:* the first time Filus is anywhere in person. Not said: whether the company is there, where the two meet, or whether they already knew each other. Cyrgus and the Tigers' four cities are all River Kingdoms, so "back" could mean either.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

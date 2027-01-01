@@ -33,7 +33,7 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q519:** what happens to Eldos once he's captured and has talked (Q516 to Q518), after the ambush at the capital (Q513 to Q515), planned as chapter 4 in `docs/design/CHAPTER_4_PLAN.md`. Hedron's raven message (Q510) baits the Tigers with where
+- **Asked next, Q520:** what the Avatar says to Hedron once Eldos has talked and been shipped off (Q516 to Q519), after the ambush at the capital (Q513 to Q515), planned as chapter 4 in `docs/design/CHAPTER_4_PLAN.md`. Hedron's raven message (Q510) baits the Tigers with where
   the grain is going (Q511), through a known double agent, Eldos (Q512). Then back to play order: the wagons reaching the capital, and the Dove Colony. The night of Jost's camp scene he lays a false trail and writes to his liaison (Q508, Q509); the
   company doesn't know, so no scene may say so. Jost's "paid based on what we could take" (Q507) doesn't fit "stiffed them"
   (Q367); Nick has been asked, and the narration stays until he answers. If the Avatar won him over in the battle,
