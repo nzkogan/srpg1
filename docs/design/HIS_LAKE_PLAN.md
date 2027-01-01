@@ -73,6 +73,21 @@ The full lines the heads say are `TK: how does each head put its charge?`
 
 Claude's notes for the map, not Nick's: put the heads at different distances, the guarded ones nearest the door; six people can go, so the company has to split up; the door should be in sight from the start.
 
+## When the door opens
+
+- Pintra says: "Thank you" (Q560). **Claude's reading, not confirmed:** Nick may only have been thanking Claude.
+- Then "you see the saint martyred anyway" (Q558). How is open (Q561).
+
+What canon says about executions: almost nothing, and nothing from Pintra's time.
+
+- Maren's gang "was hanged" (Q398), in the present.
+- The Hierophant can be executed after his trial in Act 3. The workbook doesn't show how; its model is Jan Hus, who was burned. If Pintra burns as well, the two will
+  echo each other, so that should be on purpose.
+- Chapter 7 has the sea demon's drowned temple just before this, so a drowning would repeat its water.
+
+What limits it in the game: it plays as a scene after the battle, in text with portraits and one painted backdrop, with no moving figures. One strong
+still image carries it best. The image would be a brief for Antigravity. Who else is there, and whether the company can try to stop it, is Nick's.
+
 ## Pintra, the saint (Q559)
 
 - A disciple of the Venerated, later made a saint by the Continuing Word, in the Drowned March (Q388).
@@ -138,8 +153,8 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 
 ## Open
 
-- What Pintra says when the door opens (Q560).
-- Who condemned Pintra, and how Pintra dies.
+- Whether "Thank you" is Pintra's line (Q560).
+- How Pintra is martyred (Q561), and who condemned them.
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
 - What the company gains, since the saint dies anyway.

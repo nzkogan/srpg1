@@ -510,10 +510,11 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 ## What Nick still has to decide
 
-- **Q560.** His Lake: what does Pintra say when the door opens (Q558, Q559)?
+- **Q561.** His Lake: how is Pintra martyred, as the company sees it (Q558)?
+- His Lake: is "Thank you" Pintra's line (Q560)? Claude's reading; he may have been thanking Claude.
 - His Lake: was Pintra already condemned once, when the Venerated saved them (Q387)? "Evading a lawful death" (Q559) implies it.
 - His Lake: does "refusing to name an accomplice" (Q559) mean the Venerated? If so, the head can't say it, or the company learns too early that he was hidden alive (Q439).
-- His Lake: who condemned Pintra, and how does Pintra die (Q558)?
+- His Lake: who condemned Pintra (Q558)?
 - His Lake: which church is the one in the charge (Q559)? The old one that held the realm together ends about ninety years ago in the workbook, just as the Venerated appears.
 - What are Pintra's pronouns? They, until he says.
 - His Lake: when is this? Is the Venerated seen in it at all, or already gone (Q557, Q558)?
