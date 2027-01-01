@@ -1,0 +1,14 @@
+# A try-out, not part of the game: nothing in the campaign plays this file. Run scenes/acting_demo.tscn to see it.
+# Nick, 2027-01-01: "a pillar rises from the earth, Pintra falls from it, and then the pillar crumbles and buries him"
+# Plain stand-in shapes, no words. The pillar is never explained (ledger Q562), so nobody is shown raising it.
+@ stage plain 11x9
+@ place Pintra at 4,4 facing south & camera on Pintra close
+@ pause 1
+@ raise pillar at 4,4 height 4 over 4 & camera follow Pintra far over 3.5
+@ camera follow Pintra middle over 1.6
+@ pause 0.5
+@ fall Pintra to 6,4 & camera on pillar far over 1
+@ pause 0.8
+@ crumble pillar onto Pintra
+@ camera on 6,4 middle over 3
+@ pause 2

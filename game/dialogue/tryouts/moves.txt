@@ -1,0 +1,14 @@
+# A try-out, not part of the game: every everyday direction once, on the prologue's 3D map with its two 3D models.
+@ stage prologue
+@ place Sargath at 8,15 facing east & place Garrison guard at 14,15 facing west & camera on 11,15 middle
+@ pause 0.8
+@ walk Sargath to 11,15 & camera follow Sargath close
+@ turn Sargath to south
+@ pause 0.5
+@ turn Sargath to Garrison guard & walk Garrison guard to 12,15
+@ camera on 12,15 close
+@ strike Garrison guard at Sargath
+@ strike Sargath at Garrison guard
+@ fall Garrison guard
+@ pause 0.6
+@ camera on Sargath far from west over 2.5

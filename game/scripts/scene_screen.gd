@@ -4,8 +4,11 @@ extends Control
 ## each with its speaker's name and portrait; a scene without one shows its summary as a card. Enter, Space or a click
 ## goes on; Escape skips what is left, but never past a choice (Scenes.CHOICES), which waits for an answer: click a button,
 ## press its number, or pick with the arrows and Enter. A scene is marked seen when it is shown, so it plays once.
+## A line with stage directions is acted first, on a 3D stage (scene_stage.gd) in place of the backdrop, with the words out of the
+## way; Enter skips to the end of the acting. A script with no directions never makes a stage.
 
 const PortraitScript := preload("res://scripts/portrait.gd")
+const StageScript := preload("res://scripts/scene_stage.gd")
 const BACKDROP_DIR := "res://art/backdrops/"       # <chapter_id>.png (or .jpg / .webp): the painted scene behind the dialogue
 
 var _ids: Array = []
@@ -13,6 +16,15 @@ var _index := 0                 # which scene
 var _lines: Array = []          # the current scene's script ([] for a summary card)
 var _line := 0                  # which line of it
 
+## A script to play by itself, for trying out directions (scenes/acting_demo.tscn): nothing is marked seen or saved, and it
+## starts again when it ends.
+@export_file("*.txt") var try_script := ""
+
+var _stage: Node3D = null       # the 3D stage, only once a scene has directions
+var _acting := false            # the stage is moving and the words are waiting
+var _bg: ColorRect
+var _box: PanelContainer
+var _margin: MarginContainer
 var _title: Label
 var _speakers: Label
 var _body: RichTextLabel
@@ -31,18 +43,20 @@ func _ready() -> void:
 	bg.set_anchors_preset(Control.PRESET_FULL_RECT)
 	bg.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(bg)
+	_bg = bg
 	_backdrop = TextureRect.new()
 	_backdrop.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_backdrop.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_backdrop.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_backdrop.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_backdrop)
-	_ids = Scenes.queue.duplicate()
+	_ids = [try_script] if try_script != "" else Scenes.queue.duplicate()
 	var margin := MarginContainer.new()
 	margin.set_anchors_preset(Control.PRESET_FULL_RECT)
 	for side in ["left", "right", "top", "bottom"]:
 		margin.add_theme_constant_override("margin_" + side, 24)
 	add_child(margin)
+	_margin = margin
 	var page := VBoxContainer.new()
 	page.add_theme_constant_override("separation", 10)
 	margin.add_child(page)
@@ -58,6 +72,7 @@ func _ready() -> void:
 	page.add_child(spacer)
 	# the dialogue box: portrait on the left, the speaker's name over the line
 	var box := PanelContainer.new()
+	_box = box
 	var style := StyleBoxFlat.new()
 	style.bg_color = Color(0.14, 0.13, 0.12, 0.96)
 	style.border_color = Color(0.85, 0.75, 0.45, 0.7)
@@ -105,6 +120,13 @@ func _open_scene() -> void:
 		finish()
 		return
 	var id: String = _ids[_index]
+	_drop_stage()
+	if try_script != "":
+		_lines = Scenes.read_lines(FileAccess.get_file_as_string(try_script), {})
+		_line = 0
+		_set_stage({})
+		_show()
+		return
 	Scenes.mark_seen(id)
 	var c := Scenes.card(id)
 	_title.text = c["title"]
@@ -112,22 +134,66 @@ func _open_scene() -> void:
 	_backdrop.texture = backdrop_for(str(Scenes.row(id).get("chapter_id", "")))
 	_lines = Scenes.script(id)
 	_line = 0
+	_set_stage(Scenes.speaker_ids(id))
 	_show()
 
+## A stage for the current scene, if its script has any directions.
+func _set_stage(ids: Dictionary) -> void:
+	if not _lines.any(func(l): return l.has("stage")):
+		return
+	_stage = StageScript.new()
+	_stage.ids = ids
+	add_child(_stage)
+	_bg.visible = false             # the 3D world is drawn behind everything
+	_backdrop.visible = false
+
+func _drop_stage() -> void:
+	if _stage != null:
+		_stage.queue_free()
+		_stage = null
+	_acting = false
+	_margin.visible = true
+	_bg.visible = true
+	_backdrop.visible = true
+
+func _process(delta: float) -> void:
+	if _stage == null:
+		return
+	_stage.advance(delta)
+	if _acting and not _stage.busy():
+		_end_acting()
+
+func _end_acting() -> void:
+	_stage.settle()
+	_acting = false
+	_margin.visible = true
+
+## Shows the current line, acting out its directions first.
 func _show() -> void:
+	_show_words()
+	if _stage != null and not _lines.is_empty() and _lines[_line].has("stage"):
+		_acting = true
+		_margin.visible = false
+		_stage.play(_lines[_line]["stage"])
+
+func _show_words() -> void:
 	var id: String = _ids[_index]
 	if _lines.is_empty():
 		var c := Scenes.card(id)
+		_box.visible = true
 		_portrait.show_speaker("", "")
 		_name.text = ""
 		_body.text = "%s\n\n[color=#8a8a92]%s[/color]" % [c["text"], c["note"]]
 		_footer.text = "Scene %d of %d    Enter continue   Esc skip" % [_index + 1, _ids.size()]
 		return
 	var l: Dictionary = _lines[_line]
+	_box.visible = str(l["text"]) != ""          # nothing more to say: directions after the last line
 	_portrait.show_speaker(str(l["speaker_id"]), str(l["name"]))
 	_name.text = str(l["name"])
 	_body.text = ("[i]%s[/i]" % l["text"]) if l["name"] == "" else str(l["text"])
 	_footer.text = "Scene %d of %d, line %d of %d    Enter continue   Esc skip" % [_index + 1, _ids.size(), _line + 1, _lines.size()]
+	if str(l["text"]) == "":
+		_footer.text = "Enter continue"
 
 ## The painted backdrop for a chapter's scenes, or null until one is added.
 static func backdrop_for(chapter_id: String) -> Texture2D:
@@ -140,6 +206,9 @@ static func backdrop_for(chapter_id: String) -> Texture2D:
 ## The next line, or the next scene, or on to the next screen. Returns true when everything has been shown.
 func advance() -> bool:
 	if not _choosing.is_empty():
+		return false
+	if _acting:
+		_end_acting()
 		return false
 	if not _lines.is_empty() and _line + 1 < _lines.size():
 		_line += 1
@@ -202,20 +271,32 @@ func _pick(step: int) -> void:
 func skip() -> void:
 	if not _choosing.is_empty():
 		return
+	if try_script != "":
+		_index = _ids.size()
+		finish()
+		return
 	for i in range(_index, _ids.size()):
 		Scenes.mark_seen(_ids[i])
 		if not Scenes.open_choice(_ids[i]).is_empty():
 			if i != _index:
 				_index = i
 				_open_scene()
+			if _stage != null:
+				for l in _lines.slice(_line + 1):      # everyone to where the scene leaves them
+					_stage.play(l.get("stage", []))
+				_end_acting()
 			_line = maxi(_lines.size() - 1, 0)
-			_show()
+			_show_words()
 			_ask()
 			return
 	_index = _ids.size()
 	finish()
 
 func finish() -> void:
+	if try_script != "":
+		if is_inside_tree() and get_tree().current_scene == self:
+			get_tree().reload_current_scene()
+		return
 	var dest: String = Scenes.next_path
 	Scenes.queue = []
 	Scenes.next_path = Scenes.OVERWORLD

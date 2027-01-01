@@ -6,13 +6,14 @@ extends Node
 ## summary, and optional conditions: depends_on_flags (the flags it reads, or "flag=value" for one answer, "flag=this,that" for either -- flag_deaths is the
 ## epilogue record, always there), depends_on_named ("named_id=slain" or "named_id=alive": what became of a great beast) and depends_on_units (a scene featuring them: shown if ANY of them has joined the company and is alive -- a guest counts while with it or once gone).
 ## A scene's SCRIPT, when it has one, is game/dialogue/<scene_id>.txt ("Name: line" for speech, "> text" for narration,
-## "#" for notes) and the scene screen plays it line by line; a scene without one shows its canon summary as a card,
+## "@" for stage directions, "#" for notes) and the scene screen plays it line by line; a scene without one shows its canon summary as a card,
 ## and says so. A scene is shown once
 ## (GameState.scenes_seen). The overworld stages pre-battle scenes before a chapter's map, and a won map stages its
 ## post-battle scenes on the way out.
 
 const SCREEN := "res://scenes/scene_screen.tscn"
 const DIALOGUE_DIR := "res://dialogue/"
+const StageDirections := preload("res://scripts/stage_directions.gd")
 ## The one choice in a scene (Nick, 2026-12-31: an exception to the systems freeze, for this scene only; ledger Q471, Q472).
 ## Asked after the scene's last line; the answer is saved in the flag. The labels are DRAFTED.
 const CHOICES := {"sc_d02_post": {"flag": "flag_kest_terms", "options": [
@@ -126,36 +127,58 @@ func speaker_name(sp: String) -> String:
 func has_script(r: Dictionary) -> bool:
 	return not script(str(r.get("scene_id", ""))).is_empty()
 
+## A scene's speakers as {name: id}.
+func speaker_ids(scene_id: String) -> Dictionary:
+	var ids := {}
+	for sp in _list(row(scene_id).get("speaker_ids")):
+		ids[speaker_name(sp)] = sp
+	return ids
+
 ## A scene's script as lines: [{"speaker_id", "name", "text"}] -- narration has speaker_id "" and name "".
 ## A speaker's name is matched to the scene's speaker_ids (so a portrait can be found); [] when there is no script.
-## A line whose speaker has fallen is left out.
+## A line whose speaker has fallen is left out. Stage directions ("@ walk Jost to 4,5") go with the line they come before, as its
+## "stage": a list of beats (stage_directions.gd). Any after the last line make a last entry with no text.
 func script(scene_id: String) -> Array:
 	var path := DIALOGUE_DIR + scene_id + ".txt"
 	if not FileAccess.file_exists(path):
 		return []
-	var ids := {}
-	for sp in _list(row(scene_id).get("speaker_ids")):
-		ids[speaker_name(sp)] = sp
+	var ids := speaker_ids(scene_id)
+	for sp in ids.values():
 		# a scene that makes no sense without someone can have a second script for when they have died
 		var without: String = DIALOGUE_DIR + scene_id + ".without_" + sp + ".txt"
 		if Epilogue.has_died(sp) and FileAccess.file_exists(without):
 			path = without
+	return read_lines(FileAccess.get_file_as_string(path), ids)
+
+## The same for any script's text. `ids` is {name: speaker_id}.
+func read_lines(text: String, ids: Dictionary) -> Array:
 	var out: Array = []
-	for raw in FileAccess.get_file_as_string(path).split("\n"):
+	var beats: Array = []
+	for raw in text.split("\n"):
 		var line := raw.strip_edges()
 		if line == "" or line.begins_with("#"):
 			continue
-		if line.begins_with(">"):
-			out.append({"speaker_id": "", "name": "", "text": line.trim_prefix(">").strip_edges()})
+		if line.begins_with("@"):
+			var beat: Array = StageDirections.parse_beat(line).filter(func(d):      # the fallen don't act, either
+				return not StageDirections.names_in(d).any(func(n): return Epilogue.has_died(str(ids.get(n, "")))))
+			if not beat.is_empty():
+				beats.append(beat)
 			continue
+		var entry := {"speaker_id": "", "name": "", "text": line}
 		var colon := line.find(":")
-		if colon <= 0:
-			out.append({"speaker_id": "", "name": "", "text": line})
-			continue
-		var name := line.substr(0, colon).strip_edges()
-		if Epilogue.has_died(str(ids.get(name, ""))):
-			continue
-		out.append({"speaker_id": str(ids.get(name, "")), "name": name, "text": line.substr(colon + 1).strip_edges()})
+		if line.begins_with(">"):
+			entry["text"] = line.trim_prefix(">").strip_edges()
+		elif colon > 0:
+			var name := line.substr(0, colon).strip_edges()
+			if Epilogue.has_died(str(ids.get(name, ""))):
+				continue
+			entry = {"speaker_id": str(ids.get(name, "")), "name": name, "text": line.substr(colon + 1).strip_edges()}
+		if not beats.is_empty():
+			entry["stage"] = beats
+			beats = []
+		out.append(entry)
+	if not beats.is_empty():
+		out.append({"speaker_id": "", "name": "", "text": "", "stage": beats})
 	return out
 
 func chapter_title(chapter_id: String) -> String:
