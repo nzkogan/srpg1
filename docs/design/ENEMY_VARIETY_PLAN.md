@@ -14,7 +14,7 @@ workbook on that day (a den counts once). Everything in "Swap" is Claude's draft
 | 5 The grain fleet | 4 privateers (swords) | 4 of 4 | Assembly navy: pegasus riders, archers, Lochlan (already planned) |
 | North Wind Winds | Warlord (axe), veteran, archer, privateer | 2 of 4 | Privateer and archer become a rider and a mage |
 | Mountain Above the Lake | The Simurgh | 0 | None |
-| 7 The Stranded Harbour | 1 looter; with Rinko, 3 more | all | See chapter 7 |
+| 7 The Stranded Harbour | 1 looter; with Rinko, 3 more | all | Forneus and the hermits, mostly mages (NICK, Q545) |
 | His Lake | Warlord, veteran, archer, privateer, levy | 2 of 5 | Two become pegasus riders over the water |
 | The Lowest Terrace | The Shadhavar | 0 | None |
 | 10 Vashti Gate | War captain (lance), 2 veterans (swords), 1 sniper | 0 of 4 | One veteran becomes heavy armor, holding the gate |

@@ -15,12 +15,13 @@
 - Forneus is still in the harbor: "Yes, though generally more a deterrent via reputation than actively busting folks up" (Q543). Claude's link: Q414, belief is powerful whether or not it's true.
 - When the Avatar asks about the port, a hermit says: “The waves are gentle, but it has been many years since those who seek to rule have found it worth their while. You would do well to heed their lessons.” (Q542). The hermit has no name yet.
 - The Avatar answers: “Noted. I'll do a little more research before I take a swim.” (Q544)
+- The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
 - Nothing else. Who is there and what happens are open.
 
 ## What is drafted
 
 - The place: on the Stepped Coast, in the west. Hermits called the silent live in it. The old draft had it as a ruin high above the sea, which is out of date. They won't explain or judge.
-- The battle: clear looters out of the harbor and take their cache. Their boss drops Neith's Bow. Six people can go.
+- The battle (out of date, Q545): clear looters out of the harbor and take their cache. Their boss drops Neith's Bow. Six people can go.
 - The mood: the first sight of the silent, before the hermit Pambo.
 - The road there on the world map: Thessala, the salt ford, Anthe, then the harbour.
 - There's a one-paragraph summary for a scene after the battle (`sc_d07`), and no script.
@@ -68,23 +69,29 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 | The plague | Silkroot, and Buko (the Dove Colony) | No link to this place in canon |
 | Al-San's card | Dropped if Rinko is caught (Q373) | None: the shop is in Sarn (Q376) |
 
-## Who you fight here (options; a proposal, 2027-01-01)
+## The battle: Forneus and the hermits (not built)
 
-Nick is tired of brigands. All the maps: `docs/design/ENEMY_VARIETY_PLAN.md`.
+"Forneus, and we'll make the hermits mostly mages" (Q545). Claude reads the hermits as on his side, not confirmed. Everything below is a draft.
 
-1. **The Tigers, moving weapons through a port everyone else avoids** (Claude's pick). They're here whether or not Rinko escaped; if he did, he leads them.
-2. **Filus's soldiers,** keeping the port shut, with the weapons the company just delivered. Riders and armor.
-3. **Forneus alone,** like the paralogue beasts. It spends him early, and his reputation is supposed to do the work (Q543).
+- **Goal:** bring down Forneus (the `beat_bosses` goal, built for the nine kings). The hermits don't have to die for the company to win.
+- **Forneus:** about level 13, two above the company, as the Karkadann is a boss at level 8. He flies, which stands in for swimming, so bows hit him twice as
+  hard. Beaten, he goes under the water. "a god is never truly killed" (Q27), so he can come back among the 72 at level 34.
+- **Hermits:** Warlocks (attack magic) and a Bishop or two (healing), level 10 or 11, with one War monk so not all are mages. All three
+  exist as enemies. They're strong against armor and fall quickly to a blade.
+- **Map:** needs water. Start from the harbor template `map_t_port` (piers, quays, warehouses). Forneus crosses the water, and the company holds the piers.
+- **Rinko, if he escaped:** he and his two men already appear only then. Put them on a quay with a boat, against the company. There's no third side in the rules.
+- **Neith's Bow:** the looter boss carried it. Forneus could drop it.
+- **To change when it's built:** the looter, the map, the goal, `sc_d07` (it says the hermits don't fight) and `test_boss_runs.gd` (it uses Rinko here).
 
 ## Open
 
-- Who the company finds while looking around the harbor, and what they're doing there (Q545).
+- What turns the hermits against the company (Q546), and whether the ones who worship the Venerated fight too (Q541).
 - Who the hermit is.
 - What the Avatar finally reports to the crown.
 - Whether the company ever sees Forneus in chapter 7.
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).
-- What the scavengers want, and whether they stay if Rinko is the one in charge.
+- What Rinko is doing there, if he escaped.
 - What the silent do when a battle starts in their home.
 - Who speaks in the scenes before and after.

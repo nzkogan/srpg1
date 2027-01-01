@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 546. Move a question to "Answers" when Nick answers it.
+Next number: 547. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q545.** Chapter 7: who does the company find while looking around the harbor, and what are they doing there? (The looters are only drafted, and need a reason not to fear Forneus.)
+- **Q546.** Chapter 7: what turns the hermits against the company (Q545)?
+- Chapter 7: if Rinko escaped (Q374), what is he doing in a fight with Forneus and the hermits (Q545)?
 - Chapter 7: who is the hermit who speaks (Q542)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
@@ -3077,6 +3078,15 @@ Why it's called Stranded, Nick, 2027-01-01:
 > “Noted. I'll do a little more research before I take a swim.”
 
 *Note:* follows the hermit's line in Q542. So the company looks around the harbor next.
+
+### Q545: who the company fights at the Stranded Harbour (2027-01-01)
+
+*Who should the company fight at the Stranded Harbour: the Tigers, Filus's soldiers, or Forneus?*
+
+> Forneus, and we'll make the hermits mostly mages
+
+*Note:* asked after Nick said he's tired of fighting brigands (`docs/design/ENEMY_VARIETY_PLAN.md`). Claude reads it as the hermits fighting on Forneus's side, not
+confirmed. It replaces the drafted looters, and hermits who don't fight. Not built.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
