@@ -16,7 +16,10 @@ It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after c
   1. Pambo: "Does your journey follow what you actually seek?" (Q441)
   2. The Avatar: "well, right now as best as I can tell I'm seeking you" (Q442)
   3. Pambo: "then surely you have succeeded. What shall you do next?" (Q443)
-  4. The Avatar's answer: asked (Q444).
+  4. The Avatar: "We have seen a sea change among many of the people here following…certain circumstances changing. Yet some remain unaffected, perhaps even…encouraged? And they seem to orbit you, even if at a distance. Do you know why?" (Q444). On the Diadem's road only; the Assembly's version is
+     `TK: what does the Avatar say to Pambo if the company never saw the harbor?`
+  5. Pambo's answer: asked (Q556).
+- Why him: the calm hermits "seem to orbit you, even if at a distance" (Q444).
 - If the company slew the Karkadann, the shining bird nests near him (Q437).
 
 ## What is drafted
@@ -34,8 +37,9 @@ It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after c
 
 ## Open
 
-- What the Avatar says they'll do next (Q444).
+- How Pambo answers (Q556).
+- What the Avatar says instead on the Assembly's road.
 - Why the company goes on the Assembly's road, which never plays The Stranded Harbour.
-- Who sends the company to Pambo, and why him.
+- How the company notices that the calm hermits orbit Pambo.
 - Whether they ever get their answer about the calm hermits.
 - What the villagers of Pelagos say (the clues as lines).

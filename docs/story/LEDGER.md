@@ -16,9 +16,10 @@ Next number: 557. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q444.** His Lake: what does the Avatar tell Pambo they'll do next (Q443)?
+- **Q556.** His Lake: how does Pambo answer the Avatar's question about the calm hermits (Q444)?
+- His Lake: what does the Avatar say to Pambo on the Assembly's road (Q444)? Nick's line is about the harbor, which that road never visits.
 - His Lake: why does the company go looking for Pambo on the Assembly's road? Q555 is about the hermits in chapter 7, which is on the Diadem's road only.
-- His Lake: who tells the company to look for Pambo, and why him (Q555)?
+- His Lake: how does the company notice that the calm hermits "orbit" Pambo (Q444)?
 - Chapter 7: is it only Forneus's hermits who flee, and the Venerated's who stay calm (Q551, Q555)? Claude's reading.
 - Chapter 7: who finds the report if Waldrada has died (Q553)? Hedron stood in for her over the badge (Q538), and he never dies (Q522).
 - Chapter 7: where do the hermits flee to (Q551)? (Forneus's portal looks like the old monk's, Q293, but that's on the Assembly route only and this is the Diadem's, so one Avatar never sees both.) Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
@@ -3175,6 +3176,15 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 
 *Note:* read as: the hermits who worshipped Forneus fled in hysterics (Q551), and the ones who worship the Venerated (Q541) stayed calm. Not confirmed.
 It works on the Diadem's road only; the Assembly's never plays chapter 7.
+
+### Q444: the Avatar asks Pambo (2027-01-01)
+
+*What does the Avatar tell Pambo they'll do next?*
+
+> We have seen a sea change among many of the people here following…certain circumstances changing. Yet some remain unaffected, perhaps even…encouraged? And they seem to orbit you, even if at a distance. Do you know why?
+
+*Note:* for `sc_p_pambo`, after Q443. About the hermits at the Stranded Harbour (Q551, Q555), so for the Diadem's road; the Assembly's version is TK.
+It also says why the company came to Pambo: the calm ones seem to orbit him.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
