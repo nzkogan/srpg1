@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 529. Move a question to "Answers" when Nick answers it.
+Next number: 530. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q528.** Chapter 5: where is Filus's army, and what is it doing there (Q527)? In Q480 his soldiers were "on loan securing the southern border".
+- **Q529.** Chapter 5: who sends the privateers?
 - Chapter 5: does the company know who the supplies are for (Q527)?
 - Chapter 5, left over from the old draft (Q526): its title "The grain fleet", where the boats sail from and to, and why the privateers attack.
 - Where the Diadem gets its grain, now that the company doesn't sail abroad to buy it in chapter 5 (Q526). Chapter 15's draft still has the Diadem buying grain.
@@ -24,6 +24,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - How long have Hedron and Filus known each other (Q523)?
 - What the game says when Hedron retires from battle (Q522). A TK stands in (`epi_retires`).
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
+- Later: what does Filus want more security against (Q528)? Is it the same big thing?
 - Does Nick want to keep "cookie jars" (Q518)?
 - Who is Hedron's father, and how has Eldos met him (Q517)?
 - Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
@@ -59,7 +60,7 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - **A scene to write:** Minix, before the grain road battle (`sc_d03_minix`, partly TK). What does the Avatar tell Nisu about the thieves and the poison?
 - Is the name Minix final? It is also the name of a computer operating system.
 - What does the Avatar tell Nisu if Dietmar died in chapter 1? The poison only comes up in Dietmar's scene (`sc_d01_post`), which then never plays.
-- What are Filus's soldiers securing the southern border against, and is it the crown they are on loan to (Q480)?
+- Is it the crown that Filus's soldiers are on loan to (Q480)?
 - The workbook's notes (`sects.sect_road`) say the Diadem crown lends. Filus "frequently lends money to the crown" (Q468), so it borrows too. Does it
   do both? The note stays as it is until Nick says.
 - What else is said on the road before the battle? The wagons go to the capital (Q489). (`sc_d03_pre`, all Claude's draft; six lines are marked out of
@@ -2889,6 +2890,14 @@ Asked which weapon:
 > Filus's standing army.
 
 *Note:* so he keeps an army all the time, which is more than having "soldiers of his own" (Q479). Read, not confirmed: the same men he has "on loan securing the southern border" (Q480). Not said: how many there are, or who knows.
+
+### Q528: what Filus's army is doing (2027-01-01)
+
+*Where is Filus's army, and what is it doing there?* (He was told he'd already put it on the southern border, Q480, and asked whether guarding it is all they do there.)
+
+> They are recruiting locally, Filus is the only one with money and he wants more security
+
+*Note:* so they're on the southern border and hiring there too. "The only one with money" fits Filus lending to the crown (Q468). Not said: who they recruit, or what he wants more security against.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
