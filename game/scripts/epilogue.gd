@@ -45,8 +45,16 @@ func retires(unit_id: String) -> bool:
 func has_died(unit_id: String) -> bool:
 	return is_dead(unit_id) and not retires(unit_id)
 
+## maps.falls_final = "no": whoever falls on this map is back with the company once it's over (Pintra's trial; Nick, 2027-01-01).
+## Nothing is recorded, so they keep their weapon and pack too.
+func falls_last(map_id: String) -> bool:
+	var m = Canon.find_by("maps", "map_id", map_id)
+	return m == null or m.get("falls_final") != "no"
+
 ## What the battle says as a unit goes down (after note_fall).
-func fall_line(unit_id: String, unit_name: String) -> String:
+func fall_line(unit_id: String, unit_name: String, map_id: String = "") -> String:
+	if map_id != "" and unit_id != AVATAR and not falls_last(map_id):
+		return "%s falls, but will be back after the battle." % unit_name
 	if retires(unit_id) and is_pending(unit_id):
 		return fill("epi_retires", {"NAME": unit_name})
 	return "%s falls." % unit_name
@@ -156,7 +164,7 @@ func note_slain(unit_id: String, arch: Dictionary) -> void:
 ## "enemy_idx" (which enemy did it, for the weapon's fate). Returns the pending record, or {}
 ## when the fall is not recorded.
 func note_fall(unit_id: String, map_id: String, killer: Dictionary) -> Dictionary:
-	if Flashback.is_flashback(map_id) or not eligible(unit_id) or is_dead(unit_id):
+	if Flashback.is_flashback(map_id) or not falls_last(map_id) or not eligible(unit_id) or is_dead(unit_id):
 		return {}
 	var held: Array = []
 	for ep in Canon.get_table("epithets"):

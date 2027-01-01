@@ -21,7 +21,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
 - His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
 - If the player skips His Lake, does chapter 7 carry a smaller version of this turn (Q569), after Forneus leaves? And what carries it on the Assembly's road?
-- His Lake: if someone falls inside the trial, are they gone for good (Q567)?
 - **Q564, wording.** What replaces "Team"? He wants it gone and hasn't picked a word. Cutting it has been suggested.
 - **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
 - Who in the company first works out that Pambo is the Venerated (Q439), and what gives it away?
@@ -3361,6 +3360,14 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 > Yes build all of it
 
 *Note:* so the one new rule, heads that each speak once and a door that opens after the last, is an approved exception to the systems freeze. Built in its own thread.
+
+### His Lake: falling in the trial (2027-01-01)
+
+*Should someone who falls in Pintra's trial be gone for good?*
+
+> They wake up on the island
+
+*Note:* an option he picked on a card, so the wording is Claude's. It settles the question left open at Q567. The Avatar falling still loses the battle, as everywhere.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

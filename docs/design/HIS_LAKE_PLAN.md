@@ -198,15 +198,14 @@ What canon says about soul trials, all Nick's:
 - It's an exception to "visible via temporary portals" (Q70). The Hierophant's trial has its own way in too, the flame (Q181).
 - It pairs with Pambo's presence feeling "vaguely narcotic to the party" (Q440), so the player can suspect him without proof. He shouldn't comment on it.
 - To build it: a scene before the battle that ends on the company passing out, then the map. Nothing new is needed.
-- Open: whether someone who falls in there is gone for good. By the game's rules today they would be, on any map the company plays. If it should feel like a dream, that
-  needs the small change below.
+- Whoever falls in there wakes up on the island with the rest (Nick's pick, 2027-01-01). Built: `HEADS_AND_DOOR_DESIGN.md`.
 
 What the game has:
 
 - No soul trial exists in the game. "The Kaisareia Trial" (chapter 32) is a court case played as a choice on a screen, not a battle.
 - Flashbacks exist (the prologue, The scribes' quarter, The last court). Nobody dies for good in them, they use their own cast, not the company, and each has a small
   rule of its own. The last court can be lost and still count.
-- Since the company goes in as themselves (Q567), it plays like any other map. Making it so nobody can die for good in there would need a small code change.
+- Since the company goes in as themselves (Q567), it plays like any other map, except that nobody who falls is gone for good.
 
 The setting, mood only. Players' descriptions of the Shrine of Shirley: "a time-worn temple full of white stone, overgrown vegetation, and crystal clear water"
 (https://legendofdragoon.org/wiki/Shrine_of_Shirley). It's quiet, warns people away, and its spirit questions the party about "their purpose, beliefs, and ambitions"
@@ -272,7 +271,6 @@ Sword: the Enlightened One made its crystal (Q386), and it could tie Pambo to th
 
 From Nick:
 
-- Whether someone who falls in there is gone for good.
 - What each head says.
 - What replaces "hey guys" (Q570), the Assembly's version of the last talk, and the one without Jost.
 - Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.

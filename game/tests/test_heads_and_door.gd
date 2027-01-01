@@ -96,6 +96,24 @@ func _initialize() -> void:
 	check(m.map_won and m.status_text.contains("Ricberta reaches Pintra"), "reaching him wins (%s)" % m.status_text)
 	await _free_map(m)
 
+	# ---- whoever falls in the trial wakes up on the island (Nick, Q567); the Avatar's fall still loses the battle
+	var ep: Node = root.get_node("Epilogue")
+	m = await _map()
+	var carried: int = root.get_node("Equipment").inventory("u_jost").size()
+	m._kill_unit("u_jost")
+	check(not m.unit_positions.has("u_jost") and not ep.is_pending("u_jost"), "a fall in the trial takes them off the map but isn't recorded")
+	check(ep.fall_line("u_jost", "Jost", m.map_id).contains("back after the battle") and ep.fall_line("u_jost", "Jost", "map_d05") == "Jost falls.", "and the battle says so, here only")
+	_clear_enemies(m)
+	for t in m.head_tiles:
+		_step_onto(m, "u_ricberta", t)
+	_step_onto(m, "u_ricberta", m.seize_pos, Vector2i(-1, 0))
+	check(m.map_won and not ep.is_dead("u_jost") and not root.get_node("Defections").is_gone("u_jost") and root.get_node("Equipment").inventory("u_jost").size() == carried, "after the win Jost is in the company again, pack and all")
+	await _free_map(m)
+	m = await _map()
+	m._kill_unit("u_avatar")
+	check(m.map_lost, "if the Avatar falls, the battle is lost")
+	await _free_map(m)
+
 	# ---- every other seize map is as it was
 	m = load("res://scenes/map_d02.tscn").instantiate()
 	root.add_child(m)

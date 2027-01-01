@@ -1,6 +1,7 @@
 """His Lake rebuilt as Pintra's soul trial. 2027-01-01, Nick: "Yes build all of it", the one new rule included (story ledger Q557 to Q571).
 - maps gets heads, head_charges, door_tiles and captive: giant heads that each speak once, and a door that opens after the last
   (docs/design/HEADS_AND_DOOR_DESIGN.md). Only map_p_pambo uses them.
+- maps gets falls_final: "no" means whoever falls is back after the battle. Nick, 2027-01-01, picked "They wake up on the island" (Q567).
 - scenes gets depends_on_won ("map_id" or "map_id=no"), so a scene can tell which road the company took.
 - The raid on the ford goes; eight ghost soldiers take its place, all enemies the game already had.
 - Seven scenes, with NICK's lines in game/dialogue; Pintra and the two villagers join the npcs.
@@ -41,7 +42,7 @@ def add(tab, r, col, text):
         cell.value = f"{cell.value or ''} {text}".strip()
 
 
-for tab, names in {'maps': ('heads', 'head_charges', 'door_tiles', 'captive'), 'scenes': ('depends_on_won',)}.items():
+for tab, names in {'maps': ('heads', 'head_charges', 'door_tiles', 'captive', 'falls_final'), 'scenes': ('depends_on_won',)}.items():
     ws = wb[tab]
     for name in names:
         if name not in cols(ws):
@@ -59,7 +60,7 @@ upsert('maps', 'map_', 'map_p_pambo', {
                "and the saint behind a door at the back",
     'approaches': 'the bridge (foot, riding)|the west side, past a head|the east side, past a head|over the water (flying)',
     'heads': '3,5|3,12|4,15|6,2|8,11|10,4|10,16', 'head_charges': '|'.join(f'{c}. {TK}' for c in CHARGES),
-    'door_tiles': '2,8|2,9', 'captive': 'Pintra',
+    'door_tiles': '2,8|2,9', 'captive': 'Pintra', 'falls_final': 'no',
     'design_note': "NICK (ledger Q557, Q558): a soul trial, \"something like a flashback to the time of the venerated\", with \"the vibe of Shirley's Shrine in Legend of "
                    "Dragoon\". \"fighting in the foreground, trying to reach the condemned saint who is locked behind a door of some sort towards the back of the level. "
                    "Clearing enemies lets the character interact with a giant head that recites charges towards the saint in different corners of the map. Completing "
