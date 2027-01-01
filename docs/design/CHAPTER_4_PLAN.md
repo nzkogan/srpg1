@@ -19,6 +19,7 @@ in so many words. The title is his to give.
 - Eldos answers: “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.” (Q518)
 - Afterwards: "Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms." (Q519) "Everyone sees Hedron and Filus's deal." (Q522) So it's a scene, before the Avatar's argument with Hedron.
 - Filus's first line, in that scene: “Ah, here are my weary travelers. It is good to see you all in one piece. Hedron was right to speak highly of you.” (Q523, with "hear" read as "here")
+- Hedron: “I trust you are well Filus. You may also note the rattle of the snake in our company. I would prefer we let my people…adjudicate properly.” Filus: “I see Hedron. I can accept that…for a price. This little band has done quite a job with this last task, and we both know good people are hard to find. I could use some good people a little longer.” (Q524) Read, not confirmed: Eldos goes to Hedron's side in Cyrgus, and Filus's price is the company's service, which leads to chapter 5.
 - Who is in each group: "the split of the party can be RNG, I don't really care, whatever is balanced" (Q522) Read as: random but balanced, with the Avatar always in the first group and Hedron always in the second.
 - Hedron can't be dead by then: he's "just retired from use in battle permanently" (Q522). If he has retired, he still sends the raven and is in the scenes, but the second group fights without him.
 - The Avatar, to Hedron: “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron: “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.” (Q520) Read, not confirmed: once the company knows Eldos is being sent away alive.
@@ -55,11 +56,10 @@ Nothing here needs a new rule for the player to learn.
 1. A yes that this is chapter 4, and its title.
 2. The scene before the battle: what the company says on arriving, who the Avatar signs for, and what anyone says as the guards fall.
 3. Where in the capital it happens. Claude's suggestion is the docks from chapter 1.
-4. The deal: what Filus and Hedron say after Filus's first line (Q523). Q524 asks how Hedron puts the deal to him. The rest is TK until Nick writes it.
+4. The deal: who answers Filus's price, and what they say (Q525). The rest of it is written (Q523, Q524).
 
 ## Open, but it can be built without these
 
-- Whether Eldos goes to Cyrgus as a prisoner or home to the Tigers, and what Filus gets out of the deal (Q519).
 - How long Hedron and Filus have known each other (Q523).
 - Who Hedron's father is, and how Eldos met him (Q517).
 - Who Hedron's liaison is.

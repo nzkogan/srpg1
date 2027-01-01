@@ -11,17 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 525. Move a question to "Answers" when Nick answers it.
+Next number: 526. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q524.** Chapter 4: how does Hedron put the deal to Filus (Q519, Q523)?
+- **Q525.** Chapter 4: who answers Filus (Q524), and what do they say?
 - How long have Hedron and Filus known each other (Q523)?
 - Chapter 5: why does the company say yes when Filus sends them to sea (Q522)?
 - What the game says when Hedron retires from battle (Q522). A TK stands in (`epi_retires`).
-- Does Eldos go to Hedron's people in Cyrgus as a prisoner, or home to the Tigers (Q519)? Claude reads it as Cyrgus.
-- What does Filus get out of the deal with Hedron (Q519)?
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
 - Does Nick want to keep "cookie jars" (Q518)?
 - Who is Hedron's father, and how has Eldos met him (Q517)?
@@ -2856,6 +2854,14 @@ Asked which weapon:
 > ‘Ah, hear are my weary travelers. It is good to see you all in one piece. Hedron was right to speak highly of you.’
 
 *Note:* "hear are" is read as a typo for "here are"; Nick has been told, and the plan uses "here are". Filus has already heard about the company from Hedron, so the two know each other before this, and that is how Hedron knows his name (Q517).
+
+### Q524: the deal (2027-01-01)
+
+*How does Hedron put the deal to Filus?*
+
+> ‘I trust you are well Filus. You may also note the rattle of the snake in our company. I would prefer we let my people…adjudicate properly.’ Filus-I see Hedron. I can accept that…for a price. This little band has done quite a job with this last task, and we both know good people are hard to find. I could use some good people a little longer.’
+
+*Note:* recorded as typed. Read, not confirmed: "my people" are Hedron's side in Cyrgus, so Eldos goes there and not home to the Tigers (Q519); and Filus's price is the company's service, which leads to the voyage in chapter 5 (Q522). "This last task" is read as the three wagons of grain.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
