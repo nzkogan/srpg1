@@ -96,6 +96,16 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 - **Neith's Bow:** the looter boss carried it. Forneus could drop it.
 - **To change when it's built:** the looter, the map, the goal, `sc_d07` (it says the hermits don't fight) and `test_boss_runs.gd` (it uses Rinko here).
 
+## What it needs from Nick before it can be built
+
+1. Where Rinko is if he escaped, or a yes to leaving him out.
+2. Whether the hermits who worship the Venerated fight.
+3. Who finds the cave and who speaks there besides the Avatar, the hermits and Forneus.
+4. A yes to the battle draft above: the goal, bows hitting Forneus harder, and his fight among the 72 moving to chapter 35.
+5. Who reacts to the report (Q553). It closes the chapter but doesn't hold up the battle.
+
+Where the hermits flee to, where the portal goes and Anthe's sea can wait.
+
 ## Open
 
 - Where the hermits flee to.
@@ -105,10 +115,8 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 - Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.
 - Who in the company reacts to what the report leaves out (Q553).
-- Whether the company ever sees Forneus in chapter 7.
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).
 - Where Rinko is, if he escaped.
-- What the silent do when a battle starts in their home.
 - Who speaks in the scenes before and after.
