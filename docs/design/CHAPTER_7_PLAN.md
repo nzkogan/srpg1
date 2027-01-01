@@ -68,6 +68,14 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 | The plague | Silkroot, and Buko (the Dove Colony) | No link to this place in canon |
 | Al-San's card | Dropped if Rinko is caught (Q373) | None: the shop is in Sarn (Q376) |
 
+## Who you fight here (options; a proposal, 2027-01-01)
+
+Nick is tired of brigands. All the maps: `docs/design/ENEMY_VARIETY_PLAN.md`.
+
+1. **The Tigers, moving weapons through a port everyone else avoids** (Claude's pick). They're here whether or not Rinko escaped; if he did, he leads them.
+2. **Filus's soldiers,** keeping the port shut, with the weapons the company just delivered. Riders and armor.
+3. **Forneus alone,** like the paralogue beasts. It spends him early, and his reputation is supposed to do the work (Q543).
+
 ## Open
 
 - Who the company finds while looking around the harbor, and what they're doing there (Q545).
