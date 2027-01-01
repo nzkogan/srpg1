@@ -19,7 +19,7 @@
 
 ## The chapter, in order
 
-1. Scene before the battle: a stormy night on deck, and the talk with the captain. It opens with his line (Q531).
+1. Scene before the battle: a stormy night on deck, and the talk with the captain. It opens with his line (Q531)
    and Ricberta's answer (Q532). TK: what he says back, with the ship that could feed his town for a month (Q530, Q533), and how it ends.
    If Ricberta has died, a second script plays (`<scene_id>.without_u_ricberta.txt`). TK: who answers the captain then, and what do they say?
 2. The battle: privateers board. As it is today.
