@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 534. Move a question to "Answers" when Nick answers it.
+Next number: 535. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q533.** Chapter 5: what does the captain say back to Ricberta (Q532)? This is where the ship feeding his town for a month belongs (Q530).
+- **Q534.** Chapter 5: how do the privateers show themselves (Q533)?
+- Chapter 5: is the line about the ship feeding the captain's town for a month (Q530) still wanted? His reply (Q533) leaves it out.
 - Chapter 5: what are the captain's name and his town?
 - Chapter 5: who answers the captain if Ricberta has died (Q532)?
 - Chapter 5: does anyone say outright that the supplies are for an army? The captain only hints at it (Q531).
@@ -2933,6 +2934,14 @@ Asked which weapon:
 > Ricberta- “You're very casual captain. Are you so used to war? I know my people could desperately use this.”
 
 *Note:* "my people" is read as Buko, her village on the grain road (Q419), and the levy families like hers.
+
+### Q533: the captain's reply (2027-01-01)
+
+*What does the captain say back?*
+
+> “Hah, you're counting before the dice have fallen. All the towns are starving, mine too. And if you think a captain has an interest in stopping or starting wars, then you don't have your sea legs. If people in the north or south eat this hardtack it's no business of mine. My worries stay the wind, the sea, and those who'd steer me off course.”
+
+*Note:* read as the end of the talk, with "those who'd steer me off course" leading into the attack. His starving town is here, but not the ship that could feed it for a month (Q530), and he says it's no business of his instead of calling it ironic. The food is hardtack.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
