@@ -101,7 +101,7 @@ A beast stays alone and gets harder by itself; a human boss gets guards named by
 | The Shadhavar | HP 56 to 86; water either side, so only two can stand beside it on foot | 14 / 10% | 22 / 24% | 2.9 / 3.7 |
 | The Anzu | HP 65 to 127; magic at 1 to 2 tiles instead of a bow, so it answers anyone beside it; the flats stay bare | 2 / 0% | 20 / 24% | 2.0 / 2.2 |
 | Poemen | A hardened veteran, a relic hunter and a privateer | 0 / 4% | 15 / 20% | 3.6 / 4.3 |
-| Pambo | A hardened veteran on the ford, a conscript behind it, a relic hunter and a privateer by the boss | 2 / 4% | 18 / 17% | 4.1 / 3.9 |
+| Pambo (this battle was replaced on 2027-01-01: `HEADS_AND_DOOR_DESIGN.md`) | A hardened veteran on the ford, a conscript behind it, a relic hunter and a privateer by the boss | 2 / 4% | 18 / 17% | 4.1 / 3.9 |
 | The Buried Works | A hardened veteran, a sniper and a warlock at the archive door | 5 / 6% | 20 / 23% | 2.5 / 3.2 |
 
 The Simurgh kept level 14 and 96 HP in one trial and the Assembly road needed ten turns and lost half its HP, so it came down.

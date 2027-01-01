@@ -526,7 +526,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 - His Lake: who condemned Pintra (Q558)?
 - His Lake: which church is the one in the charge (Q559)? The old one that held the realm together ends about ninety years ago in the workbook, just as the Venerated appears.
 - His Lake: when is this? Is the Venerated seen in it at all, or already gone (Q557, Q558)?
-- His Lake: may the trial's map rules be built, as an exception to the freeze (Q558)?
 - His Lake: who is being tested, and what does winning mean (Q557)? In the Hierophant's trial the souls are released (Q191).
 - His Lake: if the Venerated is shown, what keeps the company from seeing that he is Pambo (Q439)?
 - **Q556, wording.** Is "follow their heart's content" meant to be "follow their hearts" or "to their heart's content"? Asked. It stays as it is until he says.

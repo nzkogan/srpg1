@@ -4,7 +4,8 @@ extends Node
 ## Canon lists its scenes by chapter: 'pre-battle' scenes (shown before the map), 'post-battle' scenes (after
 ## the win) and one 'narrative' scene (the Kaisareia Trial, which is a screen of its own). Each has speakers, a
 ## summary, and optional conditions: depends_on_flags (the flags it reads, or "flag=value" for one answer, "flag=this,that" for either -- flag_deaths is the
-## epilogue record, always there), depends_on_named ("named_id=slain" or "named_id=alive": what became of a great beast) and depends_on_units (a scene featuring them: shown if ANY of them has joined the company and is alive -- a guest counts while with it or once gone).
+## epilogue record, always there), depends_on_named ("named_id=slain" or "named_id=alive": what became of a great beast), depends_on_won
+## ("map_id", or "map_id=no" for a map that hasn't been won: this is how a scene knows which road the company took) and depends_on_units (a scene featuring them: shown if ANY of them has joined the company and is alive -- a guest counts while with it or once gone).
 ## A scene's SCRIPT, when it has one, is game/dialogue/<scene_id>.txt ("Name: line" for speech, "> text" for narration,
 ## "@" for stage directions, "#" for notes) and the scene screen plays it line by line; a scene without one shows its canon summary as a card,
 ## and says so. A scene is shown once
@@ -46,6 +47,9 @@ func available(r: Dictionary) -> bool:
 			return false
 	for cond in _list(r.get("depends_on_named")):
 		if GameState.named_slain.has(cond.get_slice("=", 0)) != (cond.get_slice("=", 1) == "slain"):
+			return false
+	for cond in _list(r.get("depends_on_won")):
+		if GameState.won_maps.has(cond.get_slice("=", 0)) == cond.ends_with("=no"):
 			return false
 	var units := _list(r.get("depends_on_units"))
 	if not units.is_empty():

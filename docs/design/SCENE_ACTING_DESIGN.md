@@ -1,6 +1,6 @@
 # Acting in scenes -- design and status
 
-Status: **built, and used by no scene in the game yet** (2027-01-01). Nick's go-ahead: "Well do number 2", where number 2 was characters acting on the
+Status: **built, and used by the scenes of His Lake** (2027-01-01). Nick's go-ahead: "Well do number 2", where number 2 was characters acting on the
 map, the way older Fire Emblems do it. An exception to the systems freeze, for scenes only: no battle rule changes.
 
 ## Writing it
@@ -64,7 +64,6 @@ directions as `stage`, and `scene_screen.gd` plays them. It runs on its own cloc
 
 ## Not built
 
-- Any real scene using it. His Lake's map and story aren't finished.
 - Stages made from the other battle maps: only the prologue has a 3D map.
 - Anything acted during a battle. Scenes still play before and after.
 - Sound.

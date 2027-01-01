@@ -112,6 +112,9 @@ var escaped_count := 0
 var retrieve_pos: Vector2i = Vector2i(-1, -1)   # a 'retrieve' map's prize (maps.retrieve_tile)
 var retrieved := false                          # ...and whether someone has picked it up
 var escaped_ids: Array[String] = []             # ...and who has got out since
+var head_tiles: Array[Vector2i] = []            # where to stand to hear each giant head (maps.heads)
+var heads_spoken: Array[Vector2i] = []          # ...those that have spoken, in order
+var door_tiles: Array[Vector2i] = []            # the wall tiles that open once every head has (maps.door_tiles)
 
 var weapons_by_id: Dictionary = {} # weapon_id -> weapons row
 var enemy_archetypes_by_id: Dictionary = {} # enemy_id -> enemy_archetypes row
@@ -258,6 +261,8 @@ func _ready() -> void:
 	_find_defend_tile()
 	_find_escape_tile()
 	_find_retrieve_tile()
+	head_tiles = _tile_list("heads")
+	door_tiles = _tile_list("door_tiles")
 
 	view = MapViewScript.new()
 	view.setup(self)
@@ -277,6 +282,7 @@ func _ready() -> void:
 		view.add_visit(tile)
 	if retrieve_pos != Vector2i(-1, -1) and not bool(snap.get("retrieved", false)):
 		view.add_visit(retrieve_pos)
+	view.build_shrine()
 	if snap.is_empty():
 		_spawn_encounter()
 	else:
@@ -491,6 +497,13 @@ func _find_retrieve_tile() -> void:
 	if map_row.get("objective_verb") == "retrieve":
 		var at := str(map_row.get("retrieve_tile")).split(",")
 		retrieve_pos = Vector2i(int(at[1]), int(at[0]))
+
+## A maps column of tiles, "row,col|row,col".
+func _tile_list(column: String) -> Array[Vector2i]:
+	var out: Array[Vector2i] = []
+	for part in str(map_row[column] if map_row.get(column) != null else "").split("|", false):
+		out.append(Vector2i(int(part.get_slice(",", 1)), int(part.get_slice(",", 0))))
+	return out
 
 func _find_symbol(symbol: String) -> Vector2i:
 	for row in grid.size():
@@ -941,11 +954,11 @@ func _try_move_to(pos: Vector2i) -> void:
 	# map_f00's seize is Sargath-only (the prologue's own stated rule); every
 	# other seize map has no such restriction named, so any unit qualifies.
 	var seize_allowed := map_id != "map_f00" or pid == "pu_sargath"
-	if map_row.get("objective_verb") == "seize" and seize_allowed and pos == seize_pos and not map_won:
+	if map_row.get("objective_verb") == "seize" and seize_allowed and pos == seize_pos and door_open() and not map_won:
 		_credit_objective(pid)
 		map_won = true
-		status_text = "SEIZED. %s reaches the objective." % unit.get("name")
-		info_text = "Victory. (The endgame branches from here aren't modeled in this tool.)"
+		status_text = "SEIZED. %s reaches the objective." % unit.get("name") if captive() == "" else "REACHED. %s reaches %s." % [unit.get("name"), captive()]
+		info_text = "Victory." if captive() != "" else "Victory. (The endgame branches from here aren't modeled in this tool.)"
 		return
 
 	# 'escort' reuses the same reach-the-edge-and-leave shape as 'escape' --
@@ -974,7 +987,35 @@ func _try_move_to(pos: Vector2i) -> void:
 			return
 
 	_visit(unit, pos)
+	_hear_head(pos)
 	_update_status_label()
+
+# Heads and a door (docs/design/HEADS_AND_DOOR_DESIGN.md; Nick, 2027-01-01, ledger Q558: "Completing all opens the door"). A unit
+# that stops in front of a giant head makes it speak, once, without using up its action. The charges come in the order of
+# maps.head_charges whichever head is used. When the last has spoken, maps.door_tiles open, for everyone.
+
+func door_open() -> bool:
+	return heads_spoken.size() >= head_tiles.size()
+
+## Who is held behind the door ("" on every other map).
+func captive() -> String:
+	return str(map_row["captive"]) if map_row.get("captive") != null else ""
+
+func _hear_head(tile: Vector2i) -> void:
+	if not head_tiles.has(tile) or heads_spoken.has(tile):
+		return
+	heads_spoken.append(tile)
+	if view != null:
+		view.mark_head_spoken(tile)
+	var charge: String = str(map_row.get("head_charges")).split("|")[heads_spoken.size() - 1]
+	var line := "A giant head speaks (%d of %d). %s" % [heads_spoken.size(), head_tiles.size(), charge]
+	if door_open():
+		if view != null:
+			view.open_door()
+		_refresh_ground()
+		_recompute_and_draw()
+		line += "\nEvery head has spoken. The door opens."
+	info_text = line
 
 # A 'retrieve' map (docs/design/RETRIEVE_DESIGN.md; Nick, 2026-12-27, ledger Q434) is won two ways: pick up the prize and get
 # everyone in maps.must_escape_ids out, or (unless maps.guardian_wins is no) bring down its guardian (the boss; see _boss_resolved). The way out opens
@@ -1074,6 +1115,8 @@ func _effective_symbol(pos: Vector2i) -> String:
 	var symbol := grid[pos.y][pos.x]
 	if breached.has(pos):
 		return "v"
+	if door_tiles.has(pos) and door_open():
+		return "."
 	if symbol == "W" and wall_destroyed:
 		return "."
 	if symbol == "S" and statue_destroyed:
@@ -3666,7 +3709,7 @@ func capture_state() -> Dictionary:
 		"struck": struck_units.duplicate(), "fought": fought_units.duplicate(), "hold": hold,
 		"enemies": enemy_rows, "dens": den_rows, "enemy_log": enemy_log.duplicate(),
 		"bribed": bribed_count, "charge_stuck": charge_stuck.duplicate(), "move_cost": move_cost.duplicate(), "morphs": morphs.duplicate(true), "morph_tried": morph_tried.duplicate(), "horses": horses_captured, "provoked": provoked_by, "miracle": miracle_used.keys(), "sapper_used": sapper_used, "breached": breached.keys().map(func(p): return _v2a(p)),
-		"mines": mines.keys().map(func(p): return {"at": _v2a(p), "by": mines[p]["by"]}), "escaped": escaped_count, "retrieved": retrieved, "escaped_ids": escaped_ids.duplicate(), "delivered": delivered.duplicate(),
+		"mines": mines.keys().map(func(p): return {"at": _v2a(p), "by": mines[p]["by"]}), "escaped": escaped_count, "retrieved": retrieved, "heads_spoken": heads_spoken.map(_v2a), "escaped_ids": escaped_ids.duplicate(), "delivered": delivered.duplicate(),
 	}
 
 ## Whether a snapshot looks usable for this scene (right map, right version, the keys we read).
@@ -3749,6 +3792,12 @@ func _restore_progress(snap: Dictionary) -> void:
 	escaped_count = int(snap.get("escaped", 0))
 	retrieved = bool(snap.get("retrieved", false))
 	escaped_ids.assign(snap.get("escaped_ids", []))
+	heads_spoken.assign(snap.get("heads_spoken", []).map(_a2v))
+	if view != null and not heads_spoken.is_empty():
+		heads_spoken.map(view.mark_head_spoken)
+		if door_open():
+			view.open_door()
+			_refresh_ground()
 	delivered.clear()
 	for id in snap.get("delivered", []):
 		delivered.append(str(id))
@@ -4195,7 +4244,9 @@ func _goal_text() -> String:
 	var limit := int(map_row.get("turn_limit", 0))
 	match str(map_row.get("objective_verb", "")):
 		"seize":
-			return "take the marked tile"
+			if not door_open():
+				return "stand before each giant head (gold frames, %d left) to open the door to %s" % [head_tiles.size() - heads_spoken.size(), captive()]
+			return "take the marked tile" if captive() == "" else "reach %s" % captive()
 		"escape":
 			return "%d more to the way out" % maxi(0, int(map_row.get("min_solution_units", 1)) - escaped_count)
 		"survive":

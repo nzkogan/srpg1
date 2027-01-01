@@ -1,0 +1,16 @@
+# sc_p_pambo_pintra -- the door is open. NICK (story ledger Q558, Q561): "then you see the saint martyred anyway"; "a pillar rises from the earth,
+# Pintra falls from it, and then the pillar crumbles and buries him". "It's supernatural, it doesn't need explaining" (Q562): nobody may hint at a cause.
+# "Thank you" (Q560) is read as Pintra's line; Nick hasn't confirmed it. DRAFTED (Claude): where people stand, the timing, the camera.
+@ stage plain 11x9
+@ place Pintra at 4,4 facing south & place Avatar at 4,7 facing north & camera on Pintra close
+@ pause 1
+Pintra: Thank you
+@ camera on Pintra middle over 1
+@ raise pillar at 4,4 height 4 over 4 & camera follow Pintra far over 3.5
+@ camera follow Pintra middle over 1.6
+@ pause 0.5
+@ fall Pintra to 6,4 & camera on pillar far over 1
+@ pause 0.8
+@ crumble pillar onto Pintra
+@ camera on 6,4 middle over 3
+@ pause 2

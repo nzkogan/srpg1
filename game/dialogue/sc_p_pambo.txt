@@ -1,0 +1,21 @@
+# sc_p_pambo -- before the trial, on the Diadem's road. Every spoken line is NICK's, exactly as written (story ledger Q441 to Q444, Q556).
+# The narration only retells Q567: "The party all passes out and appear in the soul trial". Nobody may say why.
+# DRAFTED (Claude): that this talk comes before the trial, where people stand, and the cats. Nobody mentions the cats (they set up Q566).
+@ stage plain 11x8
+@ place Pambo at 5,2 facing south & place Avatar at 5,5 facing north & place Hedron at 3,6 facing Pambo & place Jost at 7,6 facing Pambo & place Ricberta at 8,5 facing Pambo
+@ place Cat at 4,2 facing south & place Cat two at 6,3 facing Pambo & place Cat three at 6,1 facing south & camera on Pambo middle
+@ pause 1
+Pambo: Does your journey follow what you actually seek?
+Avatar: well, right now as best as I can tell I'm seeking you
+Pambo: then surely you have succeeded. What shall you do next?
+@ camera on Avatar middle over 1
+Avatar: We have seen a sea change among many of the people here following…certain circumstances changing. Yet some remain unaffected, perhaps even…encouraged? And they seem to orbit you, even if at a distance. Do you know why?
+@ camera on Pambo close over 1
+Pambo: I can only assume they follow their heart's content, just as I hope the same for you.
+@ camera on Avatar far over 1.5
+@ fall Ricberta
+@ fall Jost & fall Hedron
+@ fall Avatar
+@ pause 1
+> The whole company passes out.
+> They wake in a soul trial.

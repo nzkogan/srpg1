@@ -9,7 +9,8 @@
     "summary": "the writ is read; the deputy is named; the auditor reveals himself",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_e31_ledger",
@@ -21,7 +22,8 @@
     "summary": "the avatar reviews what Act 1-2 choices bought and cost; ascension_signals' hidden telemetry (sig_defection_handling, sig_kest_restitution) starts reading here, invisibly",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_e32_sanctified",
@@ -33,7 +35,8 @@
     "summary": "the deposed patrons fall; no one strikes down the Enlightened One himself; the avatar watches a true good ending still cost the plurality something",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_e32_perverse",
@@ -45,7 +48,8 @@
     "summary": "the avatar faces him directly; the Idol's shape is unmistakably the Hierophant's colossus too; victory reads as exposure, not martyrdom",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_h31_capture",
@@ -57,7 +61,8 @@
     "summary": "the defense scenario ends in capture, not a kill; Methodios watches his claimant taken alive, and says nothing yet",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_h32_trial",
@@ -69,7 +74,8 @@
     "summary": "the Diadem convenes at Kaisareia; the avatar (or whoever holds the relevant commission) recommends sentence; SETS flag_hierophant_verdict (mercy | execution), forking to ch_h33_mercy or ch_h34_war1 ADDENDUM (2026-10-31, TRIAL_DESIGN.md): built as the crown's ledger machine -- the commission holder (the deputy, else the avatar) is read out with the company's docket of mercies and kills; the avatar may recommend in person, or let the commission recommend off the holder's own record; the sentence is final and recorded.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_h33_mercy_subterfuge",
@@ -81,7 +87,8 @@
     "summary": "Methodios reframes the capitulation as a hidden necessary descent, not a defeat; the movement goes to ground; a second battle is already forming",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_h34_war1",
@@ -93,7 +100,8 @@
     "summary": "the first fractured region takes up arms; a former ally's banner now marks an enemy den",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_h34_war2",
@@ -105,7 +113,8 @@
     "summary": "a second front opens; the avatar counts what the sentence chosen at Kaisareia is actually costing, region by region",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_h34_war3_reckoning",
@@ -117,7 +126,8 @@
     "summary": "the war's last field; Methodios names the killing a betrayal, not a verdict, and means it",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_poemen",
@@ -129,19 +139,21 @@
     "summary": "Poemen offers both explanations for the drowned valley -- divine judgment on the old seat, or the ground simply dropping, per rgn_drowned_march's own explanation_sacred/explanation_material -- and refuses to say which one is true; 'the north wind winds' reads as much like weather passing over an unanswered question as it does a location. 'Dark in some runs' (this sect's own doctrine language, reused the way sc_p_pambo's summary reuses it for sect_coast) reads off flag_deaths: a costly run hears his silence as an indictment, a clean one hears it as genuine refusal to judge -- same words either way, matching sect_march's own wild cosmology just as closely as the earlier, wrong-region draft matched sect_coast's renunciation -- Poemen's personal refusal to adjudicate isn't itself sect doctrine, so the device transfers regardless of which sect actually claims the ground he stands on.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_pambo",
     "chapter_id": "ch_p_pambo",
-    "type": "post-battle",
-    "speaker_ids": "u_avatar|npc_pambo",
-    "depends_on_flags": "flag_deaths",
+    "type": "pre-battle",
+    "speaker_ids": "u_avatar|npc_pambo|u_hedron|u_jost|u_ricberta",
+    "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "Pambo's fisher cult reads the lake for an answer it may not actually contain -- same refusal-to-adjudicate as Poemen (teaches_system's shared line), here through water instead of stone; 'dark in some runs' (sects.sect_coast's own note, now applying to both its paralogues) reads off flag_deaths the same way sc_p_poemen's summary does: a costly crossing of the ford reads the cult's silence as an indictment, a clean one reads it as genuine renunciation, same words either way.",
+    "summary": "The company asks Pambo about the hermits who stayed calm. He can only assume. Then all of them pass out, and wake in a soul trial.",
     "status": "drafted",
-    "word_count": "0",
-    "depends_on_named": null
+    "word_count": "94",
+    "depends_on_named": null,
+    "depends_on_won": "map_d07"
   },
   {
     "scene_id": "sc_p_shadhavar",
@@ -153,7 +165,8 @@
     "summary": "No hermit here to refuse an answer -- the Shadhavar doesn't judge, it lures, and named.nmd_shadhavar is explicit the lure is what it IS, not a performance: the song plays whether or not anyone is meant to hear it. The avatar reaches the lowest terrace already knowing capture is a category error for this one -- 'uncontrolled by design' (its own defection_trigger) means nothing here is actually decided by the player's approach, only witnessed.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_simurgh",
@@ -165,7 +178,8 @@
     "summary": "The feather is not here to be picked up -- named.nmd_simurgh is explicit she 'answers whoever holds the feather', past tense already decided, and nothing in this chapter's own grounding gives the avatar one. She watches from the nest and does not descend; 'cleanses corruption... will not do it on request' reads as the same shape of refusal sect_march's own hermit gives two ridges over, gentler in tone but just as final.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_karkadann",
@@ -177,7 +191,8 @@
     "summary": "No feather, no fisher cult, no refusal to judge -- the Karkadann's terms are the simplest of the Named's: it guards the doves, and nothing it has not decided to protect matters to it either way. named.nmd_karkadann's own notes call it 'the plain one on purpose', and the avatar leaves the clearing without a riddle to carry, just the doves, still there, still guarded, whether or not that was ever in question.",
     "status": "drafted",
     "word_count": "50",
-    "depends_on_named": "nmd_karkadann=alive"
+    "depends_on_named": "nmd_karkadann=alive",
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_karkadann_bird",
@@ -189,7 +204,8 @@
     "summary": "The Karkadann is slain, and the doves unite into one brilliant shining bird.",
     "status": "drafted",
     "word_count": "11",
-    "depends_on_named": "nmd_karkadann=slain"
+    "depends_on_named": "nmd_karkadann=slain",
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_anzu",
@@ -201,7 +217,8 @@
     "summary": "Visible from the moment you cross the edge -- 'a single figure legible at distance' (rgn_glass_flats' own texture) -- and no closer for it. named.nmd_anzu contracts with whoever can read the register, not whoever owns it or beats it; the avatar reaches the interior already unsure which of those the fight itself was ever supposed to prove.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_huma",
@@ -213,7 +230,8 @@
     "summary": "Nothing lands. named.nmd_huma is explicit it never does -- 'cannot be owned, only flown under', and whatever unit its shadow crossed on the way east carries that the rest of the way, unasked and unrefusable. No fight for it, no pact, no register to sign -- sect_road's own doctrine ('the payment has already been made, on your behalf, and you were not consulted') describes the Huma's blessing as exactly as it describes their god's.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_buried_works",
@@ -225,7 +243,8 @@
     "summary": "The shrine above was re-consecrated years ago -- 'complicit hands scrubbed from its stones' (map_v21's own note) -- and none of that touched what's down here. sect_vashti's own doctrine says a sacrament from complicit hands is void until re-made clean; the records in this room were never a sacrament, never re-made, and never once addressed by the reconsecration built directly over them. The avatar leaves with paper, not absolution -- those were always two different things, whatever the shrine upstairs implied.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d07",
@@ -237,7 +256,8 @@
     "summary": "The renunciants who live in this harbour don't fight and don't explain themselves either; the avatar's people clear scavengers out of it and leave them exactly as unbothered as they found them.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d10",
@@ -249,7 +269,8 @@
     "summary": "The gate doesn't open and nobody inside answers a question -- sect_vashti's own seat living up to sects.sect_vashti's own note almost a decade before ch_v21 confirms it in writing: no talk conversations available on their seat map, Act 1 included.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_a07",
@@ -261,7 +282,8 @@
     "summary": "Downstream the rift filled and became a lake with a story about it. Up here it's still just a cliff, and holding the shelf along its edge has no story attached yet, only the fighting.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_a09",
@@ -273,7 +295,8 @@
     "summary": "New scripture arrives here the way it always does for sect_march -- dictated, in progress, never finished -- and the levies being talked into believing it were conscripts an hour ago.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_a10",
@@ -285,7 +308,8 @@
     "summary": "Obedience belongs to the throne, and the chapel at Vetch says so with its gate shut rather than its doors open -- the same welcome ch_c21 will describe in writing, years before that reunion's own ambush makes it literal.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_k21",
@@ -297,7 +321,8 @@
     "summary": "The granary district was never built to be defended -- it was built to feed people, and the same silos that stored the capital's own surplus turn out to store just as much for whatever the synod is running further in. Holding it isn't victory, just a delay.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_k22",
@@ -309,7 +334,8 @@
     "summary": "'The synod's colossus is fed from here' turns out to be exactly as literal as it sounds -- a body assembled from what the granary quietly diverted, standing where a district used to be one thing and is now becoming another. Whether this is the same hunger the Idol and the Hierophant answer to, or just the capital's own version of it, is not a question this fight settles.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_ct19",
@@ -321,7 +347,8 @@
     "summary": "The ash never really settles, and neither does whoever's stationed out here -- the Karkadann is somewhere past the treeline this track skirts, and nobody guarding the crossing seems eager to find out how close.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_tp19",
@@ -333,7 +360,8 @@
     "summary": "Whoever holds the Throat pass sets the year's price, and this year it isn't the Company of the Road collecting -- just someone else's garrison, doing the same job under a different flag.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_rf20",
@@ -345,7 +373,8 @@
     "summary": "Two columns that split back at the tally house and the winter dole make camp within sight of each other for the first time since. What each brings back says as much as what each lost on the way -- neither needs saying out loud for the other to read it.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_alexia_fixed",
@@ -357,7 +386,8 @@
     "summary": "ALEXIA'S ONE FIXED SCENE (DRAFTED 2026-11-04; stands in for a support chain, which guest_units.support_shape says she has none of). On the eve of the Reunion, before she leaves, Alexia lays the parish lists she has been cross-referencing beside the decan tables for the avatar and shows the places where the two will not agree; she does not say what the disagreement means, only that someone must go on enrolling the dead by name, and that it will be her. Nothing here settles the calendar: her Act 3 payoff (the decan token) is still the reconstruction gap in guest_units.gst_alexia.act3_payoff.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_f00_pre",
@@ -369,7 +399,8 @@
     "summary": "The last night of Ur-Nashet. Enmet will take the river wall in one cast at first light; the patron's image in the court cannot be cast down, only worn down, by every hand. Nashar is to keep the book dry.",
     "status": "drafted",
     "word_count": "121",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_f00_post",
@@ -381,7 +412,8 @@
     "summary": "The image is rubble. Nashar writes the patron into the book; a hand covers the page and the rain is on it. The name is never shown.",
     "status": "drafted",
     "word_count": "55",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d01_pre",
@@ -393,7 +425,8 @@
     "summary": "The Avatar, about to clock out, finds several men loading grain sacks onto a cart and asks who signed off on this.",
     "status": "drafted",
     "word_count": "70",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d01_post",
@@ -405,7 +438,8 @@
     "summary": "Dietmar is grazed by poison from the other side of the continent. Hedron has the antidote and offers it freely.",
     "status": "drafted",
     "word_count": "151",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d02_pre",
@@ -417,7 +451,8 @@
     "summary": "Soldiers load a family's grain while the steward pleads. Ricberta, who came with them, switches sides.",
     "status": "drafted",
     "word_count": "37",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d02_ricberta",
@@ -429,7 +464,8 @@
     "summary": "Ricberta tells the company that the boss of the troop likely took a bribe before they reached the area.",
     "status": "drafted",
     "word_count": "79",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d02_post",
@@ -441,7 +477,8 @@
     "summary": "Kest, mid-heist in an abandoned house, argues both sides of taking one small worthless thing -- a decan token -- and takes it. The Avatar notices the argument was with someone who is not there.",
     "status": "drafted",
     "word_count": "164",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d02_camp",
@@ -453,7 +490,8 @@
     "summary": "Only if the Avatar wouldn't pay: Hedron catches Kest trying to rob the company's camp, and Kest has to fight as penance.",
     "status": "drafted",
     "word_count": "52",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d03_minix",
@@ -465,7 +503,8 @@
     "summary": "In Minix, Nisu has the job of guarding three wagons of grain. The Avatar tells him about the thieves and the poison, he gets scared, and he hands the job to the company.",
     "status": "drafted",
     "word_count": "164",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d03_pre",
@@ -477,7 +516,8 @@
     "summary": "Three wagons of grain, \"duly paid for by a powerful merchant who frequently lends money to the crown\" (NICK, ledger Q468), and one bridge a wagon can cross. A stray arrow misses the company; Ricberta sees it and calls them to arms, the Avatar puts everyone by the wagons, the bandits' boss orders the attack, and Jost wonders why anyone obeys him (NICK, ledger Q493 to Q498). The talk before the arrow is DRAFTED and out of date: see the script.",
     "status": "drafted",
     "word_count": "175",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d03_post",
@@ -489,7 +529,8 @@
     "summary": "The wagons that made it across are counted. DRAFTED.",
     "status": "drafted",
     "word_count": "10",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d03_jost",
@@ -501,7 +542,8 @@
     "summary": "Unless Jost volunteers at camp, where the company asks him: the Tigers hired Jost's gang and stiffed them (NICK, ledger Q367).",
     "status": "drafted",
     "word_count": "8",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_d03_camp",
@@ -513,7 +555,8 @@
     "summary": "Only if nobody talked to Jost in the battle: he comes to the company's camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q508).",
     "status": "drafted",
     "word_count": "206",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_karkadann_buko",
@@ -525,7 +568,8 @@
     "summary": "A traveling merchant says many in Buko were hit by the plague. Ricberta checks in on her mother, who is sick too.",
     "status": "drafted",
     "word_count": "230",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_karkadann_pre",
@@ -537,7 +581,8 @@
     "summary": "The ash field and the clearing in it, full of doves, and the Karkadann standing over them. Nothing about it is a riddle: it guards what it has decided to guard.",
     "status": "drafted",
     "word_count": "54",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_karkadann_jost",
@@ -549,7 +594,8 @@
     "summary": "Jost, who fled the Karkadann as a child, speaks to it.",
     "status": "drafted",
     "word_count": "30",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_p_karkadann_home",
@@ -561,7 +607,8 @@
     "summary": "Ricberta brings the silkroot home, and her mother is cured.",
     "status": "drafted",
     "word_count": "39",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_m21_pre",
@@ -573,7 +620,8 @@
     "summary": "Brandt reaches Tyra and Orion before the company can.",
     "status": "drafted",
     "word_count": "20",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_m21_reunion",
@@ -585,7 +633,8 @@
     "summary": "At the refugee camp, Orion learns that the man who saved him is his father.",
     "status": "drafted",
     "word_count": "173",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_m21_goodbye",
@@ -597,7 +646,8 @@
     "summary": "The next morning, before the company rides. Tyra gives Brandt the amulet.",
     "status": "drafted",
     "word_count": "109",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_e34_gigas",
@@ -609,7 +659,8 @@
     "summary": "NICK (ledger Q455): \"You retrieve a rune stone that can be used to summon a gigas, which detonates and destroys the demons at the end of the battle\". TK: who uses the stone, and what do they say?",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_e31_vow",
@@ -621,7 +672,8 @@
     "summary": "The Avatar is \"Kneeling and offering service to the Enlightened One\" when Haagenti's amulet shatters, and is given a circlet (ledger Q448 to Q451). TK: what they say.",
     "status": "drafted",
     "word_count": "0",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
   },
   {
     "scene_id": "sc_e31_ozun",
@@ -633,6 +685,85 @@
     "summary": "Ozun sees the circlet: \"I have failed, I must go.\" (ledger Q459) He goes home (Q460).",
     "status": "drafted",
     "word_count": "6",
-    "depends_on_named": null
+    "depends_on_named": null,
+    "depends_on_won": null
+  },
+  {
+    "scene_id": "sc_p_pambo_assembly",
+    "chapter_id": "ch_p_pambo",
+    "type": "pre-battle",
+    "speaker_ids": "u_avatar|npc_pambo",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "The Assembly road's talk with Pambo, before the company passes out. Half of it is TK.",
+    "status": "drafted",
+    "word_count": "41",
+    "depends_on_named": null,
+    "depends_on_won": "map_d07=no"
+  },
+  {
+    "scene_id": "sc_p_pambo_pintra",
+    "chapter_id": "ch_p_pambo",
+    "type": "post-battle",
+    "speaker_ids": "npc_pintra|u_avatar",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "The door is open, and Pintra is martyred anyway: a pillar rises, he falls from it, and it crumbles and buries him.",
+    "status": "drafted",
+    "word_count": "2",
+    "depends_on_named": null,
+    "depends_on_won": null
+  },
+  {
+    "scene_id": "sc_p_pambo_after",
+    "chapter_id": "ch_p_pambo",
+    "type": "post-battle",
+    "speaker_ids": "npc_pambo|u_avatar",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "Back on the island, Pambo sends the company on its way. The Avatar says they sail tomorrow.",
+    "status": "drafted",
+    "word_count": "52",
+    "depends_on_named": null,
+    "depends_on_won": null
+  },
+  {
+    "scene_id": "sc_p_pambo_evening",
+    "chapter_id": "ch_p_pambo",
+    "type": "post-battle",
+    "speaker_ids": "u_jost|u_avatar|u_hedron",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "The last evening. Jost says out loud that this isn't just about grain, and Hedron keeps his promise.",
+    "status": "drafted",
+    "word_count": "70",
+    "depends_on_named": null,
+    "depends_on_won": "map_d07"
+  },
+  {
+    "scene_id": "sc_p_pambo_evening_assembly",
+    "chapter_id": "ch_p_pambo",
+    "type": "post-battle",
+    "speaker_ids": "u_avatar",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "The last evening on the Assembly's road. TK.",
+    "status": "drafted",
+    "word_count": "4",
+    "depends_on_named": null,
+    "depends_on_won": "map_d07=no"
+  },
+  {
+    "scene_id": "sc_p_pambo_villagers",
+    "chapter_id": "ch_p_pambo",
+    "type": "post-battle",
+    "speaker_ids": "npc_pelagos_villager|npc_pelagos_villager_2",
+    "depends_on_flags": null,
+    "depends_on_units": null,
+    "summary": "Two villagers of Pelagos on Pambo, and where the cats went.",
+    "status": "drafted",
+    "word_count": "37",
+    "depends_on_named": null,
+    "depends_on_won": null
   }
 ]

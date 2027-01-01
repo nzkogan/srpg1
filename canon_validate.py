@@ -185,6 +185,11 @@ def main():
             if named not in ids["named"] or fate not in ("slain", "alive"):
                 fail("c03", "blocking", f"scenes.{r['scene_id']}", f"depends_on_named '{cond}' is not a Named and slain or alive")
 
+        for cond in split_multi(r.get("depends_on_won")):
+            won, eq, no = cond.partition("=")
+            if won not in ids["maps"] or (eq and no != "no"):
+                fail("c03", "blocking", f"scenes.{r['scene_id']}", f"depends_on_won '{cond}' is not a map, or a map and '=no'")
+
     # --- c04 chapter ordering: a unit cannot speak before they join ----------
     # Build a global sequence number per chapter so "before" is well defined.
     order = {}
@@ -472,6 +477,28 @@ def main():
             rc = at.split(",")
             if wid not in weapon_ids or len(rc) != 2 or not all(x.isdigit() for x in rc) or int(rc[0]) >= m["height"] or int(rc[1]) >= m["width"]:
                 fail("c07", "blocking", f"maps.{mid}", f"visits '{part}' is not a tile inside the map and a weapon (row,col:weapon_id)")
+    # heads that each speak once, and a door that opens after the last
+    for mid, m in maps_by_id.items():
+        heads, doors, charges = ([x for x in str(m.get(k) or "").split("|") if x] for k in ("heads", "door_tiles", "head_charges"))
+        if not heads and not doors:
+            continue
+        with open(f"game/data/maps/{mid}.txt") as f:
+            ground = [l.rstrip("\n") for l in f if l.strip() and not l.startswith("#")]
+
+        def tile(part, up=0):
+            rc = part.split(",")
+            if len(rc) != 2 or not all(x.isdigit() for x in rc):
+                return ""
+            r, c = int(rc[0]) - up, int(rc[1])
+            return ground[r][c] if 0 <= r < len(ground) and c < len(ground[r]) else ""
+        if not heads or not doors or len(charges) != len(heads) or m.get("objective_verb") != "seize":
+            fail("c07", "blocking", f"maps.{mid}", "heads, head_charges (one each) and door_tiles go together, on a 'seize' map")
+        for h in heads:
+            if tile(h) != "." or tile(h, 1) != "x":
+                fail("c07", "blocking", f"maps.{mid}", f"heads '{h}' must be open ground ('.') with the head's wall ('x') right above it")
+        for d in doors:
+            if tile(d) != "x":
+                fail("c07", "blocking", f"maps.{mid}", f"door_tiles '{d}' is not a wall tile ('x')")
     for mid, m in maps_by_id.items():
         need = m.get("cargo_needed")
         if need in (None, "", 0):
@@ -1009,7 +1036,7 @@ def main():
     by_route = defaultdict(list)
     for r in tabs["chapters"]:
         by_route[(r.get("route"), r.get("column"))].append(r)
-    verb_of = {r["map_id"]: r.get("objective_verb") for r in tabs["maps"]}
+    verb_of = {r["map_id"]: "heads and a door" if r.get("heads") else r.get("objective_verb") for r in tabs["maps"]}      # plays nothing like a plain seize
     for key, chs in by_route.items():
         chs = sorted(chs, key=lambda r: order.get(r["chapter_id"], (9, 99)))
         run, prev = 0, None

@@ -155,7 +155,7 @@ for s, (row, col) in MOVE.items():
 
 ADD = {
     'p_poemen': [('hardened_veteran', 4, 12), ('relic_hunter', 6, 12), ('privateer', 2, 11)],
-    'p_pambo': [('hardened_veteran', 5, 8), ('relic_hunter', 3, 7), ('privateer', 3, 9), ('conscript_levy', 8, 7)],
+    'p_pambo': [('swordmaster', 7, 6), ('falcon_knight', 4, 11), ('billman', 6, 9), ('troop_soldier', 8, 8), ('bishop', 3, 8)],   # his_lake.py
     'p_buried_works': [('hardened_veteran', 8, 12), ('sniper', 5, 12), ('warlock', 4, 12)],
     'd10': [('sniper', 1, 13), ('hardened_veteran', 7, 12)],
     'a10': [('sniper', 1, 12), ('hardened_veteran', 7, 12)],
@@ -190,10 +190,10 @@ for m, foes in ADD.items():
 
 # levels: the map's own, a boss two above it, and whoever ends a road five above
 BOSS_PLUS = {'spn_hw3_boss': 5, 'spn_e32p_boss': 5, 'spn_k22_boss': 4,
-             'spn_ppoemen_boss': 7, 'spn_ppambo_boss': 7, 'spn_psimurgh_boss': 2, 'spn_pshadhavar_boss': 4, 'spn_panzu_boss': 9, 'spn_v21_mook2': 4,
+             'spn_ppoemen_boss': 7, 'spn_psimurgh_boss': 2, 'spn_pshadhavar_boss': 4, 'spn_panzu_boss': 9, 'spn_v21_mook2': 4,
              'spn_pburiedworks_boss': 5}
 LEVEL = {'spn_pkarkadann_boss': 10, 'spn_m21_den': 10, 'spn_m21_mook1': 10, 'spn_m21_mook2': 10, 'spn_m21_mook3': 11, 'spn_m21_mook4': 11}
-LOWER = {'map_k21': 3}     # everyone here stands this many levels under the map (it was the hardest map before the last chapters)
+LOWER = {'map_k21': 3, 'map_p_pambo': 1}     # everyone here stands this many levels under the map (it was the hardest map before the last chapters)
 SILVER_FROM = 37      # from here on the plain ranks carry silver too
 BASIC_UNTIL = 14      # and up to here they carry iron
 e = wb['enemy_archetypes']

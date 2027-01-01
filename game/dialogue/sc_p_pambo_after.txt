@@ -1,0 +1,11 @@
+# sc_p_pambo_after -- back on the island. NICK's lines, exactly as written (story ledger Q563, Q564). "Team" goes (Q565) and nothing has replaced it yet.
+# The clipped "I" in the Avatar's second sentence is deliberate (Q565). Pambo may not show that he knew Pintra (Q439).
+@ stage plain 11x8
+@ place Pambo at 5,2 facing south & place Avatar at 5,5 facing north & place Cat at 4,2 facing south & place Cat two at 6,2 facing south & place Cat three at 4,3 facing Pambo
+@ camera on Pambo middle
+@ pause 1
+> Back on the island.
+Pambo: I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere
+Avatar: I see. I don't know if understand is the word, but certainly feel something.
+@ turn Avatar to south & camera on Avatar close over 1
+Avatar: [TK: what replaces "Team", if anything?] I think we've seen enough here by any reckoning. We ship off tomorrow.

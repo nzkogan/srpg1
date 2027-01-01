@@ -23,7 +23,9 @@ func setup(id: String, display_name: String) -> void:
 			key = k
 			_wear_model(load(CHARS % k))
 			break
-	if not has_model:
+	if not has_model and display_name.begins_with("Cat"):
+		_build_cat()
+	elif not has_model:
 		_build_stand_in(PortraitScript.tint_for(id if id != "" else display_name))
 	idle()
 
@@ -75,6 +77,27 @@ func _build_stand_in(colour: Color) -> void:
 		_mesh(sleeve, colour.darkened(0.2), Vector3(0, -0.15, 0), shoulder)
 		if side < 0:                                      # their right hand, seen facing +Z
 			_arm = shoulder
+
+## A cat, sitting. A stand-in like the robed figure; "Cat", "Cat two" and so on are cats on any stage.
+func _build_cat() -> void:
+	var fur := Color("5a5148") if name.length() % 3 == 0 else Color("b98a55")
+	var seat := SphereMesh.new()
+	seat.radius = 0.11
+	seat.height = 0.24
+	_mesh(seat, fur, Vector3(0, 0.11, 0), body)
+	var skull := SphereMesh.new()
+	skull.radius = 0.07
+	skull.height = 0.13
+	_mesh(skull, fur, Vector3(0, 0.27, 0.05), body)
+	var ear := CylinderMesh.new()
+	ear.top_radius = 0.0
+	ear.bottom_radius = 0.025
+	ear.height = 0.06
+	for side in [-1.0, 1.0]:
+		_mesh(ear, fur, Vector3(0.04 * side, 0.35, 0.05), body)
+	var tail := BoxMesh.new()
+	tail.size = Vector3(0.03, 0.03, 0.2)
+	_mesh(tail, fur, Vector3(0.08, 0.03, -0.14), body)
 
 func _play(which: String) -> void:
 	if _anim == null:

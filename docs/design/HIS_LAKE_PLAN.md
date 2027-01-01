@@ -1,6 +1,7 @@
 # His Lake: a plan
 
-**Nothing new is built.** The side chapter `ch_p_pambo` exists with a draft battle and a one-paragraph scene summary, and no script.
+**Built on 2027-01-01 with stand-in art:** the trial's map, the heads and the door, and every scene below. Rules, numbers and guesses are in `HEADS_AND_DOOR_DESIGN.md`; the art
+is briefed in `docs/briefs/2027-01-01-his-lake-shrine.md`. Where a section below says "not built" it was written before that. The lines still missing show in the game as TK.
 It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after chapter 7 on the Assembly's (The Upper Scar). It's optional.
 
 ## What is Nick's

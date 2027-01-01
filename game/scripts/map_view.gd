@@ -66,6 +66,10 @@ const NEUTRAL_TOKEN_COLOR := Color(0.62, 0.55, 0.18, 0.95) # a bribed enemy: sto
 const MINE_COLOR := Color("c4443a")
 const SURVEYOR_COLOR := Color(0.91, 0.76, 0.29, 0.95)
 const VISIT_COLOR := Color(0.95, 0.78, 0.25)
+const HEAD_COLOR := Color("d8d3c4")                       # stand-ins for the shrine's stone heads, its door and the saint
+const HEAD_SPOKEN_COLOR := Color("77736a")
+const DOOR_COLOR := Color("6a4a2c")
+const CAPTIVE_COLOR := Color(0.86, 0.84, 0.74, 0.95)
 
 var map: Node2D = null                 # the battle (map_grid.gd)
 var tile_rects: Dictionary = {}        # Vector2i -> ColorRect: each tile's plain colour, hidden under the painter
@@ -76,6 +80,8 @@ var highlight_layer: Node2D = null     # the selected unit's move range
 var unit_tokens: Dictionary = {}       # punit_id -> {container: Node2D, bg: ColorRect}
 var mine_markers: Dictionary = {}      # Vector2i -> the marker node
 var visit_markers: Dictionary = {}     # Vector2i -> the frame round a door to knock on
+var head_markers: Dictionary = {}      # Vector2i (where to stand) -> the giant head's stand-in, on the tile above
+var door_markers: Array = []           # the closed door's stand-ins
 var info_label: Label = null           # the message line: what just happened
 var status_label: Label = null         # the status line: turn, objective, controls
 var forecast_label: RichTextLabel = null
@@ -277,6 +283,41 @@ func remove_visit(tile: Vector2i) -> void:
 	if visit_markers.has(tile):
 		visit_markers[tile].queue_free()
 		visit_markers.erase(tile)
+
+## The heads, the closed door and whoever is behind it (maps.heads, door_tiles, captive). Plain stand-ins.
+func build_shrine() -> void:
+	for tile in map.head_tiles:
+		var face := _flat_rect()
+		face.color = HEAD_COLOR
+		face.size = Vector2(CELL_SIZE - 4, CELL_SIZE - 2)
+		face.position = _tile_px(tile + Vector2i(0, -1)) + Vector2(2, 1)
+		for part in [Rect2(6, 9, 5, 4), Rect2(17, 9, 5, 4), Rect2(13, 12, 3, 7), Rect2(8, 22, 12, 4)]:      # eyes, nose, mouth
+			var dark := _flat_rect()
+			dark.color = Color(0.16, 0.15, 0.13)
+			dark.position = part.position
+			dark.size = part.size
+			face.add_child(dark)
+		add_child(face)
+		head_markers[tile] = face
+		add_visit(tile)
+	for tile in map.door_tiles:
+		var leaf := _flat_rect()
+		leaf.color = DOOR_COLOR
+		leaf.size = Vector2(CELL_SIZE - 2, CELL_SIZE - 2)
+		leaf.position = _tile_px(tile) + Vector2(1, 1)
+		add_child(leaf)
+		door_markers.append(leaf)
+	if map.captive() != "":
+		_token(map.seize_pos, map.captive(), CAPTIVE_COLOR).container.get_child(1).add_theme_color_override("font_color", Color.BLACK)
+
+func mark_head_spoken(tile: Vector2i) -> void:
+	remove_visit(tile)
+	head_markers[tile].color = HEAD_SPOKEN_COLOR
+
+func open_door() -> void:
+	for leaf in door_markers:
+		leaf.queue_free()
+	door_markers.clear()
 
 ## The crown's surveyor at the camp (writ maps).
 func add_surveyor(tile: Vector2i) -> void:

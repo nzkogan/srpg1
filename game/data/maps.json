@@ -38,7 +38,11 @@
     "party_level": 3,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_d02",
@@ -79,7 +83,11 @@
     "party_level": 5,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_d03",
@@ -120,7 +128,11 @@
     "party_level": 6,
     "guardian_wins": null,
     "cargo_pay": "0|0|1000|2000",
-    "enemies_after": "cargo"
+    "enemies_after": "cargo",
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_a01",
@@ -161,7 +173,11 @@
     "party_level": 3,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_a02",
@@ -202,7 +218,11 @@
     "party_level": 5,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_a03",
@@ -243,7 +263,11 @@
     "party_level": 7,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_x11",
@@ -284,7 +308,11 @@
     "party_level": 15,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_b15",
@@ -325,7 +353,11 @@
     "party_level": 23,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_d05",
@@ -366,7 +398,11 @@
     "party_level": 9,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_f00",
@@ -407,7 +443,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_v21",
@@ -448,7 +488,11 @@
     "party_level": 17,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_v22",
@@ -489,7 +533,11 @@
     "party_level": 19,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_c21",
@@ -530,7 +578,11 @@
     "party_level": 21,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_m21",
@@ -571,7 +623,11 @@
     "party_level": 17,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_m22",
@@ -612,7 +668,11 @@
     "party_level": 19,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_r16",
@@ -653,7 +713,11 @@
     "party_level": 24,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e31",
@@ -694,7 +758,11 @@
     "party_level": 35,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e32_sanctified",
@@ -735,7 +803,11 @@
     "party_level": 43,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e32_perverse",
@@ -776,7 +848,11 @@
     "party_level": 43,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_h31",
@@ -817,7 +893,11 @@
     "party_level": 35,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_h33_mercy",
@@ -858,7 +938,11 @@
     "party_level": 37,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_h34_war1",
@@ -899,7 +983,11 @@
     "party_level": 39,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_h34_war2",
@@ -940,7 +1028,11 @@
     "party_level": 41,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_h34_war3",
@@ -981,7 +1073,11 @@
     "party_level": 43,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_poemen",
@@ -1022,18 +1118,22 @@
     "party_level": 10,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_pambo",
     "title": "His Lake",
     "width": 18,
     "height": 14,
-    "objective_verb": "defend",
-    "turn_limit": 8,
-    "terrain": "the hermit's lake: his island on the north shore, Pelagos (the fisher commune) on the south, open water between that only the Isles' own pilots cross safely -- except one known shallow ford",
+    "objective_verb": "seize",
+    "turn_limit": 0,
+    "terrain": "Pintra's soul trial: a pale old shrine open to the sky, clear water across the middle and trees growing through it, giant stone heads, and the saint behind a door at the back",
     "chapter_id": "ch_p_pambo",
-    "design_note": "Regrounded (2026-09-23) once locations.loc_hermit_lake/polities.pol_isles/settlements.set_pelagos were found (see ch_p_pambo's own note for the correction and full connection). objective_verb='defend' was already set but turn_limit was 0, which silently made the defend-win condition (map_grid.gd's _check_defend_win, limit>0 required) unreachable -- set to 8, matching map_a02/map_v22/map_m22's precedent for the same objective_verb. Terrain rebuilt around a real chokepoint: pol_isles.comparative_advantage ('pilotage -- the Isles' crews are why anyone crosses safely') implies the open water isn't safely crossable without a local pilot, so a raiding ea_warlord reaching Pelagos needs a ford -- that ford, not the lake itself, is what's actually being defended. ea_warlord's movement_type is infantry (enemy_archetypes), so it can use the foot-only ford exactly like the player's own ground units; the old placeholder terrain had no ford at all, which would have made either side unable to reach the other.",
+    "design_note": "NICK (ledger Q557, Q558): a soul trial, \"something like a flashback to the time of the venerated\", with \"the vibe of Shirley's Shrine in Legend of Dragoon\". \"fighting in the foreground, trying to reach the condemned saint who is locked behind a door of some sort towards the back of the level. Clearing enemies lets the character interact with a giant head that recites charges towards the saint in different corners of the map. Completing all opens the door, and then you see the saint martyred anyway.\" The heads \"can generally distribute around the map\". The charges: three are NICK's, four Claude's, approved (Q559). DRAFTED: every tile, seven heads, three of them guarded. The raid on the ford is gone. Rules: docs/design/HEADS_AND_DOOR_DESIGN.md.",
     "reuse_in_act3": "no",
     "reinforcement_source": "none",
     "den_capturable": "no",
@@ -1042,7 +1142,7 @@
     "boss_gate_reason": null,
     "forced_deploy_ids": null,
     "deploy_slots": 6,
-    "approaches": "the shores (foot)|the ford, 3 tiles wide (foot only)|open water (flying only)",
+    "approaches": "the bridge (foot, riding)|the west side, past a head|the east side, past a head|over the water (flying)",
     "cargo_needed": null,
     "enemy_polity_id": null,
     "breach_symbols": null,
@@ -1063,7 +1163,11 @@
     "party_level": 12,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": "3,5|3,12|4,15|6,2|8,11|10,4|10,16",
+    "head_charges": "Conspiracy against the church. [TK: how does the head put this charge?]|Idolatry. [TK: how does the head put this charge?]|Unlawful use of state property. [TK: how does the head put this charge?]|Feeding the condemned. [TK: how does the head put this charge?]|Refusing to name an accomplice. [TK: how does the head put this charge?]|Showing no fear before the court. [TK: how does the head put this charge?]|Evading a lawful death. [TK: how does the head put this charge?]",
+    "door_tiles": "2,8|2,9",
+    "captive": "Pintra"
   },
   {
     "map_id": "map_p_shadhavar",
@@ -1104,7 +1208,11 @@
     "party_level": 12,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_simurgh",
@@ -1145,7 +1253,11 @@
     "party_level": 10,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_karkadann",
@@ -1186,7 +1298,11 @@
     "party_level": 8,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_anzu",
@@ -1227,7 +1343,11 @@
     "party_level": 16,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_huma",
@@ -1268,7 +1388,11 @@
     "party_level": 16,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_p_buried_works",
@@ -1309,7 +1433,11 @@
     "party_level": 15,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_d07",
@@ -1350,7 +1478,11 @@
     "party_level": 11,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_d10",
@@ -1391,7 +1523,11 @@
     "party_level": 13,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_a07",
@@ -1432,7 +1568,11 @@
     "party_level": 9,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_a09",
@@ -1473,7 +1613,11 @@
     "party_level": 11,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_a10",
@@ -1514,7 +1658,11 @@
     "party_level": 13,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_k21",
@@ -1555,7 +1703,11 @@
     "party_level": 30,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_k22",
@@ -1596,7 +1748,11 @@
     "party_level": 32,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_ct19",
@@ -1637,7 +1793,11 @@
     "party_level": 25,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_tp19",
@@ -1678,7 +1838,11 @@
     "party_level": 25,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_rf20",
@@ -1719,7 +1883,11 @@
     "party_level": 27,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_f01",
@@ -1760,7 +1928,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_f02",
@@ -1801,7 +1973,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_forest",
@@ -1842,7 +2018,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_town",
@@ -1883,7 +2063,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_castle",
@@ -1924,7 +2108,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_gorge",
@@ -1965,7 +2153,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_port",
@@ -2006,7 +2198,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_medina",
@@ -2047,7 +2243,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_kasbah",
@@ -2088,7 +2288,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_t_cave",
@@ -2129,7 +2333,11 @@
     "party_level": null,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e32",
@@ -2170,7 +2378,11 @@
     "party_level": 36,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e33",
@@ -2211,7 +2423,11 @@
     "party_level": 38,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e34",
@@ -2252,7 +2468,11 @@
     "party_level": 40,
     "guardian_wins": "no",
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   },
   {
     "map_id": "map_e35",
@@ -2293,6 +2513,10 @@
     "party_level": 41,
     "guardian_wins": null,
     "cargo_pay": null,
-    "enemies_after": null
+    "enemies_after": null,
+    "heads": null,
+    "head_charges": null,
+    "door_tiles": null,
+    "captive": null
   }
 ]

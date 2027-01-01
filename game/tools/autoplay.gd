@@ -159,7 +159,7 @@ func _can_fight(unit: Dictionary) -> bool:
 func _goal_for(unit: Dictionary, pid: String, verb: String) -> Vector2i:
 	match verb:
 		"seize":
-			return m.seize_pos
+			return m.seize_pos if m.door_open() else _head_for(unit, pid)
 		"escape", "escort":
 			return m.escape_pos
 		"retrieve":
@@ -167,6 +167,24 @@ func _goal_for(unit: Dictionary, pid: String, verb: String) -> Vector2i:
 				return m.retrieve_pos
 			return m.escape_pos if m._still_to_escape().has(pid) else Vector2i(-1, -1)
 	return Vector2i(-1, -1)
+
+## The silent head this unit should go and stand before: the nearest on foot, less so for each comrade who is nearer to it.
+func _head_for(unit: Dictionary, pid: String) -> Vector2i:
+	var best := Vector2i(-1, -1)
+	var best_cost := 1 << 30
+	for head in m.head_tiles:
+		if m.heads_spoken.has(head):
+			continue
+		var dist := _walk_distances(head, str(unit.get("movement_type", "infantry")))
+		var mine: int = dist.get(m.unit_positions[pid], 999)
+		var cost := mine
+		for other in m.unit_positions:
+			if other != pid and int(dist.get(m.unit_positions[other], 999)) < mine:
+				cost += 4
+		if cost < best_cost:
+			best_cost = cost
+			best = head
+	return best
 
 func _goal_takes_unit(unit: Dictionary, pid: String, verb: String) -> bool:
 	if verb == "seize" and m.map_id == "map_f00":

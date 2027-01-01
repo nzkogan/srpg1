@@ -1,0 +1,9 @@
+# sc_p_pambo_evening, if Jost has died. Hedron never dies (story ledger Q522), and his line is NICK's (Q571).
+@ stage plain 9x8
+@ place Avatar at 5,4 facing west & place Hedron at 5,2 facing south & camera on Avatar middle
+@ pause 1
+> That evening, on Pelagos.
+> [TK: who opens this talk if Jost has died, and what do they say?]
+Avatar: [TK: what does the Avatar answer, without Jost?]
+@ camera on Hedron close over 1
+Hedron: I told you I would let you know when I see trouble on the horizon. I can only tell you the sky is moving fast, and the danger may not soon leave, but we will be ready.

@@ -1,0 +1,10 @@
+# sc_p_pambo_evening -- the last evening on Pelagos, on the Diadem's road. NICK's lines, exactly as written (story ledger Q570, Q571). "hey guys" goes
+# (Q571) and nothing has replaced it yet. DRAFTED (Claude): that this talk comes before the villagers, and where people stand.
+@ stage plain 9x8
+@ place Jost at 3,4 facing east & place Avatar at 5,4 facing west & place Hedron at 5,2 facing south & camera on Jost middle
+@ pause 1
+> That evening, on Pelagos.
+Jost: [TK: what replaces "hey guys", if anything?] I can't be the only one here…I mean…this isn't just about grain anymore is it?
+Avatar: hah, you're right Jost, now it's about grain, visions, and demons, give or take.
+@ camera on Hedron close over 1
+Hedron: I told you I would let you know when I see trouble on the horizon. I can only tell you the sky is moving fast, and the danger may not soon leave, but we will be ready.

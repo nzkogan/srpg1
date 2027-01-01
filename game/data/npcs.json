@@ -188,5 +188,35 @@
     "act3": null,
     "canon_dependent": null,
     "notes": "\"A Tiger named Eldos\" (NICK, ledger Q512). \"informing the known double agent will lead to an ambush\" (NICK, Q511). The company doesn't know any of it until he is captured (Q513, a reading). In no scene yet."
+  },
+  {
+    "npc_id": "npc_pintra",
+    "name": "Pintra",
+    "role": "a saint, a disciple of the Venerated",
+    "act1": "no",
+    "act2": "no",
+    "act3": "no",
+    "canon_dependent": "no",
+    "notes": "Pintra of the Continuing Word (NICK, ledger Q388), the condemned saint of the soul trial at His Lake (Q559). He (Q561). TK: who condemned him?"
+  },
+  {
+    "npc_id": "npc_pelagos_villager",
+    "name": "Villager",
+    "role": "a villager of Pelagos",
+    "act1": "yes",
+    "act2": "no",
+    "act3": "no",
+    "canon_dependent": "no",
+    "notes": "talks about Pambo on the last evening of His Lake (NICK, ledger Q565). No name."
+  },
+  {
+    "npc_id": "npc_pelagos_villager_2",
+    "name": "Second villager",
+    "role": "a villager of Pelagos",
+    "act1": "yes",
+    "act2": "no",
+    "act3": "no",
+    "canon_dependent": "no",
+    "notes": "talks about Pambo on the last evening of His Lake (NICK, ledger Q566). No name."
   }
 ]

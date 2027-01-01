@@ -38,7 +38,7 @@ func _run() -> void:
 	var types := {}
 	for r in _s.rows():
 		types[r["type"]] = int(types.get(r["type"], 0)) + 1
-	check(_s.rows().size() == 53 and types == {"post-battle": 38, "pre-battle": 14, "narrative": 1}, "53 scenes: 38 after the battle, 14 before (Alexia's among them), 1 narrative (%s)" % str(types))
+	check(_s.rows().size() == 59 and types == {"post-battle": 42, "pre-battle": 16, "narrative": 1}, "59 scenes: 42 after the battle, 16 before (Alexia's among them), 1 narrative (%s)" % str(types))
 	# Brandt, Tyra and Orion (story ledger Q300, Q303): only once Brandt has joined, and only while he lives
 	check(_s.pending("ch_m21", "post-battle").is_empty(), "no reunion before Brandt has joined")
 	root.get_node("Progression").ensure("u_brandt")

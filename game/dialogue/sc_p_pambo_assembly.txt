@@ -1,0 +1,16 @@
+# sc_p_pambo_assembly -- before the trial, on the Assembly's road, which never sees the Stranded Harbour. Spoken lines are NICK's (story ledger Q441
+# to Q443) except the TK ones. TK: why does the company come to Pambo on this road? Q555 is about the harbour.
+@ stage plain 11x8
+@ place Pambo at 5,2 facing south & place Avatar at 5,5 facing north
+@ place Cat at 4,2 facing south & place Cat two at 6,3 facing Pambo & place Cat three at 6,1 facing south & camera on Pambo middle
+@ pause 1
+Pambo: Does your journey follow what you actually seek?
+Avatar: well, right now as best as I can tell I'm seeking you
+Pambo: then surely you have succeeded. What shall you do next?
+Avatar: [TK: what does the Avatar say to Pambo if the company never saw the harbour?]
+Pambo: [TK: what does Pambo answer, on this road?]
+@ camera on Avatar far over 1.5
+@ fall Avatar
+@ pause 1
+> The whole company passes out.
+> They wake in a soul trial.
