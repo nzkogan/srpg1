@@ -11,12 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 556. Move a question to "Answers" when Nick answers it.
+Next number: 557. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
-tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
+tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q555.** Why does the company go looking for Pambo (Q442)? His Lake opens after chapter 7 on both sides' roads, so the reason has to work for both.
+- **Q444.** His Lake: what does the Avatar tell Pambo they'll do next (Q443)?
+- His Lake: why does the company go looking for Pambo on the Assembly's road? Q555 is about the hermits in chapter 7, which is on the Diadem's road only.
+- His Lake: who tells the company to look for Pambo, and why him (Q555)?
+- Chapter 7: is it only Forneus's hermits who flee, and the Venerated's who stay calm (Q551, Q555)? Claude's reading.
 - Chapter 7: who finds the report if Waldrada has died (Q553)? Hedron stood in for her over the badge (Q538), and he never dies (Q522).
 - Chapter 7: where do the hermits flee to (Q551)? (Forneus's portal looks like the old monk's, Q293, but that's on the Assembly route only and this is the Diadem's, so one Avatar never sees both.) Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
 - Chapter 7: where does Forneus's portal really go (Q550)?
@@ -89,7 +92,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - Is Kest's penance (Q472: "she has to fight as penance") the same thing as Hedron's offer (Q474: be useful or be gone by sunrise)?
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
-- **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
 - **Q433.** Who works out how to make more silkroot, and when?
 - **Q386, second half.** Is the Reliquary Sword the Exarch's alone?
 - **Q258.** Which of the killers who went home does the Avatar meet, and who are they now?
@@ -3139,7 +3141,7 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 
 > They go into hysterics and flee
 
-*Note:* so the harbor is left empty. Where they go is open.
+*Note:* where they go is open. Since Q555 some of them stay, so the harbor isn't left empty.
 
 ### Q552: the Avatar's report to the crown (2027-01-01)
 
@@ -3164,6 +3166,15 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 > She says “ah, what's this…? Oh, I suppose that's one way to see it. Sigh.
 
 *Note:* "Sigh" is read as something she does, not a word she says. The last line of chapter 7.
+
+### Q555: why the company looks for Pambo (2027-01-01)
+
+*Why does the company go looking for Pambo?*
+
+> They want to know why the remaining hermits have not gone insane
+
+*Note:* read as: the hermits who worshipped Forneus fled in hysterics (Q551), and the ones who worship the Venerated (Q541) stayed calm. Not confirmed.
+It works on the Diadem's road only; the Assembly's never plays chapter 7.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

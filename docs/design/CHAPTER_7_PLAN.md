@@ -22,7 +22,8 @@
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
 - When he's beaten: "He returns to a humanoid form and enters a portal, ostensibly to his heaven." (Q550). Where the portal goes is open. It looks like the one that takes the old monk (Q293), but that scene is
   on the Assembly route only and this chapter is the Diadem's, so the Avatar can't be reminded of it. A player who has played both routes can.
-- The hermits: "They go into hysterics and flee" (Q551). Where to is open. Claude's suggestion: Pambo's lake.
+- The hermits: "They go into hysterics and flee" (Q551). Only some of them: "the remaining hermits have not gone insane" (Q555). Claude's reading, not confirmed: Forneus's worshippers flee, and the
+  Venerated's stay calm. Where the others go is open. The ones who stayed lead to `HIS_LAKE_PLAN.md`.
 - The Avatar's report to the crown: “We have found a great opportunity foreclosed to our ancestors. We must take advantage with great haste.” (Q552). It doesn't mention Forneus or the hermits.
 - Who reacts to it: "Waldrada stumbles upon it" (Q553). Claude reads "it" as the report. This is the closing scene.
 - She says: “ah, what's this…? Oh, I suppose that's one way to see it.” Then she sighs (Q554; "Sigh" is read as an action). The chapter's story ends here.
@@ -108,7 +109,7 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 ## What it needs from Nick before it can be built
 
 1. Where Rinko is if he escaped, or a yes to leaving him out.
-2. Whether the hermits who worship the Venerated fight.
+2. Whether the hermits who worship the Venerated fight. If they're the calm ones who stay (Q555), probably not.
 3. Who finds the cave and who speaks there besides the Avatar, the hermits and Forneus.
 4. A yes to the battle draft above: the goal, bows hitting Forneus harder, and his fight among the 72 moving to chapter 35.
 5. Who finds the report if Waldrada has died (Q553). It closes the chapter but doesn't hold up the battle.
