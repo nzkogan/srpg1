@@ -10,7 +10,8 @@
 - What the crown wants to know: "To see if the infrastructure exists to restore the port and increase trade, it's currently underutilized." (Q541) Claude's reading, not confirmed: a working port would
   threaten Filus and the Tigers, and end the hermits' life there.
 - The place: "It should be a working port, this isn't Monty python" (Q541). It's on the sea and ships can use it. It's underused, not dry.
-- The name: "It's stranded because historically a sea creature would destroy boats seeking safety there. Maybe a demon if there's an analogous one, and these hermits can worship it lowkey" (Q541). Which creature is open.
+- The name: "It's stranded because historically a sea creature would destroy boats seeking safety there. Maybe a demon if there's an analogous one, and these hermits can worship it lowkey" (Q541)
+- The creature, and what the hermits believe: "Forneus it is; Forneus protected these hermits from enemy fleets as well. Some do worship the Venerated, he wanted to blend in in an undesirable locale" (Q541). Claude reads "he" as the Venerated, not confirmed.
 - Nothing else. Who is there and what happens are open.
 
 ## What is drafted
@@ -29,6 +30,22 @@
 | World map | The game's map, the published map and its brief: the brief draws it "high and dry on the middle terrace" | Move or redraw it at the shore |
 | Anthe | A port "stranded above its own water"; its harbor is dry | Nick's call |
 | The coast | Three old shorelines, "each with a ruined harbor at the wrong altitude" | Follows from Anthe |
+
+## Forneus: a drafted change to plan (not made)
+
+He's built as a flying axe fighter in chapter 32, the fire chapter, because his five days of the calendar fall in the Lion, a fire sign.
+
+- **Keep the calendar.** His days come from his number, 30, and every player born on them has him as patron.
+- **Move his fight from chapter 32 to chapter 35,** the water chapter, which has water on every side. The four chapters go from 16, 16, 16, 15 to
+  15, 16, 16, 16. `test_demons_arc.gd` checks that each spirit matches its chapter's element, so it needs an exception for him.
+- **Give him a sea body.** The rules have no swimmers; a flier can already cross water, so he can keep flying rules and look like a sea monster.
+- Both chapters need a difficulty check after the move.
+- The harbor's spirit is now the angel paired with Orobas (55); it would become Forneus.
+
+## Where the Venerated is today
+
+- Hidden by allies "in the Scattered Islands" (Q403). The draft puts Pambo on an island by Pelagos, which the villagers feed him on.
+- The harbor and his lake are on the same coast, joined by a trail on the world map. "His Lake" opens after chapter 7.
 
 ## The audit in canon (checked 2027-01-01)
 
@@ -52,7 +69,8 @@
 
 - What happens when the Avatar tries to ask the hermits about the port (Q542).
 - What the Avatar finally reports to the crown.
-- Which creature destroyed the boats, whether it's one of the 72, and whether it's still there.
+- Whether Forneus is still in the harbor (Q543).
+- Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).
 - What the scavengers want, and whether they stay if Rinko is the one in charge.

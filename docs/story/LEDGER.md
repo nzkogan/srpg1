@@ -11,7 +11,7 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 543. Move a question to "Answers" when Nick answers it.
+Next number: 544. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
@@ -19,7 +19,9 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - **Q542.** Chapter 7: what happens when the Avatar tries to ask the hermits about the port (Q541)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
-- Chapter 7: which creature destroyed the boats at the harbor, is it one of the 72, and is it still there (Q541 follow-up)?
+- **Q543.** Chapter 7: is Forneus still in the harbor (Q541)? Asked before Q542.
+- Chapter 7: who "wanted to blend in in an undesirable locale" (Q541)? Claude read the Venerated, living as Pambo. If so, was he at this harbor before the islands (Q403)?
+- Forneus is drafted as a fire demon in chapter 32, who flies. Does he move to the water chapter, 35 (Q541)?
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
@@ -3046,7 +3048,11 @@ Why it's called Stranded, Nick, 2027-01-01:
 
 > It's stranded because historically a sea creature would destroy boats seeking safety there. Maybe a demon if there's an analogous one, and these hermits can worship it lowkey
 
-*Note:* so the name stays. Which creature is open. In the draft the silent refuse to judge and refuse titles; nothing says what they worship.
+*Note:* so the name stays. In the draft the silent refuse to judge and refuse titles; nothing said what they worship. Asked which creature, Nick, 2027-01-01:
+
+> Forneus it is; Forneus protected these hermits from enemy fleets as well. Some do worship the Venerated, he wanted to blend in in an undesirable locale
+
+*Note:* so the creature is Forneus (30), and the hermits are split between him and the Venerated. Claude reads "he wanted to blend in" as the Venerated, not confirmed. Forneus isn't changed in the game yet.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
