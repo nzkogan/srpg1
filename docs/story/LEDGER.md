@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 535. Move a question to "Answers" when Nick answers it.
+Next number: 536. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q534.** Chapter 5: how do the privateers show themselves (Q533)?
+- **Q535.** Chapter 5: who reacts first to the privateers (Q534), and what do they say?
 - Chapter 5: is the line about the ship feeding the captain's town for a month (Q530) still wanted? His reply (Q533) leaves it out.
 - Chapter 5: what are the captain's name and his town?
 - Chapter 5: who answers the captain if Ricberta has died (Q532)?
@@ -2942,6 +2942,14 @@ Asked which weapon:
 > “Hah, you're counting before the dice have fallen. All the towns are starving, mine too. And if you think a captain has an interest in stopping or starting wars, then you don't have your sea legs. If people in the north or south eat this hardtack it's no business of mine. My worries stay the wind, the sea, and those who'd steer me off course.”
 
 *Note:* read as the end of the talk, with "those who'd steer me off course" leading into the attack. His starving town is here, but not the ship that could feed it for a month (Q530), and he says it's no business of his instead of calling it ironic. The food is hardtack.
+
+### Q534: the privateers arrive (2027-01-01)
+
+*How do the privateers show themselves?*
+
+> Kill a crew man with an arrow and drop a ladder bridge down onto the vessel
+
+*Note:* two beats, right after the captain's speech. It echoes the stray arrow in chapter 3, which missed (Q493); this one doesn't.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
