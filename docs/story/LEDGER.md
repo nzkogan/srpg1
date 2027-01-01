@@ -11,13 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 559. Move a question to "Answers" when Nick answers it.
+Next number: 560. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q558.** His Lake: which moment from the Venerated's life does the trial show (Q557)?
-- His Lake: whose soul is on trial (Q557)? A soul trial is for the dead (Q57, Q181), and the Venerated is alive (Q230).
+- **Q559.** His Lake: who is the condemned saint, and what are the charges the heads recite (Q558)? Could be Pintra (Q388), whose death isn't told; not settled.
+- His Lake: who condemned the saint, and how does the saint die (Q558)?
+- His Lake: when is this? Is the Venerated seen in it at all, or already gone (Q557, Q558)?
+- His Lake: may the trial's map rules be built, as an exception to the freeze (Q558)?
 - His Lake: who is being tested, and what does winning mean (Q557)? In the Hierophant's trial the souls are released (Q191).
 - His Lake: if the Venerated is shown, what keeps the company from seeing that he is Pambo (Q439)?
 - **Q556, wording.** Is "follow their heart's content" meant to be "follow their hearts" or "to their heart's content"? Asked. It stays as it is until he says.
@@ -3206,6 +3208,17 @@ It also says why the company came to Pambo: the calm ones seem to orbit him.
 > Shirley's Shrine in Legend of Dragoon as a setting.
 
 *Note:* replaces the drafted raid by a warlord, which is out of date. Not built. Only the shrine's mood is taken, not its characters or layout.
+
+### Q558: the trial's battle (2027-01-01)
+
+*Which moment from the Venerated's life does the trial show?* He answered with the level's design.
+
+> So I think the level design should be fighting in the foreground, trying to reach the condemned saint who is locked behind a door of some sort
+> towards the back of the level. Clearing enemies lets the character interact with a giant head that recites charges towards the saint in
+> different corners of the map. Completing all opens the door, and then you see the saint martyred anyway.
+
+*Note:* read as: giant heads in the corners, each guarded. Beat the guards and a character can use the head, which recites a charge. When all have spoken,
+the door opens, and the saint is martyred anyway. So the soul on trial is a dead saint's, which fits Q57. Who it is, is open. Not built.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

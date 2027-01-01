@@ -25,6 +25,35 @@ It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after c
 - The battle: "I think we bust out a soul trial that shows something like a flashback to the time of the venerated. I want something like the vibe of Shirley's
   Shrine in Legend of Dragoon as a setting." (Q557)
 
+- The level: "So I think the level design should be fighting in the foreground, trying to reach the condemned saint who is locked behind a door of some sort towards the back of the level. Clearing enemies lets the character interact with a giant head that recites charges towards the saint in different corners of the map. Completing all opens the door, and then you see the saint martyred anyway." (Q558)
+
+## The level (not built; the systems freeze needs Nick's yes)
+
+Claude's reading: the saint is behind a door at the back. Giant heads stand in the corners, each guarded. Beat a head's guards and a character can use it, and it
+recites a charge. When all have spoken, the door opens, and the saint is martyred anyway.
+
+| Piece | In the game now | What's missing | Smallest version |
+|---|---|---|---|
+| Use a head | Stopping on a gold-framed tile does something once: a family's gift at the weighbridge, the root at the Dove Colony | The tile can only give an item or be the one prize | The same tile, which marks a head as having spoken |
+| Only after its guards are beaten | Units block each other's squares, so a guard standing on the tile keeps everyone off | Nothing ties a group of enemies to a place | No new rule: a boss stands on each head's tile. Only bosses keep their post; ordinary enemies walk off to attack. A map can have several. Fuller version: name each head's guards, and it stays silent until they're down |
+| The head speaks | One line of text in the panel during a battle | Scenes play only before and after a battle | One line per head in the panel; more would need a new kind of scene |
+| The door opens | A Sapper can turn a wall into a way through, for good. At the Dove Colony the way out opens once the root is taken | Nothing opens when several things are done | Count the heads; when the last one speaks, the door's wall tiles open the same way |
+| The win | Getting to a tile wins (24 maps) | It doesn't wait for the door, but the closed door does that by itself | None needed |
+| The martyrdom | A scene after the battle | Nothing | A normal scene after the win |
+
+So there is one new rule: several tiles that each speak once, and a door that opens after the last. The Retrieve goal got the same kind of exception (Q434).
+
+Claude's notes for the map, not Nick's: three or four heads; six people can go, so the company has to split up; the door should be in sight from the start.
+
+## What canon fixes about Pintra (could be the saint; not settled)
+
+- A disciple of the Venerated, later made a saint by the Continuing Word, in the Drowned March (Q388).
+- The Venerated "supposedly slashed his wrist to use his blood to save a disciple" (Q387). "Supposedly": the story is told, not confirmed.
+- That blood, turned to crystal, is in the Reliquary Sword (Q386).
+- Nothing says how, when or where Pintra died, whether Pintra was martyred, or Pintra's pronouns (they, until he says).
+- The Continuing Word rebaptises the dead by name (Q58). Rebaptism "is something of a curse": it makes the soul's trial harder. So a saint of theirs could well still
+  be on trial. Claude's link, not Nick's.
+
 ## The soul trial (not built)
 
 What canon says about soul trials, all Nick's:
@@ -64,15 +93,18 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 ## To watch
 
 - No scene may say, or let the company guess, that Pambo is the Venerated.
-- A soul trial is for the dead, and the Venerated is alive (Q230). Either the soul on trial is someone else's, or this trial breaks the rule and that should mean something.
+- A soul trial is for the dead, and the Venerated is alive (Q230). A dead saint's trial (Q558) fits the rule.
+- A soul trial doesn't weigh single offences (Q139), but the heads recite charges. That works if the charges are how people judged the saint, not how the trial does.
 - Nick planned to have the Venerated on screen "only a chapter or two before sanctification" (Q225). Showing him in the trial would be earlier, and his face would give Pambo away.
 - The map is painted in the Balkan style; Q440 says "seemingly tropical".
 - If the calm hermits stayed because of Pambo's teaching, his link to the harbor fits "he wanted to blend in in an undesirable locale" (Q541). Claude's link, not Nick's.
 
 ## Open
 
-- Which moment from the Venerated's life the trial shows (Q558).
-- Whose soul is on trial, who is being tested, and what winning means.
+- Who the saint is, and what the charges are (Q559).
+- Who condemned the saint, and how the saint dies.
+- When it happens, and whether the Venerated is seen.
+- What the company gains, since the saint dies anyway.
 - Whether the talk with Pambo comes before the trial, after it, or around it. In the draft it comes after the battle.
 - Whether the talk ends on Pambo's answer (Q556).
 - What the Avatar says instead on the Assembly's road.
