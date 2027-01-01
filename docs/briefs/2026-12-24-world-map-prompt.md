@@ -46,7 +46,7 @@ THE LAND, from north to south:
 - South-west: a dry, ochre peninsula split from north to south by the rift, a long narrow arm of water. The capital,
   Kaisareia, is a large walled twin city on BOTH banks where the rift is narrowest, joined by a bridge.
 - The peninsula's west side is THE STEPPED COAST: three raised terraces like giant stairs, each one an old shoreline. A
-  ruined harbour sits high and dry on the middle terrace.
+  small, quiet working port sits on the shore at their foot.
 - East of the rift: THE ASHLAND, a red-brown volcanic field with black lava, thin smoke and small green farms in the ash.
 - South of that: THE GLASS FLATS, one perfectly straight-edged diamond of pale fused glass where nothing grows.
 - East of the Ashland: THE SHOULDER, a tall unbroken wall of mountains running north to south. It has exactly ONE gap,

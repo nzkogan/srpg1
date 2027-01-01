@@ -38,7 +38,7 @@
 | What | Now | Needs |
 |---|---|---|
 | Battle map | 14 by 10: raised land along the top and bottom, a blocked ruin in the middle, no water | The flooded temple (Q547), then a difficulty check |
-| World map | The game's map, the published map and its brief: the brief draws it "high and dry on the middle terrace" | Move or redraw it at the shore |
+| World map | The brief now asks for a port on the shore (2027-01-01). The pictures still show it on the terrace | Redraw it at the shore |
 | Anthe | A port "stranded above its own water"; its harbor is dry | Nick's call |
 | The coast | Three old shorelines, "each with a ruined harbor at the wrong altitude" | Follows from Anthe |
 

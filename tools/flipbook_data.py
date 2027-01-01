@@ -127,7 +127,7 @@ def build():
         if e.get("first_seen_map_id") and e.get("weapon_art") in ARTS:
             wid = f"wpn_{e['weapon_art']}_{e['weapon_tier']}"
             c = chap_of_map(e["first_seen_map_id"])
-            if wid in sources and (wid not in seen or c["rank"] < seen[wid]["rank"]):
+            if c and wid in sources and (wid not in seen or c["rank"] < seen[wid]["rank"]):
                 seen[wid] = c
 
     out_w = []
