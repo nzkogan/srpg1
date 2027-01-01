@@ -25,6 +25,7 @@
 - The hermits: "They go into hysterics and flee" (Q551). Where to is open. Claude's suggestion: Pambo's lake.
 - The Avatar's report to the crown: “We have found a great opportunity foreclosed to our ancestors. We must take advantage with great haste.” (Q552). It doesn't mention Forneus or the hermits.
 - Who reacts to it: "Waldrada stumbles upon it" (Q553). Claude reads "it" as the report. This is the closing scene.
+- She says: “ah, what's this…? Oh, I suppose that's one way to see it.” Then she sighs (Q554; "Sigh" is read as an action). The chapter's story ends here.
 
 ## What is drafted
 
@@ -110,7 +111,7 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 2. Whether the hermits who worship the Venerated fight.
 3. Who finds the cave and who speaks there besides the Avatar, the hermits and Forneus.
 4. A yes to the battle draft above: the goal, bows hitting Forneus harder, and his fight among the 72 moving to chapter 35.
-5. What Waldrada says or does when she finds the report (Q554), and who finds it if she has died. It closes the chapter but doesn't hold up the battle.
+5. Who finds the report if Waldrada has died (Q553). It closes the chapter but doesn't hold up the battle.
 
 Where the hermits flee to, where the portal goes and Anthe's sea can wait.
 
@@ -122,7 +123,7 @@ Where the hermits flee to, where the portal goes and Anthe's sea can wait.
 - Whether anyone sees the ring glow.
 - Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.
-- What Waldrada says or does over the report (Q554), and who finds it if she has died (Hedron stood in for her over the badge, Q538).
+- Who finds the report if Waldrada has died (Hedron stood in for her over the badge, Q538).
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
 - Whether it's the same contract that put the Avatar on the road (Q349).
