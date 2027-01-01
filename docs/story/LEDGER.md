@@ -11,13 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 588. Move a question to "Answers" when Nick answers it.
+Next number: 589. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q587.** Chapter 10: what is Vashti's military leader's name, and what does he tell them on the way to the palace?
-- Chapter 10: why did his soldiers stay inside the gate while the envoy was attacked (Q586)?
+- **Q588.** Chapter 10: how does Memuc explain why his soldiers never came out to help?
+- Chapter 10: Memuc's apology in his own words (TK; Q587 describes it). Is "the nation" the Diadem, or Vashti itself?
 - **Q585, two words.** What does Eunice call the Avatar instead of "Milord"? The player chooses the Avatar's gender, and the game can't swap a word by it (the same problem as Q489). And is "ay" meant to be "aye"?
 - Chapter 10: how are the fanatics "treacherous" (Q583)? Were they part of the envoy, or people it trusted? And who is the lead diplomat: no name yet (TK).
 - Chapters 12 and 13: the draft has the company fight the lords' own guards at Vashti. After Q583 the lords are on its side. Ask when the rounds reach chapter 12.
@@ -3499,6 +3499,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > The military leader is waiting inside, he escorts them to the secure palace.
 
 *Note:* what he says is still open (Q587). Claude's reading, not confirmed: he serves the town's lords, and the palace is theirs. The palace is new.
+
+### Q587: Memuc (2027-01-01)
+
+*What is his name, and what does he tell them on the way to the palace?*
+
+> Memuc, he apologizes for the coarse introduction to the nation's current schism.
+
+*Note:* a description, not a finished line, so his words are TK. Whether "the nation" is the Diadem or Vashti is open. The name is free in canon. Likely source, not confirmed: Memucan, in the Book of Esther (1:16 to 21), who advises the king to cast out Queen Vashti.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

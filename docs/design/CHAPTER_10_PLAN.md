@@ -18,7 +18,8 @@ What is Nick's:
 - The lead diplomat's only line: “I received word that I would be entertaining a party from the capital, it is good to see you all in one piece. Welcome to the land of Vashti! We look forward to opening our doors- (clubbed in head)” (Q584). The stage direction is his, so the killers carry clubs.
 - Eunice reacts first: “Milord, we are surrounded, and I don't know that we're in time.” The Avatar: “ay, we'll cover for the envoy, we should have more support inside the gates.” (Q585). So the company is surrounded, and its goal is to cover the envoys and get inside. "Milord" and "ay" are both waiting on him.
 - Inside: “The military leader is waiting inside, he escorts them to the secure palace.” (Q586).
-- His name, and what he tells them on the way, is asked (Q587).
+- The military leader is “Memuc, he apologizes for the coarse introduction to the nation's current schism.” (Q587). His spoken line is TK: what are Memuc's own words?
+- How he explains why his soldiers never came out is asked (Q588).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -192,7 +193,7 @@ screen, for about two seconds. Then the first reaction (Q585). The line is cut a
 **Who is sure to be there.** The Avatar (their death ends the game), Hedron (he never dies) and Eunice (she has only just joined), so Q585's two speakers need no
 stand-ins. It also settles that she joins before the battle. Anyone else who speaks would need a stand-in for players who have lost them.
 
-### The military leader (Q586; suggestions, nothing built)
+### Memuc, the military leader (Q586, Q587; suggestions, nothing built)
 
 Nick's: he's Vashti's military leader, he waits inside, and he takes them to "the secure palace". Read as the lords' man, and the lords' palace. The palace is new, and "secure" suggests the rest of the town isn't.
 
@@ -202,6 +203,11 @@ Nick's: he's Vashti's military leader, he waits inside, and he takes them to "th
 - That battle is won by taking the seat, so he could survive it. The draft allows no talking on that map, because the Unstained won't talk. He isn't one of them, so that could change.
 - **His soldiers never came out.** He was waiting just inside while the envoy was clubbed and the company fought. Either he was ordered to keep the gate shut, or he was afraid of the plague, or he knew. Any of
   these works, and the company would notice.
+- **The name.** Nobody else in canon has it, and nothing is close enough to confuse. In the Book of Esther, Queen Vashti refuses the king's summons, and his adviser Memucan says she should lose her crown so that
+  nobody else dares refuse (1:16 to 21). The likely source, not confirmed. It fits a town that refuses the crown, and it points the other way from the chapter 12 idea above: the Memucan of the story helps the
+  king bring Vashti down. Either reading would work, and the name would hint at the second.
+- **"The nation's current schism."** If the nation is the Diadem, he sees the killing as part of a split across the whole realm. If it's Vashti, he talks of the town as a country of its own, which fits the
+  diplomat's "land of Vashti" (Q584) and would matter when the Diadem moves in. Open. "Schism" is the right word for a split over faith, and "coarse" is a mild word for a murder.
 - He'd need a portrait and a row in the workbook. The walk to the palace can be a scene over a backdrop, with no map.
 
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
@@ -269,8 +275,9 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What is the military leader's name, and what does he tell them on the way? (Q587)
-- Why did his soldiers stay inside? Is he the lords' man, and is the palace theirs?
+- How does Memuc explain why his soldiers never came out? (Q588)
+- Memuc's apology in his own words (TK). Is "the nation" the Diadem or Vashti? (Q587)
+- Is he the lords' man, and is the palace theirs?
 - What does Eunice call the Avatar instead of "Milord"? Is "ay" meant to be "aye"? (Q585)
 - Who is the lead diplomat (TK), and how were the fanatics "treacherous"?
 - Does he agree the fighters are the Unstained's?
