@@ -226,7 +226,7 @@ What the company has seen by then (ordinary magic is normal in this world, so "s
 | Road | Before this chapter | What that means here |
 |---|---|---|
 | Diadem | Forneus rises and leaves by a portal in chapter 7, which always comes first (Q549, Q550) | They already know something is out there. The trial adds that it concerns them |
-| Assembly | No demon that the whole company sees. The Avatar watched Haagenti take the old monk, and "keeps the secret" (Q295) | For the company this is the first sight of it. Check that the old monk's scene comes before chapter 7 when this is written |
+| Assembly | No demon that the whole company sees. The Avatar sees Haagenti take the old monk in the Kindra side chapter, and "keeps the secret" (Q295). When that chapter opens isn't decided | For the company this would be the first sight of it. The Avatar may already know more than they say |
 | Either | The Karkadann and the doves, if they went (Q416) | A beast and a marvel, but nobody called on them |
 
 If the player skips His Lake:
