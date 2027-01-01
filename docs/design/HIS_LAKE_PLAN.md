@@ -222,9 +222,11 @@ Claude's reading, not confirmed: the reward is a belief, not an object. The comp
 
 The talk, on the Diadem's road (Q570):
 
-1. Jost: “hey guys, I can't be the only one here…I mean…this isn't just about grain anymore is it?” The wording is left alone; he has been asked about "hey guys".
+1. Jost: [TK: how Jost opens, if anything] “I can't be the only one here…I mean…this isn't just about grain anymore is it?” "Hey guys" is to be replaced (Q571).
 2. The Avatar: “hah, you're right Jost, now it's about grain, visions, and demons, give or take.”
-3. Someone who isn't laughing: asked (Q571). It should bring in "some of the few equipped to handle it".
+3. Hedron, who isn't laughing: “I told you I would let you know when I see trouble on the horizon. I can only tell you the sky is moving fast, and the danger may not soon leave, but we will be ready.” (Q571). He keeps the promise he made the Avatar (Q521).
+
+That completes the lake's story on the Diadem's road.
 
 Claude's placing, not confirmed: on the last evening, before the two villagers, so the cats still close the chapter.
 
@@ -269,7 +271,7 @@ From Nick:
 - Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
 - Whether someone who falls in there is gone for good.
 - What each head says.
-- Who isn't laughing, and what they say (Q571). Then the Assembly's version and the one without Jost.
+- What replaces "hey guys" (Q570), the Assembly's version of the last talk, and the one without Jost.
 - Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.
 
 From Claude, once those are settled: a new map to replace the old battle, the ghosts (drafted above), a new home for the two axes the old battle drops, the scenes
@@ -302,7 +304,7 @@ work until then.
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
-- Who isn't laughing (Q571), the two other versions of the talk, and what carries this turn if the player skips the lake.
+- The two other versions of the last talk (Q570), and what carries this turn if the player skips the lake.
 - Whether the talk with Pambo comes before the trial, after it, or around it. In the draft it comes after the battle.
 - Whether the talk ends on Pambo's answer (Q556).
 - What the Avatar says instead on the Assembly's road.

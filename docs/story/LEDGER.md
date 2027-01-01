@@ -11,13 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 572. Move a question to "Answers" when Nick answers it.
+Next number: 573. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q571.** His Lake: who in the company isn't laughing (Q570), and what do they say?
-- **Q570, wording.** Does "hey guys" stay? Asked. It stays until he says.
+- **Q572.** Chapter 10, Vashti Gate: why does the company go there? What exists and what doesn't fit: `docs/design/CHAPTER_10_PLAN.md`.
+- **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
+- His Lake: should the map be built now with stand-in art, including the one new rule (heads that speak once, then a door)? Asked; don't build before he answers.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
 - His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
 - If the player skips His Lake, does chapter 7 carry a smaller version of this turn (Q569), after Forneus leaves? And what carries it on the Assembly's road?
@@ -3345,7 +3346,15 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 
 > Jost says “hey guys, I can't be the only one here…I mean…this isn't just about grain anymore is it?” The Avatar- hah, you're right Jost, now it's about grain, visions, and demons, give or take.
 
-*Note:* the Diadem's road only. Jost joins only there, and "demons" is Forneus, whom only that road has met. The wording is left alone; he has been asked about "hey guys".
+*Note:* the Diadem's road only. Jost joins only there, and "demons" is Forneus, whom only that road has met. "Hey guys" goes (Q571; TK what replaces it).
+
+### Q571: Hedron isn't laughing (2027-01-01)
+
+*Who in the company isn't laughing, and what do they say?*
+
+> I guess remove hey guys for something else; Hedron states, “I told you I would let you know when I see trouble on the horizon. I can only tell you the sky is moving fast, and the danger may not soon leave, but we will be ready.”
+
+*Note:* the first part settles Q570's wording. Hedron keeps the promise he made in Q521. "we will be ready" is read as the "equipped to handle it" half of Q569.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
