@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 528. Move a question to "Answers" when Nick answers it.
+Next number: 529. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q527.** Chapter 5: who are the supplies for (Q526)?
+- **Q528.** Chapter 5: where is Filus's army, and what is it doing there (Q527)? In Q480 his soldiers were "on loan securing the southern border".
+- Chapter 5: does the company know who the supplies are for (Q527)?
 - Chapter 5, left over from the old draft (Q526): its title "The grain fleet", where the boats sail from and to, and why the privateers attack.
 - Where the Diadem gets its grain, now that the company doesn't sail abroad to buy it in chapter 5 (Q526). Chapter 15's draft still has the Diadem buying grain.
 - Is Filus's 10,000 in gold or crowns (Q525)? The Avatar asked Nisu for crowns (Q490). And how much of it should the player really get? See the plan for chapter 4.
@@ -2880,6 +2881,14 @@ Asked which weapon:
 > They are delivering supplies by boat.
 
 *Note:* this replaces the drafted reason for chapter 5, which was buying grain abroad on credit. Not said: what the supplies are, who they're for, or where the boats go.
+
+### Q527: who the supplies are for (2027-01-01)
+
+*Who are the supplies for?*
+
+> Filus's standing army.
+
+*Note:* so he keeps an army all the time, which is more than having "soldiers of his own" (Q479). Read, not confirmed: the same men he has "on loan securing the southern border" (Q480). Not said: how many there are, or who knows.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
