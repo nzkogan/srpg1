@@ -1,4 +1,3 @@
-# sc_d03_post -- after the battle. Jost's reason and how Jost comes over are NICK's (2026-12-24, story ledger Q367, Q368).
-# What the Avatar says mid-battle is ea_jost's talk_line in canon.xlsx (NICK, Q369).
+# sc_d03_post -- after the battle, however it went with Jost. What follows depends on him: sc_d03_jost if the Avatar won him over,
+# sc_d03_camp if nobody talked to him, nothing if the company killed him.
 > The north bank. The wagons that made it are counted.
-> The Tigers hired Jost's gang and stiffed them.

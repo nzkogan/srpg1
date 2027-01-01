@@ -483,12 +483,24 @@
     "scene_id": "sc_d03_post",
     "chapter_id": "ch_d03",
     "type": "post-battle",
-    "speaker_ids": "u_avatar|u_jost",
+    "speaker_ids": "u_avatar",
     "depends_on_flags": null,
     "depends_on_units": null,
-    "summary": "Jost is with the company: the Tigers hired Jost's gang and stiffed them, and the Avatar talked to Jost mid-battle.",
+    "summary": "The wagons that made it across are counted. DRAFTED.",
     "status": "drafted",
-    "word_count": "27",
+    "word_count": "10",
+    "depends_on_named": null
+  },
+  {
+    "scene_id": "sc_d03_jost",
+    "chapter_id": "ch_d03",
+    "type": "post-battle",
+    "speaker_ids": "u_avatar|u_jost",
+    "depends_on_flags": "flag_d03_jost=talked",
+    "depends_on_units": null,
+    "summary": "Only if the Avatar won Jost over in the battle: the Tigers hired Jost's gang and stiffed them (NICK, ledger Q367).",
+    "status": "drafted",
+    "word_count": "8",
     "depends_on_named": null
   },
   {
@@ -498,9 +510,9 @@
     "speaker_ids": "u_jost|u_hedron|u_avatar",
     "depends_on_flags": "flag_d03_jost=volunteers",
     "depends_on_units": null,
-    "summary": "Only if nobody talked to Jost in the battle: he comes to the company's camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q504).",
+    "summary": "Only if nobody talked to Jost in the battle: he comes to the company's camp and volunteers, and Hedron answers him (NICK, ledger Q499 to Q505).",
     "status": "drafted",
-    "word_count": "100",
+    "word_count": "125",
     "depends_on_named": null
   },
   {
