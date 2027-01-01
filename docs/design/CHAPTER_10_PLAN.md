@@ -6,7 +6,7 @@ What is Nick's:
 - The Diadem's government sends the company: “Ah let's do number 1 but have the government send them, Filus gave them a positive recommendation” (Q573). This changes his first answer, “I think Filus has to send them to Vashti
   based on some sort of national crisis occurring” (Q572). So Filus only recommended them.
 - The order: “Work with leadership there to establish a refuge for the healthy” (Q574).
-- Who gives it, and how they put it, is asked (Q575).
+- General Valon gives it (Q575). What they say is asked (Q576).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -64,16 +64,22 @@ comes from the workbook.
 So following the order could put the company on the side of the lords against the faithful, without knowing it. That would also explain how a peaceful order ends in a fight at a shut gate,
 which nothing explains yet.
 
-**Who could give the order.** Nobody in the Diadem's government has a name, a face or a line.
+### General Valon (Q575)
+
+Nick's: "General Valon" gives the order. Everything else here is checking or suggestion.
+
+- They, until Nick says otherwise. Valon is the first named person in the Diadem's government.
+- The name is free. The nearest are Valac and Valefor, two of the 72 demons, and Valeria, in the second flashback. "General" is also the name of an armored enemy in battles from
+  chapter 19 on, which could confuse if Valon is ever fought.
+- A general, not a minister or a healer, is asking for a refuge. The player may notice.
+- Suggestion: Valon could be the face of the Act 2 draft, which names nobody for any of these: who commands the occupation in chapters 12 and 13, whose orders Waldrada won't carry,
+  and who reads out the crown's writ in chapter 11. She "serves the state that beat her country" (workbook), so a general of that state is the natural person for her to refuse.
+- Not known: how Valon knows Filus, whose soldiers are on loan in the south (Q480), and whether they know of the crown's silkroot (Q486).
+- Valon would need a portrait, a row in the workbook and a scene before the battle. Not added yet.
 
 What canon says about how it's governed, which is little: it's a crown passed down by "crowned succession", against the Assembly's elected leader. No council, minister or
 office is mentioned. The King's Chapel, the court's own church, sits in the capital and teaches that "Obedience belongs to the throne"; the workbook has it grow a Grand Inquisitor
 later. In chapter 11 the crown gives its orders by a written writ, which is read out.
-
-- The crown itself. Nobody says who wears it. Canon has only a "Kaisiarean king" in the Venerated's day (Q400) and "the royal family" (Q486). The workbook lists "the heir" as a
-  passing figure in Act 1, with no notes.
-- Whoever reads the Avatar's audits. The company already works "on behalf of the crown" (Q540), and the last report asked it to act "with great haste" (Q552).
-- The church surveyor, who turns out in chapter 11 to be the crown's own auditor (workbook). Using them here would give that away a chapter early.
 
 **What Act 2 needs to be true after Vashti:** the company has got in, or been seen to try; the Diadem can hold the town by chapter 12; Waldrada is still in the company; and the
 war hasn't openly restarted. So the gate's guards shouldn't be fighting for the Assembly, as the workbook has it. They could simply be the town's own.
@@ -87,7 +93,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Who in the government gives the order, and how do they put it? (Q575)
+- What does General Valon say to the company? (Q576)
 - Which leadership are they to work with?
 - How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?

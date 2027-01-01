@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 576. Move a question to "Answers" when Nick answers it.
+Next number: 577. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q575.** Chapter 10, Vashti Gate: who in the government gives the order, and how do they put it? Nobody in the Diadem's government is named.
+- **Q576.** Chapter 10, Vashti Gate: what does General Valon say to the company when giving the order (Q574, Q575)?
+- Is General Valon also the one in charge of the occupation in Act 2, or the one who reads out the writ in chapter 11? Claude's suggestion, not his.
 - Chapter 10: which leadership are they to work with (Q574), the Unstained's or the town's lords? And how does a peaceful order end in a fight at the gate?
 - Chapter 10: why is nobody sick in Vashti (Q573)?
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
@@ -3389,6 +3390,14 @@ he picks.
 > Work with leadership there to establish a refuge for the healthy
 
 *Note:* so the order is peaceful. Claude's reading, not confirmed: the refuge is what becomes the occupation in Act 2, and "for the healthy" leaves the sick behind.
+
+### Q575: who gives the order (2027-01-01)
+
+*Who in the government gives the order, and how do they put it?*
+
+> General Valon
+
+*Note:* the first half only; what Valon says is Q576. New to canon, and the first named person in the Diadem's government. They, until he says otherwise.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
