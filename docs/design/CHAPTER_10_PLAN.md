@@ -8,7 +8,7 @@ What is Nick's:
 - The order: “Work with leadership there to establish a refuge for the healthy” (Q574).
 - General Valon gives it (Q575): “Good afternoon. You have received strong commendations, and you now have a commensurate task of national importance. The plague has begun to accelerate, spreading throughout the land. We must ally ourselves with those that remain vital so that we can save all those we can. The Vashti have historically been difficult to work with; you will handle that difficulty. Their lords should be amenable; their fanatics, less so.” (Q576)
 - So the "leadership" is the town's lords, and the "fanatics" are read as the Unstained.
-- The Avatar answers: “thank you for your confidence General. Do you have any aide you can provide in this endeavor?” (Q577). The wording is left alone; he has been asked whether "aide" is a person or "aid".
+- The Avatar answers: “thank you for your confidence General. Do you have any aid you can provide in this endeavor?” (Q577).
 - What Valon says to that is asked (Q578).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
@@ -93,7 +93,53 @@ Nick's: "General Valon" gives the order. Everything else here is checking or sug
   so moving their joining to here would change the balance of chapters 3 to 7.
 - Tancred (a "village recruit", chapter 3) also joins without a scene, but doesn't fit a general.
 - If it's someone new, the aide could come as a guest who never fights. That's a story choice, and needs no new rule.
-- If "aid" is meant, existing things can carry it: gold, a weapon, or supplies.
+
+### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
+
+Nick: "how are we doing on party balance when Wal leaves? We could give them gold, class upgrades, or a party member (pre-promote?)"
+
+**When.** She leaves after chapter 12 (level 17). The next recruit is Rinsa in chapter 15, a Sapper on foot, so chapters 13 and 14 are the gap. Chapter 15 can't be won yet (its shop isn't built).
+
+**Who's left on the Diadem's road, if nobody has died** (level about 18, nearly all certified; classes at joining):
+
+| Who | Class | Job |
+|---|---|---|
+| Avatar | Strategist | Leads, gauntlets |
+| Dietmar | Paladin | Rides, lance |
+| Ricberta | Lance | Front line |
+| Jost | Axe | Front line |
+| Sigrun | Vitez | Sword and healing. The only healer, and certifying at 15 makes her a Swordmaster, who can't heal |
+| Emmerich | Tome | The only attack mage |
+| Tancred | Bow | Archer |
+| Hedron | Factor | Bow, extra gold |
+| Kest | Footpad | Thief |
+
+**What goes with her.** Waldrada fights on foot with a lance until she certifies at level 15, usually before chapter 12. Then she can fly. So she takes the only likely flier, after one or two maps.
+Jost (Wyvern lord) or Tancred (Sky archer) can also learn to fly. The worse hole is healing: after Sigrun certifies there is none, unless Ricberta becomes a Templar, or Emmerich a Miasma
+Warden (which needs the Dove Colony won).
+
+**Auto-played**, 30 campaigns each, main chapters only, by a plain careless player. Each cell is health lost, then people who fell:
+
+| | 10 Vashti Gate | 11 | 12 | 13 (she's gone) | 14 |
+|---|---|---|---|---|---|
+| As it is | 27%, 0.5 | 19%, 0.4 | 10%, 0.2 | **33%, 1.3** | 16%, 0.6 |
+| If she never left | 27%, 0.5 | 19%, 0.4 | 10%, 0.2 | 20%, 0.6 | 15%, 0.4 |
+| 3,000 gold | 27%, 0.5 | 19%, 0.4 | 10%, 0.2 | 33%, 1.3 | 16%, 0.6 |
+| Everyone certified early, free | 7%, 0.0 | 11%, 0.1 | 12%, 0.4 | 30%, 1.2 | 19%, 0.6 |
+| A mounted healer (Valkyrie), level 15 | 11%, 0.2 | 15%, 0.3 | 8%, 0.1 | **20%, 1.0** | 16%, 0.6 |
+| A flying healer (Seraph knight), level 15 | 12%, 0.3 | 13%, 0.3 | 6%, 0.1 | 26%, 1.3 | 14%, 0.4 |
+| A flying lance (Falcon knight), level 15 | 13%, 0.3 | 15%, 0.6 | 8%, 0.2 | 32%, 1.5 | 15%, 0.4 |
+
+- Every version wins at least 28 of 30 first tries on each of these maps, so this is about how hard it hurts, not about being stuck.
+- Chapter 13 is harder partly because she fights against the company there, as well as being missing.
+- Gold changed nothing because the auto-player already has about 5,000 unspent. A person might spend it better.
+- The person was tested as an extra on each map's own team. The healers and the Falcon knight borrowed Maren's and Solveig's growth. Differences of a few points are noise.
+- A new person needs no new rule: a class that starts certified exists already (Dietmar, Ozun). It needs rows in the workbook, a place on each map's team, a portrait and a voice. A guest who fights
+  and has no support talks also exists (Alexia). Early certification would be a small exception, as the rule is level 15 and a fee.
+- Each map's team is a fixed list today. Chapter 13's has Waldrada but not Jost or Kest, so the team goes in one short. Adding one of them would be the cheapest fix. Chapters 11, 14 and later
+  also mix in people from the Assembly's road, whom a Diadem player hasn't recruited.
+
+**Claude's pick:** a Valkyrie at level 15. If that makes Vashti too easy, they can join at the end of chapter 10.
 
 What canon says about how it's governed, which is little: it's a crown passed down by "crowned succession", against the Assembly's elected leader. No council, minister or
 office is mentioned. The King's Chapel, the court's own church, sits in the capital and teaches that "Obedience belongs to the throne"; the workbook has it grow a Grand Inquisitor
@@ -111,7 +157,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does Valon answer when asked for "aide"? (Q578)
+- What does Valon answer when asked for aid? (Q578)
 - Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?
