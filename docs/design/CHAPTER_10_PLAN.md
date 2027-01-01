@@ -15,7 +15,8 @@ What is Nick's:
 - On the road, out of Valon's hearing, someone asks her what happens to the sick. She says: “The plague cares not whether man is mighty or meek, they all fall the same. I have tended many wounds, and brought those near death back to life, but the plague carries on, unyielding. Underestimate it at your own peril.” (Q581). She doesn't answer the question itself.
 - Nobody tells her there's a cure yet: “They wait to tell her there's a cure until she's more established in the party; could reasonably be like a B tier support conversation” (Q582).
 - At the gate: “An envoy from the lords; the lead diplomat is murdered by treacherous fanatics in front of the party and the battle begins” (Q583).
-- What the lead diplomat says before dying is asked (Q584).
+- The lead diplomat's only line: “I received word that I would be entertaining a party from the capital, it is good to see you all in one piece. Welcome to the land of Vashti! We look forward to opening our doors- (clubbed in head)” (Q584). The stage direction is his, so the killers carry clubs.
+- Who in the company reacts first is asked (Q585).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -162,7 +163,7 @@ old allies nearly killed him, twice. Sources: https://en.wikipedia.org/wiki/Circ
 | | Old draft | Sketch |
 |---|---|---|
 | Who the company fights | The gate's guards, listed as the Assembly's | The Unstained's fighters. The killer is the boss. Nobody from the town's guard or the Assembly |
-| How they fight | Lance, swords, bow | Clubs and fists, no blades, plus one faith mage. All exist (axes, brawling, faith). The Morningstar, a flail, still suits the boss as a drop |
+| How they fight | Lance, swords, bow | Clubs (Q584) and fists, no blades, plus one faith mage. All exist (axes, brawling, faith). The Morningstar, a flail, still suits the boss as a drop |
 | What winning means | Take the gate | Get the surviving envoys back to the gate |
 | How it's lost | The Avatar falls | The Avatar falls, or the one envoy who must live falls |
 | The envoys | None | Three survivors, standing with the company in the open ground when it starts. One must live, because someone has to open the gate. The other two can be lost |
@@ -179,6 +180,15 @@ live. That's enough for this, with no new rule. What the game doesn't have is a 
 
 **What it settles, if he agrees:** how a peaceful order ends in a fight, who they're fighting, and that the gate opens. **What it changes:** the scene after the battle says the gate stays shut and
 nobody answers, so it has to go. In chapter 12 the draft has the company fighting the lords' own guards, who are now its hosts.
+
+**Playing the blow** (Claude's suggestion). A club to the head in the middle of a sentence can come across as slapstick. Hold still and silent after it: music out, nobody moves, no cry and no shake of the
+screen, for about two seconds. Then the first reaction (Q585). The line is cut at the dash, and the blow comes from behind, where the company could have seen it a moment too late.
+
+**What the line adds.** "I received word" means someone wrote ahead, most likely Valon or the crown, so others in the town could have known too. The welcome is warm and nobody mentions the plague.
+"The land of Vashti" is wider than the town. Until now Vashti was the town and the region was the Ashland, so the name may cover both: to ask only if it matters.
+
+**Who is sure to be there for the reaction.** The Avatar (their death ends the game), Hedron (he never dies) and Eunice (she has only just joined, if she joins before the battle). Anyone else's reaction
+needs a stand-in for players who have lost them.
 
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
@@ -245,7 +255,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does the lead diplomat say before being killed? (Q584)
+- Who in the company reacts first, and what do they say or do? (Q585)
 - Who is the lead diplomat (TK), and how were the fanatics "treacherous"?
 - Does he agree the company fights the Unstained's fighters, and that winning means getting the envoys inside?
 - Who tells Eunice about the cure, in the B support talk? None of her support talks is written.

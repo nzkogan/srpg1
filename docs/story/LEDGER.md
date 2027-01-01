@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 585. Move a question to "Answers" when Nick answers it.
+Next number: 586. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q584.** Chapter 10: what does the lead diplomat say before being killed?
+- **Q585.** Chapter 10: who in the company reacts first when the diplomat is struck down, and what do they say or do?
 - Chapter 10: how are the fanatics "treacherous" (Q583)? Were they part of the envoy, or people it trusted? And who is the lead diplomat: no name yet (TK).
 - Chapters 12 and 13: the draft has the company fight the lords' own guards at Vashti. After Q583 the lords are on its side. Ask when the rounds reach chapter 12.
 - Who tells Eunice about the cure in the B support talk (Q582)? And all of her support talks: none is written.
@@ -3473,6 +3473,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > An envoy from the lords; the lead diplomat is murdered by treacherous fanatics in front of the party and the battle begins
 
 *Note:* what the envoy says is still open (Q584). Claude's reading, not confirmed: the "fanatics" are the Unstained's fighters (Valon's word, Q576), and the company fights them, not the town's guards or the Assembly. "Treacherous" isn't explained. The lead diplomat is they until he says otherwise.
+
+### Q584: the diplomat's welcome (2027-01-01)
+
+*What does the lead diplomat say before being killed?*
+
+> I received word that I would be entertaining a party from the capital, it is good to see you all in one piece. Welcome to the land of Vashti! We look forward to opening our doors- (clubbed in head)
+
+*Note:* the stage direction is his. So the killers carry clubs. "The land of Vashti" makes Vashti a land as well as a town; until now it was only the town, in the Ashland. Who sent word isn't said.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
