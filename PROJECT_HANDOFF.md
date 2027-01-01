@@ -33,7 +33,7 @@ pasts, Buko and the Dove Colony, the doves' shining bird, the kneeling and the c
   tell the Avatar (Q475), so nothing else may mention the robbery until Hedron and Kest's supports, which Nick has yet to fit to it. Also open:
   whether Hedron's offer (Q474) is the penance of Q472. It plays only if the player won't pay Kest's 200 gold at the end of
   `sc_d02_post` (Q472). Nick approved that choice for this scene only; the answer is saved as `flag_kest_terms`. The button labels are drafts.
-- **Asked next, Q510:** what Hedron's raven message says. The night of Jost's camp scene he lays a false trail and writes to his liaison (Q508, Q509); the
+- **Asked next, Q511:** what the bait is in Hedron's raven message (Q510). Then back to play order: the wagons reaching the capital, and the Dove Colony. The night of Jost's camp scene he lays a false trail and writes to his liaison (Q508, Q509); the
   company doesn't know, so no scene may say so. Jost's "paid based on what we could take" (Q507) doesn't fit "stiffed them"
   (Q367); Nick has been asked, and the narration stays until he answers. If the Avatar won him over in the battle,
   or the company killed him, `sc_d03_jost` plays instead. The camp scene (`sc_d03_camp`) plays only if nobody talked to him in the battle (Q499). The bandits' boss is Rinko (Q497, `ea_rinko`). `sc_d03_pre` ends with the arrow, three shouts and Jost's remark (Q493 to Q498); the talk before it is out of date. Their boss shot the arrow, "I guess"
