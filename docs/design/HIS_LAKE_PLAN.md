@@ -86,18 +86,29 @@ What canon says about executions: almost nothing, and nothing from Pintra's time
 How it's shown: Nick asked for characters who move on the map during scenes ("do number 2", Q561). That's being built separately. This scene needs it to show a
 pillar rising from a tile with Pintra on it, a fall, and the pillar coming down on him. The pillar and its rubble are art for Antigravity.
 
-Who can move stone, in canon:
-
-- One mage in Sargath's army, Enmet, brings down the river wall at Ur-Nashet in a single spell, 800 years ago. The same army's mage made the rune stone that calls a
-  gigas (Q455, Q456).
-- The earthquake in Forneus's temple comes when the Avatar's ring glows and the company touches the idol (Q547).
-- Ordinary magic is "words and gestures moving the elements", and it's stronger through objects marked by what gods, demons or people did.
-- The old church: nothing says it had magic of its own. Canon says only that those in power "are incentivized to grow belief in a god, but hoard the power of
-  invocation" (Q27). If the church could call on a god, it kept that to itself.
-- No weapon or spell in the game raises stone.
+The pillar: "It's supernatural, it doesn't need explaining" (Q562). Closed. Nobody in the game explains it, and no scene should hint at a cause.
 
 Echoes to know about: the Hierophant is "buried alive by what appears to be an avalanche" (Q181), so he and Pintra are both buried by the earth. And the lake's
 old reward, Svyatogor's Grip, is named for a giant the earth couldn't bear.
+
+## Back on the island with Pambo (Q563, open)
+
+Claude's reading of the order, not confirmed: the talk (Q441 to Q556) comes before the trial, and a short scene with him follows it. The draft has the whole talk after
+the battle. The game can play scenes on both sides of a battle, so either works.
+
+What Pambo can't give away yet, because the company only works it out after leaving the islands (Q439):
+
+- That he's the Venerated (Q438), or that the Venerated is alive.
+- That Pintra was his disciple, that he bled for him (Q387), or that he's the accomplice Pintra wouldn't name (Q559).
+- His wrists and throat, which he keeps covered (Q440).
+- So he can't correct a detail of the trial, say Pintra's name as a friend would, or grieve more than a hermit would. The player may notice that he says too little.
+
+How it could end: nothing in canon fixes a parting. What it has to leave in place:
+
+- The villagers of Pelagos still have to be talked to for the clues (Q439, Q440).
+- The company came to learn why some hermits are calm (Q555). He has only said "I can only assume" (Q556).
+- If the company slew the Karkadann, the shining bird nests near him (Q437).
+- The next main chapter on the Diadem's road is Vashti Gate.
 
 ## Pintra, the saint (Q559)
 
@@ -165,7 +176,9 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 ## Open
 
 - Whether "Thank you" is Pintra's line (Q560).
-- Who, or what, raises the pillar (Q562), and who condemned Pintra.
+- Who condemned Pintra.
+- What's said first back on the island, and by whom (Q563).
+- How the scene ends before the company leaves.
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
 - What the company gains, since the saint dies anyway.

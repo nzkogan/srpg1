@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 563. Move a question to "Answers" when Nick answers it.
+Next number: 564. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q562.** His Lake: who, or what, raises the pillar that kills Pintra (Q561)?
+- **Q563.** His Lake: when the company is back on the island with Pambo, what is said first, and who says it?
+- His Lake: does the talk with Pambo (Q441 to Q444, Q556) come before the trial, with this after it? Claude's reading.
 - His Lake: is "Thank you" Pintra's line (Q560)? Claude's reading; he may have been thanking Claude.
 - His Lake: was Pintra already condemned once, when the Venerated saved him (Q387)? "Evading a lawful death" (Q559) implies it.
 - His Lake: does "refusing to name an accomplice" (Q559) mean the Venerated? If so, the head can't say it, or the company learns too early that he was hidden alive (Q439).
@@ -3262,6 +3263,14 @@ approved. The reason given for keeping the church charge was wrong: the Continui
 
 *Note:* "number 2" is the option of characters moving on the map during scenes, which he wants built (a separate piece of work). Pintra is he from here on.
 Who raises the pillar isn't said. The Hierophant is also buried (Q181).
+
+### Q562: the pillar's cause (2027-01-01)
+
+*Who, or what, raises the pillar?*
+
+> It's supernatural, it doesn't need explaining
+
+*Note:* closed. Nobody in the game explains it, and he isn't to be asked again.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
