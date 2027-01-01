@@ -15,6 +15,7 @@
 - Forneus is still in the harbor: "Yes, though generally more a deterrent via reputation than actively busting folks up" (Q543). Claude's link: Q414, belief is powerful whether or not it's true.
 - When the Avatar asks about the port, a hermit says: “The waves are gentle, but it has been many years since those who seek to rule have found it worth their while. You would do well to heed their lessons.” (Q542). The hermit has no name yet.
 - The Avatar answers: “Noted. I'll do a little more research before I take a swim.” (Q544)
+- What turns the hermits against the company: "The party finds the cave with an idol to Forneus" (Q546). Claude's link, not Nick's: the Avatar's ring came off a statue of Haagenti (Q412).
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
 - Nothing else. Who is there and what happens are open.
 
@@ -85,7 +86,8 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 
 ## Open
 
-- What turns the hermits against the company (Q546), and whether the ones who worship the Venerated fight too (Q541).
+- What the Avatar does in front of the idol (Q547), and whether anyone connects it with the ring.
+- Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.
 - What the Avatar finally reports to the crown.
 - Whether the company ever sees Forneus in chapter 7.
