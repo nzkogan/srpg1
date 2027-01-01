@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 519. Move a question to "Answers" when Nick answers it.
+Next number: 520. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q518.** How does Eldos answer Hedron (Q517)?
+- **Q519.** What happens to Eldos now (Q518)?
+- Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
+- Does Nick want to keep "cookie jars" (Q518)?
 - Who is Hedron's father, and how has Eldos met him (Q517)?
 - How does Hedron know the name Filus (Q517)? On the Diadem route nobody has said it by then; Nisu says only "a benefactor" (Q489).
 - Chapter 4: who else is in each group (Q514)?
@@ -2806,6 +2808,14 @@ Asked which weapon:
 > “Come now Eldos, you've met my father! But to answer your question, you'll tell me why the Tigers are here, what interest they have in Filus, and why I shouldn't cut out your tongue, in that order.”
 
 *Note:* so Eldos was talking to Hedron. First mention of Hedron's father; before this, his family was his younger sister Edna (Q364). Filus is a name nobody says in front of the company before this on the Diadem route.
+
+### Q518: Eldos answers (2027-01-01)
+
+*How does Eldos answer Hedron?*
+
+> “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.”
+
+*Note:* "the west" is read as the Diadem and its neighbours, seen from the River Kingdoms in the east. He gives a softer reason than Q333 ("starve the capital and destabilize the Diadem") and leaves out the invasion of Anbar (Q360). Whether he's hiding that or doesn't know isn't said.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

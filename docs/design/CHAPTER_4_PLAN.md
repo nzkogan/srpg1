@@ -16,6 +16,7 @@ in so many words. The title is his to give.
 - Why Hedron doesn't warn the Avatar: "He needs to corner Eldos and kill as many tigers as possible, the party would object to being bait" (Q515) The company doesn't know that yet.
 - Eldos's first line once he's captured: “You bastard. What do you want now?” (Q516)
 - Hedron answers: “Come now Eldos, you've met my father! But to answer your question, you'll tell me why the Tigers are here, what interest they have in Filus, and why I shouldn't cut out your tongue, in that order.” (Q517)
+- Eldos answers: “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.” (Q518)
 
 ## Reading, to confirm
 
@@ -45,7 +46,7 @@ Nothing here needs a new rule. Letting the player choose the groups would, and s
 
 ## Open
 
-- How Eldos answers Hedron (Q518).
+- What happens to Eldos now (Q519).
 - How Hedron knows the name Filus, which nobody has said to the company by then.
 - Who else is in each group. Hedron carries a bow now ("Arrow first, generally sword later").
 - What the chapter does if Hedron has already died: nobody would know about the ambush, or have sent the raven.
