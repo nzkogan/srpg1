@@ -11,12 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 571. Move a question to "Answers" when Nick answers it.
+Next number: 572. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q570.** His Lake: who in the company first says out loud what they now believe (Q569), and what do they say?
+- **Q571.** His Lake: who in the company isn't laughing (Q570), and what do they say?
+- **Q570, wording.** Does "hey guys" stay? Asked. It stays until he says.
+- His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
+- His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
 - If the player skips His Lake, does chapter 7 carry a smaller version of this turn (Q569), after Forneus leaves? And what carries it on the Assembly's road?
 - His Lake: if someone falls inside the trial, are they gone for good (Q567)?
 - **Q564, wording.** What replaces "Team"? He wants it gone and hasn't picked a word. Cutting it has been suggested.
@@ -3335,6 +3338,14 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 > The company now believes they are living in a world with supernatural stakes, and they may be some of the few equipped to handle it
 
 *Note:* read as: the reward is a belief, not an object, and a turning point for the company. Whether the chapter also gives a weapon isn't said.
+
+### Q570: Jost says it first (2027-01-01)
+
+*Who in the company says it out loud first, and what do they say?*
+
+> Jost says “hey guys, I can't be the only one here…I mean…this isn't just about grain anymore is it?” The Avatar- hah, you're right Jost, now it's about grain, visions, and demons, give or take.
+
+*Note:* the Diadem's road only. Jost joins only there, and "demons" is Forneus, whom only that road has met. The wording is left alone; he has been asked about "hey guys".
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
