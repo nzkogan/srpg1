@@ -11,12 +11,15 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 510. Move a question to "Answers" when Nick answers it.
+Next number: 511. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q509.** Where does Hedron go that night (Q508)?
+- **Q510.** What does Hedron's raven message say (Q509)?
+- Which city is Hedron's liaison in, and who is the liaison (Q509)?
+- What does the false trail (Q509) change? No later chapter has the Tigers looking for the company. They next turn up at the Stranded Harbour (chapter 7),
+  and only if Rinko got away.
 - How are the Tigers tracking the company (Q508)?
 - Should players who won Jost over in the battle hear about the Tigers at camp too (Q507, Q508)? Today they only get the line of narration in
   `sc_d03_jost`. Don't build it until he says.
@@ -2697,6 +2700,14 @@ not his words. In the game the line starts with a capital and says "grant you a 
 > Hedron- "…so they're tracking us. Very well. I will rejoin the group in the morning, Jost can have the rest of my portion."
 
 *Note:* answers it only in part: the Tigers are tracking them, but not how. Hedron leaves the camp for the night.
+
+### Q509: where Hedron goes that night (2027-01-01)
+
+*Where does Hedron go that night?*
+
+> Hedron covers their tracks and makes them look as if they went in a different direction, while sending a carrier raven to his network liaison in the city.
+
+*Note:* the company doesn't know. Nothing in the game says it, and there is no scene for it unless Nick asks.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
