@@ -11,12 +11,13 @@ in so many words. The title is his to give.
 - The double agent: "A Tiger named Eldos" (Q512). He (Q513).
 - The battle: "The company is present but split in two; one group has to stay alive, the second group can either try to re-join or take out Eldos
   themselves, should be roughly equivalent difficulty. We see the Tigers take out a few city guardsmen pretty easily." (Q513)
-
 - Correcting the line above: "You don't win by reaching the other group, it just makes the final portion of the fight easier. Goal remains to capture Eldos, he'll have dialogue after battle." (Q513) So there is one way to win, and Eldos is he.
+- What splits them: "The Avatar is signing documents, Hedron knows they are about to ambush and stays separate." (Q514)
 
 ## Reading, to confirm
 
-- The first group loses the battle if it falls.
+- The Avatar's group is the one that has to stay alive, caught while signing for the grain. Hedron is with the second group.
+- The battle is lost if the Avatar falls, as every battle already is. So no new rule is needed.
 - Beating Eldos wins. He is captured in the scene after the battle, where he speaks, so the battle needs no new capture rule.
 - The guards fall in the scene before the battle.
 
@@ -27,10 +28,10 @@ in so many words. The title is his to give.
 | A split start | Yes: `maps.start_tiles` puts named people anywhere (The Drowned March) | Enough, if Nick names who is in each group. Letting the player choose is new |
 | Beat Eldos to win | Yes: `objective_verb` = `beat_bosses` | Enough |
 | Rejoining makes the end easier | Yes, without any rule: more of the company is there to fight | Enough |
-| One group has to stay alive | Partly: `maps.must_live_ids` loses the battle if a named person dies | "Lost if the whole group falls" is new, and small. Nick hasn't approved it |
+| One group has to stay alive | Yes: the Avatar's death loses any battle, and the Avatar is in that group | Enough |
 | The Tigers cut down the guards | In a scene, as words: yes. As fighters on the map: no, there is no third side | The scene |
 
-Systems are frozen, so the new part needs Nick's yes.
+Nothing here needs a new rule. Letting the player choose the groups would, and systems are frozen.
 
 ## What it would take
 
@@ -42,6 +43,8 @@ Systems are frozen, so the new part needs Nick's yes.
 ## Open
 
 - What Eldos says after the battle.
-- What splits the company in two (Q514), who is in each group, and why the first can't simply walk away.
+- Why Hedron doesn't warn the Avatar (Q515).
+- Who else is in each group. Hedron carries no weapon, so someone with him has to be able to fight Eldos.
+- What the chapter does if Hedron has already died: nobody would know about the ambush, or have sent the raven.
 - Whether the player chooses the groups.
 - On the map, the grain road is farther from the capital than Minix is. Swapping the two would fix it. Waiting for Nick's yes.
