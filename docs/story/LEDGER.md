@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 531. Move a question to "Answers" when Nick answers it.
+Next number: 532. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q530.** Chapter 5: when does the company find out who the supplies are for (Q527)?
+- **Q531.** Chapter 5: what does the ship's captain say (Q530)?
+- Chapter 5: does the captain say outright that the supplies are for Filus's army (Q530)? And what are his name and his town?
 - Chapter 5, left over from the old draft (Q526): its title "The grain fleet", and where the boats sail from and to.
 - Where the Diadem gets its grain, now that the company doesn't sail abroad to buy it in chapter 5 (Q526). Chapter 15's draft still has the Diadem buying grain.
 - Is Filus's 10,000 in gold or crowns (Q525)? The Avatar asked Nisu for crowns (Q490). And how much of it should the player really get? See the plan for chapter 4.
@@ -2905,6 +2906,14 @@ Asked which weapon:
 > The Assembly; long term the Tigers view Filus as a customer as well, armies are good for arms dealers
 
 *Note:* so the old draft's privateers stay the Assembly's. The Tigers deal in arms: they already smuggle "rare earth metals for weapons" (Q362). Claude's reading, not confirmed: their attack on the wagons helps make Filus feel unsafe, so he builds the army they want to sell to. It echoes Q411, where "motivated arms dealers" had Braso killed and the war went on for 20 years. Who those dealers were isn't said anywhere.
+
+### Q530: the night before the fight (2027-01-01)
+
+*When does the company find out who the supplies are for?*
+
+> On a stormy night they talk to the captain, he admits it's ironic seeing his countrymen starve while piloting a ship that could feed his town for a month. Then the fight occurs?
+
+*Note:* he was told yes, the fight follows the talk. The captain is he. The supplies are read as food. The storm is scenery, with no rules. It doesn't say whether the captain names Filus's army. The plan is `docs/design/CHAPTER_5_PLAN.md`.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
