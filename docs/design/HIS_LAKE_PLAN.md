@@ -29,7 +29,7 @@ It opens after chapter 7 on the Diadem's road (The Stranded Harbour) and after c
 
 ## The level (not built; the systems freeze needs Nick's yes)
 
-Claude's reading: the saint is behind a door at the back. Giant heads stand in the corners, each guarded. Beat a head's guards and a character can use it, and it
+Claude's reading: the saint is behind a door at the back. Giant heads stand around the map (no longer only in the corners, see below). Beat a head's guards and a character can use it, and it
 recites a charge. When all have spoken, the door opens, and the saint is martyred anyway.
 
 | Piece | In the game now | What's missing | Smallest version |
@@ -43,24 +43,35 @@ recites a charge. When all have spoken, the door opens, and the saint is martyre
 
 So there is one new rule: several tiles that each speak once, and a door that opens after the last. The Retrieve goal got the same kind of exception (Q434).
 
-The heads and their seven charges (Q559). The layout is Claude's draft:
+Where the heads stand: "Doesn't have to be corners, can generally distribute around the map" (Q558, changed). Claude's reading, not confirmed: seven heads, one
+charge each. The charges (Q559) come in this order, whichever head the player starts with:
 
-| Head used | Charges | Whose |
+| Head used | Charge | Whose |
 |---|---|---|
-| First | Conspiracy against the church; idolatry | Nick's |
-| Second | Unlawful use of state property; feeding the condemned | Nick's; Claude's, approved |
-| Third | Refusing to name an accomplice; showing no fear before the court | Claude's, approved |
-| Last | Evading a lawful death | Claude's, approved |
+| 1st | Conspiracy against the church | Nick's |
+| 2nd | Idolatry | Nick's |
+| 3rd | Unlawful use of state property | Nick's |
+| 4th | Feeding the condemned | Claude's, approved |
+| 5th | Refusing to name an accomplice | Claude's, approved |
+| 6th | Showing no fear before the court | Claude's, approved |
+| 7th | Evading a lawful death | Claude's, approved |
 
-The charges follow the order the heads are used in, whichever corner the player starts from. That needs nothing beyond the one new rule above, because the map has to
-count the heads anyway: the count picks the line, not the corner.
+The order needs nothing beyond the one new rule above, because the map has to count the heads anyway: the count picks the line, not the head.
+
+Claude's suggestion, not confirmed: three heads have a boss standing on them, and four don't.
+
+- **An unguarded head works with what the game has.** It's like the family's door at the weighbridge: anyone who stops on it uses it, without losing their action.
+  Nick's design says "Clearing enemies lets the character interact", so put ordinary enemies around those heads. They'd leave to attack, so a fast unit
+  or a flier could reach a head without a fight.
+- **Seven isn't too long if most are unguarded.** Claude's estimate is 7 to 10 turns with six people splitting up, in line with the game's longer maps (8 to 10). Seven guarded
+  heads would be seven boss fights, which is too many. Check it with the auto-player once it's built; it doesn't know how to use heads, so it would have to learn.
 
 - "Refusing to name an accomplice" is about the Venerated, who was hidden alive (Q403). The head mustn't say who, or the company learns it too early (Q439).
 - "Evading a lawful death" points to the blood that saved Pintra (Q387). It implies Pintra was already condemned when he saved them, which canon doesn't say.
 
 The full lines the heads say are `TK: how does each head put its charge?`
 
-Claude's notes for the map, not Nick's: four heads, one in each corner; six people can go, so the company has to split up; the door should be in sight from the start.
+Claude's notes for the map, not Nick's: put the heads at different distances, the guarded ones nearest the door; six people can go, so the company has to split up; the door should be in sight from the start.
 
 ## Pintra, the saint (Q559)
 

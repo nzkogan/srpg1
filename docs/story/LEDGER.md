@@ -3240,6 +3240,12 @@ the door opens, and the saint is martyred anyway. So the soul on trial is a dead
 *Note:* so there are seven. Three are his: conspiracy against the church, idolatry, unlawful use of state property. Four are Claude's suggestions that he
 approved. The reason given for keeping the church charge was wrong: the Continuing Word made Pintra a saint (Q388), not the old church. He has been told.
 
+### Q558, changed: where the heads stand (2027-01-01)
+
+> Doesn't have to be corners, can generally distribute around the map
+
+*Note:* read as seven heads, one charge each, spread around the map. Not confirmed, and neither is Claude's idea that only some are guarded.
+
 ### Q467: the Dragoon's mount (2026-12-28)
 
 *When a Dragoon leaves the ground, what is carrying them?*
