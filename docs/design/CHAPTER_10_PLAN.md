@@ -9,7 +9,7 @@ What is Nick's:
 - General Valon gives it (Q575): “Good afternoon. You have received strong commendations, and you now have a commensurate task of national importance. The plague has begun to accelerate, spreading throughout the land. We must ally ourselves with those that remain vital so that we can save all those we can. The Vashti have historically been difficult to work with; you will handle that difficulty. Their lords should be amenable; their fanatics, less so.” (Q576)
 - So the "leadership" is the town's lords, and the "fanatics" are read as the Unstained.
 - The Avatar answers: “thank you for your confidence General. Do you have any aid you can provide in this endeavor?” (Q577).
-- What Valon says to that is asked (Q578).
+- Valon sends a mounted healer: “Yeah mounted healer sounds great, name her Eunice” (Q578). How Valon introduces her is asked (Q579).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -85,14 +85,25 @@ Nick's: "General Valon" gives the order. Everything else here is checking or sug
 - If Waldrada is alive she hears this speech. Nothing is written for her.
 - Valon would need a portrait, a row in the workbook and a scene before the battle. Not added yet.
 
-### If Valon sends a person (checked 2027-01-01; suggestions, not canon)
+### Eunice, a new recruit (Q578)
 
-- Nobody is due to join at Vashti. The next to join on the Diadem's road are Rinsa (chapter 15) and Ozun (chapter 20), and each has a reason to join there.
-- **Emmerich** is the closest fit in the company. The workbook has them as a "requisitions clerk", and the readable canon (a draft) as "an anxious young official". They join by themselves after chapter 2, with no scene, no line in any
-  script, and nothing from Nick. A government clerk sent along by a general would finally give them an entrance. But they've fought in the company since chapter 2, and they're its only attack mage,
-  so moving their joining to here would change the balance of chapters 3 to 7.
-- Tancred (a "village recruit", chapter 3) also joins without a scene, but doesn't fit a general.
-- If it's someone new, the aide could come as a guest who never fights. That's a story choice, and needs no new rule.
+Nick's: her name, that she's a mounted healer, and that she's she. The rest is DRAFTED and not in the game's data.
+
+| | |
+|---|---|
+| Class | Valkyrie: rides, heals and attacks with faith magic. Already promoted |
+| Level | 15, two above the map. The company is about 12 when it gets there |
+| Starting numbers | To be set from the other certified starters (Dietmar, Ozun) with a healer's growth, then auto-played |
+| Joins | On the Diadem's road, in chapter 10. Before the battle makes Vashti much easier (11% health lost instead of 27%); after keeps it hard |
+| Still needed | Her look, portrait, birthday, lines and support talks, and a place on each later map's team |
+
+- The name is free. It's a Greek name, and in the New Testament Eunice is the mother of Timothy, praised for her sincere faith, so it suits this world.
+- She'd be the only healer once Sigrun is promoted, so losing her in battle would matter.
+- **The Assembly's road doesn't need her.** It never goes to Vashti in Act 1, and it already has Maren (a healer) and Anselm (faith). Maren can leave around chapter 15 and Anselm leaves after
+  14, so she could matter later. From chapter 11 the drafted teams mix people from both roads, so someone has to decide whether an Assembly player ever meets her.
+- Story questions, not answered: whether she works for the company or for Valon, and what she thinks of a refuge that leaves the sick outside.
+
+Emmerich, a clerk who joins in chapter 2 without a scene, still has no entrance anywhere.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
 
@@ -139,7 +150,7 @@ Warden (which needs the Dove Colony won).
 - Each map's team is a fixed list today. Chapter 13's has Waldrada but not Jost or Kest, so the team goes in one short. Adding one of them would be the cheapest fix. Chapters 11, 14 and later
   also mix in people from the Assembly's road, whom a Diadem player hasn't recruited.
 
-**Claude's pick:** a Valkyrie at level 15. If that makes Vashti too easy, they can join at the end of chapter 10.
+**Chosen:** the mounted healer, a Valkyrie at level 15 (Q578).
 
 What canon says about how it's governed, which is little: it's a crown passed down by "crowned succession", against the Assembly's elected leader. No council, minister or
 office is mentioned. The King's Chapel, the court's own church, sits in the capital and teaches that "Obedience belongs to the throne"; the workbook has it grow a Grand Inquisitor
@@ -157,7 +168,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does Valon answer when asked for aid? (Q578)
+- How does Valon introduce Eunice? (Q579)
+- Does she join before the battle or after?
 - Should Valon mention the refuge?
 - How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?

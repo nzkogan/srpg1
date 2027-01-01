@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 579. Move a question to "Answers" when Nick answers it.
+Next number: 580. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q578.** Chapter 10, Vashti Gate: what does General Valon answer when the Avatar asks for aid (Q577)? Nick is choosing between gold, class upgrades and a new party member.
+- **Q579.** Chapter 10, Vashti Gate: how does General Valon introduce Eunice (Q578)?
+- Does Eunice join before the battle at Vashti or after it? Does she ever join on the Assembly's road?
 - Chapter 10: should Valon mention the refuge (Q574)? The speech leaves it out. Asked.
 - Is General Valon also the one in charge of the occupation in Act 2, or the one who reads out the writ in chapter 11? Claude's suggestion, not his.
 - Chapter 10: how does the order end in a fight at the gate?
@@ -3415,8 +3416,16 @@ Vashti was only the town, and "Vashti men" a common name for the Unstained.
 
 > The Avatar-thank you for your confidence General. Do you have any aid you can provide in this endeavor?
 
-*Note:* first typed "aide"; "Change to aid" (Nick, 2027-01-01). On what Valon gives: "We could give them gold, class upgrades, or a party member (pre-promote?)". Not chosen yet;
-the numbers are in `docs/design/CHAPTER_10_PLAN.md`.
+*Note:* first typed "aide"; "Change to aid" (Nick, 2027-01-01). On what Valon gives: "We could give them gold, class upgrades, or a party member (pre-promote?)". He chose
+a party member (Q578); the numbers are in `docs/design/CHAPTER_10_PLAN.md`.
+
+### Q578: Valon sends Eunice (2027-01-01)
+
+*Who does Valon send, and how does Valon introduce them?*
+
+> Yeah mounted healer sounds great, name her Eunice
+
+*Note:* the "who" half only; how Valon introduces her is Q579. She. A new recruit, planned as a Valkyrie at about level 15 (DRAFTED). Not in the game's data until her chapter is written.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
