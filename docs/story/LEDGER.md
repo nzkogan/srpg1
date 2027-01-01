@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 570. Move a question to "Answers" when Nick answers it.
+Next number: 571. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q569.** His Lake: what does the company carry away from the soul trial, since Pintra dies anyway?
+- **Q570.** His Lake: who in the company first says out loud what they now believe (Q569), and what do they say?
+- If the player skips His Lake, does chapter 7 carry a smaller version of this turn (Q569), after Forneus leaves? And what carries it on the Assembly's road?
 - His Lake: if someone falls inside the trial, are they gone for good (Q567)?
 - **Q564, wording.** What replaces "Team"? He wants it gone and hasn't picked a word. Cutting it has been suggested.
 - **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
@@ -3326,6 +3327,14 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 > Ghost soldiers of varying classes
 
 *Note:* closed. Don't ask who the ghosts were: he doesn't want generic enemies over-explained (2026-12-31). A DRAFTED mix is in `HIS_LAKE_PLAN.md`; not built.
+
+### Q569: what they carry away (2027-01-01)
+
+*What does the company carry away from the trial?*
+
+> The company now believes they are living in a world with supernatural stakes, and they may be some of the few equipped to handle it
+
+*Note:* read as: the reward is a belief, not an object, and a turning point for the company. Whether the chapter also gives a weapon isn't said.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

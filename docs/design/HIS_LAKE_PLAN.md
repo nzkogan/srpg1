@@ -214,17 +214,33 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 - Looks: the painter has three palettes (balkan, maghreb, cave). White stone with green growing over it would need a new one, which is a brief for Antigravity.
 - Chapter 7 is also an old temple with water. Keep them apart: that one is dark, flooded and under the sea; this one is pale, still and open to the sky.
 
-## What the company carries away (Q569, open)
+## What the company carries away
 
-What canon and the game allow:
+“The company now believes they are living in a world with supernatural stakes, and they may be some of the few equipped to handle it” (Q569).
 
-- The other soul trial pays out a real object: "The reward is an eternal flame tome" (Q181). So something can come back from a trial.
-- Side chapters usually give one strong weapon, dropped by the boss. This one drops the Silver Axe or Svyatogor's Grip today, and neither has anything to do with Pintra.
-  It also unlocks the Ash Ascetic class, which fights with gauntlets and tomes (`WEAPON_PAIRS.md`).
-- The Reliquary Sword isn't handed out anywhere yet, and it holds the blood that saved Pintra (Q386, Q387). But the Enlightened One made the crystal, so it
-  would be odd to find it here, and it could tie Pambo to the Venerated too early (Q439).
-- A weapon that already exists, a class or a scene needs no new rule. A new kind of reward, such as a permanent bonus, would.
-- It could also be only something they know. They already learn that Pintra wouldn't name an accomplice, which pays off when they work out who Pambo is.
+Claude's reading, not confirmed: the reward is a belief, not an object. Who says it out loud first, and what they say, is asked (Q570). It has to fit between waking up
+and the last evening: Pambo's line, the Avatar's answer and the two villagers are already set (Q563 to Q566).
+
+What the company has seen by then (ordinary magic is normal in this world, so "supernatural" means gods, demons and the dead):
+
+| Road | Before this chapter | What that means here |
+|---|---|---|
+| Diadem | Forneus rises and leaves by a portal in chapter 7, which always comes first (Q549, Q550) | They already know something is out there. The trial adds that it concerns them |
+| Assembly | No demon that the whole company sees. The Avatar watched Haagenti take the old monk, and "keeps the secret" (Q295) | For the company this is the first sight of it. Check that the old monk's scene comes before chapter 7 when this is written |
+| Either | The Karkadann and the doves, if they went (Q416) | A beast and a marvel, but nobody called on them |
+
+If the player skips His Lake:
+
+- Nothing later depends on this turn. No written scene after chapter 7 says what the company believes about gods or demons, so nothing breaks.
+- But chapters 31 to 36 on the Enlightened One's road (the circlet, the 72) play as if the company takes such things in its stride. "People should be pretty loyal to the avatar
+  at this point" (Q452) covers part of it. Ozun, who joins at chapter 20, is the one who dismisses miracles.
+- On the Diadem's road, chapter 7 could carry a smaller version: a line or two after Forneus leaves and before Waldrada finds the report. That leaves the first half
+  ("supernatural stakes") there, and keeps the second half ("some of the few equipped") for the lake. The report itself says nothing about Forneus (Q552), which fits people who
+  aren't ready to say it. Suggested, not confirmed.
+- On the Assembly's road, no chapter does this job yet.
+
+Loot: the old drops (the Silver Axe or Svyatogor's Grip) have no link to Pintra. The chapter can still drop a weapon, and it still unlocks the Ash Ascetic class. Not the Reliquary
+Sword: the Enlightened One made its crystal (Q386), and it could tie Pambo to the Venerated too early.
 
 ## Before it can be built
 
@@ -233,7 +249,7 @@ From Nick:
 - Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
 - Whether someone who falls in there is gone for good.
 - What each head says.
-- What the company carries away, since Pintra dies anyway (Q569).
+- Who first says out loud what the company now believes, and what they say (Q570).
 - Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.
 
 From Claude, once those are settled: a new map to replace the old battle, the ghosts (drafted above), a new home for the two axes the old battle drops, the scenes
@@ -266,7 +282,7 @@ work until then.
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
-- What the company carries away, since the saint dies anyway (Q569).
+- Who first says it out loud (Q570), and what carries this turn if the player skips the lake.
 - Whether the talk with Pambo comes before the trial, after it, or around it. In the draft it comes after the battle.
 - Whether the talk ends on Pambo's answer (Q556).
 - What the Avatar says instead on the Assembly's road.
