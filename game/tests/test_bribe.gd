@@ -72,6 +72,8 @@ func _run() -> void:
 	var R := Vector2i(1, 0)
 	# ---- canon
 	_reset()
+	check(root.get_node("Canon").find_by("classes", "class_id", "cls_factor")["art_primary"] == "bow", "Hedron fights with a bow")
+	check(_p.promotion_options("u_hedron").map(func(o): return o["class_id"]) == ["cls_swordmaster", "cls_sniper", "cls_factor"], "and the sword is the first class he's offered")
 	check(_p.can_bribe("u_hedron") and not _p.can_bribe("u_gunnar") and not _p.can_bribe("u_jost") and not _p.can_bribe("u_nobody"), "only Hedron's Factor class can bribe")
 	check(_p.bribe_cost(5) == 90 and _p.bribe_cost(10) == 140 and _p.bribe_cost(0) == 40 and _p.bribe_cost(-3) == 40, "cost is 40 + 10 a level (Lv5 90, Lv10 140, never below 40)")
 	check(_p.bribe_limit() == 1, "one bribe a map (canon: 'bribe one enemy')")

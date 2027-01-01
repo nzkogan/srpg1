@@ -2821,7 +2821,7 @@
     "outcome_flag": null,
     "only_if": null,
     "arrival_line": null,
-    "level": null,
+    "level": 8,
     "weapon_id": null
   },
   {
@@ -2846,7 +2846,7 @@
     "outcome_flag": null,
     "only_if": null,
     "arrival_line": null,
-    "level": null,
+    "level": 5,
     "weapon_id": null
   },
   {
@@ -2871,7 +2871,7 @@
     "outcome_flag": null,
     "only_if": null,
     "arrival_line": null,
-    "level": null,
+    "level": 5,
     "weapon_id": null
   },
   {
@@ -2896,7 +2896,7 @@
     "outcome_flag": null,
     "only_if": null,
     "arrival_line": null,
-    "level": null,
+    "level": 5,
     "weapon_id": null
   },
   {
@@ -2996,7 +2996,7 @@
     "outcome_flag": null,
     "only_if": null,
     "arrival_line": null,
-    "level": null,
+    "level": 5,
     "weapon_id": null
   },
   {
@@ -3046,7 +3046,7 @@
     "outcome_flag": "flag_d03_boss",
     "only_if": null,
     "arrival_line": null,
-    "level": null,
+    "level": 11,
     "weapon_id": null
   },
   {

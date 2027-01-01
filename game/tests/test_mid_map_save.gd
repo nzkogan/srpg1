@@ -67,7 +67,7 @@ func _digest(m: Node) -> Dictionary:
 	for e in m.enemies:
 		en.append({"id": e.inst_id, "pos": e.pos, "hp": e.hp, "max": e.max_hp, "dead": e.defeated, "kind": e.kind, "spawn": e.get("spawn_id", ""),
 			"flags": [e.get("neutral", false), e.get("captured", false), e.get("routed", false), e.get("talked", false), e.get("talk_failed", false), str(e.get("rout_blow", ""))],
-			"hit_by": e.get("hit_by", {}).keys(), "token": not e.token.is_empty()})
+			"hit_by": _sorted(e.get("hit_by", {}).keys()), "token": not e.token.is_empty()})
 	var den: Array = []
 	for d in m.dens:
 		den.append([d.spawn_row["spawn_id"], d.waves_spawned])

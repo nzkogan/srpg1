@@ -1164,7 +1164,7 @@
     "boss_gated_until_turn": 0,
     "boss_gate_reason": null,
     "forced_deploy_ids": null,
-    "deploy_slots": 7,
+    "deploy_slots": 8,
     "approaches": "the clearing (foot, riding, safe)|the ash field (all movement, 2 HP/turn hazard)",
     "cargo_needed": null,
     "enemy_polity_id": null,

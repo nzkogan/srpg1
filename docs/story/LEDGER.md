@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 517. Move a question to "Answers" when Nick answers it.
+Next number: 519. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q516.** What does Eldos say once he's captured (Q513)?
+- **Q518.** How does Eldos answer Hedron (Q517)?
+- Who is Hedron's father, and how has Eldos met him (Q517)?
+- How does Hedron know the name Filus (Q517)? On the Diadem route nobody has said it by then; Nisu says only "a benefactor" (Q489).
 - Chapter 4: who else is in each group (Q514)?
 - Chapter 4: what happens if Hedron has already died? Nobody would have sent the raven (Q509) or known to stay apart (Q514).
 - Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
@@ -2779,7 +2781,7 @@ Asked which weapon:
 
 > Arrow first, generally sword later
 
-*Note:* read as: a bow from when he joins, and a later class that leads to the sword. The unarmed Factor was Claude's draft, not his.
+*Note:* read as: a bow from when he joins, and a later class that leads to the sword. The unarmed Factor is in the workbook from its first saved version, and nothing in his recorded answers asks for it.
 
 ### Q515: why Hedron doesn't warn the Avatar (2027-01-01)
 
@@ -2788,6 +2790,22 @@ Asked which weapon:
 > He needs to corner Eldos and kill as many tigers as possible, the party would object to being bait
 
 *Note:* the company doesn't know this yet.
+
+### Q516: Eldos, captured (2027-01-01)
+
+*What does Eldos say once he's captured?*
+
+> “You bastard. What do you want now?”
+
+*Note:* his first line. Read, not confirmed: he says it to Hedron, and "now" means they have a history.
+
+### Q517: Hedron answers Eldos (2027-01-01)
+
+*What does Hedron say back?*
+
+> “Come now Eldos, you've met my father! But to answer your question, you'll tell me why the Tigers are here, what interest they have in Filus, and why I shouldn't cut out your tongue, in that order.”
+
+*Note:* so Eldos was talking to Hedron. First mention of Hedron's father; before this, his family was his younger sister Edna (Q364). Filus is a name nobody says in front of the company before this on the Diadem route.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

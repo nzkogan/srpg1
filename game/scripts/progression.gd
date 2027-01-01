@@ -39,7 +39,8 @@ extends Node
 const STATS: Array[String] = ["hp", "str", "mag", "dex", "spd", "lck", "def", "res"]
 const ARTS: Array[String] = ["sword", "lance", "axe", "bow", "brawl", "reason", "faith"]
 ## A weapon that comes with a certification: unit -> {class: weapon}. Ricberta's hammer (Nick, story ledger Q383).
-const CERTIFY_GIFTS := {"u_ricberta": {"cls_templar": "wpn_hammer"}}
+## Hedron's sword ("generally sword later", Nick, 2027-01-01) is DRAFTED.
+const CERTIFY_GIFTS := {"u_ricberta": {"cls_templar": "wpn_hammer"}, "u_hedron": {"cls_swordmaster": "wpn_sword_mid"}}
 
 const PROMOTED_TIERS: Array[String] = ["order", "paragon", "hybrid"]
 
