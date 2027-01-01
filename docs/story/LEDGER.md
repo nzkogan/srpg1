@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 501. Move a question to "Answers" when Nick answers it.
+Next number: 502. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q500.** What does Jost say when he walks into camp, if nobody talked to him in the battle? (A TK in `sc_d03_camp`.)
+- **Q501.** Who answers Jost when he walks into camp, and what do they say? (A TK in `sc_d03_camp`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
 - Does "the first wave" (Q495) mean the bandits already in sight? Read that way: no reinforcements were added.
@@ -2622,6 +2622,12 @@ Both are built. GUESS: "the first wave" is the bandits already in sight, not rei
 > Yeah he just volunteers at the campground afterwards
 
 *Note:* confirms the guess that he joins anyway. `sc_d03_camp` plays only then.
+
+### Q500: what Jost says at camp (2027-01-01)
+
+*What does Jost say when he walks into camp?*
+
+> Ho fellow travelers! I, uh, come in peace!
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

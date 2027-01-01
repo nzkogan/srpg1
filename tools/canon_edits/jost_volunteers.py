@@ -29,5 +29,5 @@ put('canon_flags', 'flag_d03_boss', {
 put('scenes', 'sc_d03_post', {
     'scene_id': 'sc_d03_camp', 'chapter_id': 'ch_d03', 'type': 'post-battle', 'speaker_ids': 'u_jost', 'depends_on_flags': 'flag_d03_jost=volunteers',
     'summary': 'Only if nobody talked to Jost in the battle: he comes to the company\'s camp and volunteers (NICK, ledger Q499).',
-    'status': 'drafted', 'word_count': 15})
+    'status': 'drafted', 'word_count': 22})
 wb.save('canon.xlsx')
