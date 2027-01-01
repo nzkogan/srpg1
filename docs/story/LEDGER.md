@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 530. Move a question to "Answers" when Nick answers it.
+Next number: 531. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q529.** Chapter 5: who sends the privateers?
-- Chapter 5: does the company know who the supplies are for (Q527)?
-- Chapter 5, left over from the old draft (Q526): its title "The grain fleet", where the boats sail from and to, and why the privateers attack.
+- **Q530.** Chapter 5: when does the company find out who the supplies are for (Q527)?
+- Later: were the arms dealers who had Braso killed (Q411) the Tigers, or the same kind of people (Q529)?
+- Chapter 5, left over from the old draft (Q526): its title "The grain fleet", and where the boats sail from and to.
 - Where the Diadem gets its grain, now that the company doesn't sail abroad to buy it in chapter 5 (Q526). Chapter 15's draft still has the Diadem buying grain.
 - Is Filus's 10,000 in gold or crowns (Q525)? The Avatar asked Nisu for crowns (Q490). And how much of it should the player really get? See the plan for chapter 4.
 - How long have Hedron and Filus known each other (Q523)?
@@ -2898,6 +2898,14 @@ Asked which weapon:
 > They are recruiting locally, Filus is the only one with money and he wants more security
 
 *Note:* so they're on the southern border and hiring there too. "The only one with money" fits Filus lending to the crown (Q468). Not said: who they recruit, or what he wants more security against.
+
+### Q529: who sends the privateers (2027-01-01)
+
+*Who sends the privateers?*
+
+> The Assembly; long term the Tigers view Filus as a customer as well, armies are good for arms dealers
+
+*Note:* so the old draft's privateers stay the Assembly's. The Tigers deal in arms: they already smuggle "rare earth metals for weapons" (Q362). Claude's reading, not confirmed: their attack on the wagons helps make Filus feel unsafe, so he builds the army they want to sell to. It echoes Q411, where "motivated arms dealers" had Braso killed and the war went on for 20 years. Who those dealers were isn't said anywhere.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
