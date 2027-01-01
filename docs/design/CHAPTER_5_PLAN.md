@@ -9,24 +9,26 @@
 - The army is on the southern border (Q480): "They are recruiting locally, Filus is the only one with money and he wants more security" (Q528)
 - The Assembly sends the privateers (Q529).
 - The night before the fight: "On a stormy night they talk to the captain, he admits it's ironic seeing his countrymen starve while piloting a ship that could feed his town for a month. Then the fight occurs?" (Q530) Nick was told yes, the fight follows the talk.
+- The captain's first line: “Ay this lady's strapped to the gills. Food, weapons,  wood. Filus isn't hosting a tea party is he?” (Q531) So the cargo is food, weapons and wood.
 
 ## Reading, to confirm
 
-- The supplies are food, or mostly food, since the ship "could feed his town for a month".
 - The captain is he, and has no name yet. He is from the Diadem, like the hungry people he calls his countrymen.
 - The storm is scenery. It changes no rule on the map.
 
 ## The chapter, in order
 
-1. Scene before the battle: a stormy night on deck, and the talk with the captain. TK: everything anyone says.
+1. Scene before the battle: a stormy night on deck, and the talk with the captain. It opens with his line (Q531).
+   TK: who answers him (Q532), how he says the ship could feed his town for a month (Q530), and how it ends.
 2. The battle: privateers board. As it is today.
 3. Scene after the battle. TK: whether there is one, and what happens in it.
 
 ## Open
 
-- What the captain says (Q531).
-- Whether the captain says outright that the supplies are for Filus's army. Q530 asked when the company finds that out, and the answer doesn't name the army.
+- Who answers the captain, and what they say (Q532).
+- Whether anyone says outright that it's for an army. The captain only hints (Q531).
+- Who made the weapons.
 - The captain's name, and his town.
 - Where the boats sail from and to. The old draft sails from Thessala. The chapter's pin on the world map is an inland river crossing.
-- The title. "The grain fleet" can stay if the supplies are grain.
+- The title. "The grain fleet" can stay if the food is grain, though the boats carry weapons and wood too.
 - Whether the food reaches the army, and what the company does once they know.
