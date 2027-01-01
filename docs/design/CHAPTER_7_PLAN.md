@@ -20,7 +20,8 @@
 - The hermits say: “You fool! You know not what you have bargained for, now you must face His Grace.” (Q548)
 - Forneus rises and says: “Who bears a tainted grail in my holy quarters? Ye shall find nought but the unceasing waves from which we all return.” (Q549). The last line before the fight.
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
-- When he's beaten: "He returns to a humanoid form and enters a portal, ostensibly to his heaven." (Q550). Where the portal goes is open.
+- When he's beaten: "He returns to a humanoid form and enters a portal, ostensibly to his heaven." (Q550). Where the portal goes is open. It looks like the one that takes the old monk (Q293), but that scene is
+  on the Assembly route only and this chapter is the Diadem's, so the Avatar can't be reminded of it. A player who has played both routes can.
 - The hermits: "They go into hysterics and flee" (Q551). Where to is open. Claude's suggestion: Pambo's lake.
 
 ## What is drafted
@@ -97,7 +98,6 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 ## Open
 
 - Where the hermits flee to.
-- Whether the Avatar reacts to the portal, which looks like the one that took the old monk (Q293).
 - Where the portal really goes (Q550).
 - What the "tainted grail" is (Claude reads the ring), and "from which" or "to which" (Q549).
 - Whether anyone sees the ring glow.

@@ -512,8 +512,7 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 ## What Nick still has to decide
 
 - **Q552.** Chapter 7: what does the Avatar report to the crown about the port (Q541, Q551)?
-- Chapter 7: where do the hermits flee to (Q551)? Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
-- Chapter 7: does the Avatar react to the portal, which looks like the one that took the old monk (Q293, Q550)?
+- Chapter 7: where do the hermits flee to (Q551)? (Forneus's portal looks like the old monk's, Q293, but that's on the Assembly route only and this is the Diadem's, so one Avatar never sees both.) Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
 - Chapter 7: where does Forneus's portal really go (Q550)?
 - Chapter 7: what is the "tainted grail", and is it "from which we all return" or "to which" (Q549)? Claude reads the grail as the Avatar's ring. Asked.
 - Chapter 7: does anyone see the Avatar's ring glow at the idol (Q547)?
