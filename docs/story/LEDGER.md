@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 524. Move a question to "Answers" when Nick answers it.
+Next number: 525. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q523.** Chapter 4: what does Filus say when he first appears, to make the deal with Hedron (Q519, Q522)?
+- **Q524.** Chapter 4: how does Hedron put the deal to Filus (Q519, Q523)?
+- How long have Hedron and Filus known each other (Q523)?
 - Chapter 5: why does the company say yes when Filus sends them to sea (Q522)?
 - What the game says when Hedron retires from battle (Q522). A TK stands in (`epi_retires`).
 - Does Eldos go to Hedron's people in Cyrgus as a prisoner, or home to the Tigers (Q519)? Claude reads it as Cyrgus.
@@ -24,7 +25,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
 - Does Nick want to keep "cookie jars" (Q518)?
 - Who is Hedron's father, and how has Eldos met him (Q517)?
-- How does Hedron know the name Filus (Q517)? On the Diadem route nobody has said it by then; Nisu says only "a benefactor" (Q489).
 - Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
 - Should Minix and the grain road swap places on the map? The wagons go to the capital (Q489), but the grain road is farther from it than Minix is.
 - Who does Eldos (Q512) think he's fooling in the capital?
@@ -2848,6 +2848,14 @@ Asked which weapon:
 > Filus sends them; the split of the party can be RNG, I don't really care, whatever is balanced. I don't think Hedron ever ‘dies', he's just retired from use in battle permanently. Everyone sees Hedron and Filus's deal.
 
 *Note:* the split is read as random but balanced, with the Avatar always in the first group and Hedron always in the second. If Hedron falls in battle, he never fights again but is still in every scene (built). The deal is a scene, before the Avatar's argument with him (Q520). Not said: why the company says yes to Filus.
+
+### Q523: Filus's first line (2027-01-01)
+
+*What does Filus say when he first appears, to make the deal with Hedron?*
+
+> ‘Ah, hear are my weary travelers. It is good to see you all in one piece. Hedron was right to speak highly of you.’
+
+*Note:* "hear are" is read as a typo for "here are"; Nick has been told, and the plan uses "here are". Filus has already heard about the company from Hedron, so the two know each other before this, and that is how Hedron knows his name (Q517).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

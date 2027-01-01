@@ -18,6 +18,7 @@ in so many words. The title is his to give.
 - Hedron answers: “Come now Eldos, you've met my father! But to answer your question, you'll tell me why the Tigers are here, what interest they have in Filus, and why I shouldn't cut out your tongue, in that order.” (Q517)
 - Eldos answers: “The Tigers want the west distracted, they think something big is coming, but I don't know why. Filus has his hands in many cookie jars, it doesn't look like he was caught this time. And my tongue? Well, it's the only path to having your cake and eating it too.” (Q518)
 - Afterwards: "Hedron meets with Filus, they agree to ship Eldos back to the River Kingdoms." (Q519) "Everyone sees Hedron and Filus's deal." (Q522) So it's a scene, before the Avatar's argument with Hedron.
+- Filus's first line, in that scene: “Ah, here are my weary travelers. It is good to see you all in one piece. Hedron was right to speak highly of you.” (Q523, with "hear" read as "here")
 - Who is in each group: "the split of the party can be RNG, I don't really care, whatever is balanced" (Q522) Read as: random but balanced, with the Avatar always in the first group and Hedron always in the second.
 - Hedron can't be dead by then: he's "just retired from use in battle permanently" (Q522). If he has retired, he still sends the raven and is in the scenes, but the second group fights without him.
 - The Avatar, to Hedron: “What are you playing at man? We could've been killed! And we're not even killing this, this…” Hedron: “Take it as a compliment, I assessed your skills, and found you worthy. No need for complications.” (Q520) Read, not confirmed: once the company knows Eldos is being sent away alive.
@@ -54,12 +55,12 @@ Nothing here needs a new rule for the player to learn.
 1. A yes that this is chapter 4, and its title.
 2. The scene before the battle: what the company says on arriving, who the Avatar signs for, and what anyone says as the guards fall.
 3. Where in the capital it happens. Claude's suggestion is the docks from chapter 1.
-4. The deal: what Filus and Hedron say (Q523 asks for Filus's first line). All of it is TK until Nick writes it.
+4. The deal: what Filus and Hedron say after Filus's first line (Q523). Q524 asks how Hedron puts the deal to him. The rest is TK until Nick writes it.
 
 ## Open, but it can be built without these
 
 - Whether Eldos goes to Cyrgus as a prisoner or home to the Tigers, and what Filus gets out of the deal (Q519).
-- How Hedron knows the name Filus, which nobody has said to the company by then.
+- How long Hedron and Filus have known each other (Q523).
 - Who Hedron's father is, and how Eldos met him (Q517).
 - Who Hedron's liaison is.
 - What the Tigers think is coming (Q518), and what danger Hedron suspects (Q521).
