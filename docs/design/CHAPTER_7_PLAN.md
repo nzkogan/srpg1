@@ -18,6 +18,7 @@
 - What turns the hermits against the company: "The party finds the cave with an idol to Forneus" (Q546). Claude's link, not Nick's: the Avatar's ring came off a statue of Haagenti (Q412).
 - In front of the idol: "Their ring glows, they touch the idol, and an earthquake starts. The cave is something of a semi-underwater temple. Aqueous temples are notoriously sick in video games" (Q547). The ring stays whole; it shatters after chapter 31 (Q448).
 - The hermits say: “You fool! You know not what you have bargained for, now you must face His Grace.” (Q548)
+- Forneus rises and says: “Who bears a tainted grail in my holy quarters? Ye shall find nought but the unceasing waves from which we all return.” (Q549). The last line before the fight.
 - The fight: "Forneus, and we'll make the hermits mostly mages" (Q545)
 
 ## What is drafted
@@ -93,7 +94,8 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 
 ## Open
 
-- What Forneus does or says when he rises (Q549).
+- What happens when Forneus is beaten (Q550).
+- What the "tainted grail" is (Claude reads the ring), and "from which" or "to which" (Q549).
 - Whether anyone sees the ring glow.
 - Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.

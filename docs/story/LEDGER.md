@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 550. Move a question to "Answers" when Nick answers it.
+Next number: 551. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q549.** Chapter 7: what does Forneus do or say when he rises (Q548)?
+- **Q550.** Chapter 7: what happens when Forneus is beaten (Q549)?
+- Chapter 7: what is the "tainted grail", and is it "from which we all return" or "to which" (Q549)? Claude reads the grail as the Avatar's ring. Asked.
 - Chapter 7: does anyone see the Avatar's ring glow at the idol (Q547)?
 - Chapter 7: if Rinko escaped (Q374), where is he now that the battle is in a flooded temple (Q547)?
 - Chapter 7: who is the hermit who speaks (Q542)?
@@ -3113,6 +3114,15 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 > “You fool! You know not what you have bargained for, now you must face His Grace.”
 
 *Note:* His Grace is Forneus. Said after the earthquake (Q547) and before the fight (Q545).
+
+### Q549: Forneus rises (2027-01-01)
+
+*What does Forneus do or say when he rises?*
+
+> “Who bears a tainted grail in my holy quarters? Ye shall find nought but the unceasing waves from which we all return.”
+
+*Note:* the last line before the fight. Claude reads the tainted grail as the Avatar's ring, not confirmed. The wording is his and is left alone; asked whether
+"from which" should be "to which".
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
