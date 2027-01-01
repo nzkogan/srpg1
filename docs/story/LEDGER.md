@@ -11,13 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 575. Move a question to "Answers" when Nick answers it.
+Next number: 576. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q574.** Chapter 10, Vashti Gate: what does the government tell the company to do at Vashti?
-- Chapter 10: who in the Diadem's government gives the order? Nobody in it is named.
+- **Q575.** Chapter 10, Vashti Gate: who in the government gives the order, and how do they put it? Nobody in the Diadem's government is named.
+- Chapter 10: which leadership are they to work with (Q574), the Unstained's or the town's lords? And how does a peaceful order end in a fight at the gate?
 - Chapter 10: why is nobody sick in Vashti (Q573)?
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
@@ -3381,6 +3381,14 @@ he picks.
 > Ah let's do number 1 but have the government send them, Filus gave them a positive recommendation
 
 *Note:* number 1 is the plague. This changes Q572: the government sends the company, and Filus only recommended them. Read as the Diadem's government.
+
+### Q574: the order (2027-01-01)
+
+*What does the government tell the company to do at Vashti?*
+
+> Work with leadership there to establish a refuge for the healthy
+
+*Note:* so the order is peaceful. Claude's reading, not confirmed: the refuge is what becomes the occupation in Act 2, and "for the healthy" leaves the sick behind.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

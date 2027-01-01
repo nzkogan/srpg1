@@ -5,7 +5,8 @@ What is Nick's:
 - The crisis is the plague. It has reached the capital, Vashti has shut its gate, and nobody inside is sick. He picked this from three suggestions (Q573).
 - The Diadem's government sends the company: “Ah let's do number 1 but have the government send them, Filus gave them a positive recommendation” (Q573). This changes his first answer, “I think Filus has to send them to Vashti
   based on some sort of national crisis occurring” (Q572). So Filus only recommended them.
-- What they're told to do there is asked (Q574).
+- The order: “Work with leadership there to establish a refuge for the healthy” (Q574).
+- Who gives it, and how they put it, is asked (Q575).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -46,7 +47,28 @@ comes from the workbook.
 | The side chapter with silkroot can be skipped | Nobody at Vashti should assume the company knows about it, or a line needs two versions |
 | The famine | Still true, and the Tigers still want it (Q333). It makes a plague worse. It isn't the reason they go |
 
+### What the order does (Q574; Claude's reading, not confirmed)
+
+- **It grows into the occupation.** A refuge needs guards, then rules, then someone in charge. By chapter 12 that's the occupation Waldrada won't serve.
+- **"For the healthy" is the cruel part.** It leaves the sick outside, which matches the draft's abandoned sick of the Ashland. It also asks who counts as healthy, and who
+  decides. People with power would come first.
+- **The danger comes with it.** Filling a town that's safe because it's shut is how the plague gets in.
+
+"Leadership there" could mean two different groups, and the workbook names neither:
+
+| Who | Would they work with the company? |
+|---|---|
+| The Unstained, the faith. They call themselves "the Unstained"; others say "Vashti men", or "washers" as an insult. No leader, title or council is given | No. They won't talk to outsiders, and they take no sacrament from guilty hands |
+| The town's lords, who hosted "the experiments" and "still hold office" | Probably. They're the officials a government would write to, and the ones the Unstained call guilty |
+
+So following the order could put the company on the side of the lords against the faithful, without knowing it. That would also explain how a peaceful order ends in a fight at a shut gate,
+which nothing explains yet.
+
 **Who could give the order.** Nobody in the Diadem's government has a name, a face or a line.
+
+What canon says about how it's governed, which is little: it's a crown passed down by "crowned succession", against the Assembly's elected leader. No council, minister or
+office is mentioned. The King's Chapel, the court's own church, sits in the capital and teaches that "Obedience belongs to the throne"; the workbook has it grow a Grand Inquisitor
+later. In chapter 11 the crown gives its orders by a written writ, which is read out.
 
 - The crown itself. Nobody says who wears it. Canon has only a "Kaisiarean king" in the Venerated's day (Q400) and "the royal family" (Q486). The workbook lists "the heir" as a
   passing figure in Act 1, with no notes.
@@ -65,8 +87,9 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What does the government tell the company to do there? (Q574)
-- Who in the government gives the order?
+- Who in the government gives the order, and how do they put it? (Q575)
+- Which leadership are they to work with?
+- How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?
 - Who holds it, and who are they fighting?
 - Does the gate open?
