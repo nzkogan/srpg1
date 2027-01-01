@@ -48,7 +48,7 @@ Original-IP tactics RPG in Godot 4.3. One developer (Nick), who owns the story a
   two (identical means no rule changed). `test_mouse` pushes real clicks at the maps; extend it when input or anything drawn
   over the tiles changes. `tools/shoot_map.gd` saves a screenshot (under `xvfb-run`).
   Latest campaign sweep: `docs/playtest/`.
-- `game/dialogue/<scene_id>.txt` scene scripts ("Name: line", "> narration"); `game/art/portraits|backdrops/` art slots
+- `game/dialogue/<scene_id>.txt` scene scripts ("Name: line", "> narration", "@ walk Jost to 4,5" to act on a 3D stage: `docs/design/SCENE_ACTING_DESIGN.md`); `game/art/portraits|backdrops/` art slots
   (see `game/art/README.md`); placeholders stand in until files exist.
 - `docs/characters/<id>.md` one sheet per character (canon facts, Nick's Look and review notes, a portrait prompt),
   written by `tools/make_character_sheets.py`, which keeps the Look and Review notes sections when it regenerates.

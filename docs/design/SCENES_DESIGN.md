@@ -57,3 +57,7 @@ Nick approved a pay-or-refuse choice for Kest's scene only, as an exception to t
 - Eight slice scenes exist: before and after the prologue and Diadem chapters 1-3. **Every script is DRAFTED** and a
   placeholder for Nick's own: written only from canon facts and Act 1's drafted story jobs. The prologue never shows
   the name; Kest's scene withholds the twin, as canon requires.
+
+## Acting (2027-01-01)
+
+A script can also have people walk, strike and fall on a 3D stage, in lines that start with `@`. See `SCENE_ACTING_DESIGN.md`. No scene uses it yet.
