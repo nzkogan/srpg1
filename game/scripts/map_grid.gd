@@ -1628,7 +1628,7 @@ func _capture_enemy() -> void:
 	target.defeated = true
 	target["captured"] = true
 	_remove_enemy_token(target)
-	info_text = "%s takes the %s alive. It leaves the map and drops nothing." % [unit.get("name"), ename]
+	info_text = "%s takes %s alive. It leaves the map and drops nothing." % [unit.get("name"), _enemy_label(target)]
 	var named = target.archetype.get("named_id")
 	if named != null and Mounts.is_intact_capture(int(target.hp), int(target.max_hp)):
 		var bond := Mounts.bond_named(str(named))       # taken INTACT: the creature itself, as a mount
@@ -1724,7 +1724,7 @@ func _push_path(from: Vector2i, dir: Vector2i, dist: int, movement_type: String)
 ## An enemy as it reads mid-sentence: "the Looter", but a person by name ("Jost").
 func _enemy_label(inst: Dictionary) -> String:
 	var ename := str(inst.archetype.get("name", "enemy"))
-	return ename if inst.has("recruit") or inst.archetype.get("patron_id") != null else "the %s" % ename   # a demon goes by name
+	return ename if inst.has("recruit") or inst.archetype.get("patron_id") != null or inst.archetype.get("proper_name") == "yes" else "the %s" % ename   # a demon goes by name
 
 func _occupant_label(who: Dictionary) -> String:
 	if who.has("enemy"):
@@ -1939,7 +1939,7 @@ func _trip_mine(inst: Dictionary) -> void:
 	var hp_before: int = inst.hp
 	inst.hp = maxi(0, int(inst.hp) - Progression.mine_damage(Progression.level(by)))
 	_note_damage(inst, by, hp_before)
-	var line := "A mine goes off under the %s (%d damage)." % [inst.archetype.get("name", "enemy"), hp_before - int(inst.hp)]
+	var line := "A mine goes off under %s (%d damage)." % [_enemy_label(inst), hp_before - int(inst.hp)]
 	if inst.hp == 0:
 		_credit_kill(by, inst)
 		_defeat_enemy(inst)
@@ -3856,9 +3856,9 @@ func _apply_weapon_effect(unit: Dictionary, weapon: Dictionary, inst: Dictionary
 				inst["wear"] = int(inst.get("wear", 0)) + 1
 				if int(inst["wear"]) >= need:
 					inst["unarmed"] = true
-					lines.append("The %s unmakes the %s's weapon: it is unarmed." % [wname, ename])
+					lines.append("The %s unmakes %s's weapon: it is unarmed." % [wname, _enemy_label(inst)])
 				else:
-					lines.append("The %s wears the %s's weapon down (%d of %d)." % [wname, ename, int(inst["wear"]), need])
+					lines.append("The %s wears %s's weapon down (%d of %d)." % [wname, _enemy_label(inst), int(inst["wear"]), need])
 		"pull":
 			if int(inst.hp) > 0 and inst.kind != "boss":
 				var from: Vector2i = inst.pos

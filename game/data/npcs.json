@@ -170,13 +170,13 @@
     "notes": "hands the job to the company: \"The Avatar tells Nisu about the thieves and poison and he gets scared\" (NICK, ledger Q482). Talks to outsiders when Minix won't: \"Filus gave him silkroot years ago, so he is now immune to the plague\" (NICK, Q485)"
   },
   {
-    "npc_id": "npc_ford_captain",
-    "name": "Ford captain",
+    "npc_id": "npc_rinko",
+    "name": "Rinko",
     "role": "boss of Jost's gang, on the grain road",
     "act1": null,
     "act2": null,
     "act3": null,
     "canon_dependent": null,
-    "notes": "The same man as enemy ea_ford_captain. Shot the stray arrow (NICK, ledger Q494); \"does try to escape\" (NICK, Q373); \"a coward\" (NICK, Q372, Jost). DRAFTED: the label \"Ford captain\". TK: his name."
+    "notes": "NICK named him (ledger Q497). The same man as enemy ea_rinko. Shot the stray arrow (NICK, Q494); \"does try to escape\" (NICK, Q373); \"a coward\" (NICK, Q372, Jost)."
   }
 ]

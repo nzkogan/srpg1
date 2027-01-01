@@ -471,7 +471,7 @@
     "scene_id": "sc_d03_pre",
     "chapter_id": "ch_d03",
     "type": "pre-battle",
-    "speaker_ids": "u_avatar|u_tancred|u_sigrun|u_ricberta|npc_ford_captain|u_jost",
+    "speaker_ids": "u_avatar|u_tancred|u_sigrun|u_ricberta|npc_rinko|u_jost",
     "depends_on_flags": null,
     "depends_on_units": null,
     "summary": "Three wagons of grain, \"duly paid for by a powerful merchant who frequently lends money to the crown\" (NICK, ledger Q468), and one bridge a wagon can cross. A stray arrow misses the company; Ricberta sees it and calls them to arms, the Avatar puts everyone by the wagons, the bandits' boss orders the attack, and Jost wonders why anyone obeys him (NICK, ledger Q493 to Q498). The talk before the arrow is DRAFTED and out of date: see the script.",

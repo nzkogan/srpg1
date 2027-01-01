@@ -11,13 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 499. Move a question to "Answers" when Nick answers it.
+Next number: 500. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q497.** What is the bandits' boss called? He speaks on the grain road (Q496) and can come back at the Stranded Harbour (Q374). The game says
-  "Ford captain", a drafted label.
+- **Q499.** What does Jost do if the battle is won and nobody has talked to him? For now he joins without a word, which is a guess.
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
 - Does "the first wave" (Q495) mean the bandits already in sight? Read that way: no reinforcements were added.
 - Nobody in Minix says the terms: 2,000 for three wagons, 1,000 for two, nothing for one (Q492). Who does? (A TK in `sc_d03_minix`.)
@@ -2600,6 +2599,12 @@ Both are built. GUESS: "the first wave" is the bandits already in sight, not rei
 > The boss says "We're spotted! Let's make quick work of them, they'll never know what hit them!"
 
 *Note:* in `sc_d03_pre`, straight before the battle.
+
+### Q497: the boss's name (2027-01-01)
+
+*What is the bandits' boss called?*
+
+> Rinko
 
 ### Q498: what Jost says to that (2027-01-01)
 

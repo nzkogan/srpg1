@@ -35,7 +35,7 @@ func _initialize() -> void:
 	var m: Node = await _map()
 	var j := _jost(m)
 	check(j.get("recruit") == "u_jost" and j.get("recruit_by") == "u_avatar", "Jost stands with the bandits, and listens to the Avatar")
-	check(m._enemy_label(j) == "Jost" and m._enemy_label(m.enemies[0]).begins_with("the "), "Jost is called by name")
+	check(m._enemy_label(j) == "Jost" and m._enemy_label(m.enemies[0]) == "Rinko" and m._enemy_label(m.enemies[1]).begins_with("the "), "Jost and Rinko are called by name, the rest are not")
 	check(not m._capture_gate(j)["ok"], "Jost can't be taken captive")
 	var spot: Vector2i = j.pos + Vector2i(1, 0)
 

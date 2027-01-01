@@ -36,14 +36,14 @@ func _initialize() -> void:
 	check(b.pos == home, "with nobody near, the boss stays put")
 	m.unit_positions["u_avatar"] = home + Vector2i(0, 4)
 	m._enemy_act(b, rng)
-	check(b.pos != home and m.enemy_log[-1] == "The Ford captain runs for it.", "with the Avatar 4 tiles off, the boss runs")
+	check(b.pos != home and m.enemy_log[-1] == "Rinko runs for it.", "with the Avatar 4 tiles off, the boss runs")
 	m.unit_positions["u_avatar"] = Vector2i(0, 13)
 	var turns := 1
 	while not b.defeated and turns < 10:
 		m._enemy_act(b, rng)
 		turns += 1
 	check(turns == 3 and b.get("got_away", false), "the boss doesn't stop, and is gone in 3 turns (%d)" % turns)
-	check(m.enemy_log[-1] == "The Ford captain gets away." and m.enemy_log[-2] == "The Ford captain runs for it.", "and the enemy turn says so (%s)" % m.enemy_log[-1])
+	check(m.enemy_log[-1] == "Rinko gets away." and m.enemy_log[-2] == "Rinko runs for it.", "and the enemy turn says so (%s)" % m.enemy_log[-1])
 	check(not gs.has_flag("flag_d03_boss"), "nothing is settled until the map is won")
 	m.map_won = true
 	check(gs.get_flag("flag_d03_boss") == "escaped" and m._reward_text.contains("got away"), "escaped is remembered (%s)" % m._reward_text)
@@ -63,7 +63,7 @@ func _initialize() -> void:
 	m._enemy_act(b, rng)
 	check(b.pos != before and b.has("keepsake") and b.has("outcome_flag"), "a suspended battle remembers the run")
 	m._defeat_enemy(b)
-	check(m._take_material_notes().has("The Ford captain drops a member card."), "caught, the boss drops the card")
+	check(m._take_material_notes().has("Rinko drops a member card."), "caught, the boss drops the card")
 	m.map_won = true
 	check(gs.get_flag("flag_d03_boss") == "caught" and m._reward_text.contains("You keep the member card."), "caught is remembered (%s)" % m._reward_text)
 	m.queue_free()
@@ -83,7 +83,7 @@ func _initialize() -> void:
 		if how != "":
 			gs.set_flag("flag_d03_boss", how)
 		m = await _map("map_d07")
-		var there: Array = m.enemies.filter(func(e): return str(e.archetype["enemy_id"]).begins_with("ea_ford"))
+		var there: Array = m.enemies.filter(func(e): return str(e.archetype["enemy_id"]).begins_with("ea_ford") or e.archetype["enemy_id"] == "ea_rinko")
 		check(there.size() == (3 if how == "escaped" else 0), "harbour, boss '%s': %d of his people" % [how, there.size()])
 		check(m.info_label.text.contains("works for the Tigers now") == (how == "escaped"), "and the opening line says so only then")
 		if how == "escaped":
