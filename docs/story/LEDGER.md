@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 549. Move a question to "Answers" when Nick answers it.
+Next number: 550. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q548.** Chapter 7: what do the hermits say when they see what the Avatar has done (Q547)?
+- **Q549.** Chapter 7: what does Forneus do or say when he rises (Q548)?
 - Chapter 7: does anyone see the Avatar's ring glow at the idol (Q547)?
 - Chapter 7: if Rinko escaped (Q374), where is he now that the battle is in a flooded temple (Q547)?
 - Chapter 7: who is the hermit who speaks (Q542)?
@@ -3105,6 +3105,14 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 
 *Note:* the ring is the one from the Haagenti statue (Q412), so it answers to another of the 72. It stays whole here: it shatters after chapter 31 (Q448). The battle
 (Q545) moves from the docks into the temple.
+
+### Q548: the hermits at the idol (2027-01-01)
+
+*What do the hermits say when they see what the Avatar has done?*
+
+> “You fool! You know not what you have bargained for, now you must face His Grace.”
+
+*Note:* His Grace is Forneus. Said after the earthquake (Q547) and before the fight (Q545).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
