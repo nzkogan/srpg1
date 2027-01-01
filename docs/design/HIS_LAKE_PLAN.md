@@ -167,21 +167,21 @@ What canon says about soul trials, all Nick's:
 - The one trial with a story is the Hierophant's: touching the flame "transports you to the underworld", and the company fights the souls of the thieves who believed
   him (Q181, Q186). Beaten, "They're released to the cycle" (Q191). It isn't built, and it has no chapter in the workbook.
 
-### Getting in (Q567, open)
+### Getting in
 
-- Canon has two ways: the trials are "visible via temporary portals" (Q70), which nobody is said to open, and touching the flame where the Hierophant died, which
-  "transports you to the underworld" (Q181).
-- The only ones seen using a portal on their own account are demons: Haagenti with the old monk (Q293) and Forneus (Q550).
-- So if Pambo opens one with his own hands, he looks like a god or a demon, which is too much too early (Q439). If a portal is simply there, or he only knows where to
-  look, he stays a hermit. Nothing in canon puts Pintra's death, or anything of his, on the island.
+- “The party all passes out and appear in the soul trial” (Q567). Claude's reading: no portal, nobody is seen causing it, and the company goes in as themselves.
+- It's an exception to "visible via temporary portals" (Q70). The Hierophant's trial has its own way in too, the flame (Q181).
+- It pairs with Pambo's presence feeling "vaguely narcotic to the party" (Q440), so the player can suspect him without proof. He shouldn't comment on it.
+- To build it: a scene before the battle that ends on the company passing out, then the map. Nothing new is needed.
+- Open: whether someone who falls in there is gone for good. By the game's rules today they would be, on any map the company plays. If it should feel like a dream, that
+  needs the small change below.
 
 What the game has:
 
 - No soul trial exists in the game. "The Kaisareia Trial" (chapter 32) is a court case played as a choice on a screen, not a battle.
 - Flashbacks exist (the prologue, The scribes' quarter, The last court). Nobody dies for good in them, they use their own cast, not the company, and each has a small
   rule of its own. The last court can be lost and still count.
-- So there are two existing ways to build this: the company fights inside the trial as on any map, or the player takes over people from the Venerated's time.
-  Both work without a new mechanic. Mixing them (the company, but nobody can die) would need a small code change.
+- Since the company goes in as themselves (Q567), it plays like any other map. Making it so nobody can die for good in there would need a small code change.
 
 The setting, mood only. Players' descriptions of the Shrine of Shirley: "a time-worn temple full of white stone, overgrown vegetation, and crystal clear water"
 (https://legendofdragoon.org/wiki/Shrine_of_Shirley). It's quiet, warns people away, and its spirit questions the party about "their purpose, beliefs, and ambitions"
@@ -197,9 +197,8 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 
 From Nick:
 
-- How they get in (Q567).
 - Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
-- Who the player fights, and whether the company itself goes in or the player takes over people from the Venerated's time.
+- Who the company fights (Q568), and whether someone who falls in there is gone for good.
 - What each head says.
 - What the company gains, since Pintra dies anyway.
 - Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.
@@ -231,7 +230,7 @@ work until then.
 - Whether "Thank you" is Pintra's line (Q560).
 - Who condemned Pintra.
 - What replaces "Team" in the Avatar's order (Q564).
-- How the company gets from the talk into the trial (Q567).
+- Who the company fights in the trial (Q568).
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
