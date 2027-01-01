@@ -512,7 +512,6 @@ enough and he's at peace with it” (Q316). The herb is how the Avatar learns th
 
 - **Q572.** Chapter 10, Vashti Gate: why does the company go there? What exists and what doesn't fit: `docs/design/CHAPTER_10_PLAN.md`.
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
-- His Lake: should the map be built now with stand-in art, including the one new rule (heads that speak once, then a door)? Asked; don't build before he answers.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
 - His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
 - If the player skips His Lake, does chapter 7 carry a smaller version of this turn (Q569), after Forneus leaves? And what carries it on the Assembly's road?

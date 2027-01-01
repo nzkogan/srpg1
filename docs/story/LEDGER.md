@@ -18,7 +18,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 
 - **Q572.** Chapter 10, Vashti Gate: why does the company go there? What exists and what doesn't fit: `docs/design/CHAPTER_10_PLAN.md`.
 - **Q570, wording.** What replaces "hey guys"? He wants it gone and hasn't picked anything. Cutting it has been suggested.
-- His Lake: should the map be built now with stand-in art, including the one new rule (heads that speak once, then a door)? Asked; don't build before he answers.
 - His Lake on the Assembly's road: who says it out loud there, and what does the Avatar answer? Jost isn't with them, and they haven't met Forneus (Q570).
 - His Lake on the Diadem's road: who opens that talk if Jost has died (Q570)?
 - If the player skips His Lake, does chapter 7 carry a smaller version of this turn (Q569), after Forneus leaves? And what carries it on the Assembly's road?
@@ -3355,6 +3354,14 @@ is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q
 > I guess remove hey guys for something else; Hedron states, “I told you I would let you know when I see trouble on the horizon. I can only tell you the sky is moving fast, and the danger may not soon leave, but we will be ready.”
 
 *Note:* the first part settles Q570's wording. Hedron keeps the promise he made in Q521. "we will be ready" is read as the "equipped to handle it" half of Q569.
+
+### His Lake: the go-ahead to build (2027-01-01)
+
+*Build the lake's map now with stand-in art, including the door rule, or only carry on with the story?*
+
+> Yes build all of it
+
+*Note:* so the one new rule, heads that each speak once and a door that opens after the last, is an approved exception to the systems freeze. Built in its own thread.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
