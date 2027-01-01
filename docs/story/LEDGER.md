@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 553. Move a question to "Answers" when Nick answers it.
+Next number: 554. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q552.** Chapter 7: what does the Avatar report to the crown about the port (Q541, Q551)?
+- **Q553.** Chapter 7: who in the company reacts to what the Avatar's report leaves out, and how (Q552)?
 - Chapter 7: where do the hermits flee to (Q551)? (Forneus's portal looks like the old monk's, Q293, but that's on the Assembly route only and this is the Diadem's, so one Avatar never sees both.) Claude's suggestion: Pambo's lake, the same sect, at the end of the trail.
 - Chapter 7: where does Forneus's portal really go (Q550)?
 - Chapter 7: what is the "tainted grail", and is it "from which we all return" or "to which" (Q549)? Claude reads the grail as the Avatar's ring. Asked.
@@ -3140,6 +3140,14 @@ confirmed. It replaces the drafted looters, and hermits who don't fight. Not bui
 > They go into hysterics and flee
 
 *Note:* so the harbor is left empty. Where they go is open.
+
+### Q552: the Avatar's report to the crown (2027-01-01)
+
+*What does the Avatar report to the crown?*
+
+> “We have found a great opportunity foreclosed to our ancestors. We must take advantage with great haste.”
+
+*Note:* it doesn't mention Forneus or the hermits.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

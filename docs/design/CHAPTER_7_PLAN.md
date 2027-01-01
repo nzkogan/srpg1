@@ -23,6 +23,7 @@
 - When he's beaten: "He returns to a humanoid form and enters a portal, ostensibly to his heaven." (Q550). Where the portal goes is open. It looks like the one that takes the old monk (Q293), but that scene is
   on the Assembly route only and this chapter is the Diadem's, so the Avatar can't be reminded of it. A player who has played both routes can.
 - The hermits: "They go into hysterics and flee" (Q551). Where to is open. Claude's suggestion: Pambo's lake.
+- The Avatar's report to the crown: “We have found a great opportunity foreclosed to our ancestors. We must take advantage with great haste.” (Q552). It doesn't mention Forneus or the hermits.
 
 ## What is drafted
 
@@ -103,7 +104,7 @@ He's built as a flying axe fighter in chapter 32, the fire chapter, because his 
 - Whether anyone sees the ring glow.
 - Whether the hermits who worship the Venerated fight too (Q541).
 - Who the hermit is.
-- What the Avatar reports to the crown about the port (Q552).
+- Who in the company reacts to what the report leaves out (Q553).
 - Whether the company ever sees Forneus in chapter 7.
 - Who "wanted to blend in", and when.
 - Whether Anthe gets its sea back too.
