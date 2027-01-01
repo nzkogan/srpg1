@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 544. Move a question to "Answers" when Nick answers it.
+Next number: 545. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q542.** Chapter 7: what happens when the Avatar tries to ask the hermits about the port (Q541)?
+- **Q544.** Chapter 7: what does the Avatar say back to the hermit (Q542)?
+- Chapter 7: who is the hermit who speaks (Q542)?
 - Chapter 7: what does the Avatar finally report to the crown (Q541)?
 - Chapter 7: now that the harbor is a working port (Q541), does Anthe, whose harbor is also drafted as dry, get its sea back too?
 - Chapter 7: who "wanted to blend in in an undesirable locale" (Q541)? Claude read the Venerated, living as Pambo. If so, was he at this harbor before the islands (Q403)?
@@ -3052,6 +3053,14 @@ Why it's called Stranded, Nick, 2027-01-01:
 > Forneus it is; Forneus protected these hermits from enemy fleets as well. Some do worship the Venerated, he wanted to blend in in an undesirable locale
 
 *Note:* so the creature is Forneus (30), and the hermits are split between him and the Venerated. Claude reads "he wanted to blend in" as the Venerated, not confirmed. Forneus isn't changed in the game yet.
+
+### Q542: the hermit's answer about the port (2027-01-01)
+
+*What happens when the Avatar asks the hermits about the port?*
+
+> “The waves are gentle, but it has been many years since those who seek to rule have found it worth their while. You would do well to heed their lessons.”
+
+*Note:* spoken by a hermit, not named yet. So "the silent" means they won't explain or take sides, not that they never talk (Claude's reading).
 
 ### Q543: is Forneus still in the harbor (2027-01-01)
 
