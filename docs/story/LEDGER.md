@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 569. Move a question to "Answers" when Nick answers it.
+Next number: 570. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q568.** His Lake: who does the company fight inside the soul trial?
+- **Q569.** His Lake: what does the company carry away from the soul trial, since Pintra dies anyway?
 - His Lake: if someone falls inside the trial, are they gone for good (Q567)?
 - **Q564, wording.** What replaces "Team"? He wants it gone and hasn't picked a word. Cutting it has been suggested.
 - **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
@@ -3318,6 +3318,14 @@ deliberate.
 
 *Note:* read as: no portal, nobody is seen causing it, and the company goes in as themselves. Trials are otherwise "visible via temporary portals" (Q70), so this one
 is an exception. It fits his presence feeling "vaguely narcotic to the party" (Q440).
+
+### Q568: who they fight (2027-01-01)
+
+*Who is the company fighting inside the soul trial?*
+
+> Ghost soldiers of varying classes
+
+*Note:* closed. Don't ask who the ghosts were: he doesn't want generic enemies over-explained (2026-12-31). A DRAFTED mix is in `HIS_LAKE_PLAN.md`; not built.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

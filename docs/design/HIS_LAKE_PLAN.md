@@ -73,6 +73,26 @@ The full lines the heads say are `TK: how does each head put its charge?`
 
 Claude's notes for the map, not Nick's: put the heads at different distances, the guarded ones nearest the door; six people can go, so the company has to split up; the door should be in sight from the start.
 
+### The ghost soldiers (DRAFTED, not built)
+
+Nick: “Ghost soldiers of varying classes” (Q568). Nobody in the game explains who they were. Every one is an enemy the game already has, so there are no new classes or rules, and no brigands.
+The company arrives at about level 12.
+
+| Ghost | Where | Level | Weapon | What it asks of the player |
+|---|---|---|---|---|
+| Sentinel | Guards the head nearest the door | 14 | Sword, heavy armor | Nobody slips past it; bring magic |
+| Sniper | Guards a head | 14 | Bow | Shoots from two tiles, helpless up close |
+| Warlock | Guards a head | 14 | Magic | Burns armor; falls to a blade |
+| Swordmaster | Roams | 12 | Sword | Quick, strikes twice |
+| Falcon knight | Roams | 12 | Lance, flies | Over any wall, so the back line isn't safe |
+| Billman | Roams | 12 | Halberd | Hard on anyone mounted |
+| Soldier | Roams | 12 | Lance | The plain one |
+| Bishop | Roams, near the others | 12 | Faith | Heals the rest; take it first |
+
+- Eight is more than the other maps around this level, which have three to five. Six people splitting up over seven heads need that many, but check it with the auto-player.
+- Armored enemies have so far been kept for chapter 19 on (Claude's guess at the time). One here would be the first.
+- Looking like ghosts is art: a tint on the battle tokens, for Antigravity.
+
 ## When the door opens
 
 - Pintra says: "Thank you" (Q560). **Claude's reading, not confirmed:** Nick may only have been thanking Claude.
@@ -83,8 +103,9 @@ What canon says about executions: almost nothing, and nothing from Pintra's time
 - Maren's gang "was hanged" (Q398), in the present.
 - The Hierophant can be executed after his trial in Act 3. The workbook doesn't show how; its model is Jan Hus, who was burned.
 
-How it's shown: Nick asked for characters who move on the map during scenes ("do number 2", Q561). That's being built separately. This scene needs it to show a
-pillar rising from a tile with Pintra on it, a fall, and the pillar coming down on him. The pillar and its rubble are art for Antigravity.
+How it's shown: Nick asked for characters who act during scenes ("do number 2", Q561). It's built on the branch `claude/project-thread-gcbgk7`, not merged here or to
+main. It includes a try-out of this death in stand-in shapes (`game/dialogue/tryouts/pillar.txt`; how it works: `docs/design/SCENE_ACTING_DESIGN.md` on that branch).
+The try-out assumes Pintra is standing where the pillar rises, falls to one side, and the pillar comes down that way. The final pillar and rubble are art for Antigravity.
 
 The pillar: "It's supernatural, it doesn't need explaining" (Q562). Closed. Nobody in the game explains it, and no scene should hint at a cause.
 
@@ -193,20 +214,32 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 - Looks: the painter has three palettes (balkan, maghreb, cave). White stone with green growing over it would need a new one, which is a brief for Antigravity.
 - Chapter 7 is also an old temple with water. Keep them apart: that one is dark, flooded and under the sea; this one is pale, still and open to the sky.
 
+## What the company carries away (Q569, open)
+
+What canon and the game allow:
+
+- The other soul trial pays out a real object: "The reward is an eternal flame tome" (Q181). So something can come back from a trial.
+- Side chapters usually give one strong weapon, dropped by the boss. This one drops the Silver Axe or Svyatogor's Grip today, and neither has anything to do with Pintra.
+  It also unlocks the Ash Ascetic class, which fights with gauntlets and tomes (`WEAPON_PAIRS.md`).
+- The Reliquary Sword isn't handed out anywhere yet, and it holds the blood that saved Pintra (Q386, Q387). But the Enlightened One made the crystal, so it
+  would be odd to find it here, and it could tie Pambo to the Venerated too early (Q439).
+- A weapon that already exists, a class or a scene needs no new rule. A new kind of reward, such as a permanent bonus, would.
+- It could also be only something they know. They already learn that Pintra wouldn't name an accomplice, which pays off when they work out who Pambo is.
+
 ## Before it can be built
 
 From Nick:
 
 - Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
-- Who the company fights (Q568), and whether someone who falls in there is gone for good.
+- Whether someone who falls in there is gone for good.
 - What each head says.
-- What the company gains, since Pintra dies anyway.
+- What the company carries away, since Pintra dies anyway (Q569).
 - Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.
 
-From Claude, once those are settled: a new map to replace the old battle, the enemies and their levels, a new home for the two axes the old battle drops, the scenes
+From Claude, once those are settled: a new map to replace the old battle, the ghosts (drafted above), a new home for the two axes the old battle drops, the scenes
 before and after, and tests. The Ash Ascetic class is unlocked by this map, so that has to carry over.
 
-From elsewhere: characters who move during scenes (being built separately), and art from Antigravity for the shrine, the heads, the door and the pillar. Plain stand-ins
+From elsewhere: characters who act in scenes (built on its own branch, to be merged first), and art from Antigravity for the shrine, the heads, the door and the pillar. Plain stand-ins
 work until then.
 
 ## What is drafted
@@ -230,11 +263,10 @@ work until then.
 - Whether "Thank you" is Pintra's line (Q560).
 - Who condemned Pintra.
 - What replaces "Team" in the Avatar's order (Q564).
-- Who the company fights in the trial (Q568).
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
-- What the company gains, since the saint dies anyway.
+- What the company carries away, since the saint dies anyway (Q569).
 - Whether the talk with Pambo comes before the trial, after it, or around it. In the draft it comes after the battle.
 - Whether the talk ends on Pambo's answer (Q556).
 - What the Avatar says instead on the Assembly's road.
