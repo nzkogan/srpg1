@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 557. Move a question to "Answers" when Nick answers it.
+Next number: 558. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q556.** His Lake: how does Pambo answer the Avatar's question about the calm hermits (Q444)?
+- **Q557.** His Lake: what trouble reaches the lake? The draft's raid by a warlord is the kind of fight he's tired of.
+- **Q556, wording.** Is "follow their heart's content" meant to be "follow their hearts" or "to their heart's content"? Asked. It stays as it is until he says.
 - His Lake: what does the Avatar say to Pambo on the Assembly's road (Q444)? Nick's line is about the harbor, which that road never visits.
 - His Lake: why does the company go looking for Pambo on the Assembly's road? Q555 is about the hermits in chapter 7, which is on the Diadem's road only.
 - His Lake: how does the company notice that the calm hermits "orbit" Pambo (Q444)?
@@ -3185,6 +3186,14 @@ It works on the Diadem's road only; the Assembly's never plays chapter 7.
 
 *Note:* for `sc_p_pambo`, after Q443. About the hermits at the Stranded Harbour (Q551, Q555), so for the Diadem's road; the Assembly's version is TK.
 It also says why the company came to Pambo: the calm ones seem to orbit him.
+
+### Q556: Pambo's answer (2027-01-01)
+
+*How does Pambo answer?*
+
+> I can only assume they follow their heart's content, just as I hope the same for you.
+
+*Note:* for `sc_p_pambo`, after Q444. He doesn't say why they're calm. The wording is his and is left alone; he has been asked about "follow their heart's content".
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
