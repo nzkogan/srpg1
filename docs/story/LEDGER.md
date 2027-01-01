@@ -19,7 +19,8 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - **Q514.** What splits the company in two at the capital (Q513)?
 - Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
 - Should Minix and the grain road swap places on the map? The wagons go to the capital (Q489), but the grain road is farther from it than Minix is.
-- Eldos (Q512): who do they think they're fooling, and is Eldos he or she?
+- Who does Eldos (Q512) think he's fooling in the capital? And what does he say after the battle (Q513)?
+- May the chapter 4 battle be lost when the whole first group falls (Q513)? That rule would be new, and rules are frozen.
 - Who is Hedron's liaison in the capital (Q509, Q510)?
 - What happens when the wagons reach the capital (Q489), and do the company get their "best lodging" (Q490)? No scene shows it.
 - What does the false trail (Q509) change? No later chapter has the Tigers looking for the company. They next turn up at the Stranded Harbour (chapter 7),
@@ -2736,7 +2737,7 @@ come for it, and Hedron's side ambushes them.
 
 > A Tiger named Eldos
 
-*Note:* new to canon (`npc_eldos`), and in no scene yet. They, until Nick says. The company doesn't know about Eldos.
+*Note:* new to canon (`npc_eldos`), and in no scene yet. He (Q513). The company doesn't know about Eldos.
 
 ### Q513: the ambush at the capital (2027-01-01)
 
@@ -2750,8 +2751,13 @@ Then:
 
 > The company is present but split in two; one group has to stay alive, the second group can either try to re-join or take out Eldos themselves, should be roughly equivalent difficulty. We see the Tigers take out a few city guardsmen pretty easily.
 
-*Note:* read as making it chapter 4, which has been empty since the old one was cut. Read as two ways to win for the second group, reach the first or
-defeat Eldos. "Themselves" could be the group or Eldos, so it doesn't settle Eldos's pronoun. Planned in `docs/design/CHAPTER_4_PLAN.md`, not built.
+*Note:* read as making it chapter 4, which has been empty since the old one was cut. Planned in `docs/design/CHAPTER_4_PLAN.md`, not built.
+
+Then, told it was read as two ways to win, reaching the first group or defeating Eldos:
+
+> You don't win by reaching the other group, it just makes the final portion of the fight easier. Goal remains to capture Eldos, he'll have dialogue after battle.
+
+*Note:* this beats the reading. Eldos is he. Read as: he's captured in the scene after he's beaten.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

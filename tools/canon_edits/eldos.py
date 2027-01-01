@@ -1,4 +1,4 @@
-"""Eldos, a Tiger and a known double agent. 2027-01-01, Nick (story ledger, Q512). Re-runnable. No pronoun stated: they.
+"""Eldos, a Tiger and a known double agent. 2027-01-01, Nick (story ledger, Q512). Re-runnable. He (Q513).
 Reverse: delete the npcs row."""
 import openpyxl
 
@@ -13,6 +13,6 @@ if r is None:
 for k, v in {
         'npc_id': 'npc_eldos', 'name': 'Eldos', 'role': 'a Tiger, and a known double agent',
         'notes': '"A Tiger named Eldos" (NICK, ledger Q512). "informing the known double agent will lead to an ambush" (NICK, Q511). The company doesn\'t '
-                 'know any of it. In no scene yet.'}.items():
+                 'know any of it until he is captured (Q513, a reading). In no scene yet.'}.items():
     ws.cell(r, h.index(k) + 1).value = v
 wb.save('canon.xlsx')
