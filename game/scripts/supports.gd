@@ -389,7 +389,7 @@ func can_talk(chain_id: String) -> Dictionary:
 	if not chain_can_earn(chain_id):
 		return {"ok": false, "reason": "This bond is as deep as it goes."}
 	for u in [row["unit_a_id"], row["unit_b_id"]]:
-		if Epilogue.is_dead(u):
+		if Epilogue.has_died(u):
 			return {"ok": false, "reason": "%s has fallen." % _unit_name(u)}
 	if current_rank(chain_id) == "" and not GameState.support_points.has(chain_id):
 		return {"ok": false, "reason": "These two haven't fought side by side yet."}

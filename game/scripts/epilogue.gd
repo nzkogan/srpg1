@@ -35,6 +35,22 @@ func _pending() -> Dictionary:
 func is_dead(unit_id: String) -> bool:
 	return GameState.epilogue.get("deaths", {}).has(unit_id)
 
+## units.retires: someone who never dies (Hedron; Nick, 2027-01-01). A final fall takes them out of battles for good, so is_dead and
+## Defections.is_gone still keep them off every roster, but they stay in the story.
+func retires(unit_id: String) -> bool:
+	var u = Canon.find_by("units", "unit_id", unit_id)
+	return u != null and u.get("retires") == "yes"
+
+## Whether they are dead in the story, for scenes, support talks and the roll: is_dead, except someone who has only retired.
+func has_died(unit_id: String) -> bool:
+	return is_dead(unit_id) and not retires(unit_id)
+
+## What the battle says as a unit goes down (after note_fall).
+func fall_line(unit_id: String, unit_name: String) -> String:
+	if retires(unit_id) and is_pending(unit_id):
+		return fill("epi_retires", {"NAME": unit_name})
+	return "%s falls." % unit_name
+
 func is_pending(unit_id: String) -> bool:
 	return GameState.epilogue.get("pending", {}).has(unit_id)
 
@@ -42,7 +58,7 @@ func death(unit_id: String) -> Dictionary:
 	return GameState.epilogue.get("deaths", {}).get(unit_id, {})
 
 func count() -> int:
-	return GameState.epilogue.get("deaths", {}).size()
+	return GameState.epilogue.get("deaths", {}).keys().filter(has_died).size()
 
 ## Whether this unit's fall is recorded: one of the 18, not the avatar, and not in casual mode.
 func eligible(unit_id: String) -> bool:
@@ -154,7 +170,7 @@ func note_fall(unit_id: String, map_id: String, killer: Dictionary) -> Dictionar
 	var gone_or_dead: Array = []
 	for u in Canon.get_table("units"):
 		var uid: String = u["unit_id"]
-		if uid != unit_id and (is_dead(uid) or Defections.is_gone(uid)):
+		if uid != unit_id and Defections.is_gone(uid) and not (is_dead(uid) and retires(uid)):
 			gone_or_dead.append(uid)
 	var bond: Dictionary = Supports.support_status(unit_id, gone_or_dead)
 	if not bond.get("paired", false):
@@ -196,7 +212,7 @@ func commit(fates: Dictionary = {}) -> Array[String]:
 		var seq := int(GameState.epilogue.get("seq", 0)) + 1
 		GameState.epilogue["seq"] = seq
 		rec["seq"] = seq
-		var fate: String = str(fates.get(uid, fate_for(rec, true)))
+		var fate: String = "retrieved" if retires(uid) else str(fates.get(uid, fate_for(rec, true)))     # the living carry their own weapon home
 		rec["weapon_fate"] = fate if rec["weapon_id"] != "" else ""
 		for entry in rec["pack"]:
 			GameState.convoy.append(entry)
@@ -279,10 +295,11 @@ func support_clause(rec: Dictionary) -> String:
 		return fill("epi_support_alone")
 	var vars := {"PARTNER": _unit_name(partner), "NAME": _unit_name(str(rec["unit_id"]))}
 	var theirs := death(partner)
-	if not theirs.is_empty():
+	var retired := is_dead(partner) and retires(partner)
+	if has_died(partner):
 		var later := int(theirs.get("seq", 0)) > int(rec.get("seq", 1 << 30))
 		return fill("epi_support_fallen_after" if later else "epi_support_fallen_before", vars)
-	if Defections.is_gone(partner):
+	if Defections.is_gone(partner) and not retired:
 		return fill("epi_support_gone", vars)
 	var kind := "romantic" if rec.get("romantic", false) else "platonic"
 	var line := fill("epi_support_%s_%s" % [kind, rec.get("tier", "C")], vars)
@@ -291,6 +308,8 @@ func support_clause(rec: Dictionary) -> String:
 ## The whole epilogue sentence group for one record.
 func sentence(rec: Dictionary) -> String:
 	var name := _unit_name(str(rec["unit_id"]))
+	if retires(str(rec["unit_id"])):
+		return fill("epi_retires", {"NAME": name})
 	var place := place_name(str(rec.get("chapter_id", "")))
 	var title := title_clause(rec)
 	var head := fill("epi_head", {"NAME": name, "TITLE": title, "PLACE": place}) if title != "" \
@@ -308,6 +327,8 @@ func sentence(rec: Dictionary) -> String:
 func roll() -> Array:
 	var out: Array = []
 	for uid in GameState.epilogue.get("deaths", {}):
+		if not has_died(uid):
+			continue
 		var rec: Dictionary = GameState.epilogue["deaths"][uid]
 		out.append({"unit_id": uid, "seq": int(rec.get("seq", 0)), "text": sentence(rec)})
 	out.sort_custom(func(a, b): return a["seq"] < b["seq"])

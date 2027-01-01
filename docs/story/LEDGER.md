@@ -11,20 +11,20 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 523. Move a question to "Answers" when Nick answers it.
+Next number: 524. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q522.** Chapter 5: who sends the company to sea for the grain?
+- **Q523.** Chapter 4: what does Filus say when he first appears, to make the deal with Hedron (Q519, Q522)?
+- Chapter 5: why does the company say yes when Filus sends them to sea (Q522)?
+- What the game says when Hedron retires from battle (Q522). A TK stands in (`epi_retires`).
 - Does Eldos go to Hedron's people in Cyrgus as a prisoner, or home to the Tigers (Q519)? Claude reads it as Cyrgus.
 - What does Filus get out of the deal with Hedron (Q519)?
 - Later: what big thing do the Tigers think is coming (Q518)? Eldos doesn't know why they think so.
 - Does Nick want to keep "cookie jars" (Q518)?
 - Who is Hedron's father, and how has Eldos met him (Q517)?
 - How does Hedron know the name Filus (Q517)? On the Diadem route nobody has said it by then; Nisu says only "a benefactor" (Q489).
-- Chapter 4: who else is in each group (Q514)?
-- Chapter 4: what happens if Hedron has already died? Nobody would have sent the raven (Q509) or known to stay apart (Q514).
 - Is the ambush chapter 4? Read as yes (Q513); the plan is in `docs/design/CHAPTER_4_PLAN.md`. Not built.
 - Should Minix and the grain road swap places on the map? The wagons go to the capital (Q489), but the grain road is farther from it than Minix is.
 - Who does Eldos (Q512) think he's fooling in the capital?
@@ -38,7 +38,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - **Q507 against Q367.** At camp Jost says the gang "would be paid based on what we could take". Q367 says the Tigers "stiffed them", and the narration in
   `sc_d03_jost` still does. Does Q507 replace it? Nothing changes until he says.
 - If the company killed Jost, how does the player learn that the Tigers hired the gang? For now a line of narration says so (`sc_d03_jost`), as before.
-- If Hedron has died, who answers Jost at camp, and who answers the news that the Tigers expected them? (TKs in `sc_d03_camp.without_u_hedron.txt`.)
 - If the company kills Jost in the battle, he is gone for good and nobody mentions it (a guess). Should anyone?
 - **Q495, one word.** Is "at arms" meant to be "to arms"? The game keeps "at arms" until he says.
 - Does "the first wave" (Q495) mean the bandits already in sight? Read that way: no reinforcements were added.
@@ -68,7 +67,6 @@ tangents"). Work forward from the weighbridge (chapter 2), and leave later chapt
 - Hedron and Kest's supports (`sup_hedron_kest`, still drafted) have to bring up the camp robbery (Q475), but only when the Avatar refused to
   pay (`flag_kest_terms` = `refused`). As drafted they never mention it, and supports can't read that answer yet. Nick's to write.
 - Is Kest's penance (Q472: "she has to fight as penance") the same thing as Hedron's offer (Q474: be useful or be gone by sunrise)?
-- Who catches Kest when Hedron has already fallen? A TK stands in (`sc_d02_camp.without_u_hedron.txt`).
 - **Q469, one word.** Is "besides the point" meant to be "beside the point"? The game keeps "besides" until he says.
 - **Q382.** A weapon for the Arcane Knight (lance + tome): `docs/design/WEAPON_PAIRS.md`
 - **Q444.** What does the Avatar tell Pambo they'll do next? (Parked.)
@@ -2842,6 +2840,14 @@ Asked which weapon:
 > The Avatar- ‘Hedron, I need you to be straight with me when the team is in danger.’ Hedron- ‘And I absolutely will, when the danger is real, and I suspect it soon shall be.’
 
 *Note:* read as the end of the argument, and of the chapter. "The danger" that's coming goes with Eldos's "something big is coming" (Q518); Hedron doesn't say what he suspects.
+
+### Q522: who sends the company to sea, and three answers on chapter 4 (2027-01-01)
+
+*Who sends the company to sea for the grain?* He also answers what chapter 4 was waiting for: the two groups, Hedron having died, and whether the deal is seen.
+
+> Filus sends them; the split of the party can be RNG, I don't really care, whatever is balanced. I don't think Hedron ever ‘dies', he's just retired from use in battle permanently. Everyone sees Hedron and Filus's deal.
+
+*Note:* the split is read as random but balanced, with the Avatar always in the first group and Hedron always in the second. If Hedron falls in battle, he never fights again but is still in every scene (built). The deal is a scene, before the Avatar's argument with him (Q520). Not said: why the company says yes to Filus.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

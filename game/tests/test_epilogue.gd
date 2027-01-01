@@ -269,6 +269,29 @@ func _run() -> void:
 	check(m._death_fates()["u_sigrun"] == "retrieved", "the killer taken down: retrieved")
 	m.enemies[0].routed = true
 	check(m._death_fates()["u_sigrun"] == "thrown_and_lost", "the killer routed: it ran off with the weapon")
+	# Hedron never dies: he retires (Nick, 2027-01-01)
+	m.queue_free()
+	await process_frame
+	_fresh()
+	_join(["u_hedron", "u_sigrun"])
+	m = await _map("map_d02", ["u_hedron", "u_sigrun"], [Vector2i(5, 5), Vector2i(12, 11)],
+		[{"arch": _arch("Conscript levy", {"enemy_id": "ea_conscript_levy", "str": 90, "dex": 90, "hp": 90}), "pos": Vector2i(6, 5)}], true)
+	m.unit_hp["u_hedron"] = 1
+	m._enemy_phase()
+	check("\n".join(m.enemy_log).contains("TK: Hedron is out of battles for good") and not "\n".join(m.enemy_log).contains("Hedron falls"), "the battle says Hedron is out of battles, not that he falls")
+	var his_weapon: String = _gs.epilogue["pending"]["u_hedron"]["weapon_id"]
+	m.map_won = true
+	check(_d.is_gone("u_hedron") and _e.is_dead("u_hedron") and not _e.has_died("u_hedron"), "winning makes it final: he is off every roster, but not dead")
+	check(m._reward_text.contains("TK: Hedron") and not m._reward_text.contains("Hedron fell"), "the win screen doesn't bury him")
+	check(_e.count() == 0 and not _e.roll_text().contains("Hedron"), "he isn't on the roll of the fallen")
+	check(_gs.convoy.any(func(w): return w["weapon_id"] == his_weapon), "his weapon comes home")
+	check(not _e.support_clause({"unit_id": "u_kest", "partner": "u_hedron", "tier": "B", "seq": 9}).contains("fallen") and _e.support_clause({"unit_id": "u_kest", "partner": "u_hedron", "tier": "B", "seq": 9}).contains("Hedron"), "and he is there to mourn someone else")
+	m.queue_free()
+	await process_frame
+	_fresh()
+	_join(["u_sigrun"])
+	m = await _map("map_d02", ["u_sigrun"], [Vector2i(5, 5)])
+	m._kill_unit("u_sigrun")
 	# retry
 	m.queue_free()
 	await process_frame

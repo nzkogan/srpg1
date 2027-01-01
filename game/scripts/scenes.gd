@@ -50,7 +50,7 @@ func available(r: Dictionary) -> bool:
 	if not units.is_empty():
 		var any := false
 		for u in units:
-			if (Defections.guest_met(u) if Defections.is_guest(u) else Defections.joined(u) and not Epilogue.is_dead(u)):      # a guest is "met" while with the company, or after
+			if (Defections.guest_met(u) if Defections.is_guest(u) else Defections.joined(u) and not Epilogue.has_died(u)):      # a guest is "met" while with the company, or after
 				any = true
 		if not any:
 			return false
@@ -101,7 +101,7 @@ func stage(ids: Array, after: String) -> String:
 func speakers(r: Dictionary) -> String:
 	var names: Array[String] = []
 	for sp in _list(r.get("speaker_ids")):
-		if Epilogue.is_dead(sp):
+		if Epilogue.has_died(sp):
 			continue
 		var u = Canon.find_by("units", "unit_id", sp)
 		if u != null:
@@ -138,7 +138,7 @@ func script(scene_id: String) -> Array:
 		ids[speaker_name(sp)] = sp
 		# a scene that makes no sense without someone can have a second script for when they have died
 		var without: String = DIALOGUE_DIR + scene_id + ".without_" + sp + ".txt"
-		if Epilogue.is_dead(sp) and FileAccess.file_exists(without):
+		if Epilogue.has_died(sp) and FileAccess.file_exists(without):
 			path = without
 	var out: Array = []
 	for raw in FileAccess.get_file_as_string(path).split("\n"):
@@ -153,7 +153,7 @@ func script(scene_id: String) -> Array:
 			out.append({"speaker_id": "", "name": "", "text": line})
 			continue
 		var name := line.substr(0, colon).strip_edges()
-		if Epilogue.is_dead(str(ids.get(name, ""))):
+		if Epilogue.has_died(str(ids.get(name, ""))):
 			continue
 		out.append({"speaker_id": str(ids.get(name, "")), "name": name, "text": line.substr(colon + 1).strip_edges()})
 	return out

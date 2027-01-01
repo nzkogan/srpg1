@@ -2,7 +2,7 @@
 # trying to rob their camp and she has to fight as penance." (Q472) Who catches her: "Hedron" (Q473). His line is Nick's, word for word (Q474).
 # Hedron doesn't tell the Avatar (Q475), so no other scene may mention it before Hedron and Kest's supports.
 # Kest's line is Nick's too (Q476). GUESS (Claude's): that the scene ends there, with no reply from Hedron.
-# If Hedron has died, sc_d02_camp.without_u_hedron.txt plays instead.
+# Hedron never dies (NICK, 2027-01-01), so he is always here.
 > Hedron catches Kest trying to rob the camp.
 Hedron: Look lass, you're not long for this life if this is how you work, better thieves have a bit more honor…and hide their tracks better. I won't warn you again. Take breakfast with us tomorrow and make yourself useful or be two leagues along by sunrise.
 Kest: Do you carry pork at least?

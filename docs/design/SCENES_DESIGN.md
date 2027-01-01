@@ -31,7 +31,7 @@ Tests: `tests/test_scenes.gd` (28 checks, mutation-checked; one survivor is the 
 - **Chapter 1's opening (2026-12-23):** `sc_d01_pre` and `sc_d01_post` hold Nick's lines (ledger Q328 to Q347). The second scene needs Dietmar alive. The old placeholder, where Hedron offered grain on credit, is gone.
 
 A scene that makes no sense once someone has died can have a second script, `<scene_id>.without_<unit_id>.txt`, which plays instead
-(2026-12-31; `sc_d02_camp` has one for Hedron). Otherwise the dead speaker's lines are just skipped.
+(2026-12-31; none uses it now, because Hedron retires instead of dying). Otherwise the dead speaker's lines are just skipped.
 
 ## The one choice (2026-12-31)
 

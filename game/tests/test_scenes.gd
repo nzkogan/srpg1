@@ -269,7 +269,9 @@ func _kest_choice() -> void:
 	var names := func(): return _s.script("sc_d02_camp").map(func(l): return l["name"])
 	check(names.call().slice(-2) == ["Hedron", "Kest"], "Hedron catches Kest, who has the last word (Q473, Q476)")
 	_gs.epilogue = {"deaths": {"u_hedron": {}}}
-	check(names.call() == [""], "with Hedron dead its other script plays, and Kest doesn't answer nobody")
+	check(names.call().slice(-2) == ["Hedron", "Kest"] and _s.speakers(_s.row("sc_d02_camp")).contains("Hedron"), "retired from battle, he is still there (Nick, 2027-01-01)")
+	_gs.epilogue = {"deaths": {"u_kest": {}}}
+	check(not names.call().has("Kest"), "someone who has died has no lines")
 	_gs.epilogue = {}
 	var saved: Dictionary = _gs.to_dict()
 	_gs.reset()

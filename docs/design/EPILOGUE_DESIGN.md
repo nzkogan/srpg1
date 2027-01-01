@@ -15,6 +15,9 @@ every rule that canon did not decide are drafts, flagged below; all text lives i
 - **Not recorded:** the avatar (their fall would end the story, not write an epilogue), Alexia (a guest), cargo units, the
   prologue (`map_f00`), and everything when `GameState.flags["casual"]` is true.
 - **Their things:** the *pack* (everything but the weapon carried) goes to the convoy; the **carried weapon** meets its fate.
+- **Hedron retires instead of dying** (Nick, 2027-01-01; `units.retires` = yes). He is off every roster like the fallen, but he still speaks in scenes,
+  can still have support talks, isn't on the roll, and brings his weapon home (DRAFTED). `Epilogue.is_dead` means out of the company's battles;
+  `Epilogue.has_died` means dead in the story.
 - Replaying a won map with permadeath still on is allowed; it is not special-cased.
 
 ## The record (taken at the moment of the fall)

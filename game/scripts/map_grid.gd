@@ -1396,7 +1396,7 @@ func _apply_hazard_damage() -> void:
 		unit_hp[pid] = max(0, unit_hp.get(pid, 0) - dmg)
 		if unit_hp[pid] == 0 and not _miracle_saves(pid):
 			_kill_unit(pid, {"type": "hazard", "id": "cold"})
-			info_text = "%s succumbs to the cold." % unit.get("name")
+			info_text = Epilogue.fall_line(pid, str(unit.get("name"))) if Epilogue.retires(pid) else "%s succumbs to the cold." % unit.get("name")
 		elif not _miracle_notes.is_empty():
 			info_text = " ".join(_take_miracle_notes())
 	for inst in enemies:
@@ -1571,7 +1571,7 @@ func _attack_enemy() -> void:
 			return
 	if int(unit_hp[pid]) == 0 and not _miracle_saves(pid):
 		_kill_unit(pid, _killer_of(target, true, pid))
-		info_text += " %s falls." % unit.get("name")
+		info_text += " " + Epilogue.fall_line(pid, str(unit.get("name")))
 		_check_defeat()
 	else:
 		if not _miracle_notes.is_empty():
@@ -2938,7 +2938,7 @@ func _morph_turn_start() -> Array[String]:
 		if int(morphs[pid]["left"]) <= 0 and not map_won and not _defend_win_due():
 			var side: String = morphs[pid]["side"]
 			_kill_unit(pid, {"type": "hazard", "id": "patron", "own_action": false})
-			lines.append("%s's form has run out before the battle is over, and the patron collects. They are gone for good." % uname)
+			lines.append("%s's form has run out before the battle is over, and the patron collects. " % uname + (Epilogue.fall_line(pid, uname) if Epilogue.retires(pid) else "They are gone for good."))
 			morphs.erase(pid)
 			_check_defeat()
 		else:
@@ -3329,7 +3329,7 @@ func _enemy_act(inst: Dictionary, rng: RandomNumberGenerator) -> void:
 		enemy_log.append_array(_apply_weapon_effect(defender, def_weapon, inst, "def", result))
 	if int(unit_hp[pid]) == 0 and not _miracle_saves(pid):
 		_kill_unit(pid, _killer_of(inst, false, pid))
-		enemy_log.append("%s falls." % uname)
+		enemy_log.append(Epilogue.fall_line(pid, uname))
 	elif not _miracle_notes.is_empty():
 		enemy_log.append_array(_take_miracle_notes())
 	elif int(result["def_strikes"]) > 0:
