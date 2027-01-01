@@ -16,7 +16,8 @@ What is Nick's:
 - Nobody tells her there's a cure yet: “They wait to tell her there's a cure until she's more established in the party; could reasonably be like a B tier support conversation” (Q582).
 - At the gate: “An envoy from the lords; the lead diplomat is murdered by treacherous fanatics in front of the party and the battle begins” (Q583).
 - The lead diplomat's only line: “I received word that I would be entertaining a party from the capital, it is good to see you all in one piece. Welcome to the land of Vashti! We look forward to opening our doors- (clubbed in head)” (Q584). The stage direction is his, so the killers carry clubs.
-- Who in the company reacts first is asked (Q585).
+- Eunice reacts first: “Milord, we are surrounded, and I don't know that we're in time.” The Avatar: “ay, we'll cover for the envoy, we should have more support inside the gates.” (Q585). So the company is surrounded, and its goal is to cover the envoys and get inside. "Milord" and "ay" are both waiting on him.
+- Who meets them once they're inside and the gate shuts is asked (Q586).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -101,7 +102,7 @@ Nick's: her name, that she's a mounted healer, that she's she, and that she's "o
 | Class | Valkyrie: rides, heals and attacks with faith magic. Already promoted |
 | Level | 15, two above the map. The company is about 12 when it gets there |
 | Starting numbers | To be set from the other certified starters (Dietmar, Ozun) with a healer's growth, then auto-played |
-| Joins | On the Diadem's road, in chapter 10. Claude's reading, not confirmed: before the battle, since Valon introduces her when giving the order. Before makes Vashti much easier (11% health lost instead of 27%); after keeps it hard. If it's before, the gate can get tougher guards to make up for her |
+| Joins | On the Diadem's road, in chapter 10. Before the battle: she speaks as it starts (Q585). That makes Vashti much easier (11% health lost instead of 27%, on the old map), so the new enemies can be tougher to make up for her |
 | Still needed | Her look, portrait, birthday, lines and support talks, and a place on each later map's team |
 
 - The name is free. It's a Greek name, and in the New Testament Eunice is the mother of Timothy, praised for her sincere faith, so it suits this world.
@@ -158,16 +159,16 @@ it without a word.
 told Peter to put away his sword. They attacked travelers on the road, shouting praise to God, and sought martyrdom. Around 401 a Donatist bishop, Maximian of Bagai, went over to the Catholics, and his
 old allies nearly killed him, twice. Sources: https://en.wikipedia.org/wiki/Circumcellions and https://en.wikipedia.org/wiki/Maximian_of_Bagai
 
-### The battle after Q583 (DRAFTED 2027-01-01, a sketch; nothing built)
+### The battle after Q583 (a sketch, nothing built; the goal and being surrounded are Nick's, Q585; the rest is DRAFTED 2027-01-01)
 
 | | Old draft | Sketch |
 |---|---|---|
 | Who the company fights | The gate's guards, listed as the Assembly's | The Unstained's fighters. The killer is the boss. Nobody from the town's guard or the Assembly |
 | How they fight | Lance, swords, bow | Clubs (Q584) and fists, no blades, plus one faith mage. All exist (axes, brawling, faith). The Morningstar, a flail, still suits the boss as a drop |
-| What winning means | Take the gate | Get the surviving envoys back to the gate |
+| What winning means | Take the gate | Cover the envoys and get inside the gates (Nick, Q585) |
 | How it's lost | The Avatar falls | The Avatar falls, or the one envoy who must live falls |
 | The envoys | None | Three survivors, standing with the company in the open ground when it starts. One must live, because someone has to open the gate. The other two can be lost |
-| Where the enemy stands | At the gate | On both sides: some between the envoys and the gate, some coming out of the ash behind. All there from turn 1, no reinforcements |
+| Where the enemy stands | At the gate | All round, "surrounded" (Nick, Q585). Drafted: some between the envoys and the gate, some coming out of the ash behind. All there from turn 1, no reinforcements |
 | The map | 16 by 10: ash, open ground, a wall with one gate | The same. The gate becomes the way out |
 
 **Can the envoys be green units?** Almost. The game has people to protect, on The Drowned March: the player moves them, the enemy can attack them, and they can't fight. Some can be marked as having to
@@ -187,8 +188,8 @@ screen, for about two seconds. Then the first reaction (Q585). The line is cut a
 **What the line adds.** "I received word" means someone wrote ahead, most likely Valon or the crown, so others in the town could have known too. The welcome is warm and nobody mentions the plague.
 "The land of Vashti" is wider than the town. Until now Vashti was the town and the region was the Ashland, so the name may cover both: to ask only if it matters.
 
-**Who is sure to be there for the reaction.** The Avatar (their death ends the game), Hedron (he never dies) and Eunice (she has only just joined, if she joins before the battle). Anyone else's reaction
-needs a stand-in for players who have lost them.
+**Who is sure to be there.** The Avatar (their death ends the game), Hedron (he never dies) and Eunice (she has only just joined), so Q585's two speakers need no
+stand-ins. It also settles that she joins before the battle. Anyone else who speaks would need a stand-in for players who have lost them.
 
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
@@ -255,13 +256,15 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Who in the company reacts first, and what do they say or do? (Q585)
+- Who meets them inside, and what do they say? (Q586)
+- What does Eunice call the Avatar instead of "Milord"? Is "ay" meant to be "aye"? (Q585)
 - Who is the lead diplomat (TK), and how were the fanatics "treacherous"?
-- Does he agree the company fights the Unstained's fighters, and that winning means getting the envoys inside?
+- Does he agree the fighters are the Unstained's?
+- Who or what is the "support inside the gates" (Q585), and does it come out to help?
+- In time for what (Q585)?
 - Who tells Eunice about the cure, in the B support talk? None of her support talks is written.
 - Parked until chapter 12: does Waldrada leave at all?
 - Who asks Eunice about the sick?
-- Does she join before the battle (Claude's reading) or after?
 - Should Valon mention the refuge?
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
