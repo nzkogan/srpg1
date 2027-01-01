@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 565. Move a question to "Answers" when Nick answers it.
+Next number: 566. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q564.** His Lake: who answers Pambo, and what do they say (Q563)?
+- **Q565.** Pelagos, that last evening: what does a villager say about Pambo?
+- **Q564, wording.** Is "Team" the word he wants, and is an "I" missing before "certainly feel"? Asked. It stays until he says.
 - **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
 - Who in the company first works out that Pambo is the Venerated (Q439), and what gives it away?
 - His Lake: does the talk with Pambo (Q441 to Q444, Q556) come before the trial, with this after it? Claude's reading.
@@ -3281,6 +3282,15 @@ Who raises the pillar isn't said. The Hierophant is also buried (Q181).
 > Pambo says “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere “
 
 *Note:* he sends them away. For the scene after the battle. The wording is left alone; he has been asked about "to guide you and understand this place".
+
+### Q564: the Avatar answers Pambo (2027-01-01)
+
+*Who answers Pambo, and what do they say?*
+
+> The Avatar- I see. I don't know if understand is the word, but certainly feel something. Team I think we've seen enough here by any reckoning. We ship off tomorrow.
+
+*Note:* the first two sentences are to Pambo, the rest to the company. They sail the next day, so there's one evening left; Claude puts the villagers' talk (Q439,
+Q440) there. The wording is left alone; he has been asked about "Team" and a possible missing "I".
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

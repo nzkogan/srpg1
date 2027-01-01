@@ -94,7 +94,8 @@ old reward, Svyatogor's Grip, is named for a giant the earth couldn't bear.
 ## Back on the island with Pambo
 
 - Pambo speaks first: “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere” (Q563). The wording is left alone; he has been asked about it.
-- Who answers, and what they say, is asked (Q564).
+- The Avatar answers, then turns to the company: “I see. I don't know if understand is the word, but certainly feel something. Team I think we've seen enough here by any reckoning. We ship off tomorrow.” (Q564). The wording is left alone; he has been asked about it.
+- So there is one evening left before they sail.
 
 Claude's reading of the order, not confirmed: the talk (Q441 to Q556) comes before the trial, and a short scene with him follows it. The draft has the whole talk after
 the battle. The game can play scenes on both sides of a battle, so either works.
@@ -115,6 +116,23 @@ How it could end: nothing in canon fixes a parting. What it has to leave in plac
 - The company came to learn why some hermits are calm (Q555). He has only said "I can only assume" (Q556).
 - If the company slew the Karkadann, the shining bird nests near him (Q437).
 - The next main chapter on the Diadem's road is Vashti Gate.
+
+## The last evening, on Pelagos (Q565, open)
+
+Claude's placing, not confirmed: the villagers talk about Pambo here. Pelagos is a fishing village on the next island; "the saint lives on the next island and they
+feed him" (workbook). So they know him by bringing him food.
+
+| Clue (Q440) | Could a villager know it? | Risk of giving him away |
+|---|---|---|
+| Long sleeves over his wrists and throat, in the heat | Yes, they see him often | Low as an odd habit. High if anyone mentions scars or a wound |
+| Few remember a time before him, and he doesn't look native | Yes, the oldest best of all | Low if vague. High if anyone says what year he came, that he came hurt, or who brought him |
+| He speaks in riddles and pushes people's thoughts to the furthest conclusion | Yes | Low |
+| Animals are oddly charmed by him | Yes, fishers would notice | Low |
+| His presence feels vaguely narcotic | Nick gives this one to the party, not the villagers | Low. Better felt by the company than told to them |
+
+Too early from anyone here: scars, a wound, how or when he arrived, who hid him (Q403), the Venerated's name beside his, or Pintra's.
+
+The soul trial comes just before this, so "wrists" is already a little riskier: the Venerated slashed his wrist to save Pintra (Q387), if the company knows that story.
 
 ## Pintra, the saint (Q559)
 
@@ -183,7 +201,7 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 
 - Whether "Thank you" is Pintra's line (Q560).
 - Who condemned Pintra.
-- Who answers Pambo, and what they say (Q564).
+- What a villager says about Pambo on the last evening (Q565).
 - Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
