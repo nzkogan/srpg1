@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 584. Move a question to "Answers" when Nick answers it.
+Next number: 585. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q583.** Chapter 10: who meets the company at Vashti's gate, and what do they say?
+- **Q584.** Chapter 10: what does the lead diplomat say before being killed?
+- Chapter 10: how are the fanatics "treacherous" (Q583)? Were they part of the envoy, or people it trusted? And who is the lead diplomat: no name yet (TK).
+- Chapters 12 and 13: the draft has the company fight the lords' own guards at Vashti. After Q583 the lords are on its side. Ask when the rounds reach chapter 12.
 - Who tells Eunice about the cure in the B support talk (Q582)? And all of her support talks: none is written.
 - Parked until chapter 12: does Waldrada leave at all? Her leaving comes from the workbook, not from any recorded answer (checked 2027-01-01). He asked why she does.
 - Chapter 10: who asks Eunice about the sick, and does anyone say what happens to them? She doesn't answer that (Q581).
@@ -3463,6 +3465,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > They wait to tell her there's a cure until she's more established in the party; could reasonably be like a B tier support conversation
 
 *Note:* so nobody tells her on the road. She stays in the company for good. Who tells her isn't decided. Support talks are optional, so no later scene can assume she knows.
+
+### Q583: the envoy at the gate (2027-01-01)
+
+*Who meets the company at Vashti's gate, and what do they say?*
+
+> An envoy from the lords; the lead diplomat is murdered by treacherous fanatics in front of the party and the battle begins
+
+*Note:* what the envoy says is still open (Q584). Claude's reading, not confirmed: the "fanatics" are the Unstained's fighters (Valon's word, Q576), and the company fights them, not the town's guards or the Assembly. "Treacherous" isn't explained. The lead diplomat is they until he says otherwise.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

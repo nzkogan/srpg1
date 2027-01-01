@@ -14,7 +14,8 @@ What is Nick's:
 - Eunice, in front of Valon: “Pleased to meet all of you. I look forward to our journey together.” (Q580).
 - On the road, out of Valon's hearing, someone asks her what happens to the sick. She says: “The plague cares not whether man is mighty or meek, they all fall the same. I have tended many wounds, and brought those near death back to life, but the plague carries on, unyielding. Underestimate it at your own peril.” (Q581). She doesn't answer the question itself.
 - Nobody tells her there's a cure yet: “They wait to tell her there's a cure until she's more established in the party; could reasonably be like a B tier support conversation” (Q582).
-- Who meets the company at the gate, and what they say, is asked (Q583).
+- At the gate: “An envoy from the lords; the lead diplomat is murdered by treacherous fanatics in front of the party and the battle begins” (Q583).
+- What the lead diplomat says before dying is asked (Q584).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -26,9 +27,9 @@ comes from the workbook.
 | Why the company goes | The government sends them, because of the plague (Q573) |
 | The place | Vashti, a walled town in the Ashland, in the east: rich volcanic soil, bad air. One road in, narrowed by lava |
 | Who's there | The Unstained, a faith that takes "no sacrament from guilty hands" and won't talk to outsiders. The lords who hosted "the experiments" still hold office. Nobody is named |
-| The battle | Break through the gate and take it. A war captain (lance), two veterans (swords) and a sniper. Poisonous ash on the approach. Six people can go; about level 13 |
+| The battle (old draft, replaced by the sketch below) | Break through the gate and take it. A war captain (lance), two veterans (swords) and a sniper. Poisonous ash on the approach. Six people can go; about level 13 |
 | The reward | A Morningstar, from the captain |
-| Scenes | One summary for after the battle (`sc_d10`): the gate doesn't open and nobody inside answers. No lines |
+| Scenes | (Replaced by Q583) One summary for after the battle (`sc_d10`): the gate doesn't open and nobody inside answers. No lines |
 | What it opens | Chapter 11 (The Second Writ), the flashback "The scribes' quarter", and The Buried Works, a side chapter under the town |
 | What it sets up | The return in chapters 12 and 13. Waldrada leaves after 12, because the campaign has become an occupation |
 
@@ -149,8 +150,37 @@ for generations and "treats the war as weather". So a plague doctor like Eunice 
 **The lords.** They "hosted the experiments" and "still hold office". Nobody is named. Nothing says what the experiments were, who ran them or on whom. The only trace is a sealed building under the
 town with records in it, and a shrine built on top (The Buried Works, a side chapter that opens after this one).
 
-**At the gate.** Valon expects the lords to be "amenable" and the "fanatics" not (Q576). If one of the Unstained answers the gate and speaks, that bends the draft's rule that they never talk to
-outsiders, so it should be worth it. If it's a lord or a lord's servant, someone is opening the door that the faithful want shut.
+**At the gate** (Q583). The lords send an envoy, and the faithful kill its leader. That fits Valon's warning (Q576). It also keeps the draft's rule that the Unstained never talk to outsiders: they can do
+it without a word.
+
+**The history.** The Donatists had fighters, the Circumcellions, who called themselves *Agonistici*, "fighters" for Christ. They used wooden clubs they called "Israelites", not blades, because Jesus
+told Peter to put away his sword. They attacked travelers on the road, shouting praise to God, and sought martyrdom. Around 401 a Donatist bishop, Maximian of Bagai, went over to the Catholics, and his
+old allies nearly killed him, twice. Sources: https://en.wikipedia.org/wiki/Circumcellions and https://en.wikipedia.org/wiki/Maximian_of_Bagai
+
+### The battle after Q583 (DRAFTED 2027-01-01, a sketch; nothing built)
+
+| | Old draft | Sketch |
+|---|---|---|
+| Who the company fights | The gate's guards, listed as the Assembly's | The Unstained's fighters. The killer is the boss. Nobody from the town's guard or the Assembly |
+| How they fight | Lance, swords, bow | Clubs and fists, no blades, plus one faith mage. All exist (axes, brawling, faith). The Morningstar, a flail, still suits the boss as a drop |
+| What winning means | Take the gate | Get the surviving envoys back to the gate |
+| How it's lost | The Avatar falls | The Avatar falls, or the one envoy who must live falls |
+| The envoys | None | Three survivors, standing with the company in the open ground when it starts. One must live, because someone has to open the gate. The other two can be lost |
+| Where the enemy stands | At the gate | On both sides: some between the envoys and the gate, some coming out of the ash behind. All there from turn 1, no reinforcements |
+| The map | 16 by 10: ash, open ground, a wall with one gate | The same. The gate becomes the way out |
+
+**Can the envoys be green units?** Almost. The game has people to protect, on The Drowned March: the player moves them, the enemy can attack them, and they can't fight. Some can be marked as having to
+live. That's enough for this, with no new rule. What the game doesn't have is a green side that moves and fights by itself. That would be a new system, and systems are frozen.
+
+- On that kind of map the battle ends only when every survivor has crossed, so the player can't leave one behind alive.
+- The Drowned March's civilians have 24 health. These enemies are about level 13, so the envoys' health needs setting and auto-playing.
+- The goal text says "civilians". It would read oddly for envoys. A small wording change.
+- Holding out for some turns was the other choice. Chapters 5 and 13 already do that, and the company would be standing still beside an open gate.
+
+**What it settles, if he agrees:** how a peaceful order ends in a fight, who they're fighting, and that the gate opens. **What it changes:** the scene after the battle says the gate stays shut and
+nobody answers, so it has to go. In chapter 12 the draft has the company fighting the lords' own guards, who are now its hosts.
+
+**The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
 
@@ -215,14 +245,14 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Who meets the company at the gate, and what do they say? (Q583)
+- What does the lead diplomat say before being killed? (Q584)
+- Who is the lead diplomat (TK), and how were the fanatics "treacherous"?
+- Does he agree the company fights the Unstained's fighters, and that winning means getting the envoys inside?
 - Who tells Eunice about the cure, in the B support talk? None of her support talks is written.
 - Parked until chapter 12: does Waldrada leave at all?
 - Who asks Eunice about the sick?
 - Does she join before the battle (Claude's reading) or after?
 - Should Valon mention the refuge?
-- How does a peaceful order end in a fight at the gate?
 - Why is nobody in Vashti sick?
-- Who holds it, and who are they fighting?
-- Does the gate open?
+- Who holds the town, beyond the lords?
 - What were "the experiments"?
