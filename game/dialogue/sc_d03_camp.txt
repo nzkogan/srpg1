@@ -1,0 +1,4 @@
+# sc_d03_camp -- only if the battle is won and nobody talked to Jost. NICK (2027-01-01, story ledger Q499):
+# "Yeah he just volunteers at the campground afterwards". It doesn't play if the company killed him.
+> Jost volunteers at the campground.
+> TK: What does Jost say when he walks into camp?

@@ -78,6 +78,8 @@ func _initialize() -> void:
 	check(back.view.unit_tokens.has("u_jost") and _jost(back).defeated, "and not on theirs")
 	back.map_won = true
 	check(not ep.is_dead("u_jost"), "Jost lives")
+	var scenes: Node = root.get_node("Scenes")
+	check(gs.get_flag("flag_d03_jost") == "talked" and not scenes.pending("ch_d03", "post-battle").has("sc_d03_camp"), "talked to, Jost has no camp scene")
 	back.queue_free()
 	await process_frame
 
@@ -86,6 +88,7 @@ func _initialize() -> void:
 	_jost(k).defeated = true
 	k.map_won = true
 	check(ep.is_dead("u_jost"), "killed instead of talked to, Jost is dead for good")
+	check(gs.get_flag("flag_d03_jost") == "fell" and not scenes.pending("ch_d03", "post-battle").has("sc_d03_camp"), "and doesn't turn up at camp")
 	k.queue_free()
 	await process_frame
 	check(gs.won_maps.has("map_d03"), "the map is won")
@@ -98,6 +101,8 @@ func _initialize() -> void:
 	var l: Node = await _map()
 	l.map_won = true
 	check(not ep.is_dead("u_jost") and root.get_node("Defections").joined("u_jost"), "left alive and never talked to, Jost still joins afterwards")
+	check(gs.get_flag("flag_d03_jost") == "volunteers" and scenes.pending("ch_d03", "post-battle") == ["sc_d03_post", "sc_d03_camp"], "and volunteers at camp, after the wagons are counted (ledger Q499)")
+	check(not l._reward_text.contains("Jost got away"), "the win says nothing of Jost getting away")
 	l.queue_free()
 	print("%d checks, %d failed" % [checks, fails])
 	print("ALL PASSED" if fails == 0 else "FAILED")

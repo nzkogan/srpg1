@@ -20,7 +20,8 @@ grain road (`map_d03`).
 ## Drafted guesses to confirm
 
 - If you kill Jost, Jost is dead for good.
-- If you win without talking to Jost, and Jost is still alive, Jost joins afterwards anyway.
+- (Confirmed, Nick, 2027-01-01, Q499: if you win without talking to Jost, and he is still alive, he "just volunteers at the campground
+  afterwards". `flag_d03_jost` = `talked`, `volunteers` or `fell`; `sc_d03_camp` plays on `volunteers`.)
 - Where Jost stands: by the west road, near the wagon that used to be lost in most battles. Measured 2026-12-24 with
   `autoplay_run` (20 battles): it was lost once, and all 20 were won. Without Dietmar, 5 of 20 were won (none before).
 

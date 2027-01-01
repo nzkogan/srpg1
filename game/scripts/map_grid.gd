@@ -3420,6 +3420,9 @@ func _settle_outcomes() -> Array[String]:
 	for inst in enemies:
 		if not inst.has("outcome_flag"):
 			continue
+		if inst.has("recruit"):        # someone who could be talked round: settled without a word, a scene tells the rest
+			GameState.set_flag(str(inst["outcome_flag"]), "talked" if inst.get("joined", false) else ("fell" if inst.defeated else "volunteers"))
+			continue
 		var caught: bool = inst.defeated and not inst.get("got_away", false)
 		GameState.set_flag(str(inst["outcome_flag"]), "caught" if caught else "escaped")
 		if not caught:

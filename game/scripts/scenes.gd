@@ -1,7 +1,7 @@
 extends Node
 ## Autoload singleton: the scene pipeline (canon scenes tab). Register after Flashback.
 ##
-## Canon lists 36 scenes by chapter: 'pre-battle' scenes (shown before the map), 'post-battle' scenes (after
+## Canon lists its scenes by chapter: 'pre-battle' scenes (shown before the map), 'post-battle' scenes (after
 ## the win) and one 'narrative' scene (the Kaisareia Trial, which is a screen of its own). Each has speakers, a
 ## summary, and optional conditions: depends_on_flags (the flags it reads, or "flag=value" for one answer -- flag_deaths is the
 ## epilogue record, always there), depends_on_named ("named_id=slain" or "named_id=alive": what became of a great beast) and depends_on_units (a scene featuring them: shown if ANY of them has joined the company and is alive -- a guest counts while with it or once gone).

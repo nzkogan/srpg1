@@ -21,6 +21,13 @@
     "severity": "info"
   },
   {
+    "flag_id": "flag_d03_jost",
+    "question": "On the grain road, what became of Jost?",
+    "allowed_values": "talked | volunteers | fell",
+    "affects": "talked: the Avatar won him over in the battle (ledger Q368). volunteers: nobody talked to him, so he volunteers at the company's camp (NICK, ledger Q499, sc_d03_camp). fell: the company killed him, and he never joins (DRAFTED).",
+    "severity": "info"
+  },
+  {
     "flag_id": "flag_kest_terms",
     "question": "In the abandoned house after the weighbridge, did the Avatar pay Kest's 200 gold?",
     "allowed_values": "paid | refused",

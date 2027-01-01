@@ -492,6 +492,18 @@
     "depends_on_named": null
   },
   {
+    "scene_id": "sc_d03_camp",
+    "chapter_id": "ch_d03",
+    "type": "post-battle",
+    "speaker_ids": "u_jost",
+    "depends_on_flags": "flag_d03_jost=volunteers",
+    "depends_on_units": null,
+    "summary": "Only if nobody talked to Jost in the battle: he comes to the company's camp and volunteers (NICK, ledger Q499).",
+    "status": "drafted",
+    "word_count": "15",
+    "depends_on_named": null
+  },
+  {
     "scene_id": "sc_p_karkadann_buko",
     "chapter_id": "ch_p_karkadann",
     "type": "pre-battle",

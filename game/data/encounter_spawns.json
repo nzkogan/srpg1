@@ -3218,7 +3218,7 @@
     "run_to_row": null,
     "run_to_col": null,
     "keepsake": null,
-    "outcome_flag": null,
+    "outcome_flag": "flag_d03_jost",
     "only_if": null,
     "arrival_line": null,
     "level": null,
