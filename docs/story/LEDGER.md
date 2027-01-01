@@ -11,13 +11,16 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 560. Move a question to "Answers" when Nick answers it.
+Next number: 561. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q559.** His Lake: who is the condemned saint, and what are the charges the heads recite (Q558)? Could be Pintra (Q388), whose death isn't told; not settled.
-- His Lake: who condemned the saint, and how does the saint die (Q558)?
+- **Q560.** His Lake: what does Pintra say when the door opens (Q558, Q559)?
+- **Q559, more.** He asked for other ideas for charges. Suggestions were given; he hasn't picked any. The four stand.
+- His Lake: who condemned Pintra, and how does Pintra die (Q558)?
+- His Lake: which church is the one in the charge (Q559)? The old one that held the realm together ends about ninety years ago in the workbook, just as the Venerated appears.
+- What are Pintra's pronouns? They, until he says.
 - His Lake: when is this? Is the Venerated seen in it at all, or already gone (Q557, Q558)?
 - His Lake: may the trial's map rules be built, as an exception to the freeze (Q558)?
 - His Lake: who is being tested, and what does winning mean (Q557)? In the Hierophant's trial the souls are released (Q191).
@@ -3218,7 +3221,16 @@ It also says why the company came to Pambo: the calm ones seem to orbit him.
 > different corners of the map. Completing all opens the door, and then you see the saint martyred anyway.
 
 *Note:* read as: giant heads in the corners, each guarded. Beat the guards and a character can use the head, which recites a charge. When all have spoken,
-the door opens, and the saint is martyred anyway. So the soul on trial is a dead saint's, which fits Q57. Who it is, is open. Not built.
+the door opens, and the saint is martyred anyway. So the soul on trial is a dead saint's, which fits Q57. Not built.
+
+### Q559: the saint and the charges (2027-01-01)
+
+*Who is the condemned saint, and what are they charged with?*
+
+> Pintra; conspiracy against the state; conspiracy against the church; idolatry; unlawful use of state property; let me know if you have other
+> good concepts for this
+
+*Note:* Pintra of the Continuing Word (Q388). Four charges, read as one for each head. Other ideas are suggestions until he picks.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

@@ -43,9 +43,18 @@ recites a charge. When all have spoken, the door opens, and the saint is martyre
 
 So there is one new rule: several tiles that each speak once, and a door that opens after the last. The Retrieve goal got the same kind of exception (Q434).
 
-Claude's notes for the map, not Nick's: three or four heads; six people can go, so the company has to split up; the door should be in sight from the start.
+The four heads and their charges (Nick's, Q559; which corner is open):
 
-## What canon fixes about Pintra (could be the saint; not settled)
+1. "conspiracy against the state"
+2. "conspiracy against the church"
+3. "idolatry"
+4. "unlawful use of state property"
+
+The full lines the heads say are `TK: how does each head put its charge?`
+
+Claude's notes for the map, not Nick's: four heads, one in each corner; six people can go, so the company has to split up; the door should be in sight from the start.
+
+## Pintra, the saint (Q559)
 
 - A disciple of the Venerated, later made a saint by the Continuing Word, in the Drowned March (Q388).
 - The Venerated "supposedly slashed his wrist to use his blood to save a disciple" (Q387). "Supposedly": the story is told, not confirmed.
@@ -53,6 +62,14 @@ Claude's notes for the map, not Nick's: three or four heads; six people can go, 
 - Nothing says how, when or where Pintra died, whether Pintra was martyred, or Pintra's pronouns (they, until he says).
 - The Continuing Word rebaptises the dead by name (Q58). Rebaptism "is something of a curse": it makes the soul's trial harder. So a saint of theirs could well still
   be on trial. Claude's link, not Nick's.
+
+### "The church" and "the state" in Pintra's time
+
+- The old church held the one realm together for seven centuries. The workbook ends its age about 90 years ago, the same time the Venerated appears, and "The last
+  court of the Long Reign" shows the day people stopped believing in it. No exact year is given for that day.
+- The Venerated's time is about 90 to 40 years ago. The realm hadn't split yet, so there was still one state.
+- So the charge works if the old church was still standing, weaker, when Pintra was tried. Nothing in canon says so or rules it out.
+- "idolatry" fits a follower of someone whose picture no two sects agree on.
 
 ## The soul trial (not built)
 
@@ -101,8 +118,9 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 
 ## Open
 
-- Who the saint is, and what the charges are (Q559).
-- Who condemned the saint, and how the saint dies.
+- What Pintra says when the door opens (Q560).
+- Who condemned Pintra, and how Pintra dies.
+- Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
 - What the company gains, since the saint dies anyway.
 - Whether the talk with Pambo comes before the trial, after it, or around it. In the draft it comes after the battle.
