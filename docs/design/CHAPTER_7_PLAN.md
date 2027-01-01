@@ -1,0 +1,36 @@
+# Chapter 7, the Stranded Harbour: a plan
+
+**Not built beyond the draft battle.** Nick, 2027-01-01: "They deliver it successfully; time to make coherent narrative to start the next chapter"
+(ledger Q539). Chapter 7 is the next main chapter after 5; there is no chapter 6.
+
+## What is Nick's
+
+- If Rinko got away on the grain road, he's here: "at the Stranded Harbour, he's working for the Tigers now" (Q374), with more enemies (Q373).
+- Nothing else. Why the company goes, who is there and what happens are all open.
+
+## What is drafted
+
+- The place: a ruin on the middle terrace of the Stepped Coast, in the west. Hermits called the silent live in it. They won't explain or judge.
+- The battle: clear looters out of the ruin and take their cache. Their boss drops Neith's Bow. Six people can go.
+- The mood: the first sight of the silent, before the hermit Pambo.
+- The road there on the world map: Thessala, the salt ford, Anthe, then the harbour.
+- There's a one-paragraph summary for a scene after the battle (`sc_d07`), and no script.
+
+## Loose threads from chapters 3 to 5 that could lead here (none chosen)
+
+| Thread | Where it stands | How it touches this place |
+|---|---|---|
+| Rinko and the Tigers | He escaped, or was caught (Q373). Jost could know his old boss's habits | He's here only if he escaped, so this can't be the only reason to go |
+| The Tigers' bigger plan | "They think something big is coming" (Q518). Hedron expects real danger soon (Q521) | If Rinko is here, the Tigers want something in this ruin. What, isn't said |
+| The false trail | Hedron hid the company's tracks (Q509). It changes nothing yet | The Tigers turn up here next |
+| Filus | He owes 8,000 on delivery (Q525), wants more security (Q528), and likes to keep good people "a little longer" (Q524) | He could send them again |
+| The badge | Someone may want it to look as if the Assembly broke the peace (Q538) | The way back from a delivery by sea could pass this coast |
+| The plague | Silkroot, and Buko (the Dove Colony) | No link to this place in canon |
+| Al-San's card | Dropped if Rinko is caught (Q373) | None: the shop is in Sarn (Q376) |
+
+## Open
+
+- Why the company goes there (Q540).
+- What the scavengers want, and whether they stay if Rinko is the one in charge.
+- What the silent do when a battle starts in their home.
+- Who speaks in the scenes before and after.

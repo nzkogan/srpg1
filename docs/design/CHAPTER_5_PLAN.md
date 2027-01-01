@@ -32,6 +32,7 @@
    - Waldrada finds the badge: “Ugh, these are no buccaneers. And this explains their hardiness too. These were members of the Naval Second Division. We went through the same basic training.” She takes the badge and briefly holds it close. (Q538)
    - If she's dead (`<scene_id>.without_u_waldrada.txt`), Hedron recognizes it: “Interesting accoutrements for our seafaring friends here. The Assembly is either less interested in peace than we thought or someone has a vested interest in making it appear that way.” (Q538)
      That someone else set it up is only his suspicion: the Assembly did send them (Q529). He never dies (Q522), so he's always there.
+4. The cargo: "They deliver it successfully" (Q539). That closes the chapter. TK: whether the delivery is shown or only told.
 
 ## How the attack fits the map as it is (checked 2027-01-01, nothing changed)
 
@@ -67,16 +68,20 @@ Since that ends the battle, reinforcements need no rule of their own for stoppin
 
 Nick has said he dislikes reinforcement spam, so few per wave, and fliers only from one side.
 
-## Open
+## What it still needs from Nick before it can be built
 
-- What the company does with the cargo (Q539).
-- Whether Hedron also says his second sentence when Waldrada is there.
+1. The title. "The grain fleet" can stay if the food is grain, though the boats carry weapons and wood too.
+2. Where the boats sail from and to. The old draft sails from Thessala. The chapter's pin on the world map is an inland river crossing.
+3. Who answers the captain if Ricberta has died, and who reacts if Jost and Kest are both gone.
+4. Whether Hedron also says his second sentence over the badge when Waldrada is there.
+5. Whether the delivery is a scene. If it is: who takes the cargo, and does Filus pay there?
+6. Whether the 8,000 is gold or crowns (Q525).
+
+Claude can draft the rest: Lochlan's weapon and stats, the archer, the fliers and how many.
+
+## Open, but it can be built without these
+
 - Whether Lochlan's people were serving sailors in disguise or former ones. The draft canon gives the Assembly no fleet of its own.
 - Why hired privateers would carry Assembly badges: careless, or planted.
-- Who answers the captain if Ricberta has died.
-- Whether anyone says outright that it's for an army. The captain only hints (Q531).
 - Who made the weapons.
-- The captain's name, and his town.
-- Where the boats sail from and to. The old draft sails from Thessala. The chapter's pin on the world map is an inland river crossing.
-- The title. "The grain fleet" can stay if the food is grain, though the boats carry weapons and wood too.
-- Whether the food reaches the army, and what the company does once they know.
+- The captain's name and his town, and whether he says that the ship could feed it for a month (Q530).

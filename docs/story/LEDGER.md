@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 539. Move a question to "Answers" when Nick answers it.
+Next number: 541. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters, Pambo's scene included, until the story gets there.
 
-- **Q539.** Chapter 5: what does the company do with the cargo?
+- **Q540.** Chapter 7: why does the company go to the Stranded Harbour? See `docs/design/CHAPTER_7_PLAN.md`.
 - Chapter 5: does Hedron also say his second sentence (Q538) when Waldrada is there, so every player hears it?
 - Chapter 5: were Lochlan's people serving Assembly sailors in disguise, which breaks the peace, or former ones (Q538)? Canon has no terms for the peace yet.
 - The Assembly has a Naval Second Division (Q538), but the workbook's draft says it has "no fleet and no shipwrights" and hires ships. Are they soldiers who fight from hired ships?
@@ -3010,6 +3010,14 @@ Asked which weapon:
 > “Interesting accoutrements for our seafaring friends here. The Assembly is either less interested in peace than we thought or someone has a vested interest in making it appear that way.”
 
 *Note:* that someone else set it up is only Hedron's suspicion. In canon the Assembly sent them (Q529).
+
+### Q539: the cargo (2027-01-01)
+
+*What does the company do with the cargo?*
+
+> They deliver it successfully; time to make coherent narrative to start the next chapter
+
+*Note:* so the food, weapons and wood reach Filus's army, and that closes chapter 5's story. The next main chapter is 7, the Stranded Harbour.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
