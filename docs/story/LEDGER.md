@@ -11,18 +11,21 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 562. Move a question to "Answers" when Nick answers it.
+Next number: 568. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q561.** His Lake: how is Pintra martyred, as the company sees it (Q558)?
+- **Q567.** His Lake: how does the company get from talking with Pambo into the soul trial?
+- **Q564, wording.** What replaces "Team"? He wants it gone and hasn't picked a word. Cutting it has been suggested.
+- **Q563, wording.** Is "to guide you and understand this place" as he wants it? Asked. It stays until he says.
+- Who in the company first works out that Pambo is the Venerated (Q439), and what gives it away?
+- His Lake: does the talk with Pambo (Q441 to Q444, Q556) come before the trial, with this after it? Claude's reading.
 - His Lake: is "Thank you" Pintra's line (Q560)? Claude's reading; he may have been thanking Claude.
-- His Lake: was Pintra already condemned once, when the Venerated saved them (Q387)? "Evading a lawful death" (Q559) implies it.
+- His Lake: was Pintra already condemned once, when the Venerated saved him (Q387)? "Evading a lawful death" (Q559) implies it.
 - His Lake: does "refusing to name an accomplice" (Q559) mean the Venerated? If so, the head can't say it, or the company learns too early that he was hidden alive (Q439).
 - His Lake: who condemned Pintra (Q558)?
 - His Lake: which church is the one in the charge (Q559)? The old one that held the realm together ends about ninety years ago in the workbook, just as the Venerated appears.
-- What are Pintra's pronouns? They, until he says.
 - His Lake: when is this? Is the Venerated seen in it at all, or already gone (Q557, Q558)?
 - His Lake: may the trial's map rules be built, as an exception to the freeze (Q558)?
 - His Lake: who is being tested, and what does winning mean (Q557)? In the Hierophant's trial the souls are released (Q191).
@@ -3254,6 +3257,57 @@ approved. The reason given for keeping the church charge was wrong: the Continui
 > Thank you
 
 *Note:* Claude's reading is that this is Pintra's line when the door opens. He may only have been thanking Claude. It stays marked until he goes on from it.
+
+### Q561: Pintra's death (2027-01-01)
+
+*How is Pintra martyred, and what does the company see?*
+
+> Well do number 2; a pillar rises from the earth, Pintra falls from it, and then the pillar crumbles and buries him
+
+*Note:* "number 2" is the option of characters moving on the map during scenes, which he wants built (a separate piece of work). Pintra is he from here on.
+Who raises the pillar isn't said. The Hierophant is also buried (Q181).
+
+### Q562: the pillar's cause (2027-01-01)
+
+*Who, or what, raises the pillar?*
+
+> It's supernatural, it doesn't need explaining
+
+*Note:* closed. Nobody in the game explains it, and he isn't to be asked again.
+
+### Q563: Pambo after the trial (2027-01-01)
+
+*When the company is back on the island, what is said first, and who says it?*
+
+> Pambo says “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere “
+
+*Note:* he sends them away. For the scene after the battle. The wording is left alone; he has been asked about "to guide you and understand this place".
+
+### Q564: the Avatar answers Pambo (2027-01-01)
+
+*Who answers Pambo, and what do they say?*
+
+> The Avatar- I see. I don't know if understand is the word, but certainly feel something. Team I think we've seen enough here by any reckoning. We ship off tomorrow.
+
+*Note:* the first two sentences are to Pambo, the rest to the company. They sail the next day, so there's one evening left; Claude puts the villagers' talk (Q439,
+Q440) there. His wording, settled under Q565: "Team" goes (TK what replaces it), and the clipped "I" is
+deliberate.
+
+### Q565: the first villager on Pambo (2027-01-01)
+
+*That evening on Pelagos, what does a villager say about Pambo?*
+
+> We should replace Team, and I did clip the I. One villager says, “whatever you believe yourself capable of, Pambo believes in you tenfold”
+
+*Note:* the first sentence settles Q564's wording. The villager has no name. The line isn't one of the Q440 clues; it's closest to how he pushes people's thoughts.
+
+### Q566: the second villager on Pambo (2027-01-01)
+
+*What odd thing has a second villager noticed about Pambo?*
+
+> We used to keep cats on our fishing boats, but they all seemed to find their way to Pambo.
+
+*Note:* plants the clue that "animals seem oddly charmed by him" (Q440). The villager has no name. Claude's reading: this is the chapter's last scene.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

@@ -67,7 +67,7 @@ Claude's suggestion, not confirmed: three heads have a boss standing on them, an
   heads would be seven boss fights, which is too many. Check it with the auto-player once it's built; it doesn't know how to use heads, so it would have to learn.
 
 - "Refusing to name an accomplice" is about the Venerated, who was hidden alive (Q403). The head mustn't say who, or the company learns it too early (Q439).
-- "Evading a lawful death" points to the blood that saved Pintra (Q387). It implies Pintra was already condemned when he saved them, which canon doesn't say.
+- "Evading a lawful death" points to the blood that saved Pintra (Q387). It implies Pintra was already condemned when the Venerated saved him, which canon doesn't say.
 
 The full lines the heads say are `TK: how does each head put its charge?`
 
@@ -76,24 +76,74 @@ Claude's notes for the map, not Nick's: put the heads at different distances, th
 ## When the door opens
 
 - Pintra says: "Thank you" (Q560). **Claude's reading, not confirmed:** Nick may only have been thanking Claude.
-- Then "you see the saint martyred anyway" (Q558). How is open (Q561).
+- Then "you see the saint martyred anyway" (Q558): "a pillar rises from the earth, Pintra falls from it, and then the pillar crumbles and buries him" (Q561).
 
 What canon says about executions: almost nothing, and nothing from Pintra's time.
 
 - Maren's gang "was hanged" (Q398), in the present.
-- The Hierophant can be executed after his trial in Act 3. The workbook doesn't show how; its model is Jan Hus, who was burned. If Pintra burns as well, the two will
-  echo each other, so that should be on purpose.
-- Chapter 7 has the sea demon's drowned temple just before this, so a drowning would repeat its water.
+- The Hierophant can be executed after his trial in Act 3. The workbook doesn't show how; its model is Jan Hus, who was burned.
 
-What limits it in the game: it plays as a scene after the battle, in text with portraits and one painted backdrop, with no moving figures. One strong
-still image carries it best. The image would be a brief for Antigravity. Who else is there, and whether the company can try to stop it, is Nick's.
+How it's shown: Nick asked for characters who move on the map during scenes ("do number 2", Q561). That's being built separately. This scene needs it to show a
+pillar rising from a tile with Pintra on it, a fall, and the pillar coming down on him. The pillar and its rubble are art for Antigravity.
+
+The pillar: "It's supernatural, it doesn't need explaining" (Q562). Closed. Nobody in the game explains it, and no scene should hint at a cause.
+
+Echoes to know about: the Hierophant is "buried alive by what appears to be an avalanche" (Q181), so he and Pintra are both buried by the earth. And the lake's
+old reward, Svyatogor's Grip, is named for a giant the earth couldn't bear.
+
+## Back on the island with Pambo
+
+- Pambo speaks first: “I believe you have seen enough to guide you and understand this place; you will find your time more precious elsewhere” (Q563). The wording is left alone; he has been asked about it.
+- The Avatar answers, then turns to the company: “I see. I don't know if understand is the word, but certainly feel something.” [TK: what the Avatar calls the company, if anything] “I think we've seen enough here by any reckoning. We ship off tomorrow.” (Q564). "Team" is to be replaced; the clipped "I" before "certainly" is deliberate (Q565).
+- So there is one evening left before they sail.
+
+Claude's reading of the order, not confirmed: the talk (Q441 to Q556) comes before the trial, and a short scene with him follows it. The draft has the whole talk after
+the battle. The game can play scenes on both sides of a battle, so either works.
+
+What Pambo can't give away yet, because the company only works it out after leaving the islands (Q439):
+
+- That he's the Venerated (Q438), or that the Venerated is alive.
+- That Pintra was his disciple, that he bled for him (Q387), or that he's the accomplice Pintra wouldn't name (Q559).
+- His wrists and throat, which he keeps covered (Q440).
+- So he can't correct a detail of the trial, say Pintra's name as a friend would, or grieve more than a hermit would. The player may notice that he says too little.
+
+How it could end: nothing in canon fixes a parting. What it has to leave in place:
+
+- The villagers of Pelagos still have to be talked to for the clues (Q439, Q440). Pambo is sending the company away, so that fits either before they reach him or on
+  the way out. The lines aren't written, and nothing lets the player talk to villagers yet: the smallest version is a scene.
+- After that, nothing of Nick's is set on the islands. They work out who he is only when "the sanctification is about to occur" (Q439), which is on the Enlightened
+  One's road, in Act 3. On other roads they may never know. Who works it out isn't said.
+- The company came to learn why some hermits are calm (Q555). He has only said "I can only assume" (Q556).
+- If the company slew the Karkadann, the shining bird nests near him (Q437).
+- The next main chapter on the Diadem's road is Vashti Gate.
+
+## The last evening, on Pelagos
+
+- First villager: “whatever you believe yourself capable of, Pambo believes in you tenfold” (Q565).
+- Second villager: “We used to keep cats on our fishing boats, but they all seemed to find their way to Pambo.” (Q566). It plants the animals clue.
+- Claude's reading, not confirmed: the chapter ends here. The sleeves, and how few remember a time before him, aren't planted yet.
+
+Claude's placing, not confirmed: the villagers talk about Pambo here. Pelagos is a fishing village on the next island; "the saint lives on the next island and they
+feed him" (workbook). So they know him by bringing him food.
+
+| Clue (Q440) | Could a villager know it? | Risk of giving him away |
+|---|---|---|
+| Long sleeves over his wrists and throat, in the heat | Yes, they see him often | Low as an odd habit. High if anyone mentions scars or a wound |
+| Few remember a time before him, and he doesn't look native | Yes, the oldest best of all | Low if vague. High if anyone says what year he came, that he came hurt, or who brought him |
+| He speaks in riddles and pushes people's thoughts to the furthest conclusion | Yes | Low |
+| Animals are oddly charmed by him | Yes, fishers would notice | Low |
+| His presence feels vaguely narcotic | Nick gives this one to the party, not the villagers | Low. Better felt by the company than told to them |
+
+Too early from anyone here: scars, a wound, how or when he arrived, who hid him (Q403), the Venerated's name beside his, or Pintra's.
+
+The soul trial comes just before this, so "wrists" is already a little riskier: the Venerated slashed his wrist to save Pintra (Q387), if the company knows that story.
 
 ## Pintra, the saint (Q559)
 
 - A disciple of the Venerated, later made a saint by the Continuing Word, in the Drowned March (Q388).
 - The Venerated "supposedly slashed his wrist to use his blood to save a disciple" (Q387). "Supposedly": the story is told, not confirmed.
 - That blood, turned to crystal, is in the Reliquary Sword (Q386).
-- Nothing says how, when or where Pintra died, whether Pintra was martyred, or Pintra's pronouns (they, until he says).
+- He is he (Q561). Before this chapter, canon didn't say how, when or where he died.
 - The Continuing Word rebaptises the dead by name (Q58). Rebaptism "is something of a curse": it makes the soul's trial harder. So a saint of theirs could well still
   be on trial. Claude's link, not Nick's.
 
@@ -117,6 +167,14 @@ What canon says about soul trials, all Nick's:
 - The one trial with a story is the Hierophant's: touching the flame "transports you to the underworld", and the company fights the souls of the thieves who believed
   him (Q181, Q186). Beaten, "They're released to the cycle" (Q191). It isn't built, and it has no chapter in the workbook.
 
+### Getting in (Q567, open)
+
+- Canon has two ways: the trials are "visible via temporary portals" (Q70), which nobody is said to open, and touching the flame where the Hierophant died, which
+  "transports you to the underworld" (Q181).
+- The only ones seen using a portal on their own account are demons: Haagenti with the old monk (Q293) and Forneus (Q550).
+- So if Pambo opens one with his own hands, he looks like a god or a demon, which is too much too early (Q439). If a portal is simply there, or he only knows where to
+  look, he stays a hermit. Nothing in canon puts Pintra's death, or anything of his, on the island.
+
 What the game has:
 
 - No soul trial exists in the game. "The Kaisareia Trial" (chapter 32) is a court case played as a choice on a screen, not a battle.
@@ -134,6 +192,23 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
   shallows, trees, walls and indoor halls all exist, so a shrine can be laid out now.
 - Looks: the painter has three palettes (balkan, maghreb, cave). White stone with green growing over it would need a new one, which is a brief for Antigravity.
 - Chapter 7 is also an old temple with water. Keep them apart: that one is dark, flooded and under the sea; this one is pale, still and open to the sky.
+
+## Before it can be built
+
+From Nick:
+
+- How they get in (Q567).
+- Yes or no to the one new rule: heads that each speak once, and a door that opens after the last.
+- Who the player fights, and whether the company itself goes in or the player takes over people from the Venerated's time.
+- What each head says.
+- What the company gains, since Pintra dies anyway.
+- Small: what replaces "Team" (Q564), whether "Thank you" is Pintra's (Q560), and the Assembly road's reason to come.
+
+From Claude, once those are settled: a new map to replace the old battle, the enemies and their levels, a new home for the two axes the old battle drops, the scenes
+before and after, and tests. The Ash Ascetic class is unlocked by this map, so that has to carry over.
+
+From elsewhere: characters who move during scenes (being built separately), and art from Antigravity for the shrine, the heads, the door and the pillar. Plain stand-ins
+work until then.
 
 ## What is drafted
 
@@ -154,7 +229,10 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 ## Open
 
 - Whether "Thank you" is Pintra's line (Q560).
-- How Pintra is martyred (Q561), and who condemned them.
+- Who condemned Pintra.
+- What replaces "Team" in the Avatar's order (Q564).
+- How the company gets from the talk into the trial (Q567).
+- Who works out that he's the Venerated (Q439).
 - Which church the second charge means (see below).
 - When it happens, and whether the Venerated is seen.
 - What the company gains, since the saint dies anyway.
@@ -164,4 +242,4 @@ before she gives her blessing. Don't take its people, layout, traps or puzzles.
 - Why the company goes on the Assembly's road, which never plays The Stranded Harbour.
 - How the company notices that the calm hermits orbit Pambo.
 - Whether they ever get their answer about the calm hermits.
-- What the villagers of Pelagos say (the clues as lines).
+- Whether the other clues (the sleeves, how long he's been there) get a villager's line too.
