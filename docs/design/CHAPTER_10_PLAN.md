@@ -234,13 +234,13 @@ Nick's: they involve a demon, and what comes out is "something like super soldie
 
 | Demon | In the Goetia | In the game now | Fit |
 |---|---|---|---|
-| Marbas (the coordinator's pick, provisional) | Causes and cures diseases, teaches mechanical arts, changes men into other shapes. First appears as a great lion | The apothecary town in the Assembly's lands: "cure and plague in one hand". An ordinary enemy in chapter 32 | Best. The only one who covers soldiers remade, and a plague |
+| Marbas (the coordinator's pick, provisional) | Causes and cures diseases, teaches mechanical arts, changes men into other shapes. First appears as a great lion | No place: taken off the apothecary town on 2027-01-02, after Nick asked. An ordinary enemy in chapter 32 | Best. The only one who covers soldiers remade, and a plague |
 | Eligos | A knight. Knows wars and how soldiers will meet. Wins the love of lords | Already the demon of Vashti gate: "the knower of wars and the favour of lords". An ordinary enemy in chapter 34 | Best for the lords and the place. Doesn't change anyone |
 | Halphas | Appears as a dove. Arms towers and sends men of war where they're needed | No place yet. An ordinary enemy in chapter 34 | Soldiers and doves (the Dove Colony is nearby), but no remaking |
 | Sabnock | An armed lion. Gives wounds that rot | The salt ford | Horror, but not soldiers |
 
-- **Marbas isn't free, but the overlap helps.** The plague "took half" of the apothecary town (workbook), and nobody in Vashti is sick (Q573). One demon who causes and cures could be behind both. It's a
-  suggestion, and it would say something about where the plague comes from, which nobody has decided.
+- **Marbas is free now.** He was the drafted demon of the apothecary town in the Assembly's lands, on the world map only. Samigina, who "gives an account of dead souls", stands in there (DRAFTED).
+- A demon who causes and cures disease could explain why nobody in Vashti is sick (Q573). It's a suggestion, and it would say something about where the plague comes from, which nobody has decided.
 - Both are met again on the Enlightened One's road (chapters 32 and 34). If he matters here, that meeting could be more than an ordinary fight.
 - **What a demon takes.** One bargain is settled. Haagenti took the old monk's "soul, and all the wisdom he gained with it" (Q291), on the monk's death. So a second demon should want something else. Demons live on
   belief (Q27), and they were bound in Sargath's book and want out (Q323, Q324).

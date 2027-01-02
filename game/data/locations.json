@@ -163,9 +163,9 @@
     "what_the_ground_is_for": "three streets of different widths; a preacher converting one a turn",
     "map_x": 350,
     "map_y": 170,
-    "patron_id": "pat_05",
+    "patron_id": "pat_04",
     "patron_side": "balanced",
-    "patron_note": "the apothecary town: cure and plague in one hand"
+    "patron_note": "a town half lost to the plague: the one who answers for the dead"
   },
   {
     "location_id": "loc_chapterhouse",
