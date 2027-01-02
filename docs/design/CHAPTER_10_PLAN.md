@@ -24,7 +24,8 @@ What is Nick's:
 - The experiments: “We should relate it to a demon and take advantage of this setting. The outcome should be something like super soldiers, but you're right to avoid Lysithea cliches” (Q591).
 - The demon: “Marbas wants to concentrate power in his acolyte, Ahas.” (Q592). So Marbas is the demon, and Ahas serves him.
 - What Ahas wants to do with the power: “Secede” (Q593).
-- What happened to the last men the king sent is asked again (Q590).
+- The last men the king sent: “Killed in the experiments” (Q590).
+- Who in the company answers Ahas's insult, and what they say, is asked (Q594).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -266,6 +267,16 @@ strength feeds Ahas.
 | World map | Vashti's gate has Eligos's seal, and the Buried Works Naberius's | One of them should be Marbas's, which also hints at it early. To decide |
 | Chapter 32 | Marbas is an ordinary enemy | He could know the company |
 
+### The king's last men (Q590; notes, nothing changed)
+
+- **The clash.** The experiments must be recent or still going. The Buried Works draft has them long over: the building is "sealed off and half-collapsed", the shrine above it was cleansed "years ago", and only
+  records are left. Simplest ways out, for Nick to choose between later: the work moved somewhere else, such as under the "secure palace", and the Buried Works is the old site; or the building isn't sealed at all.
+- **The workbook's grievance still holds.** The lords "hosted the experiments and still hold office" (workbook) is about the past. The Unstained may know only about the old ones.
+- **Provisional, the coordinator's readings:** Ahas let the company in because he wants them next, and "productive" is a double meaning. Both would answer why a man who means to secede opens his gate.
+- **Being changed can kill.** So super soldiers are the ones who lived.
+- **Nobody warned them.** Valon didn't mention an earlier party. Either the crown doesn't know they're dead, or it knows and sent more.
+- **The company doesn't know any of this yet**, and neither does the player. When they find out is open. It can't be only in the Buried Works, which can be skipped.
+
 ### Ahas wants to secede (Q593; checked against Act 2, nothing changed)
 
 - **It fits what's written.** "The land of Vashti" (Q584), his contempt for "the king's men" (Q589) and a town that shuts its gate all read as a place already half gone. Super soldiers are how a small land stands up to a crown.
@@ -343,7 +354,6 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What happened to the last men the king sent? (Q590)
 - Are the killers the faith itself or a fringe it disowns?
 - Memuc's apology in his own words (TK). Is "the nation" the Diadem or Vashti? (Q587)
 - Is he the lords' man, and is the palace theirs?
@@ -357,6 +367,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Should Valon mention the refuge?
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- Why does Ahas let the king's men in, if he means to secede?
+- Who in the company answers Ahas's insult, and what do they say? (Q594)
+- Why does Ahas let the king's men in? Is it to use them next (the coordinator's reading)?
+- When does the company learn what happened to the last men? Did the crown know?
 - Who was changed, when, and are any of them still there? Does their strength feed Ahas?
 - Do Memuc, the other lords and the king know?

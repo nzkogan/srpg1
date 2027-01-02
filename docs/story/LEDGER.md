@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 594. Move a question to "Answers" when Nick answers it.
+Next number: 595. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q590.** Chapter 10: what happened to the last men the king sent to Vashti? (Asked again now that Q591 to Q593 are settled.)
+- **Q594.** Chapter 10: who in the company answers Lord Ahas's insult, and what do they say?
+- Does the king, or Valon, know that the last men died (Q590)? Valon didn't warn the company. And when does the company find out?
 - Chapter 10: why would Ahas let the king's men in at all, if he means to secede (Q593)?
 - The experiments (Q591, Q592): who was changed, when, and whether the soldiers' strength feeds Ahas (the coordinator's reading). Why does Marbas want the power in one man?
 - Who is the Diadem's king? Q589 is the first mention of a living one, and he has no name.
@@ -3527,6 +3528,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Lord Ahas is in the palace. His greeting is not warm. “What have you brought before me today Memuc? Oh, the king's men, surely as productive as the last.”
 
 *Note:* the first of Vashti's lords with a name, and he. The name is free in canon. Possible sources, not confirmed: Ahasuerus, Queen Vashti's king in the Book of Esther, or Ahaz, the king of Judah who shut the doors of the temple (2 Chronicles 28:24). "The king" fits: the Diadem is a crowned succession with a royal family (Q486), but this is the first living king anyone mentions. No earlier party to Vashti is in canon, so "the last" is new, and Valon didn't mention them (Q576).
+
+### Q590: the king's last men (2027-01-02)
+
+*What happened to the last men the king sent to Vashti?*
+
+> Killed in the experiments
+
+*Note:* answered after Q591 to Q593. So the experiments are recent, or still going. That clashes with the old draft of the Buried Works, a sealed, half-collapsed building with a shrine on top. The coordinator's readings, not his: Ahas let the company in because he wants them as the next subjects, and "productive" (Q589) is a double meaning.
 
 ### Q591: the experiments under Vashti (2027-01-02)
 
