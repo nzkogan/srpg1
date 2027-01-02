@@ -16,8 +16,8 @@ Next number: 594. Move a question to "Answers" when Nick answers it.
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q593.** What does Ahas want to do with the power Marbas is giving him?
-- **Q590.** Chapter 10: what happened to the last men the king sent to Vashti? Parked until the experiments are settled.
+- **Q590.** Chapter 10: what happened to the last men the king sent to Vashti? (Asked again now that Q591 to Q593 are settled.)
+- Chapter 10: why would Ahas let the king's men in at all, if he means to secede (Q593)?
 - The experiments (Q591, Q592): who was changed, when, and whether the soldiers' strength feeds Ahas (the coordinator's reading). Why does Marbas want the power in one man?
 - Who is the Diadem's king? Q589 is the first mention of a living one, and he has no name.
 - Are the killers at the gate the Unstained's own fighters, or a violent fringe the rest of the faith disowns? The workbook says to make this choice on purpose.
@@ -3543,6 +3543,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Marbas wants to concentrate power in his acolyte, Ahas.
 
 *Note:* settles Marbas as the demon under Vashti and Ahas as his acolyte. The reading that the remade soldiers' strength feeds Ahas is the coordinator's, not his. Other acolytes in canon: the ones who made the demon accessories (Q380), and the one the Hierophant's trial mirrors, who is Samigina's (Q83 to Q86).
+
+### Q593: what Ahas wants (2027-01-02)
+
+*What does Ahas want to do with the power?*
+
+> Secede
+
+*Note:* read as Vashti leaving the Diadem. It fits "the land of Vashti" (Q584) and Ahas's contempt for "the king's men" (Q589), and makes it likelier that Memuc's "nation" (Q587) is Vashti, though he hasn't said so.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

@@ -23,7 +23,8 @@ What is Nick's:
 - In the palace: “Lord Ahas is in the palace. His greeting is not warm.” He says: “What have you brought before me today Memuc? Oh, the king's men, surely as productive as the last.” (Q589).
 - The experiments: “We should relate it to a demon and take advantage of this setting. The outcome should be something like super soldiers, but you're right to avoid Lysithea cliches” (Q591).
 - The demon: “Marbas wants to concentrate power in his acolyte, Ahas.” (Q592). So Marbas is the demon, and Ahas serves him.
-- What Ahas wants to do with the power is asked (Q593). What happened to the last men the king sent (Q590) is parked until this is settled.
+- What Ahas wants to do with the power: “Secede” (Q593).
+- What happened to the last men the king sent is asked again (Q590).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -265,6 +266,18 @@ strength feeds Ahas.
 | World map | Vashti's gate has Eligos's seal, and the Buried Works Naberius's | One of them should be Marbas's, which also hints at it early. To decide |
 | Chapter 32 | Marbas is an ordinary enemy | He could know the company |
 
+### Ahas wants to secede (Q593; checked against Act 2, nothing changed)
+
+- **It fits what's written.** "The land of Vashti" (Q584), his contempt for "the king's men" (Q589) and a town that shuts its gate all read as a place already half gone. Super soldiers are how a small land stands up to a crown.
+- **It fixes the occupation.** The draft never says why the Diadem holds the town in chapters 12 and 13. A rebel lord is a plain reason. It starts as putting down a revolt, and turns into an occupation if the soldiers don't go home.
+- **It gives Waldrada a better reason to leave, if she does** (parked until chapter 12). She's from the Assembly, and she "serves the state that beat her country" (workbook). Here the Diadem breaks another
+  land that wanted out. What blurs it is Ahas: he's a villain with a demon, so stopping him is right. Her objection has to be to what the Diadem does after he falls.
+- **It makes the enemy in chapters 12 and 13 Vashti's own**, not the Assembly's, as the workbook lists. The Assembly would gain from a secession, so it could be quietly helping. Nobody has said so.
+- **Three sides in one town.** The crown wants it, Ahas wants out, and the Unstained hate the lords. The Unstained might want out of the Diadem too, and still not want Ahas.
+- **What doesn't fit yet.** Valon thinks the lords are "amenable", and Ahas let the king's men in. Either he wants something from them (time, hostages, terms, or men to remake), or the invitation wasn't his idea.
+- **History.** In 398 Gildo, who governed Roman Africa and its grain, revolted against the emperor together with Optatus, a Donatist bishop. It failed, and he died. There, the lord and the faithful rose up
+  together. Here the lord wants out and the faithful hate him, which is a real turn on it. Sources: https://en.wikipedia.org/wiki/Gildonic_War and https://en.wikipedia.org/wiki/Optatus_of_Thamugadai
+
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
@@ -330,7 +343,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What happened to the last men the king sent? (Q590, parked)
+- What happened to the last men the king sent? (Q590)
 - Are the killers the faith itself or a fringe it disowns?
 - Memuc's apology in his own words (TK). Is "the nation" the Diadem or Vashti? (Q587)
 - Is he the lords' man, and is the palace theirs?
@@ -344,6 +357,6 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Should Valon mention the refuge?
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- What does Ahas want to do with the power? (Q593)
+- Why does Ahas let the king's men in, if he means to secede?
 - Who was changed, when, and are any of them still there? Does their strength feed Ahas?
 - Do Memuc, the other lords and the king know?
