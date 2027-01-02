@@ -25,7 +25,8 @@ What is Nick's:
 - The demon: “Marbas wants to concentrate power in his acolyte, Ahas.” (Q592). So Marbas is the demon, and Ahas serves him.
 - What Ahas wants to do with the power: “Secede” (Q593).
 - The last men the king sent: “Killed in the experiments” (Q590).
-- Who in the company answers Ahas's insult, and what they say, is asked (Q594).
+- The Avatar answers: “thank you for your time lord Ahas. We come on behalf of General Valon and our nation at large to seek your support; families to the west are torn in half, those with plague and those without -” Ahas interrupts: “and you want to dump the not quite sick on my doorstep.” (Q594).
+- Whether he takes the people in, and on what terms, is asked (Q595).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -277,6 +278,14 @@ strength feeds Ahas.
 - **Nobody warned them.** Valon didn't mention an earlier party. Either the crown doesn't know they're dead, or it knows and sent more.
 - **The company doesn't know any of this yet**, and neither does the player. When they find out is open. It can't be only in the Buried Works, which can be skipped.
 
+### The Avatar's answer (Q594; notes)
+
+- "Families to the west" fits the map. Vashti is the easternmost town the Diadem has, and everywhere canon puts the plague is west of it: the capital, Buko on the grain road, and the Assembly's lands in the north-west.
+- **The refuge is out in the open.** Valon's speech never mentions it (Q576). The Avatar knows the order here, so Valon's scene could stay as it is, with the full order understood to have been given.
+- **"The not quite sick"** is the weak point of a refuge "for the healthy" (Q574): nobody can be sure who is healthy. It's a fair worry, from the wrong man.
+- **Two nations.** The Avatar's "our nation at large" is the Diadem and seems to include Vashti. Memuc's "nation" (Q587) may not.
+- **He needs people.** If the coordinator's reading holds (Q590), healthy people sent to his door are what the experiments need. So he insults the offer while it suits him, and the Avatar would be delivering them. Not decided.
+
 ### Ahas wants to secede (Q593; checked against Act 2, nothing changed)
 
 - **It fits what's written.** "The land of Vashti" (Q584), his contempt for "the king's men" (Q589) and a town that shuts its gate all read as a place already half gone. Super soldiers are how a small land stands up to a crown.
@@ -364,10 +373,10 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Who tells Eunice about the cure, in the B support talk? None of her support talks is written.
 - Parked until chapter 12: does Waldrada leave at all?
 - Who asks Eunice about the sick?
-- Should Valon mention the refuge?
+- Should Valon mention the refuge? (The Avatar does, in Q594.)
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- Who in the company answers Ahas's insult, and what do they say? (Q594)
+- Does Ahas take the people in, and on what terms? (Q595)
 - Why does Ahas let the king's men in? Is it to use them next (the coordinator's reading)?
 - When does the company learn what happened to the last men? Did the crown know?
 - Who was changed, when, and are any of them still there? Does their strength feed Ahas?

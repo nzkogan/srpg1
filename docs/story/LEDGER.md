@@ -11,12 +11,12 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 595. Move a question to "Answers" when Nick answers it.
+Next number: 596. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q594.** Chapter 10: who in the company answers Lord Ahas's insult, and what do they say?
+- **Q595.** Chapter 10: does Lord Ahas take the people in, and on what terms?
 - Does the king, or Valon, know that the last men died (Q590)? Valon didn't warn the company. And when does the company find out?
 - Chapter 10: why would Ahas let the king's men in at all, if he means to secede (Q593)?
 - The experiments (Q591, Q592): who was changed, when, and whether the soldiers' strength feeds Ahas (the coordinator's reading). Why does Marbas want the power in one man?
@@ -3560,6 +3560,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Secede
 
 *Note:* read as Vashti leaving the Diadem. It fits "the land of Vashti" (Q584) and Ahas's contempt for "the king's men" (Q589), and makes it likelier that Memuc's "nation" (Q587) is Vashti, though he hasn't said so.
+
+### Q594: the Avatar and Ahas (2027-01-02)
+
+*Who in the company answers Lord Ahas's insult, and what do they say?*
+
+> The Avatar says “thank you for your time lord Ahas. We come on behalf of General Valon and our nation at large to seek your support; families to the west are torn in half, those with plague and those without -“. Ahas interrupts “and you want to dump the not quite sick on my doorstep. “
+
+*Note:* the first time anyone in the story speaks of the refuge (Q574), so the company knew of it. "Our nation" is the Diadem here. "Families to the west" fits the map. Vashti is the easternmost town the Diadem has, and everywhere canon puts the plague is west of it: the capital, Buko on the grain road, and the Assembly's lands in the north-west.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
