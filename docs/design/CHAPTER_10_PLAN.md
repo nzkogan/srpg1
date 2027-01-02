@@ -27,7 +27,8 @@ What is Nick's:
 - The last men the king sent: “Killed in the experiments” (Q590).
 - The Avatar answers: “thank you for your time lord Ahas. We come on behalf of General Valon and our nation at large to seek your support; families to the west are torn in half, those with plague and those without -” Ahas interrupts: “and you want to dump the not quite sick on my doorstep.” (Q594).
 - Ahas's terms: “For this, generous offering the crown presupposes I believe I am due, maybe, a small service, yes? You seem like a group with real derring do after that performance at the Gate. Let your lord know that if I may borrow you to…heal my own land, than I can take on their survivors.” (Q595). "than" is waiting on him.
-- What the service is, is asked (Q596).
+- The service: “Ahas wants the squad to try to root out the fanatical sect” (Q596). Ahas's words for it are TK: how does he say it?
+- What the Avatar answers, and whether anyone objects, is asked (Q597).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -300,6 +301,16 @@ strength feeds Ahas.
 - "after that performance at the Gate": he saw it, or was told, and sent no help. Memuc's shame (Q588) and Ahas's praise don't quite match.
 - "borrow you" and "small service" are how a man speaks who plans to keep what he borrows. If the coordinator's reading holds (Q590), the company itself may be part of the price.
 
+### Rooting out the sect (Q596; SUGGESTIONS, not Nick's decision, nothing changed)
+
+- **Chapter 12 is the likely place.** The company fights the Unstained at their seat, in place of the lord's guards. It keeps the draft's title, its tie to the faith and its no-talking rule, which the lords' guards never
+  explained. Chapter 13 can then be the turn: the company learns the truth and defends the shrine.
+- **Before that, chapter 11.** "Let your lord know" (Q595) means the crown has to agree, and chapter 11 is where the crown gives its orders.
+- **The enemy list above changes with it.** In chapter 12 the Unstained, in chapter 13 Ahas's men.
+- **Who can object.** Only the Avatar and Hedron are sure to be in the room. Waldrada has the clearest reason, and Eunice came to treat people, but either could have fallen at the gate.
+- **The company has reason to agree.** They saw the diplomat clubbed to death (Q584). What they don't know is the rest.
+- **The price, plainly:** a safe home for the healthy, paid for by driving out a faith.
+
 ### Ahas wants to secede (Q593; checked against Act 2, nothing changed)
 
 - **It fits what's written.** "The land of Vashti" (Q584), his contempt for "the king's men" (Q589) and a town that shuts its gate all read as a place already half gone. Super soldiers are how a small land stands up to a crown.
@@ -390,7 +401,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Should Valon mention the refuge? (The Avatar does, in Q594.)
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- What is the "small service"? (Q596)
+- What does the Avatar answer, and does anyone object? (Q597)
+- Is the service chapter 12? (suggested)
 - Why does Ahas let the king's men in? Is it to use them next (the coordinator's reading)?
 - When does the company learn what happened to the last men? Did the crown know?
 - Who was changed, when, and are any of them still there? Does their strength feed Ahas?

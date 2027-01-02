@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 597. Move a question to "Answers" when Nick answers it.
+Next number: 598. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q596.** What is the "small service" Lord Ahas wants from the company?
+- **Q597.** What does the Avatar answer Ahas, and does anyone object?
+- Is rooting out the sect (Q596) chapter 12, with the company fighting the Unstained instead of the lord's guards? A suggestion, not his decision.
 - **Q595, one word.** "than I can take on": should it be "then"?
 - Does the king, or Valon, know that the last men died (Q590)? Valon didn't warn the company. And when does the company find out?
 - Chapter 10: why would Ahas let the king's men in at all, if he means to secede (Q593)?
@@ -3577,6 +3578,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Ahas: For this, generous offering the crown presupposes I believe I am due, maybe, a small service, yes? You seem like a group with real derring do after that performance at the Gate. Let your lord know that if I may borrow you to…heal my own land, than I can take on their survivors.
 
 *Note:* "than" stays as he wrote it until he answers. So it's yes, for a service, which isn't named. He knows how the company fought at the gate, though Memuc's men stayed inside (Q588).
+
+### Q596: the small service (2027-01-02)
+
+*What is the "small service" Ahas wants?*
+
+> Ahas wants the squad to try to root out the fanatical sect
+
+*Note:* a description, so Ahas's words for it are TK. Read as the Unstained. Chapter 12 is the likely place for it; that's a suggestion, not his decision.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
