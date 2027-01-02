@@ -11,14 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 593. Move a question to "Answers" when Nick answers it.
+Next number: 594. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q592.** The experiments under Vashti: what does the demon get in return?
+- **Q593.** What does Ahas want to do with the power Marbas is giving him?
 - **Q590.** Chapter 10: what happened to the last men the king sent to Vashti? Parked until the experiments are settled.
-- The experiments (Q591): which demon? Marbas is the coordinator's suggestion, provisional. Who ran them, who was changed, and when are all open.
+- The experiments (Q591, Q592): who was changed, when, and whether the soldiers' strength feeds Ahas (the coordinator's reading). Why does Marbas want the power in one man?
 - Who is the Diadem's king? Q589 is the first mention of a living one, and he has no name.
 - Are the killers at the gate the Unstained's own fighters, or a violent fringe the rest of the faith disowns? The workbook says to make this choice on purpose.
 - Chapter 10: Memuc's apology in his own words (TK; Q587 describes it). Is "the nation" the Diadem, or Vashti itself?
@@ -3535,6 +3535,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > We should relate it to a demon and take advantage of this setting. The outcome should be something like super soldiers, but you're right to avoid Lysithea cliches
 
 *Note:* his first words on the experiments; until now they came only from the workbook. The demon isn't chosen. "Lysithea" is a character in Fire Emblem: Three Houses, whose backstory is experiments in her family's house; an old workbook marker for Vashti had her name. Answered out of order: Q590 is parked.
+
+### Q592: what Marbas wants (2027-01-02)
+
+*What does the demon get in return?*
+
+> Marbas wants to concentrate power in his acolyte, Ahas.
+
+*Note:* settles Marbas as the demon under Vashti and Ahas as his acolyte. The reading that the remade soldiers' strength feeds Ahas is the coordinator's, not his. Other acolytes in canon: the ones who made the demon accessories (Q380), and the one the Hierophant's trial mirrors, who is Samigina's (Q83 to Q86).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

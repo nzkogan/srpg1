@@ -22,7 +22,8 @@ What is Nick's:
 - Why his soldiers never came out, in Memuc's words: “It is to my shame that men of my ranks are not as reliable as one would hope. Many have been persuaded by a growing regional faith, and we struggle to convince them otherwise.” (Q588).
 - In the palace: “Lord Ahas is in the palace. His greeting is not warm.” He says: “What have you brought before me today Memuc? Oh, the king's men, surely as productive as the last.” (Q589).
 - The experiments: “We should relate it to a demon and take advantage of this setting. The outcome should be something like super soldiers, but you're right to avoid Lysithea cliches” (Q591).
-- What the demon gets in return is asked (Q592). What happened to the last men the king sent (Q590) is parked until this is settled.
+- The demon: “Marbas wants to concentrate power in his acolyte, Ahas.” (Q592). So Marbas is the demon, and Ahas serves him.
+- What Ahas wants to do with the power is asked (Q593). What happened to the last men the king sent (Q590) is parked until this is settled.
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -226,27 +227,43 @@ Nick's: he's Vashti's military leader, he waits inside, and he takes them to "th
   diplomat's "land of Vashti" (Q584) and would matter when the Diadem moves in. Open. "Schism" is the right word for a split over faith, and "coarse" is a mild word for a murder.
 - He'd need a portrait and a row in the workbook. The walk to the palace can be a scene over a backdrop, with no map.
 
-### The experiments and their demon (Q591; the choice of demon is PROVISIONAL)
+### The experiments and their demon (Q591, Q592)
 
-Nick's: they involve a demon, and what comes out is "something like super soldiers". Nothing else is decided.
+Nick's: they involve a demon, and what comes out is "something like super soldiers". The demon is Marbas, who "wants to concentrate power in his acolyte, Ahas" (Q592). Provisional, the coordinator's reading: the remade soldiers'
+strength feeds Ahas.
 
-**Which demon.** Powers are from the Goetia (https://sacred-texts.com/grim/lks/lks05.htm). The places are the workbook's drafts, where each place on the map is tied to one of the 72.
+**How the demons compared.** Powers are from the Goetia (https://sacred-texts.com/grim/lks/lks05.htm). The places are the workbook's drafts, where each place on the map is tied to one of the 72.
 
 | Demon | In the Goetia | In the game now | Fit |
 |---|---|---|---|
-| Marbas (the coordinator's pick, provisional) | Causes and cures diseases, teaches mechanical arts, changes men into other shapes. First appears as a great lion | No place: taken off the apothecary town on 2027-01-02, after Nick asked. An ordinary enemy in chapter 32 | Best. The only one who covers soldiers remade, and a plague |
+| **Marbas** (chosen, Q592) | Causes and cures diseases, teaches mechanical arts, changes men into other shapes. First appears as a great lion | No place: taken off the apothecary town on 2027-01-02, after Nick asked. An ordinary enemy in chapter 32 | Best. The only one who covers soldiers remade, and a plague |
 | Eligos | A knight. Knows wars and how soldiers will meet. Wins the love of lords | Already the demon of Vashti gate: "the knower of wars and the favour of lords". An ordinary enemy in chapter 34 | Best for the lords and the place. Doesn't change anyone |
 | Halphas | Appears as a dove. Arms towers and sends men of war where they're needed | No place yet. An ordinary enemy in chapter 34 | Soldiers and doves (the Dove Colony is nearby), but no remaking |
 | Sabnock | An armed lion. Gives wounds that rot | The salt ford | Horror, but not soldiers |
 
-- **Marbas is free now.** He was the drafted demon of the apothecary town in the Assembly's lands, on the world map only. Samigina, who "gives an account of dead souls", stands in there (DRAFTED).
+- **Marbas is free now.** He was the drafted demon of the apothecary town in the Assembly's lands, on the world map only. Murmur, who makes the dead come and answer, stands in there (DRAFTED).
 - A demon who causes and cures disease could explain why nobody in Vashti is sick (Q573). It's a suggestion, and it would say something about where the plague comes from, which nobody has decided.
 - Both are met again on the Enlightened One's road (chapters 32 and 34). If he matters here, that meeting could be more than an ordinary fight.
+- **Acolytes in canon.** (1) "acolytes of the demons made the accessories" in Al-San's shop (Q380), nobody named. (2) The one the Hierophant's trial mirrors (Q83 to Q86), who serves Samigina and
+  whose "mission was to resurrect belief in an old demon". (3) The old monk, who made a pact with Haagenti (Q251, Q291), though he's never called an acolyte. So Ahas is the first acolyte with a name. Nothing clashes.
+  He could be one of the makers, and an accessory of Marbas's could be proof of it.
 - **What a demon takes.** One bargain is settled. Haagenti took the old monk's "soul, and all the wisdom he gained with it" (Q291), on the monk's death. So a second demon should want something else. Demons live on
   belief (Q27), and they were bound in Sargath's book and want out (Q323, Q324).
 - **Avoiding the Three Houses version:** not children of a noble house, not one survivor with two powers and a short life, not a secret cabal of mages.
 - **In battle:** no new rule is needed. An enemy can already carry a demon's seal, blessing and curse, with higher numbers.
 - The Buried Works already hides the records, so the proof has a place to be found.
+
+**What the drafts would need if Ahas is the real villain of Vashti** (a list only; nothing changed)
+
+| Draft | Today | What would change |
+|---|---|---|
+| Chapter 11, The Second Writ | Set at the muster field, not Vashti. Two unnamed captains with hired fighters | Nothing has to. The writ could be the order that sends soldiers to Vashti, and it would matter whether the crown knows about Ahas |
+| Chapter 12, The Unstained Seat | The company takes the town's seat from "the lord's household guard". Boss: an unnamed veteran, level 21. No talking, because it's the Unstained's map | The fight already has the right enemy. The boss becomes Memuc or Ahas, and his guards the remade soldiers. The title, the faith's name on the chapter and the no-talking rule would need another look |
+| Chapter 13, Re-Made Clean | The company defends a shrine being cleansed. The attackers are a mob of levies, with veterans and a mage | The biggest shift: the company would be protecting the Unstained's rite, so the killers at the gate become people it defends. The attackers become Ahas's men instead of a mob |
+| Both | The enemy is listed as the Assembly's. Waldrada leaves because the campaign becomes an occupation | The enemy should be the lords'. Removing Ahas gives the Diadem an excuse to stay, which could still be why she leaves (parked) |
+| The Buried Works | A side chapter that opens after Vashti Gate, on both roads. An unnamed overseer guards the records, and drops a book of the demon Astaroth's | It can be played before chapter 12 or skipped, so it can't be the only proof. An Assembly player may never have met Ahas. The overseer needs to be his, and the book could be Marbas's |
+| World map | Vashti's gate has Eligos's seal, and the Buried Works Naberius's | One of them should be Marbas's, which also hints at it early. To decide |
+| Chapter 32 | Marbas is an ordinary enemy | He could know the company |
 
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
@@ -327,5 +344,6 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Should Valon mention the refuge?
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- What does the demon get in return? (Q592) Which demon is it?
-- Who ran the experiments, who was changed, when, and are any of them still there?
+- What does Ahas want to do with the power? (Q593)
+- Who was changed, when, and are any of them still there? Does their strength feed Ahas?
+- Do Memuc, the other lords and the king know?
