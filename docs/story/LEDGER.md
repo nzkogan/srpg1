@@ -11,12 +11,14 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 591. Move a question to "Answers" when Nick answers it.
+Next number: 593. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q590.** Chapter 10: what happened to the last men the king sent to Vashti?
+- **Q592.** The experiments under Vashti: what does the demon get in return?
+- **Q590.** Chapter 10: what happened to the last men the king sent to Vashti? Parked until the experiments are settled.
+- The experiments (Q591): which demon? Marbas is the coordinator's suggestion, provisional. Who ran them, who was changed, and when are all open.
 - Who is the Diadem's king? Q589 is the first mention of a living one, and he has no name.
 - Are the killers at the gate the Unstained's own fighters, or a violent fringe the rest of the faith disowns? The workbook says to make this choice on purpose.
 - Chapter 10: Memuc's apology in his own words (TK; Q587 describes it). Is "the nation" the Diadem, or Vashti itself?
@@ -3525,6 +3527,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Lord Ahas is in the palace. His greeting is not warm. “What have you brought before me today Memuc? Oh, the king's men, surely as productive as the last.”
 
 *Note:* the first of Vashti's lords with a name, and he. The name is free in canon. Possible sources, not confirmed: Ahasuerus, Queen Vashti's king in the Book of Esther, or Ahaz, the king of Judah who shut the doors of the temple (2 Chronicles 28:24). "The king" fits: the Diadem is a crowned succession with a royal family (Q486), but this is the first living king anyone mentions. No earlier party to Vashti is in canon, so "the last" is new, and Valon didn't mention them (Q576).
+
+### Q591: the experiments under Vashti (2027-01-02)
+
+*What were the lords of Vashti letting happen under their town?*
+
+> We should relate it to a demon and take advantage of this setting. The outcome should be something like super soldiers, but you're right to avoid Lysithea cliches
+
+*Note:* his first words on the experiments; until now they came only from the workbook. The demon isn't chosen. "Lysithea" is a character in Fire Emblem: Three Houses, whose backstory is experiments in her family's house; an old workbook marker for Vashti had her name. Answered out of order: Q590 is parked.
 
 ### Q467: the Dragoon's mount (2026-12-28)
 

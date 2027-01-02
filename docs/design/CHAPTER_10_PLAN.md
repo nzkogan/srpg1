@@ -21,7 +21,8 @@ What is Nick's:
 - The military leader is “Memuc, he apologizes for the coarse introduction to the nation's current schism.” (Q587). His spoken line is TK: what are Memuc's own words?
 - Why his soldiers never came out, in Memuc's words: “It is to my shame that men of my ranks are not as reliable as one would hope. Many have been persuaded by a growing regional faith, and we struggle to convince them otherwise.” (Q588).
 - In the palace: “Lord Ahas is in the palace. His greeting is not warm.” He says: “What have you brought before me today Memuc? Oh, the king's men, surely as productive as the last.” (Q589).
-- What happened to the last men the king sent is asked (Q590).
+- The experiments: “We should relate it to a demon and take advantage of this setting. The outcome should be something like super soldiers, but you're right to avoid Lysithea cliches” (Q591).
+- What the demon gets in return is asked (Q592). What happened to the last men the king sent (Q590) is parked until this is settled.
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -225,6 +226,28 @@ Nick's: he's Vashti's military leader, he waits inside, and he takes them to "th
   diplomat's "land of Vashti" (Q584) and would matter when the Diadem moves in. Open. "Schism" is the right word for a split over faith, and "coarse" is a mild word for a murder.
 - He'd need a portrait and a row in the workbook. The walk to the palace can be a scene over a backdrop, with no map.
 
+### The experiments and their demon (Q591; the choice of demon is PROVISIONAL)
+
+Nick's: they involve a demon, and what comes out is "something like super soldiers". Nothing else is decided.
+
+**Which demon.** Powers are from the Goetia (https://sacred-texts.com/grim/lks/lks05.htm). The places are the workbook's drafts, where each place on the map is tied to one of the 72.
+
+| Demon | In the Goetia | In the game now | Fit |
+|---|---|---|---|
+| Marbas (the coordinator's pick, provisional) | Causes and cures diseases, teaches mechanical arts, changes men into other shapes. First appears as a great lion | The apothecary town in the Assembly's lands: "cure and plague in one hand". An ordinary enemy in chapter 32 | Best. The only one who covers soldiers remade, and a plague |
+| Eligos | A knight. Knows wars and how soldiers will meet. Wins the love of lords | Already the demon of Vashti gate: "the knower of wars and the favour of lords". An ordinary enemy in chapter 34 | Best for the lords and the place. Doesn't change anyone |
+| Halphas | Appears as a dove. Arms towers and sends men of war where they're needed | No place yet. An ordinary enemy in chapter 34 | Soldiers and doves (the Dove Colony is nearby), but no remaking |
+| Sabnock | An armed lion. Gives wounds that rot | The salt ford | Horror, but not soldiers |
+
+- **Marbas isn't free, but the overlap helps.** The plague "took half" of the apothecary town (workbook), and nobody in Vashti is sick (Q573). One demon who causes and cures could be behind both. It's a
+  suggestion, and it would say something about where the plague comes from, which nobody has decided.
+- Both are met again on the Enlightened One's road (chapters 32 and 34). If he matters here, that meeting could be more than an ordinary fight.
+- **What a demon takes.** One bargain is settled. Haagenti took the old monk's "soul, and all the wisdom he gained with it" (Q291), on the monk's death. So a second demon should want something else. Demons live on
+  belief (Q27), and they were bound in Sargath's book and want out (Q323, Q324).
+- **Avoiding the Three Houses version:** not children of a noble house, not one survivor with two powers and a short life, not a secret cabal of mages.
+- **In battle:** no new rule is needed. An enemy can already carry a demon's seal, blessing and curse, with higher numbers.
+- The Buried Works already hides the records, so the proof has a place to be found.
+
 **The plague.** The gate was shut to keep it out, and the envoy opened it. The killers can believe they're saving the town.
 
 ### Party balance around Waldrada's exit (measured 2027-01-01; nothing built)
@@ -290,7 +313,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- What happened to the last men the king sent? (Q590)
+- What happened to the last men the king sent? (Q590, parked)
 - Are the killers the faith itself or a fringe it disowns?
 - Memuc's apology in his own words (TK). Is "the nation" the Diadem or Vashti? (Q587)
 - Is he the lords' man, and is the palace theirs?
@@ -304,4 +327,5 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Should Valon mention the refuge?
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- What were "the experiments"?
+- What does the demon get in return? (Q592) Which demon is it?
+- Who ran the experiments, who was changed, when, and are any of them still there?
