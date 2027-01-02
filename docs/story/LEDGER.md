@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 596. Move a question to "Answers" when Nick answers it.
+Next number: 597. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q595.** Chapter 10: does Lord Ahas take the people in, and on what terms?
+- **Q596.** What is the "small service" Lord Ahas wants from the company?
+- **Q595, one word.** "than I can take on": should it be "then"?
 - Does the king, or Valon, know that the last men died (Q590)? Valon didn't warn the company. And when does the company find out?
 - Chapter 10: why would Ahas let the king's men in at all, if he means to secede (Q593)?
 - The experiments (Q591, Q592): who was changed, when, and whether the soldiers' strength feeds Ahas (the coordinator's reading). Why does Marbas want the power in one man?
@@ -3568,6 +3569,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > The Avatar says “thank you for your time lord Ahas. We come on behalf of General Valon and our nation at large to seek your support; families to the west are torn in half, those with plague and those without -“. Ahas interrupts “and you want to dump the not quite sick on my doorstep. “
 
 *Note:* the first time anyone in the story speaks of the refuge (Q574), so the company knew of it. "Our nation" is the Diadem here. "Families to the west" fits the map. Vashti is the easternmost town the Diadem has, and everywhere canon puts the plague is west of it: the capital, Buko on the grain road, and the Assembly's lands in the north-west.
+
+### Q595: Ahas's terms (2027-01-02)
+
+*Does Ahas take the people in, and on what terms?*
+
+> Ahas: For this, generous offering the crown presupposes I believe I am due, maybe, a small service, yes? You seem like a group with real derring do after that performance at the Gate. Let your lord know that if I may borrow you to…heal my own land, than I can take on their survivors.
+
+*Note:* "than" stays as he wrote it until he answers. So it's yes, for a service, which isn't named. He knows how the company fought at the gate, though Memuc's men stayed inside (Q588).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
