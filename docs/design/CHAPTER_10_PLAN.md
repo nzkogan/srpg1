@@ -20,7 +20,8 @@ What is Nick's:
 - Inside: “The military leader is waiting inside, he escorts them to the secure palace.” (Q586).
 - The military leader is “Memuc, he apologizes for the coarse introduction to the nation's current schism.” (Q587). His spoken line is TK: what are Memuc's own words?
 - Why his soldiers never came out, in Memuc's words: “It is to my shame that men of my ranks are not as reliable as one would hope. Many have been persuaded by a growing regional faith, and we struggle to convince them otherwise.” (Q588).
-- Who receives them at the palace is asked (Q589).
+- In the palace: “Lord Ahas is in the palace. His greeting is not warm.” He says: “What have you brought before me today Memuc? Oh, the king's men, surely as productive as the last.” (Q589).
+- What happened to the last men the king sent is asked (Q590).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -208,6 +209,13 @@ Nick's: he's Vashti's military leader, he waits inside, and he takes them to "th
   - He doesn't say why the faith is growing. The workbook's reason is that the lords "hosted the experiments" and "still hold office". A careful listener could catch the gap.
   - The soldiers inside the gate, and around the palace, may include believers. So the "secure palace" may not be.
   - For chapter 12: a garrison split between the lords and the faith is a ready-made reason for a second battle.
+- **Lord Ahas** (Q589; notes, not canon). The first lord with a name. He isn't "amenable", as Valon expected (Q576), and he speaks to Memuc about the company rather than to them.
+  - The name is free. It's close to Ahasuerus, Queen Vashti's king in Esther, which would put the king of that story on Vashti's own throne. It's also close to Ahaz, the king of Judah who shut the temple's
+    doors (2 Chronicles 28:24). Neither is confirmed.
+  - "The king's men" fits the Diadem, which has a crown passed down by blood and a royal family (Q486). He's the first living king canon mentions, and has no name. A lord who mocks the king's men is close to
+    mocking the king. So Vashti's lords may be no more loyal to the crown than the faithful are.
+  - "The last" is new. Canon has no earlier party, and Valon didn't warn them of one. Either Valon didn't know, or left it out.
+  - He says nothing of his dead diplomat. Memuc may not have told him yet.
 - **A choice to make on purpose.** The workbook warns that the Donatists had a violent fringe, the Circumcellions, and that whether the Unstained have one "should be a deliberate choice, not an accident of the
   parallel". Q583 gives them killers. Open: are those the faith itself, or a fringe that others in it disown?
 - **The name.** Nobody else in canon has it, and nothing is close enough to confuse. In the Book of Esther, Queen Vashti refuses the king's summons, and his adviser Memucan says she should lose her crown so that
@@ -282,7 +290,7 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- Who receives them at the palace, and what do they say first? (Q589)
+- What happened to the last men the king sent? (Q590)
 - Are the killers the faith itself or a fringe it disowns?
 - Memuc's apology in his own words (TK). Is "the nation" the Diadem or Vashti? (Q587)
 - Is he the lords' man, and is the palace theirs?
