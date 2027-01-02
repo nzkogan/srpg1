@@ -19,7 +19,8 @@ What is Nick's:
 - Eunice reacts first: “Milord, we are surrounded, and I don't know that we're in time.” The Avatar: “ay, we'll cover for the envoy, we should have more support inside the gates.” (Q585). So the company is surrounded, and its goal is to cover the envoys and get inside. "Milord" and "ay" are both waiting on him.
 - Inside: “The military leader is waiting inside, he escorts them to the secure palace.” (Q586).
 - The military leader is “Memuc, he apologizes for the coarse introduction to the nation's current schism.” (Q587). His spoken line is TK: what are Memuc's own words?
-- How he explains why his soldiers never came out is asked (Q588).
+- Why his soldiers never came out, in Memuc's words: “It is to my shame that men of my ranks are not as reliable as one would hope. Many have been persuaded by a growing regional faith, and we struggle to convince them otherwise.” (Q588).
+- Who receives them at the palace is asked (Q589).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -201,8 +202,14 @@ Nick's: he's Vashti's military leader, he waits inside, and he takes them to "th
 - **He can be the one they face in chapter 12.** The draft's boss there is an unnamed veteran of "the lord's household guard", level 21, guarding the town's seat. So the man who let them in could be the
   man who tries to keep the Diadem out. It needs a reason for him to turn against them, such as the occupation. Nick's call, when the rounds get there.
 - That battle is won by taking the seat, so he could survive it. The draft allows no talking on that map, because the Unstained won't talk. He isn't one of them, so that could change.
-- **His soldiers never came out.** He was waiting just inside while the envoy was clubbed and the company fought. Either he was ordered to keep the gate shut, or he was afraid of the plague, or he knew. Any of
-  these works, and the company would notice.
+- **His soldiers never came out** because many have joined the faith (Q588). Read as the Unstained, whom he doesn't name.
+  - No clash with canon. "Regional" fits: the faith sits in Vashti and the Ashland. That it's growing is new, and fits the Donatists, who were once the larger church in much of Roman North Africa.
+  - It may explain "treacherous" (Q583): the killers could have been people the lords' side trusted. Not confirmed.
+  - He doesn't say why the faith is growing. The workbook's reason is that the lords "hosted the experiments" and "still hold office". A careful listener could catch the gap.
+  - The soldiers inside the gate, and around the palace, may include believers. So the "secure palace" may not be.
+  - For chapter 12: a garrison split between the lords and the faith is a ready-made reason for a second battle.
+- **A choice to make on purpose.** The workbook warns that the Donatists had a violent fringe, the Circumcellions, and that whether the Unstained have one "should be a deliberate choice, not an accident of the
+  parallel". Q583 gives them killers. Open: are those the faith itself, or a fringe that others in it disown?
 - **The name.** Nobody else in canon has it, and nothing is close enough to confuse. In the Book of Esther, Queen Vashti refuses the king's summons, and his adviser Memucan says she should lose her crown so that
   nobody else dares refuse (1:16 to 21). The likely source, not confirmed. It fits a town that refuses the crown, and it points the other way from the chapter 12 idea above: the Memucan of the story helps the
   king bring Vashti down. Either reading would work, and the name would hint at the second.
@@ -275,7 +282,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 
 ## Open
 
-- How does Memuc explain why his soldiers never came out? (Q588)
+- Who receives them at the palace, and what do they say first? (Q589)
+- Are the killers the faith itself or a fringe it disowns?
 - Memuc's apology in his own words (TK). Is "the nation" the Diadem or Vashti? (Q587)
 - Is he the lords' man, and is the palace theirs?
 - What does Eunice call the Avatar instead of "Milord"? Is "ay" meant to be "aye"? (Q585)

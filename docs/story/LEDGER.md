@@ -11,12 +11,13 @@ Nick's answers, in his words, with the question each one answers. Below them, th
 
 ## Open questions
 
-Next number: 589. Move a question to "Answers" when Nick answers it.
+Next number: 590. Move a question to "Answers" when Nick answers it.
 
 Ask in the order the game is played (Nick, 2026-12-29: "we should go back to more chronological order, we're going off on tough
 tangents"). Work forward from the weighbridge (chapter 2), and leave later chapters until the story gets there. It has reached His Lake.
 
-- **Q588.** Chapter 10: how does Memuc explain why his soldiers never came out to help?
+- **Q589.** Chapter 10: who receives them at the palace, and what do they say first?
+- Are the killers at the gate the Unstained's own fighters, or a violent fringe the rest of the faith disowns? The workbook says to make this choice on purpose.
 - Chapter 10: Memuc's apology in his own words (TK; Q587 describes it). Is "the nation" the Diadem, or Vashti itself?
 - **Q585, two words.** What does Eunice call the Avatar instead of "Milord"? The player chooses the Avatar's gender, and the game can't swap a word by it (the same problem as Q489). And is "ay" meant to be "aye"?
 - Chapter 10: how are the fanatics "treacherous" (Q583)? Were they part of the envoy, or people it trusted? And who is the lead diplomat: no name yet (TK).
@@ -3507,6 +3508,14 @@ doctor in the Diadem's army. Claude's reading, not confirmed: she's there when t
 > Memuc, he apologizes for the coarse introduction to the nation's current schism.
 
 *Note:* a description, not a finished line, so his words are TK. Whether "the nation" is the Diadem or Vashti is open. The name is free in canon. Likely source, not confirmed: Memucan, in the Book of Esther (1:16 to 21), who advises the king to cast out Queen Vashti.
+
+### Q588: why nobody came out (2027-01-02)
+
+*Somebody is going to ask why his soldiers stood behind a closed gate and listened: how does Memuc answer that?*
+
+> It is to my shame that men of my ranks are not as reliable as one would hope. Many have been persuaded by a growing regional faith, and we struggle to convince them otherwise.
+
+*Note:* Memuc's line, on the way to the palace. Claude's reading, not confirmed: the "growing regional faith" is the Unstained, whom he doesn't name. Checked against canon: no clash. Nothing says how old the faith is or whether it's growing, so that is new. He leaves out the faith's grievance, that the lords "hosted the experiments" and "still hold office" (workbook).
 
 ### Q467: the Dragoon's mount (2026-12-28)
 
