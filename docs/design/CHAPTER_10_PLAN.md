@@ -28,7 +28,8 @@ What is Nick's:
 - The Avatar answers: “thank you for your time lord Ahas. We come on behalf of General Valon and our nation at large to seek your support; families to the west are torn in half, those with plague and those without -” Ahas interrupts: “and you want to dump the not quite sick on my doorstep.” (Q594).
 - Ahas's terms: “For this, generous offering the crown presupposes I believe I am due, maybe, a small service, yes? You seem like a group with real derring do after that performance at the Gate. Let your lord know that if I may borrow you to…heal my own land, than I can take on their survivors.” (Q595). "than" is waiting on him.
 - The service: “Ahas wants the squad to try to root out the fanatical sect” (Q596). Ahas's words for it are TK: how does he say it?
-- What the Avatar answers, and whether anyone objects, is asked (Q597).
+- “The Avatar looks at Hedron.” The Avatar: “Do you think we have a choice?” (Q597). Whether Ahas can hear is open.
+- What Hedron answers is asked (Q598).
 
 Everything else is a draft. It's the next main chapter on the Diadem's road after 7 (there are no chapters 8 or 9), and the last of Act 1. The draft
 comes from the workbook.
@@ -401,7 +402,8 @@ war hasn't openly restarted. So the gate's guards shouldn't be fighting for the 
 - Should Valon mention the refuge? (The Avatar does, in Q594.)
 - Why is nobody in Vashti sick?
 - Who holds the town, beyond the lords?
-- What does the Avatar answer, and does anyone object? (Q597)
+- What does Hedron answer? (Q598) Can Ahas hear them? Does anyone object?
+- What does the Avatar finally tell Ahas?
 - Is the service chapter 12? (suggested)
 - Why does Ahas let the king's men in? Is it to use them next (the coordinator's reading)?
 - When does the company learn what happened to the last men? Did the crown know?
